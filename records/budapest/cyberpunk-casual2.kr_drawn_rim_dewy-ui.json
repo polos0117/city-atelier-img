@@ -1,0 +1,135 @@
+{
+  "atelier": "city",
+  "card": "budapest",
+  "slot": "casual2",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy",
+  "styleVersion": "v2",
+  "ref": "budapest_cyberpunk_kr_drawn_rim_dewy_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "embroidery",
+      "wear": "off_shoulder",
+      "layer": "stockings_garter",
+      "acc": "bangles"
+    },
+    "era": "now",
+    "place": "capsule_hotel",
+    "ofam": "lingerie",
+    "item": "lg_harness_garter",
+    "posture": "recline",
+    "support": "back_lounger",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "tilt",
+    "camera": "top",
+    "right": "behind_head",
+    "left": "natural",
+    "use": "",
+    "legs": "knee_up",
+    "gaze": "camera",
+    "turn": "left",
+    "season": "autumn",
+    "hair": "down",
+    "depth": "flat",
+    "color": "neutral",
+    "expr": "candid",
+    "preset": "recline_top",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": []
+  },
+  "file": "budapest_cyberpunk_kr_drawn_rim_dewy_f_casual2.webp",
+  "prompt": "Use the attached image as the reference: the same adult Hungarian woman — the personification of Budapest — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Budapest as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Budapest with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the inside of a capsule-hotel pod — a padded mattress, a glowing control panel and a small screen in the low ceiling\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nHair: her hair let down loose over her shoulders — same colour and length as the attached image.\nOutfit: a bralette lingerie set with strap harnesses running from the waist to the thighs — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; styled with tone-on-tone embroidery, worn slipping down off one shoulder, sheer thigh-high stockings held by a lace garter belt and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: reclining on her back.\nSUPPORT: the lounger supports her back and head.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; head tilted slightly, her face turned a little toward the left of the frame; camera directly above her, looking straight down; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right arm bends behind her head, the hand cradling the back of her head, her elbow raised beside her head — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: one knee drawn up, the other leg resting flat.\nGAZE: she looks into the camera.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small floating chessboard of glowing glass squares whose pieces are made of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-11-29",
+  "record": "records/budapest/cyberpunk-casual2.kr_drawn_rim_dewy-ui.json",
+  "storage": {
+    "card": "budapest",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 2,
+    "scenes": {
+      "budapest": {
+        "era": "now",
+        "place": "capsule_hotel",
+        "ofam": "lingerie",
+        "treeV": 2,
+        "prop": "",
+        "preset": "recline_top",
+        "use": "",
+        "posture": "recline",
+        "support": "back_lounger",
+        "frame": "three_quarter",
+        "body": "front",
+        "head": "tilt",
+        "camera": "top",
+        "right": "behind_head",
+        "left": "natural",
+        "legs": "knee_up",
+        "gaze": "camera",
+        "item": "lg_harness_garter",
+        "expr": "candid",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "3:2",
+        "unlocked": [],
+        "color": "neutral",
+        "ostyle": {
+          "material": "embroidery",
+          "wear": "off_shoulder",
+          "layer": "stockings_garter",
+          "acc": "bangles"
+        },
+        "hair": "down",
+        "depth": "flat",
+        "season": "autumn",
+        "turn": "left"
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1536,
+      1024
+    ],
+    "standard_size": [
+      1536,
+      1024
+    ],
+    "png_sha256": "d4a44a72c12ec3429dceee001bfc8fcd18fd279fd4fc0ee6089cca084e79997d",
+    "ref_sha256": "0beff9f7d8db536508d1858caf7cb84185aaf4ec14c129440729a10fac8462c5",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "retries": []
+  },
+  "execution": "city-budapest-cyber-703a",
+  "imported": "2026-11-29",
+  "acceptance": "User selected world 3; authorized registration and normal main update without further confirmation.",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "d4a44a72c12ec3429dceee001bfc8fcd18fd279fd4fc0ee6089cca084e79997d",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "Reclining in a futuristic capsule bed in a white embroidered harness lingerie outfit; both arms and the bent knee follow the plan.",
+      "Reference face, silver-white hair and body retained; no visible anatomical duplication or text."
+    ]
+  }
+}

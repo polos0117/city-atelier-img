@@ -1,0 +1,144 @@
+{
+  "atelier": "city",
+  "card": "budapest",
+  "slot": "casual3",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy",
+  "styleVersion": "v2",
+  "ref": "budapest_cyberpunk_kr_drawn_rim_dewy_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "glossy_swim"
+    },
+    "era": "now",
+    "place": "orbit_elevator_car",
+    "ofam": "swimwear",
+    "item": "sw_dive_longsleeve",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "rear_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "stand_relaxed",
+    "gaze": "horizon",
+    "time": "commute_pm",
+    "season": "winter",
+    "light": "two_tone",
+    "depth": "layered",
+    "color": "pastel",
+    "expr": "amused",
+    "preset": "stand_rear_3q_env",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": []
+  },
+  "file": "budapest_cyberpunk_kr_drawn_rim_dewy_f_casual3.webp",
+  "prompt": "Use the attached image as the reference: the same adult Hungarian woman — the personification of Budapest — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Budapest as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Budapest with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a passenger car climbing the city's orbital elevator — rows of seats, handrails and a tall window where the city and the clouds fall away below\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; low gold light through the window, long warm stripes across the walls.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a long-sleeve high-neck dive swimsuit with a large oval cut-out across the back — in a soft pastel palette such as powder pink, baby blue, mint or lavender; the outfit colour reads clearly at first glance; styled with a glossy wet-look swim fabric, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters away from the camera, her face turned away with her body too — only her cheek line and the edge of her profile show; camera at her eye level; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nLEGS: weight even on both legs.\nGAZE: she looks toward the far distance.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small floating chessboard of glowing glass squares whose pieces are made of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-11-29",
+  "record": "records/budapest/cyberpunk-casual3.kr_drawn_rim_dewy-ui.json",
+  "storage": {
+    "card": "budapest",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 3,
+    "scenes": {
+      "budapest": {
+        "era": "now",
+        "place": "orbit_elevator_car",
+        "ofam": "swimwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "stand_rear_3q_env",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "environmental",
+        "body": "rear_3q",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "natural",
+        "left": "natural",
+        "legs": "stand_relaxed",
+        "gaze": "horizon",
+        "item": "sw_dive_longsleeve",
+        "expr": "amused",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "3:2",
+        "unlocked": [],
+        "color": "pastel",
+        "ostyle": {
+          "material": "glossy_swim"
+        },
+        "time": "commute_pm",
+        "light": "two_tone",
+        "depth": "layered",
+        "season": "winter"
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1536,
+      1024
+    ],
+    "standard_size": [
+      1536,
+      1024
+    ],
+    "png_sha256": "0c4a992b1126b70be6be89a37dc9f933ed9d776e1e72b9abdf06230b55eb6808",
+    "ref_sha256": "0beff9f7d8db536508d1858caf7cb84185aaf4ec14c129440729a10fac8462c5",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "retries": [
+      {
+        "n": 1,
+        "exposure": "bold",
+        "result": "filtered",
+        "stage": "output",
+        "request_id": "b7e3c7f5-2a73-4049-84ba-0a979b05fe71"
+      },
+      {
+        "n": 2,
+        "exposure": "bold",
+        "result": "ok",
+        "png_sha256": "0c4a992b1126b70be6be89a37dc9f933ed9d776e1e72b9abdf06230b55eb6808"
+      }
+    ]
+  },
+  "execution": "city-budapest-cyber-703a",
+  "imported": "2026-11-29",
+  "acceptance": "User selected world 3; authorized registration and normal main update without further confirmation.",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "0c4a992b1126b70be6be89a37dc9f933ed9d776e1e72b9abdf06230b55eb6808",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "Environmental rear three-quarter view inside a futuristic orbital-elevator passenger car, with the city far below and a high-neck long-sleeved dive suit.",
+      "One hand is visible; the opposite arm is mostly occluded naturally by her torso and hair. No visible extra or disconnected limb.",
+      "Generated successfully on the first same-prompt retry after an output safety-filter rejection; no completed image was regenerated."
+    ]
+  }
+}
