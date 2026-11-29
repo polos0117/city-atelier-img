@@ -1,0 +1,26 @@
+{
+  "execution": "city-seville-cyberpunk-94991",
+  "reviewer": "gpt",
+  "date": "2026-11-29",
+  "plan_check": {
+    "exit_code": 1,
+    "passed": false,
+    "issues": {
+      "1": [
+        "자세 추천 vsign_close 는 다른 세계 · 다른 묶음이 쓴 구도"
+      ],
+      "7": [
+        "장소 seville_orange_street 는 다른 세계 · 다른 묶음이 같은 옷 계열(retro)로 쓴 곳",
+        "자세 추천 hair_close 는 다른 세계 · 다른 묶음이 쓴 구도",
+        "옷 retro/nineties_slip 는 다른 세계 · 다른 묶음이 입은 옷"
+      ],
+      "8": [
+        "자세 추천 light_check 는 다른 세계 · 다른 묶음이 쓴 구도"
+      ]
+    }
+  },
+  "cause": "The initial fetch was followed by an outdated origin/main ref instead of FETCH_HEAD; the latest steampunk usage records were merged after planning.",
+  "resolution": "Existing generated images retained; duplicate observations recorded without claiming validation passed. IMAGE_AUTOMATION section 0/4 uploads non-blocking QA failures as recorded. No image regenerated for exposure.",
+  "images": 12,
+  "world_selection": 2
+}
