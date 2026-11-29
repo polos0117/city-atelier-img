@@ -1,0 +1,94 @@
+{
+ "atelier": "city",
+ "card": "amsterdam",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy",
+ "styleVersion": "v2",
+ "ref": "amsterdam_cyberpunk_kr_drawn_rim_dewy_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "boardgame_cafe",
+  "ofam": "game_cosplay",
+  "item": "gc_lingerie",
+  "posture": "squat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "low_shelf",
+  "left": "lap",
+  "use": "",
+  "legs": "squat_heels",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_am",
+  "season": "spring",
+  "light": "back",
+  "spot": "right_third",
+  "view": "foreground",
+  "cosplay": {
+   "game": "overwatch",
+   "character": "Moira",
+   "cut": "lingerie",
+   "round": 1
+  },
+  "expr": "candid",
+  "preset": "shelf_low_squat",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "amsterdam_cyberpunk_kr_drawn_rim_dewy_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Dutch woman — the personification of Amsterdam — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Amsterdam as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Amsterdam with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a board-game café — tall shelves stacked with game boxes, a wooden table spread with cards and dice under a warm pendant lamp\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; morning light slanting through the window across the floor.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Moira from Overwatch — the costume's recognisable colours and parts, cut as a lace bralette and high-waisted briefs with garter straps, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: crouching down low.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand reaches into a low shelf beside her near the floor, drawing out a book or a small box — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEGS: crouched on the balls of her feet, knees bent.\nGAZE: she looks into the camera.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\n\nCostume: her outfit itself shows that game character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-11-29",
+ "record": "records/amsterdam/cyberpunk-casual5.kr_drawn_rim_dewy-ui.json",
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "25b3de6181ca8152704f2ad4264b619b1c3301d44a585273d0c825e2739f4e99",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "Original PNG is not uploaded; SHA256 retained",
+  "retries": [],
+  "ref_sha256": "d83b5af333e7d9ab7bbfbe58cb8610cac83bc5c525107045ea8642d2cf7b226d",
+  "cosplay": {
+   "game": "overwatch",
+   "character": "Moira",
+   "cut": "lingerie",
+   "round": 1
+  }
+ },
+ "execution": "city-amsterdam-cyberpunk-c830",
+ "imported": "2026-11-29",
+ "acceptance": "User selected 1 and pre-authorized commit/main normal push; no exposure-based regeneration",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "25b3de6181ca8152704f2ad4264b619b1c3301d44a585273d0c825e2739f4e99",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Crouched pose and low shelf reach; purple cosplay-inspired outfit and both feet visible.",
+   "Costume evokes the chosen character mainly through purple apparatus; likeness to costume design is limited.",
+   "Overall finish is glossy and render-like with limited visible painterly brushwork; no exposure-based regeneration."
+  ],
+  "cause": "Requested painterly brushwork/soft face finish versus polished rendering; slot-specific deviations recorded above."
+ }
+}

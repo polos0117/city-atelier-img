@@ -1,0 +1,86 @@
+{
+ "atelier": "city",
+ "card": "amsterdam",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy",
+ "styleVersion": "v2",
+ "ref": "amsterdam_cyberpunk_kr_drawn_rim_dewy_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "acc": "sport_sunglasses"
+  },
+  "era": "now",
+  "place": "skate_park",
+  "ofam": "active",
+  "item": "roller_set",
+  "posture": "board_stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "balance_both",
+  "left": "balance_both",
+  "use": "",
+  "legs": "board_knees",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "dawn",
+  "season": "summer",
+  "spot": "low_small",
+  "color": "earth",
+  "situ": "wet",
+  "expr": "nostalgic",
+  "preset": "board_ride_far",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": []
+ },
+ "file": "amsterdam_cyberpunk_kr_drawn_rim_dewy_f_casual8.webp",
+ "prompt": "Use the attached image as the reference: the same adult Dutch woman — the personification of Amsterdam — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Amsterdam as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Amsterdam with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a skate plaza of glowing ramps between glass towers where anti-gravity boards hover above the deck\nSeason: summer — moderately warm, with highs around twenty-two degrees, long light evenings on the canal terraces and an occasional brief shower.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a crop top and high-waisted shorts with knee pads — in warm earth tones such as camel, olive, terracotta, chocolate or burgundy; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric and wraparound sport sunglasses; right now — a sudden rain shower or a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing balanced on her board, feet set apart across it, knees softly bent, her silhouette steady.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level; she is small in the lower part of the frame, the place rising above her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both arms are held out wide for balance.\nLEGS: knees softly bent, feet planted apart across the board.\nGAZE: she looks toward the far distance.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a featherlight folded bicycle of pale glowing alloy carried in one hand by its frame — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-11-29",
+ "record": "records/amsterdam/cyberpunk-casual8.kr_drawn_rim_dewy-ui.json",
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "cd7455fc098af2968337f9bc38791bf2be50da48a980e81302ed3349669bede7",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "note": "Original PNG is not uploaded; SHA256 retained",
+  "retries": [],
+  "ref_sha256": "d83b5af333e7d9ab7bbfbe58cb8610cac83bc5c525107045ea8642d2cf7b226d"
+ },
+ "execution": "city-amsterdam-cyberpunk-c830",
+ "imported": "2026-11-29",
+ "acceptance": "User selected 1 and pre-authorized commit/main normal push; no exposure-based regeneration",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "cd7455fc098af2968337f9bc38791bf2be50da48a980e81302ed3349669bede7",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Landscape hoverboard scene in rain; both arms extended and both boots on board.",
+   "Side view follows plan; facial detail small; background reads rebuilt far-future city.",
+   "Overall finish is glossy and render-like with limited visible painterly brushwork; no exposure-based regeneration."
+  ],
+  "cause": "Requested painterly brushwork/soft face finish versus polished rendering; slot-specific deviations recorded above."
+ }
+}
