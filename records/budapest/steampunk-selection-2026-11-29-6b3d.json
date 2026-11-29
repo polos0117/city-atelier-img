@@ -2,7 +2,7 @@
   "card": "budapest",
   "world": "steampunk",
   "execution": "city-budapest-steampunk-6b3d",
-  "status": "awaiting_user_selection",
+  "status": "selected",
   "sheet": {
     "filename": "budapest-steampunk-world-selection.png",
     "size": [
@@ -105,5 +105,10 @@
         ]
       }
     }
-  ]
+  ],
+  "selected_candidate": 2,
+  "complete_sheet": {
+    "filename": "budapest-steampunk-complete.jpg",
+    "library_file_id": "libfile_b9ead98ae88c819190bb0a7e8244e735"
+  }
 }
