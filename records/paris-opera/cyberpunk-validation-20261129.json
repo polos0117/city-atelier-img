@@ -1,0 +1,14 @@
+{
+  "status": "completed_with_observations",
+  "images": 11,
+  "casual_records": 10,
+  "checks": {
+    "dimensions": "passed",
+    "filenames": "passed",
+    "reference_sha256": "passed",
+    "free_design_filled": "passed",
+    "cosplay_record": "passed",
+    "scene_outfit_cross_world_uniqueness": "failed: casual7 paris_tertre_painters + dongtan already used in another world"
+  },
+  "note": "검사 실패를 통과로 바꾸지 않고 실제 결과를 보존함. 재생성하지 않음."
+}
