@@ -1,9 +1,26 @@
 {
-  "card": "seville",
-  "world": "cyberpunk",
   "key": "seville_cyberpunk",
-  "execution": "city-seville-cyberpunk-94991",
-  "status": "working",
-  "started": "2026-11-29T08:22:05.760Z",
-  "note": "User selected world candidate 2; GitHub connector used because CLI write credentials unavailable."
+  "runs": [
+    {
+      "key": "seville_cyberpunk",
+      "execution": "city-seville-cyberpunk-94991",
+      "status": "working",
+      "claimed_at": "2026-11-29T08:23:30.936Z",
+      "date_kst": "2026-11-29",
+      "date_utc": "2026-11-29",
+      "missing": [
+        "seville_cyberpunk_kr_drawn_rim_dewy_f.webp",
+        "seville_cyberpunk_kr_drawn_rim_dewy_f_casual1.webp",
+        "seville_cyberpunk_kr_drawn_rim_dewy_f_casual2.webp",
+        "seville_cyberpunk_kr_drawn_rim_dewy_f_casual3.webp",
+        "seville_cyberpunk_kr_drawn_rim_dewy_f_casual4.webp",
+        "seville_cyberpunk_kr_drawn_rim_dewy_f_casual5.webp",
+        "seville_cyberpunk_kr_drawn_rim_dewy_f_casual6.webp",
+        "seville_cyberpunk_kr_drawn_rim_dewy_f_casual7.webp",
+        "seville_cyberpunk_kr_drawn_rim_dewy_f_casual8.webp",
+        "seville_cyberpunk_kr_drawn_rim_dewy_f_casual9.webp",
+        "seville_cyberpunk_kr_drawn_rim_dewy_f_casual10.webp"
+      ]
+    }
+  ]
 }
