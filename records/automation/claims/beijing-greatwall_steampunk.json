@@ -1,4 +1,5 @@
 {
+ "key": "beijing-greatwall_steampunk",
  "runs": [
   {
    "key": "beijing-greatwall_steampunk",
@@ -19,6 +20,13 @@
     8,
     9,
     10
+   ],
+   "stage": "awaiting_world_selection",
+   "selection_order": [
+    "ours1",
+    "ours2",
+    "gpt1",
+    "gpt2"
    ]
   }
  ]
