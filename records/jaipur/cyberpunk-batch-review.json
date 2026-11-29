@@ -1,0 +1,32 @@
+{
+ "card": "jaipur",
+ "world": "cyberpunk",
+ "execution": "city-jaipur-cyberpunk-c8db",
+ "reviewer": "gpt",
+ "date": "2026-11-29",
+ "passed": false,
+ "anatomy": "ok",
+ "registered": {
+  "world": 1,
+  "casual": 10,
+  "own": 1
+ },
+ "validation": {
+  "initial": "Passed before concurrent steampunk records became available.",
+  "final": "1 cross-world composition duplicate after merging the completed steampunk records."
+ },
+ "observations": [
+  {
+   "n": 3,
+   "type": "cross_world_composition_duplicate",
+   "preset": "stand_raise_3q",
+   "message": "자세 추천 stand_raise_3q는 다른 세계 · 다른 묶음이 쓴 구도입니다."
+  }
+ ],
+ "decision": "Preserve all generated images and original per-image records; record the final batch discrepancy without regeneration.",
+ "commits": {
+  "images": "a189c83a84a16ad71db6d15a9326581c136d8c9a",
+  "records": "7358b7bcf9abd635536c6b93e3f55ebeb24aa787",
+  "index": "125e0cdabe2b3f1e736871d7bb0ea57d26a08ffe"
+ }
+}
