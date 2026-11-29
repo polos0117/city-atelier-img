@@ -4,7 +4,7 @@
   {
    "key": "beijing-greatwall_steampunk",
    "execution": "badaling-steampunk-76d181bc",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-29T02:12:26.864Z",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-29",
@@ -21,14 +21,18 @@
     9,
     10
    ],
-   "stage": "assets_generated",
+   "stage": "registered",
    "selection_order": [
     "ours1",
     "ours2",
     "gpt1",
     "gpt2"
    ],
-   "selected_world": 3
+   "selected_world": 3,
+   "done_at": "2026-11-29T02:43:54.770Z",
+   "done_by": "badaling-steampunk-76d181bc",
+   "registration_commit": "41cd8a7",
+   "images_commit": "22a84e8ddc4737bacc6ace180aea073042b54f2f"
   }
  ]
 }
