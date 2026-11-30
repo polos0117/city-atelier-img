@@ -1,0 +1,79 @@
+{
+ "atelier": "city",
+ "card": "london",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "london_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_festival",
+  "ofam": "everyday",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "sig_hold",
+  "legs": "walk_stride",
+  "gaze": "camera",
+  "own": "cyberpunk",
+  "placeText": "the cobbled lane inside the ancient white fortress of her far-future city at night, at the hour of locking — high stone walls with crenellated battlements, old arched gateways with heavy oak gates, lamps of white light along the stone, a slow halo of red light pulsing around the walls and the far-future towers glowing beyond the river",
+  "ownProp": "a long ornate antique iron key traced with fine lines of glowing red light",
+  "light": "side",
+  "expr": "confident",
+  "preset": "stride_prop",
+  "prop": "0",
+  "outfit": "a key-keeper look fitted to her body — a cropped high-collared jacket of raven-black smart fabric traced with red light lines, open over a fitted top, high-cut shorts over glowing-seam tights and tall sleek boots",
+  "scene": "she is the keeper of the keys, marching down the lane toward the last gate to lock the fortress for the night, the great old key held upright before her",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "london_cyberpunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult British woman — the personification of London — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in London as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's London with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the cobbled lane inside the ancient white fortress of her far-future city at night, at the hour of locking — high stone walls with crenellated battlements, old arched gateways with heavy oak gates, lamps of white light along the stone, a slow halo of red light pulsing around the walls and the far-future towers glowing beyond the river\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a key-keeper look fitted to her body — a cropped high-collared jacket of raven-black smart fabric traced with red light lines, open over a fitted top, high-cut shorts over glowing-seam tights and tall sleek boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left arm hangs relaxed at her side.\nPROP: with her own right hand she holds a long ornate antique iron key traced with fine lines of glowing red light at chest height; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nGAZE: she looks into the camera.\nEXPRESSION: level brow, calm unhurried eyes, mouth closed and composed.\nScene note: she is the keeper of the keys, marching down the lane toward the last gate to lock the fortress for the night, the great old key held upright before her\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a long ornate antique iron key traced with fine lines of glowing red light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-11-30",
+ "record": "records/london/cyberpunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "흰 요새 열쇠지기",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "7996aafe6536180ebe1e93707b16f707cb83501c54105ba7c664ba82bd48f511",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "e43b3f14be6388d3189eb371750a8fa9c85326b6c1f87837fed9f7a549d88b2e",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 PNG는 저장소에 올리지 않고 SHA256만 기록"
+ },
+ "execution": "city-london-cyberpunk-ab22",
+ "imported": "2026-12-01",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "e43b3f14be6388d3189eb371750a8fa9c85326b6c1f87837fed9f7a549d88b2e",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "선택한 1번의 보라색 머리·금빛 눈·짙은 피부·체형 유지",
+   "보이는 팔다리와 손의 연결 확인"
+  ]
+ },
+ "acceptance": "user approved final image registration without further confirmation"
+}

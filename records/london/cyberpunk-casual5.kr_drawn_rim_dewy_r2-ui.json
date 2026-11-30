@@ -1,0 +1,143 @@
+{
+ "atelier": "city",
+ "card": "london",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "london_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "waterpark_wave",
+  "ofam": "game_cosplay",
+  "item": "gc_one_piece",
+  "posture": "board_stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "balance_both",
+  "left": "balance_both",
+  "use": "",
+  "legs": "board_knees",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "commute_am",
+  "event": "broke_apart.float_ring",
+  "season": "winter",
+  "cityWeather": "overcast",
+  "light": "dappled",
+  "depth": "deep",
+  "cosplay": {
+   "game": "street_fighter_2",
+   "character": "Balrog",
+   "cut": "one_piece",
+   "round": 1
+  },
+  "expr": "surprised",
+  "preset": "board_ride_far",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "london_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult British woman — the personification of London — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in London as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's London with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a water park wave pool, a long rolling wave breaking toward a gently sloped tiled shore, palm planters and loungers along the edge\nEVENT — the picture is about this instant, caught mid-way: her glowing inflatable ring has just come apart in her hands — she is holding up the two pieces, staring at them in dismay.\nSeason: winter — cool, grey days under frequent cloud and bare trees in the garden squares.\nWeather: a grey, cloudy day — a low, soft blanket of cloud and gentle, even light.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Balrog from Street Fighter II — the costume's recognisable colours and parts, cut as a high-cut one-piece swimsuit, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: raised brows, widened eyes with visible upper white, mouth open in a small round shape. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that game character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-11-30",
+ "record": "records/london/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "london",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "london": {
+    "era": "now",
+    "place": "waterpark_wave",
+    "ofam": "game_cosplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "board_ride_far",
+    "use": "",
+    "posture": "board_stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "balance_both",
+    "left": "balance_both",
+    "legs": "board_knees",
+    "gaze": "horizon",
+    "item": "gc_one_piece",
+    "expr": "surprised",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "game": "street_fighter_2",
+     "character": "Balrog",
+     "cut": "one_piece",
+     "round": 1
+    },
+    "event": "broke_apart.float_ring",
+    "time": "commute_am",
+    "light": "dappled",
+    "depth": "deep",
+    "season": "winter",
+    "cityWeather": "overcast",
+    "turn": "right"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "7996aafe6536180ebe1e93707b16f707cb83501c54105ba7c664ba82bd48f511",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "47a2571490f395f75da051ee04fd6475779b55b5f9ced93f392a170a438019d7",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 PNG는 저장소에 올리지 않고 SHA256만 기록",
+  "cosplay": {
+   "game": "street_fighter_2",
+   "character": "Balrog",
+   "cut": "one_piece"
+  }
+ },
+ "execution": "city-london-cyberpunk-ab22",
+ "imported": "2026-12-01",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "47a2571490f395f75da051ee04fd6475779b55b5f9ced93f392a170a438019d7",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "선택한 1번의 보라색 머리·금빛 눈·짙은 피부·체형 유지",
+   "보이는 팔다리와 손의 연결 확인",
+   "부서진 튜브 사건·복서 모티프 원피스 수영복 반영, 환경 롱샷보다 인물이 크게 표현됨"
+  ]
+ },
+ "acceptance": "user approved final image registration without further confirmation"
+}
