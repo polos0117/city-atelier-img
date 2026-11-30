@@ -43,7 +43,7 @@
     {
       "key": "london_fantasy",
       "execution": "city-london-fantasy-f9f533",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-11-30T14:35:33.167Z",
       "date_kst": "2026-11-30",
       "date_utc": "2026-11-30",
@@ -60,7 +60,17 @@
         "london_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
         "london_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
         "london_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp"
-      ]
+      ],
+      "done_at": "2026-11-30T21:35:26.352Z",
+      "done_by": "city-london-fantasy-f9f533",
+      "selected_world": 6,
+      "result": {
+        "world": 1,
+        "casual": 11,
+        "own": 90,
+        "thumbnails": 13,
+        "register_commit": "a6002f88db061a9a792ca64143f631b449603c91"
+      }
     }
   ]
 }
