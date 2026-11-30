@@ -1,5 +1,24 @@
 {
  "key": "london_steampunk",
+ "status": "working",
+ "commit": "0026902ac3f93c9680b03707def06fcb4ff0f6b8",
+ "missing": [
+  "london_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
+  "london_steampunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
+ ]
+}
+{
+ "key": "london_steampunk",
  "runs": [
   {
    "key": "london_steampunk",
@@ -23,6 +42,28 @@
    ],
    "done_at": "2026-11-21T13:55:51.973Z",
    "done_by": "city-london-steampunk-b031bf82"
+  },
+  {
+   "key": "london_steampunk",
+   "execution": "city-london-steampunk-37058389",
+   "status": "working",
+   "claimed_at": "2026-11-30T21:09:07.215Z",
+   "date_kst": "2026-12-01",
+   "date_utc": "2026-11-30",
+   "missing": [
+    "london_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
+    "london_steampunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
+   ]
   }
  ]
 }
