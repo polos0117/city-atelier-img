@@ -46,7 +46,7 @@
   {
    "key": "bangkok_steampunk",
    "execution": "city-bangkok-steampunk-fe423",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T20:29:17.111Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-01",
@@ -67,7 +67,10 @@
    "blocked_at": "2026-12-01T20:40:27.026Z",
    "reason": "일상 3번 1024×1024 요청에 최초·동일 재시도 모두 1254×1254 반환. 대표컷·일상 1·2 원격 반영, 나머지 대기.",
    "approval": "사용자: 오류 아니야.. 그대로 진행해줘. — 1254×1254 원본 허용",
-   "resumed_at": "2026-12-01T21:03:54.030Z"
+   "resumed_at": "2026-12-01T21:03:54.030Z",
+   "done_at": "2026-12-01T21:20:03.144Z",
+   "done_by": "city-bangkok-steampunk-fe423",
+   "note": "13 images and 13 automatic thumbnails verified; registration workflow 46747307313 success."
   }
  ]
 }
