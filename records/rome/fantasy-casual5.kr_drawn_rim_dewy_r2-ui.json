@@ -104,7 +104,7 @@
   "generation": {
     "tool": "image_gen",
     "endpoint": "images/edits",
-    "ref_sha256": "1421b1c8d85c4a3e2c6f2fc6742e813341febb85702694e964c0f24ac4eb3b18",
+    "ref_sha256": "44def352ff6c3b93e42f954983aea642e3f44e20a0556fa1e53c595132069978",
     "size": [
       1024,
       1536
@@ -123,7 +123,9 @@
       "game": "tales_weaver",
       "character": "Isaac Ducastel",
       "cut": "corset"
-    }
+    },
+    "ref_webp_sha256": "1421b1c8d85c4a3e2c6f2fc6742e813341febb85702694e964c0f24ac4eb3b18",
+    "reference_format": "PNG selected candidate 4"
   },
   "qa": {
     "reviewer": "gpt",
