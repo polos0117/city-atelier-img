@@ -27,7 +27,7 @@
   {
    "key": "bangkok_cyberpunk",
    "execution": "city-bangkok-cyberpunk-d170",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T20:43:51.353Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-01",
@@ -44,7 +44,16 @@
     "bangkok_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
     "bangkok_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "bangkok_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
-   ]
+   ],
+   "done_at": "2026-12-01T21:26:54.537Z",
+   "done_by": "city-bangkok-cyberpunk-d170",
+   "result": {
+    "world_selection": 3,
+    "design": "ours2",
+    "total_images": 13,
+    "registration_commit": "44c8f9c",
+    "workflow_run": 46748550525
+   }
   }
  ]
 }
