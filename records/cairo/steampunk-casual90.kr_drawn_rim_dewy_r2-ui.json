@@ -1,0 +1,79 @@
+{
+ "atelier": "city",
+ "card": "cairo",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "repair_kiosk",
+  "ofam": "everyday",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "own": "steampunk",
+  "placeText": "her lantern workshop at the open front of a covered bazaar lane in the old city of her steam city at dusk — a worn workbench of polished wood scattered with brass sheets, little punches and pieces of coloured glass, hundreds of finished star-pierced brass lanterns glowing overhead in ruby, emerald and amber, a carved wooden lattice balcony leaning over the lane and gas lamps coming on",
+  "ownProp": "a small brass lantern with a pointed domed cap, its sides pierced with stars and set with ruby, emerald and amber glass",
+  "light": "side",
+  "expr": "half_smile",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a lantern-maker look fitted to her body — a cropped Nile-blue waistcoat with polished brass buttons and a short shoulder cape of openwork brass lattice, a fitted brass-buckled waist band, a short skirt, fingerless leather gloves, brass goggles pushed up in her hair and laced ankle boots",
+  "scene": "she is the lane's lantern-maker, leaning over her workbench and fitting a last pane of ruby glass into a star-pierced brass lantern with both hands, its little flame just lit inside",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": []
+ },
+ "file": "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: her lantern workshop at the open front of a covered bazaar lane in the old city of her steam city at dusk — a worn workbench of polished wood scattered with brass sheets, little punches and pieces of coloured glass, hundreds of finished star-pierced brass lanterns glowing overhead in ruby, emerald and amber, a carved wooden lattice balcony leaning over the lane and gas lamps coming on\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a lantern-maker look fitted to her body — a cropped Nile-blue waistcoat with polished brass buttons and a short shoulder cape of openwork brass lattice, a fitted brass-buckled waist band, a short skirt, fingerless leather gloves, brass goggles pushed up in her hair and laced ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a small brass lantern with a pointed domed cap, its sides pierced with stars and set with ruby, emerald and amber glass in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed.\nScene note: she is the lane's lantern-maker, leaning over her workbench and fitting a last pane of ruby glass into a star-pierced brass lantern with both hands, its little flame just lit inside\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small brass lantern with a pointed domed cap — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-01",
+ "record": "records/cairo/steampunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "칸 엘칼릴리 놋쇠 등불 장인",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "171bed9ca27091559803e24083f43fb729534b92efaf39ef51bd69f0c9ecd0e5",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "b398ea8c8f8dd341e4f707aa1941596ea1c5f04cb02cf3209a98f33876098470",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "reference_selected": 6
+ },
+ "execution": "city-cairo-steampunk-5804",
+ "imported": "2026-12-01",
+ "acceptance": "user selected 6; ordinary main update approved",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "b398ea8c8f8dd341e4f707aa1941596ea1c5f04cb02cf3209a98f33876098470",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Both hands naturally joined to arms while fitting a colored glass pane into a brass lantern.",
+   "Pearl-white tied hair, amber eyes and skin preserved; original-style goggles, earrings and embellished outfit partially carried over instead of fully off-duty clothing."
+  ]
+ }
+}
