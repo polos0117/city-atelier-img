@@ -1,0 +1,23 @@
+{
+  "execution": "city-rio-steampunk-c5b34",
+  "reason": "Transport output truncation corrupted three uploaded WebP blobs; same generated source bytes restored, no image regeneration.",
+  "repair_commit": "f2122192ed87bc27cac6570b37136b756a2b207e",
+  "files": [
+    {
+      "path": "img/rio_steampunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+      "restored_git_blob_sha": "6a6062ecb02545f80d9f15fcc6f039439021f002",
+      "damaged_git_blob_sha": "9e0f3736e7d017d527b64c39d568767c2c6bcf7b"
+    },
+    {
+      "path": "img/rio_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+      "restored_git_blob_sha": "247b3ec9961be7dddf7afcec59f0b16455155e45",
+      "damaged_git_blob_sha": "23e7db9af64027a86e3d881280f290d27265f699"
+    },
+    {
+      "path": "img/rio_steampunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+      "restored_git_blob_sha": "aee3494f7b48125ad0cee7e58a92d5d6250a7143",
+      "damaged_git_blob_sha": "2548fc36c9fdf1d7b06e9c832b2a20487955ae35"
+    }
+  ],
+  "verified": "Restored uploaded blob SHA equals local git hash-object for all three."
+}
