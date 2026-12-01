@@ -27,13 +27,26 @@
     {
       "key": "cairo_fantasy",
       "execution": "city-cairo-fantasy-d71b",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-01T12:14:18.070Z",
-      "date_kst": "2026-12-02",
+      "date_kst": "2026-12-01",
       "date_utc": "2026-12-01",
       "missing": [
         "cairo_fantasy_kr_drawn_rim_dewy_r2_f.webp"
-      ]
+      ],
+      "done_at": "2026-12-01T12:54:21.246Z",
+      "done_by": "city-cairo-fantasy-d71b",
+      "completion": {
+        "world_candidate": 2,
+        "world_images": 1,
+        "casual_images": 12,
+        "thumbs": 13,
+        "images_commit": "8c431b04c0d30043b77204d62f99b82db741ed66",
+        "records_commit": "398ec9591246f693aa0b35d181531a97944362ff",
+        "registration_commit": "2585d19",
+        "thumbnail_workflow": 46650214788,
+        "registration_workflow": 46650328386
+      }
     }
   ]
 }
