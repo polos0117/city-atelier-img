@@ -1,28 +1,40 @@
 {
- "key": "busan_fantasy",
- "runs": [
-  {
-   "key": "busan_fantasy",
-   "execution": "city-597e9970-busan-fantasy",
-   "status": "complete",
-   "claimed_at": "2026-11-22T15:58:50.293Z",
-   "date_kst": "2026-11-23",
-   "date_utc": "2026-11-22",
-   "missing": [
-    "busan_fantasy_kr_drawn_rim_dewy_f.webp",
-    "busan_fantasy_kr_drawn_rim_dewy_f_casual1.webp",
-    "busan_fantasy_kr_drawn_rim_dewy_f_casual2.webp",
-    "busan_fantasy_kr_drawn_rim_dewy_f_casual3.webp",
-    "busan_fantasy_kr_drawn_rim_dewy_f_casual4.webp",
-    "busan_fantasy_kr_drawn_rim_dewy_f_casual5.webp",
-    "busan_fantasy_kr_drawn_rim_dewy_f_casual6.webp",
-    "busan_fantasy_kr_drawn_rim_dewy_f_casual7.webp",
-    "busan_fantasy_kr_drawn_rim_dewy_f_casual8.webp",
-    "busan_fantasy_kr_drawn_rim_dewy_f_casual9.webp",
-    "busan_fantasy_kr_drawn_rim_dewy_f_casual10.webp"
-   ],
-   "done_at": "2026-11-22T16:32:32.594Z",
-   "done_by": "city-597e9970-busan-fantasy"
-  }
- ]
+  "key": "busan_fantasy",
+  "runs": [
+    {
+      "key": "busan_fantasy",
+      "execution": "city-597e9970-busan-fantasy",
+      "status": "complete",
+      "claimed_at": "2026-11-22T15:58:50.293Z",
+      "date_kst": "2026-11-23",
+      "date_utc": "2026-11-22",
+      "missing": [
+        "busan_fantasy_kr_drawn_rim_dewy_f.webp",
+        "busan_fantasy_kr_drawn_rim_dewy_f_casual1.webp",
+        "busan_fantasy_kr_drawn_rim_dewy_f_casual2.webp",
+        "busan_fantasy_kr_drawn_rim_dewy_f_casual3.webp",
+        "busan_fantasy_kr_drawn_rim_dewy_f_casual4.webp",
+        "busan_fantasy_kr_drawn_rim_dewy_f_casual5.webp",
+        "busan_fantasy_kr_drawn_rim_dewy_f_casual6.webp",
+        "busan_fantasy_kr_drawn_rim_dewy_f_casual7.webp",
+        "busan_fantasy_kr_drawn_rim_dewy_f_casual8.webp",
+        "busan_fantasy_kr_drawn_rim_dewy_f_casual9.webp",
+        "busan_fantasy_kr_drawn_rim_dewy_f_casual10.webp"
+      ],
+      "done_at": "2026-11-22T16:32:32.594Z",
+      "done_by": "city-597e9970-busan-fantasy"
+    },
+    {
+      "key": "busan_fantasy",
+      "execution": "city-busan-fantasy-120dc",
+      "status": "working",
+      "claimed_at": "2026-12-01T13:49:58.055Z",
+      "date_kst": "2026-12-02",
+      "date_utc": "2026-12-01",
+      "missing": [
+        "busan_fantasy_kr_drawn_rim_dewy_r2_f.webp"
+      ],
+      "note": "Six world candidates; awaiting user selection."
+    }
+  ]
 }
