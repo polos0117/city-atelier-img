@@ -43,14 +43,25 @@
   {
    "key": "cairo_cyberpunk",
    "execution": "city-cairo-cyberpunk-46a87",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T12:44:17.708Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
    "missing": [
     "cairo_cyberpunk_kr_drawn_rim_dewy_r2_f.webp"
    ],
-   "note": "세계컷 6장 생성 및 사용자 선택 대기"
+   "note": "대표컷 3번·일상 1~11·전용 90 총 13장 자동 등록 확인. 썸네일 및 도감 워크플로 성공.",
+   "done_at": "2026-12-01T13:34:16.808Z",
+   "done_by": "city-cairo-cyberpunk-46a87",
+   "verification": {
+    "world": 1,
+    "casual": 11,
+    "own": 1,
+    "thumbnail_run": 46657283680,
+    "register_run": 46657393418,
+    "images_commit": "5370c01c89f37d2e98ea4c989dd369136e81bb33",
+    "records_commit": "ed20b37faa3e5cd4d0238f6afb47dee452e19d2b"
+   }
   }
  ]
 }
