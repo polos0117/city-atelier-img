@@ -27,7 +27,7 @@
   {
    "key": "rio_cyberpunk",
    "execution": "city-rio-cyberpunk-2486",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T13:35:15.774Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
@@ -48,7 +48,10 @@
    "blocked_at": "2026-12-01T14:04:21.742Z",
    "reason": "casual8: image_gen displayed image but returned no output_hint or accessible original file path; no regeneration. Representative and casual1–7 registered; original recovery required before casual8,9,10,11,90 can finish.",
    "resumed_at": "2026-12-01T14:11:56.243Z",
-   "resume_approval": "사용자: 8번 다시 생성해서 뒤에 작업 진행해줘"
+   "resume_approval": "사용자: 8번 다시 생성해서 뒤에 작업 진행해줘",
+   "done_at": "2026-12-01T14:21:01.144Z",
+   "done_by": "city-rio-cyberpunk-2486",
+   "completion": "13 images: representative 4, casual1–11 and casual90; thumbnails success and automatic registration verified."
   }
  ]
 }
