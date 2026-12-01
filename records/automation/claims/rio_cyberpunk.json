@@ -27,7 +27,7 @@
   {
    "key": "rio_cyberpunk",
    "execution": "city-rio-cyberpunk-2486",
-   "status": "working",
+   "status": "blocked",
    "claimed_at": "2026-12-01T13:35:15.774Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
@@ -44,7 +44,9 @@
     "rio_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
     "rio_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "rio_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
-   ]
+   ],
+   "blocked_at": "2026-12-01T14:04:21.742Z",
+   "reason": "casual8: image_gen displayed image but returned no output_hint or accessible original file path; no regeneration. Representative and casual1–7 registered; original recovery required before casual8,9,10,11,90 can finish."
   }
  ]
 }
