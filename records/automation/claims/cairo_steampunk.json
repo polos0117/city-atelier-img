@@ -1,24 +1,5 @@
 {
  "key": "cairo_steampunk",
- "status": "working",
- "commit": "d4dece8a29599b5d0071716545d8192a4c2df96a",
- "missing": [
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
-  "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
- ]
-}
-{
- "key": "cairo_steampunk",
  "runs": [
   {
    "key": "cairo_steampunk",
@@ -62,7 +43,7 @@
   {
    "key": "cairo_steampunk",
    "execution": "city-cairo-steampunk-5804",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T12:30:41.412Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
@@ -79,7 +60,31 @@
     "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
     "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "cairo_steampunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
-   ]
+   ],
+   "done_at": "2026-12-01T13:30:33.824Z",
+   "done_by": "city-cairo-steampunk-5804",
+   "registration": {
+    "image_commit": "afb03e2e8bd80b4f99b2dbb3d5bdd53662876648",
+    "records_commit": "ad6d344ccc0639bc301f55c5e9fcc61b7bd97753",
+    "code_commit": "21283f6",
+    "thumbnail_run": 46656549382,
+    "registration_run": 46656642936,
+    "verified_slots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     90
+    ],
+    "selected": 6
+   }
   }
  ]
 }
