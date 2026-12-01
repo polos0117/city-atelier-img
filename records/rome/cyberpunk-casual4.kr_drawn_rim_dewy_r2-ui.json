@@ -1,0 +1,131 @@
+{
+ "atelier": "city",
+ "card": "rome",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "rome_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "subway_platform",
+  "ofam": "roleplay",
+  "item": "rp_nurse_cape_layer",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "kneel_sit",
+  "gaze": "camera",
+  "time": "commute_am",
+  "season": "autumn",
+  "light": "top",
+  "depth": "flat",
+  "expr": "heavy_lidded",
+  "preset": "kneel_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "rome_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference: the same adult Italian woman — the personification of Rome — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Rome as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Rome with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an underground subway platform, a tiled wall, a bench, platform-edge lights and a train arriving\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a retro nurse-style party costume cut as a short fitted dress under a dramatic cape — white with soft pink piping and a small folded cap; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters away from the camera; looking back over her own left shoulder — the shoulder on the image's left side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera at her eye level; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nLEGS: kneeling, sitting back on her heels.\nGAZE: she looks into the camera.\nEXPRESSION: heavy-lidded, half-closed eyes, lips softly parted and relaxed.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small golden orb projecting a holographic map of glowing roads that all converge on the seven hills — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-01",
+ "record": "records/rome/cyberpunk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "rome",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "rome": {
+    "era": "now",
+    "place": "subway_platform",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "kneel_lookback",
+    "use": "",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "full_body",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "legs": "kneel_sit",
+    "gaze": "camera",
+    "item": "rp_nurse_cape_layer",
+    "expr": "heavy_lidded",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ostyle": {
+     "acc": "bangles",
+     "pattern": "plain"
+    },
+    "time": "commute_am",
+    "light": "top",
+    "depth": "flat",
+    "season": "autumn"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "f2dc569bde45f4023547424fdc9c4c81402a70937501d30ace8787db16ae64b3",
+  "reference_selected_sheet_number": 1,
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "2b3c2c91004f875a8abc7d9116642e9241b41fc24f5d59956d738e12c22922db",
+  "webp": {
+   "quality": 90,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "retries": [],
+  "note": "Original source preserved. Same-aspect larger square output resized only for WebP registration."
+ },
+ "execution": "rome-cyberpunk-0df52",
+ "imported": "2026-12-01",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "2b3c2c91004f875a8abc7d9116642e9241b41fc24f5d59956d738e12c22922db",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Kneeling rear three-quarter nurse costume at transit platform; legs and boots connect.",
+   "Far arm is occluded by torso and cape; no visible extra or detached limb. Camera framing is closer than planned full-body view.",
+   "Painterly finish leans toward polished realism; face highlights are glossier than requested. Result preserved."
+  ]
+ },
+ "acceptance": "User selected world candidate 1 and authorized normal main updates. No exposure-related regeneration, existing-file deletion or force push."
+}
