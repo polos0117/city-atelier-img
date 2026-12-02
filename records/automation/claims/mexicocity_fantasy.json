@@ -27,7 +27,7 @@
   {
    "key": "mexicocity_fantasy",
    "execution": "city-mexicocity-fantasy-d428",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T01:56:27.506Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -45,7 +45,17 @@
     "mexicocity_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "mexicocity_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp",
     "mexicocity_fantasy_kr_drawn_rim_dewy_r2_f_casual90.webp"
-   ]
+   ],
+   "done_at": "2026-12-02T03:03:41.008Z",
+   "done_by": "city-mexicocity-fantasy-d428",
+   "verification": {
+    "images": 13,
+    "casual": 11,
+    "own": 90,
+    "registry_commit": "0237201",
+    "thumbnails_run": 46799363040,
+    "thumbnails_conclusion": "success"
+   }
   }
  ]
 }
