@@ -1,0 +1,131 @@
+{
+ "atelier": "city",
+ "card": "mexicocity",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "mexicocity_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "acc": "shell_necklace",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "orbit_cupola",
+  "ofam": "swimwear",
+  "item": "crossstrap_swim",
+  "posture": "float_zg",
+  "support": "zero_g",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "wave",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "season": "warm_spring",
+  "hair": "hairband",
+  "color": "metallic",
+  "expr": "amused",
+  "preset": "zg_wave",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": []
+ },
+ "file": "mexicocity_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Mexico City with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a domed observation cupola at the top of the city's orbital elevator — a ring of large windows onto the curve of the planet, the city's lights a glowing web far below\nSeason: the warm dry spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nHair: a soft hairband pushing her hair back from her face — same colour and length as the attached image.\nOutfit: a swimsuit with crossed back straps and a scooped front — in a metallic finish such as champagne gold, rose gold, liquid silver or gunmetal; the outfit colour reads clearly at first glance; styled with a glossy wet-look swim fabric and a delicate shell necklace, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: floating weightless in mid-air with nothing beneath her — her body drifts at a gentle tilt, her feet touch no floor, and loose hair and fabric drift softly around her as if underwater.\nSUPPORT: nothing holds her up — she floats free in weightlessness.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is raised beside her face, waving — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nGAZE: she looks into the camera.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a bundle of fresh marigolds and magenta blossoms bound in a softly glowing ribbon of cut-light lace — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-02",
+ "record": "records/mexicocity/cyberpunk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "mexicocity",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "mexicocity": {
+    "era": "now",
+    "place": "orbit_cupola",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "zg_wave",
+    "use": "",
+    "posture": "float_zg",
+    "support": "zero_g",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "wave",
+    "left": "natural",
+    "legs": "",
+    "gaze": "camera",
+    "item": "crossstrap_swim",
+    "expr": "amused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "metallic",
+    "ostyle": {
+     "material": "glossy_swim",
+     "acc": "shell_necklace",
+     "pattern": "plain"
+    },
+    "hair": "hairband",
+    "season": "warm_spring",
+    "turn": "left"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "f7f52e2bbb50a73e242a75ca69ba4500fdf5690fa7633cfcb9b4460f529c3e4a",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "c52a1d1bb5403be40a07e4b10e93db7e45d4d082d8e5387f62c66a5a1e93006d",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "output_size": [
+   1024,
+   1024
+  ]
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "c52a1d1bb5403be40a07e4b10e93db7e45d4d082d8e5387f62c66a5a1e93006d",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Open waving hand has five visible fingers, second arm remains connected.",
+   "Square waist-up framing; original hair colour and face retained."
+  ],
+  "cause": ""
+ },
+ "execution": "city-mexicocity-cyberpunk-1da7",
+ "imported": "2026-12-02",
+ "acceptance": "User selected world 4; completion and ordinary main updates pre-authorized."
+}
