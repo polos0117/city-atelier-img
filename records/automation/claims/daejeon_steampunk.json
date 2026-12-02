@@ -27,7 +27,7 @@
   {
    "key": "daejeon_steampunk",
    "execution": "city-daejeon-steampunk-8e8c",
-   "status": "working",
+   "status": "blocked",
    "claimed_at": "2026-12-02T04:36:52.335Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -44,7 +44,9 @@
     "daejeon_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
     "daejeon_steampunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "daejeon_steampunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
-   ]
+   ],
+   "reason": "세계컷 1번 생성 호출: image_gen HTTP 429 usage_limit_reached. 이미지 미생성. 6장 선택 시트 생성 전 중단.",
+   "blocked_at": "2026-12-02T04:37:23.428832+00:00"
   }
  ]
 }
