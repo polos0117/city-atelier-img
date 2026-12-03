@@ -1,0 +1,91 @@
+{
+  "atelier": "city",
+  "card": "hongkong",
+  "slot": "casual90",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "hongkong_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "travel_ferry",
+    "ofam": "everyday",
+    "posture": "walk",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "down",
+    "use": "sig_hold",
+    "legs": "walk_stride",
+    "gaze": "camera",
+    "own": "cyberpunk",
+    "placeText": "the bow deck of a sky-junk moored at a high harbour pier of her far-future city at night — ribbed, fan-shaped sails of glowing red light folded above, terraced towers of white light glittering on both shores and the old green-and-white ferries crossing the dark water far below",
+    "ownProp": "a slim captain's baton of white ceramic and chrome, its tip unfolding into a tiny fan-shaped sail of red light",
+    "spot": "left_third",
+    "expr": "calm",
+    "preset": "stride_prop",
+    "prop": "0",
+    "outfit": "a sky-junk captain look fitted to her body — a sculpted cropped coat whose raised shoulders spread like ribbed, fan-shaped sails of red light, over a fitted strapless bodysuit, a short asymmetric skirt where bauhinia blossoms of light slowly bloom and fade, and tall sleek boots",
+    "scene": "she is a sky-junk captain, striding along the bow deck with her glowing captain's baton in one hand as the red light-sails unfurl above her for the night crossing",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "bravado"
+    },
+    "reaction": {
+      "id": "bravado.familiar.1",
+      "sit": "familiar",
+      "lead": "second",
+      "gap": false,
+      "ko": "트로피처럼 듦 · 웃음 흔들",
+      "en": "she holds up her own thing in her left hand like a trophy, her chin high, while her smile wobbles a little",
+      "expr": "proud"
+    }
+  },
+  "file": "hongkong_cyberpunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+  "prompt": "Use the attached image as the reference: the same adult Chinese woman — the personification of Hong Kong — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Hong Kong as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Hong Kong with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the bow deck of a sky-junk moored at a high harbour pier of her far-future city at night — ribbed, fan-shaped sails of glowing red light folded above, terraced towers of white light glittering on both shores and the old green-and-white ferries crossing the dark water far below\nOutfit: a sky-junk captain look fitted to her body — a sculpted cropped coat whose raised shoulders spread like ribbed, fan-shaped sails of red light, over a fitted strapless bodysuit, a short asymmetric skirt where bauhinia blossoms of light slowly bloom and fade, and tall sleek boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she holds up her own thing in her left hand like a trophy, her chin high, while her smile wobbles a little. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nPROP: with her own right hand she holds a slim captain's baton of white ceramic and chrome, its tip unfolding into a tiny fan-shaped sail of red light at chest height; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nScene note: she is a sky-junk captain, striding along the bow deck with her glowing captain's baton in one hand as the red light-sails unfurl above her for the night crossing\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim captain's baton of white ceramic and chrome — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-03",
+  "record": "records/hongkong/cyberpunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+  "own": {
+    "job_ko": "빛 돛 정크선 선장",
+    "level": "bold",
+    "example": false
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "ea00c03fe9dfa1ed4353319f34eb714bef695d46b404b2507859bb225580ef39",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "506bb52fe80717beaee148632290e0de2fab0dddf1543ebd889546443b05fe36",
+    "webp": {
+      "quality": 90
+    },
+    "note": "Standard size, proportion-preserving downscale when required."
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "506bb52fe80717beaee148632290e0de2fab0dddf1543ebd889546443b05fe36",
+    "anatomy": "ok",
+    "passed": false,
+    "observations": [
+      "Captain action with baton and sweeping free arm; world costume retained as work uniform.",
+      "Same rose-brown hair, adult face; body skin highlights stronger than painterly brief. Visible limbs connected, no extra limb observed."
+    ],
+    "cause": "Generated interpretation differs from planned pose, style or costume; kept unchanged."
+  },
+  "execution": "city-hongkong-cyberpunk-16b9",
+  "imported": "2026-12-03"
+}

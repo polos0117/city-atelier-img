@@ -1,0 +1,95 @@
+{
+  "atelier": "city",
+  "card": "hongkong",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "hongkong_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "wear": "half_tuck",
+      "fit": "cropped",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "hongkong_cha_chaan_teng",
+    "ofam": "workwear",
+    "item": "leather_apron_top",
+    "posture": "stand",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "wave",
+    "left": "hip",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "turn": "front",
+    "time": "commute_am",
+    "event": "c_hongkong_cart_chase",
+    "season": "mid_autumn",
+    "hair": "down",
+    "color": "neutral",
+    "denier": "d60",
+    "lifeMust": true,
+    "expr": "flustered",
+    "preset": "wave_waist",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "bravado"
+    },
+    "reaction": {
+      "id": "bravado.ev",
+      "sit": "ev.challenge",
+      "lead": "second",
+      "gap": false,
+      "ko": "다 계획이었다는 듯 가슴 폄",
+      "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+      "expr": "confident"
+    }
+  },
+  "file": "hongkong_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "Use the attached image as the reference: the same adult Chinese woman — the personification of Hong Kong — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Hong Kong as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Hong Kong with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a busy little diner kept in its old style two centuries on, high-backed booths and mosaic tiles, a gleaming tea urn and a menu glowing softly on the wall.\nAround her, as her world makes them: a self-warming ceramic cup of strong, silky milk tea, softly lit from below; a warm golden bun with a crackly, sugary crust cracked into little squares and a thick slab of cold butter, in a molded fibre tray.\nEVENT — the picture is about this instant, caught mid-way: the steaming dim sum trolley is rolling away — she is half out of her chair, waving to stop it, chopsticks still in her other hand.\nSeason: Mid-Autumn days — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; morning light slanting through the window across the floor.\nHair: her hair let down loose over her shoulders — same colour and length as the attached image.\nOutfit: a leather work apron over a sleeveless fitted top and slim work trousers, gauntlet gloves tucked in the belt — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 60-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 40-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with the top half-tucked at the front and a slightly cropped cut, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim captain's baton of white ceramic and chrome — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the trolley lady turns back, smiling — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-03",
+  "record": "records/hongkong/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "ea00c03fe9dfa1ed4353319f34eb714bef695d46b404b2507859bb225580ef39",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "f1c80eeb2554fdb93a0e5d6617e085df6a11a8eb65f1b57a68bce32cbd1de5a2",
+    "webp": {
+      "quality": 90
+    },
+    "note": "Standard size, proportion-preserving downscale when required."
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "f1c80eeb2554fdb93a0e5d6617e085df6a11a8eb65f1b57a68bce32cbd1de5a2",
+    "anatomy": "ok",
+    "passed": false,
+    "observations": [
+      "Hand holds chopsticks instead of resting at hip; hair restyled loose.",
+      "Same rose-brown hair, adult face; body skin highlights stronger than painterly brief. Visible limbs connected, no extra limb observed."
+    ],
+    "cause": "Generated interpretation differs from planned pose, style or costume; kept unchanged."
+  },
+  "execution": "city-hongkong-cyberpunk-16b9",
+  "imported": "2026-12-03"
+}
