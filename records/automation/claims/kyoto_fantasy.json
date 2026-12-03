@@ -27,11 +27,11 @@
     {
       "key": "kyoto_fantasy",
       "execution": "city-kyoto-fantasy-c0cc",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-03T21:13:33.836830+00:00",
       "date_kst": "2026-12-04",
       "date_utc": "2026-12-03",
-      "stage": "world-selection",
+      "stage": "complete",
       "missing": [
         "kyoto_fantasy_kr_drawn_rim_dewy_r2_f.webp",
         "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
@@ -45,7 +45,13 @@
         "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
         "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
         "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp"
-      ]
+      ],
+      "done_at": "2026-12-03T21:58:39.831Z",
+      "done_by": "city-kyoto-fantasy-c0cc",
+      "selected_world": 2,
+      "total_images": 13,
+      "code_commit": "d660075b414429dff9993b4546f5983f05691f76",
+      "image_commit": "e1ffc788b8fd76c8c8c88f423153af55b971c605"
     }
   ]
 }
