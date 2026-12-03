@@ -1,0 +1,173 @@
+{
+ "atelier": "city",
+ "card": "edinburgh",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "edinburgh_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "night_karaoke",
+  "ofam": "game_cosplay",
+  "item": "gc_leotard",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "down",
+  "use": "glass_hold",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "night_out",
+  "season": "winter",
+  "light": "low_warm",
+  "depth": "flat",
+  "cosplay": {
+   "source": "game",
+   "game": "street_fighter_2",
+   "character": "Chun-Li",
+   "cut": "leotard",
+   "round": 1
+  },
+  "expr": "candid",
+  "preset": "walk_side_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "mischievous"
+  },
+  "reaction": {
+   "id": "bold.stranger.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "구경꾼에게 손 높이 손짓",
+   "en": "she turns to the onlookers with her left hand raised high to wave them closer, her shoulders back",
+   "expr": "proud"
+  }
+ },
+ "file": "edinburgh_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Scottish woman — the personification of Edinburgh — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Edinburgh as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Edinburgh with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a private karaoke room with spinning coloured lights\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Chun-Li from Street Fighter II — the costume's recognisable colours and parts, cut as a gymnastic leotard with sheer tights, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Chun-Li's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly below, looking up at her; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she turns to the onlookers with her left hand raised high to wave them closer, her shoulders back. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nPROP: with her own right hand she holds a glass of glowing liquor on a lit base by the stem at chest height; it is all she holds.\nLEGS: mid-stride, one heel lifting.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-03",
+ "record": "records/edinburgh/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "edinburgh",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "edinburgh": {
+    "era": "now",
+    "place": "night_karaoke",
+    "ofam": "game_cosplay",
+    "item": "gc_leotard",
+    "treeV": 2,
+    "prop": "",
+    "preset": "walk_side_low",
+    "use": "glass_hold",
+    "posture": "walk",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "prop",
+    "left": "down",
+    "legs": "walk_stride",
+    "gaze": "horizon",
+    "expr": "candid",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "source": "game",
+     "game": "street_fighter_2",
+     "character": "Chun-Li",
+     "cut": "leotard",
+     "round": 1
+    },
+    "time": "night_out",
+    "light": "low_warm",
+    "depth": "flat",
+    "season": "winter",
+    "turn": "right",
+    "temper": {
+     "base": "bold",
+     "second": "mischievous"
+    },
+    "reaction": {
+     "id": "bold.stranger.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "구경꾼에게 손 높이 손짓",
+     "en": "she turns to the onlookers with her left hand raised high to wave them closer, her shoulders back",
+     "expr": "proud"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "13fa63bd65877c2baa6cc6c6ff5a0f6ee3b7ee2d722ff038970e04901db1829b",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "b1f5510e7980098d7247bd2bf5f2cc08d813ea0afe3cd3f77cbc2e3818bbc648",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "Original generated image preserved; no exposure-based regeneration.",
+  "cosplay": {
+   "source": "game",
+   "game": "street_fighter_2",
+   "character": "Chun-Li",
+   "cut": "leotard",
+   "round": 1
+  }
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "b1f5510e7980098d7247bd2bf5f2cc08d813ea0afe3cd3f77cbc2e3818bbc648",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Chun-Li costume colours, collar, wrist spikes and hair buns shown over the same cyan hair; both hands and boots inside frame.",
+   "Profile pose follows planned cosplay cut; city techwear styling is not added to the costume.",
+   "No obvious extra/disconnected limbs; no anatomy regeneration used.",
+   "Face and overall finish are more glossy than requested painterly matte face."
+  ],
+  "cause": "Generated result differs from prompt in noted styling or scene details; retained per project workflow."
+ },
+ "execution": "city-edinburgh-cyberpunk-76cd",
+ "imported": "2026-12-04",
+ "acceptance": "User selected world 4 and authorized commit and normal push to main without additional approval."
+}
