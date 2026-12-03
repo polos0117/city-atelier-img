@@ -1,0 +1,161 @@
+{
+  "atelier": "city",
+  "card": "edinburgh",
+  "slot": "casual6",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "edinburgh_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "square_glasses",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "edinburgh_portobello_prom",
+    "ofam": "dongtan",
+    "item": "dt_square_neck",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "low",
+    "right": "cheek",
+    "left": "out",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "turn": "left",
+    "time": "commute_pm",
+    "moment": "lashes_drops",
+    "season": "autumn",
+    "hair": "tied",
+    "color": "deep",
+    "expr": "amused",
+    "preset": "cheek_close",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "fiery",
+      "second": "bold"
+    },
+    "reaction": {
+      "id": "fiery.camera.4",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "얼른 찍으라는 듯 찡그림",
+      "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+      "expr": "mildly_annoyed"
+    }
+  },
+  "file": "edinburgh_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "prompt": "Use the attached image as the reference: the same adult Scottish woman — the personification of Edinburgh — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Edinburgh as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a wide sandy beach below the seaside promenade of the capital's beach town, little stone villas facing the grey northern sea and low clouds racing over the water.\nAround her, as her world makes them: golden battered fish and thick-cut fried potatoes wrapped hot in waxed paper; an embroidered silk pouch on a braided cord; a pewter cup.\nSeason: autumn — cooler, blustery days, the park trees turning gold and the first Atlantic gales sweeping in.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; light glittering off the water, dappling her skin.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nSmall moment: tiny water droplets bead on her eyelashes.\nOutfit: a fitted square-neck mini dress with long sleeves — in deep dark tones such as midnight navy, pine green, oxblood or aubergine; the outfit colour reads clearly at first glance; styled with black square-framed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing.\nCOMPOSITION: a close-up of her face and hair; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera slightly below, looking up at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right fingertips rest lightly on her cheek — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nREACTION: she scowls at the lens with her brows slammed down, impatient for the shot to be over. Her face shape and features stay exactly as in the attached image.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a long iron torch-staff crowned with a cage of black basalt in which a living flame burns — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-03",
+  "record": "records/edinburgh/fantasy-casual6.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "edinburgh",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 6,
+    "scenes": {
+      "edinburgh": {
+        "era": "now",
+        "place": "edinburgh_portobello_prom",
+        "ofam": "dongtan",
+        "treeV": 2,
+        "prop": "",
+        "preset": "cheek_close",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "face_close",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "low",
+        "right": "cheek",
+        "left": "out",
+        "legs": "",
+        "gaze": "camera",
+        "item": "dt_square_neck",
+        "expr": "amused",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "deep",
+        "ostyle": {
+          "acc": "square_glasses",
+          "pattern": "plain"
+        },
+        "time": "commute_pm",
+        "hair": "tied",
+        "season": "autumn",
+        "turn": "left",
+        "moment": "lashes_drops",
+        "temper": {
+          "base": "fiery",
+          "second": "bold"
+        },
+        "reaction": {
+          "id": "fiery.camera.4",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "얼른 찍으라는 듯 찡그림",
+          "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+          "expr": "mildly_annoyed"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "dfca20c64e858f1f4b42fd8af098a62ab49772c8bc3693f2a36db21f9bd7b8c3",
+    "reference": "edinburgh_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "7723272d4b11ad4ef6c3044c9c87432915369011709541c70f115dbdff497233",
+    "webp": {
+      "quality": 90,
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "26c9f1f7158d16221e09a8f82ae73445d831ab6cf96b3706dda8caf937d8d7f6"
+    },
+    "note": "선택한 세계컷 3번(우리 2안)을 참고. 노출을 이유로 재생성하지 않음."
+  },
+  "execution": "city-edinburgh-fantasy-d14d",
+  "imported": "2026-12-03",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "7723272d4b11ad4ef6c3044c9c87432915369011709541c70f115dbdff497233",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "선택한 세계컷의 성인 여성 얼굴·금발·체형을 참고. 두 팔과 손의 연결에 뚜렷한 추가·분리 이상은 보이지 않음.",
+      "민감 부위가 가려져 있음.",
+      "요청한 쇄골 위 구도보다 넓어 가슴과 상체가 보임."
+    ]
+  },
+  "acceptance": "사용자 3번 선택 및 완료 후 main 반영 사전 승인"
+}
