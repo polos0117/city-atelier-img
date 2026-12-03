@@ -1,0 +1,103 @@
+{
+ "atelier": "city",
+ "card": "prague",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "prague_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "museum_workshop",
+  "ofam": "everyday",
+  "posture": "sit_sideways",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "at_prop",
+  "own": "steampunk",
+  "placeText": "the clock chamber high inside the Gothic town-hall tower of her steam city in the morning — great polished brass gear wheels turning slowly around her, a toothed ring of hundreds of teeth, long pendulum rods, warm gaslight and a small window showing the back of the great blue-and-gold astronomical dial and the pastel square below",
+  "ownProp": "a little moon sphere of the astronomical clock, half silver and half black, on its brass spindle",
+  "light": "side",
+  "spot": "left_third",
+  "expr": "gentle",
+  "preset": "bench_fix",
+  "prop": "0",
+  "outfit": "a clock-keeper look fitted to her body — a fitted corset bodice with visible brass boning whose front panel is a little enamelled astronomical dial in sky blue, red, black and gold, a short ruffled skirt hemmed with tiny brass gears, striped stockings, fingerless leather gloves and laced ankle boots",
+  "scene": "she is the keeper of the astronomical clock, sitting sideways on a polished oak beam and adjusting the little silver-and-black moon sphere with both hands, a brass oil can and tiny tools beside her",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "curious",
+   "second": "shy"
+  },
+  "reaction": {
+   "id": "curious.any.1",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": false,
+   "ko": "목 빼고 상체 기울임",
+   "en": "she cranes her neck to see better, her whole upper body tipped forward and her head cocked",
+   "expr": "curious"
+  }
+ },
+ "file": "prague_steampunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult Czech woman — the personification of Prague — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Prague as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the clock chamber high inside the Gothic town-hall tower of her steam city in the morning — great polished brass gear wheels turning slowly around her, a toothed ring of hundreds of teeth, long pendulum rods, warm gaslight and a small window showing the back of the great blue-and-gold astronomical dial and the pastel square below\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a clock-keeper look fitted to her body — a fitted corset bodice with visible brass boning whose front panel is a little enamelled astronomical dial in sky blue, red, black and gold, a short ruffled skirt hemmed with tiny brass gears, striped stockings, fingerless leather gloves and laced ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a little moon sphere of the astronomical clock, half silver and half black, on its brass spindle in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nREACTION: she cranes her neck to see better, her whole upper body tipped forward and her head cocked. Her face shape and features stay exactly as in the attached image.\nScene note: she is the keeper of the astronomical clock, sitting sideways on a polished oak beam and adjusting the little silver-and-black moon sphere with both hands, a brass oil can and tiny tools beside her\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a large ornate brass winding key with a tiny gilded sun set in its bow — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-03",
+ "record": "records/prague/steampunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "구시청사 천문시계의 시계지기",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "6c94052620ec815c79b6c08962fdb3058caca734d78622fa98326206051495df",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "5c542b423d244c1f3ec951940e6567f055043a37c1e463beffaaac933a71cd09",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "prompt_sha256": "5520ea17ce72ef18a4c23b2fc8e74729bd68136354c90d2d92d77bc8c6e9348c",
+  "actual_prompt": "Use the attached image as the reference: the same adult Czech woman — the personification of Prague — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Prague as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the clock chamber high inside the Gothic town-hall tower of her steam city in the morning — great polished brass gear wheels turning slowly around her, a toothed ring of hundreds of teeth, long pendulum rods, warm gaslight and a small window showing the back of the great blue-and-gold astronomical dial and the pastel square below\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a clock-keeper look fitted to her body — a fitted corset bodice with visible brass boning whose front panel is a little enamelled astronomical dial in sky blue, red, black and gold, a short ruffled skirt hemmed with tiny brass gears, striped stockings, fingerless leather gloves and laced ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a little moon sphere of the astronomical clock, half silver and half black, on its brass spindle in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nREACTION: she cranes her neck to see better, her whole upper body tipped forward and her head cocked. Her face shape and features stay exactly as in the attached image.\nScene note: she is the keeper of the astronomical clock, sitting sideways on a polished oak beam and adjusting the little silver-and-black moon sphere with both hands, a brass oil can and tiny tools beside her\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a large ornate brass winding key with a tiny gilded sun set in its bow — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "note": "원본 PNG는 올리지 않고 sha256만 기록. 기존 세계컷 5번을 참고. 재생성 없이 최초 결과 유지."
+ },
+ "execution": "city-prague-steampunk-1ddd",
+ "imported": "2026-12-03",
+ "qa": {
+  "reviewer": "GPT city-prague-steampunk-resume-2e355",
+  "image_sha256": "5c542b423d244c1f3ec951940e6567f055043a37c1e463beffaaac933a71cd09",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "선택한 세계컷과 같은 붉은 긴 머리, 앞머리와 황금빛 눈의 성인 여성.",
+   "주요 인물의 팔과 손 연결이 자연스럽고 추가 팔다리가 보이지 않음. 손가락이 가려진 부분은 모두 셀 수 없음.",
+   "가스등·황동·목재 등 스팀펑크 소재 유지.",
+   "얼굴의 코·볼 하이라이트가 지정된 부드러운 마감보다 강하게 표현됨.",
+   "시계지기 의상이 원본의 천문시계 코르셋 구조와 유사하게 표현됨."
+  ],
+  "cause": "참고 이미지의 광택과 의상 장식이 일부 이어지고, 생성 결과의 구도·자세·소품이 계획과 달라진 부분을 기록. 지시문은 변경하지 않았고 결과는 재생성하지 않음."
+ },
+ "acceptance": "사용자 2026-12-03: 프라하 스팀펑크 이어서 작업, 커밋·일반 main push 승인. 노출검열 이유 임의 재생성 금지."
+}

@@ -1,0 +1,169 @@
+{
+ "atelier": "city",
+ "card": "prague",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "prague_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "cardigan",
+   "pattern": "floral"
+  },
+  "era": "now",
+  "place": "prague_orloj_hour",
+  "ofam": "dongtan",
+  "item": "dt_square_neck",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "hair_tuck",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "right",
+  "time": "commute_am",
+  "event": "c_prague_clock_strike",
+  "season": "spring",
+  "light": "side",
+  "depth": "flat",
+  "color": "earth",
+  "expr": "curious",
+  "preset": "hair_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "curious",
+   "second": "shy"
+  },
+  "reaction": {
+   "id": "shy.any.1",
+   "sit": "ev.wonder",
+   "lead": "second",
+   "gap": false,
+   "ko": "몸 작게 말고 고개 푹",
+   "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+   "expr": "pensive"
+  }
+ },
+ "file": "prague_steampunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference: the same adult Czech woman — the personification of Prague — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Prague as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the old town square in warm gaslight, pastel gables and arcades all around, a crowd gathered under the Gothic town-hall tower as the great astronomical clock with its blue-and-gold dial and turning zodiac ring strikes the hour.\nAround her, as her world makes them: a brass pocket watch on a chain; a folding wooden bellows camera; a riveted leather satchel with buckled straps.\nEVENT — the picture is about this instant, caught mid-way: the old astronomical clock has just begun to strike the hour — the little figures are moving in their windows and she is looking up, pointing.\nSeason: spring — mild, freshening days, fruit trees blossoming on the hillside parks and late spring bringing the first heavy showers.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a fitted square-neck mini dress with long sleeves — in warm earth tones such as camel, olive, terracotta, chocolate or burgundy with a small scattered floral print; the outfit colour reads clearly at first glance; styled with a light fine-knit cardigan layered over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has made herself as small as she can, shoulders curled forward and her head ducked low. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a wall or backdrop of the place close behind her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a large ornate brass winding key with a tiny gilded sun set in its bow — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the whole crowd in the square tips their heads back — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-03",
+ "record": "records/prague/steampunk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "prague",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 7,
+  "scenes": {
+   "prague": {
+    "era": "now",
+    "place": "prague_orloj_hour",
+    "ofam": "dongtan",
+    "treeV": 2,
+    "prop": "",
+    "preset": "hair_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "floor",
+    "right": "hair_tuck",
+    "left": "",
+    "legs": "",
+    "gaze": "down",
+    "item": "dt_square_neck",
+    "expr": "curious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "earth",
+    "ostyle": {
+     "layer": "cardigan",
+     "pattern": "floral"
+    },
+    "event": "c_prague_clock_strike",
+    "time": "commute_am",
+    "light": "side",
+    "depth": "flat",
+    "season": "spring",
+    "turn": "right",
+    "temper": {
+     "base": "curious",
+     "second": "shy"
+    },
+    "reaction": {
+     "id": "shy.any.1",
+     "sit": "ev.wonder",
+     "lead": "second",
+     "gap": false,
+     "ko": "몸 작게 말고 고개 푹",
+     "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+     "expr": "pensive"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "6c94052620ec815c79b6c08962fdb3058caca734d78622fa98326206051495df",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "448cf3519145c64350ee26cef156a412f53532ce61484b79b8118d2bd7c8ba9f",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "prompt_sha256": "b1d2f6f6c74b4dfbcb322fffbabeffa8b7780cda31af2c8d11bdb2835a1040e8",
+  "actual_prompt": "Use the attached image as the reference: the same adult Czech woman — the personification of Prague — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Prague as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the old town square in warm gaslight, pastel gables and arcades all around, a crowd gathered under the Gothic town-hall tower as the great astronomical clock with its blue-and-gold dial and turning zodiac ring strikes the hour.\nAround her, as her world makes them: a brass pocket watch on a chain; a folding wooden bellows camera; a riveted leather satchel with buckled straps.\nEVENT — the picture is about this instant, caught mid-way: the old astronomical clock has just begun to strike the hour — the little figures are moving in their windows and she is looking up, pointing.\nSeason: spring — mild, freshening days, fruit trees blossoming on the hillside parks and late spring bringing the first heavy showers.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a fitted square-neck mini dress with long sleeves — in warm earth tones such as camel, olive, terracotta, chocolate or burgundy with a small scattered floral print; the outfit colour reads clearly at first glance; styled with a light fine-knit cardigan layered over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has made herself as small as she can, shoulders curled forward and her head ducked low. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a wall or backdrop of the place close behind her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a large ornate brass winding key with a tiny gilded sun set in its bow — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the whole crowd in the square tips their heads back — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "note": "원본 PNG는 올리지 않고 sha256만 기록. 기존 세계컷 5번을 참고. 재생성 없이 최초 결과 유지."
+ },
+ "execution": "city-prague-steampunk-1ddd",
+ "imported": "2026-12-03",
+ "qa": {
+  "reviewer": "GPT city-prague-steampunk-resume-2e355",
+  "image_sha256": "448cf3519145c64350ee26cef156a412f53532ce61484b79b8118d2bd7c8ba9f",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "선택한 세계컷과 같은 붉은 긴 머리, 앞머리와 황금빛 눈의 성인 여성.",
+   "주요 인물의 팔과 손 연결이 자연스럽고 추가 팔다리가 보이지 않음. 손가락이 가려진 부분은 모두 셀 수 없음.",
+   "가스등·황동·목재 등 스팀펑크 소재 유지.",
+   "얼굴의 코·볼 하이라이트가 지정된 부드러운 마감보다 강하게 표현됨.",
+   "계획의 아래를 보는 시선 대신 천문시계를 올려다보며 손가락으로 가리키는 행동으로 표현됨. 사건 반응은 읽힘."
+  ],
+  "cause": "참고 이미지의 광택과 의상 장식이 일부 이어지고, 생성 결과의 구도·자세·소품이 계획과 달라진 부분을 기록. 지시문은 변경하지 않았고 결과는 재생성하지 않음."
+ },
+ "acceptance": "사용자 2026-12-03: 프라하 스팀펑크 이어서 작업, 커밋·일반 main push 승인. 노출검열 이유 임의 재생성 금지."
+}
