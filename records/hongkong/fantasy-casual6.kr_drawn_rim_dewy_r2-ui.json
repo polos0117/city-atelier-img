@@ -1,0 +1,165 @@
+{
+ "atelier": "city",
+ "card": "hongkong",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "hongkong_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "wear": "cuffed",
+   "acc": "round_glasses",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "hongkong_harbour_ferry",
+  "ofam": "workwear",
+  "item": "ww_tool_belt",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "edge_brace_both",
+  "left": "edge_brace_both",
+  "use": "",
+  "legs": "dangle",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "midday",
+  "event": "c_hongkong_bench_flip",
+  "season": "typhoon",
+  "color": "pattern",
+  "expr": "playful",
+  "preset": "edge_env_side",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "elegant.face.1",
+   "sit": "ev.challenge",
+   "lead": "second",
+   "gap": false,
+   "ko": "속눈썹 내리고 품위 있는 웃음",
+   "en": "she lowers her lashes with a refined little smile, her chin tipped at a graceful angle",
+   "expr": "soft_smile"
+  }
+ },
+ "file": "hongkong_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Chinese woman — the personification of Hong Kong — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Hong Kong as her world knows it — a harbour city of a southern myth-world: red-lacquered wood and pale carved granite, latticed windows and green glazed tiles, silk and mother-of-pearl inlay, lantern-light on the water and a soft drift of fragrant golden haze, bauhinia blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the pavilion towers, the junks or a skyline unless the place below names them.\n\nPlace: the deck of a lantern-hung harbour ferry of the capital with wooden benches and a red-lacquered rail, crossing the jade-green harbour as the pavilion towers of the far shore draw near.\nAround her, as her world makes them: a wax-sealed travel token; a painted silk folding fan; an embroidered silk pouch on a braided cord.\nEVENT — the picture is about this instant, caught mid-way: the ferry is pulling away from the pier and she is flipping the wooden backrest of the bench over to face the way they are heading, the harbour opening up behind her.\nSeason: typhoon season — July to September, when tropical cyclones most often pass close and storm signals go up over the harbour.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a fitted work shirt and durable trousers with a loaded tool belt at the hips — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric, the hems neatly cuffed and thin round wire-rimmed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she lowers her lashes with a refined little smile, her chin tipped at a graceful angle. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender flask of pearl-white glass — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the people beside her flip theirs too — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-03",
+ "record": "records/hongkong/fantasy-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "hongkong",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "hongkong": {
+    "era": "now",
+    "place": "hongkong_harbour_ferry",
+    "ofam": "workwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "edge_env_side",
+    "use": "",
+    "posture": "sit_edge",
+    "support": "hip_edge",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "edge_brace_both",
+    "left": "edge_brace_both",
+    "legs": "dangle",
+    "gaze": "horizon",
+    "item": "ww_tool_belt",
+    "expr": "playful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "pattern",
+    "ostyle": {
+     "material": "matte_tech",
+     "wear": "cuffed",
+     "acc": "round_glasses",
+     "pattern": "plain"
+    },
+    "event": "c_hongkong_bench_flip",
+    "time": "midday",
+    "season": "typhoon",
+    "turn": "left",
+    "temper": {
+     "base": "drowsy",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "elegant.face.1",
+     "sit": "ev.challenge",
+     "lead": "second",
+     "gap": false,
+     "ko": "속눈썹 내리고 품위 있는 웃음",
+     "en": "she lowers her lashes with a refined little smile, her chin tipped at a graceful angle",
+     "expr": "soft_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "788994afb3f903b23b8943a67acf5c04586e7d72e24bdb761930cc10a3d02e20",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "0d2bfbc0d30b6ab4e04bc3a6da94a5fce0a281860130a86fa0672a6d5ab04691",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "note": "Original PNG preserved outside Git; only WebP and generation records published."
+ },
+ "execution": "city-hongkong-fantasy-0ebf",
+ "imported": "2026-12-03",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "0d2bfbc0d30b6ab4e04bc3a6da94a5fce0a281860130a86fa0672a6d5ab04691",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Two hands visibly grip the reversible ferry bench; background passengers kept distinct.",
+   "Face, long wavy hair and build track the selected reference; facial specular sheen is stronger than the requested natural finish.",
+   "Intimate areas covered; no visible text, watermark or detached limbs."
+  ],
+  "cause": ""
+ },
+ "acceptance": "User authorized image and catalogue publication to main, without further confirmation."
+}
