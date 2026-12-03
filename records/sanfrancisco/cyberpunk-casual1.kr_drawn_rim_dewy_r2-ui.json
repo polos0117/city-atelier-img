@@ -1,0 +1,98 @@
+{
+  "atelier": "city",
+  "card": "sanfrancisco",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "sanfrancisco_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "fit": "bodycon"
+    },
+    "era": "now",
+    "place": "sanfrancisco_cable_car",
+    "ofam": "dongtan",
+    "item": "festival_chain",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "floor",
+    "right": "prop",
+    "left": "",
+    "use": "phone_selfie",
+    "legs": "",
+    "gaze": "camera",
+    "turn": "right",
+    "time": "commute_am",
+    "event": "c_sanfrancisco_hill_tram",
+    "season": "summer",
+    "cityWeather": "fog_divide",
+    "light": "two_tone",
+    "depth": "layered",
+    "lifeMust": true,
+    "expr": "determined",
+    "preset": "sip_close",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "temper": {
+      "base": "curious",
+      "second": "drowsy"
+    },
+    "reaction": {
+      "id": "drowsy.face.1",
+      "sit": "ev.challenge",
+      "lead": "second",
+      "gap": false,
+      "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+      "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+      "expr": "heavy_lidded"
+    }
+  },
+  "file": "sanfrancisco_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "Use the attached image as the reference: the same adult American woman — the personification of San Francisco — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in San Francisco as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's San Francisco with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a little cable car two centuries on, its old wooden body kept polished on a silent maglev cable line climbing the steep hill, riders standing on its open running boards, glass garden towers and the foggy bay falling away below.\nAround her, as her world makes them: a holographic transit pass; a reflective sling bag with a glowing zip line; a self-heating tumbler with a glowing band.\nEVENT — the picture is about this instant, caught mid-way: the old hill tram has just crested the top and tipped down the steep street — she is hanging off its running board with one hand on the pole, hair whipping back.\nSeason: summer — June to August, the coolest summer of any big American city, cool winds and thick fog pouring in through the Golden Gate.\nWeather: fog piled up against the hills in the middle of the city — the west side grey and windy, the east side still in sunshine.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a music-festival outfit — a crochet crop top with a delicate body chain, frayed denim micro shorts and ankle boots; styled with a close, body-hugging bodycon fit, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a second space shows beyond her through an opening — a door, an arch or a window; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim chrome light-paint brush trailing a ribbon of glowing colour from its tip — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the other riders on the step whoop — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-03",
+  "record": "records/sanfrancisco/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1536,
+      1024
+    ],
+    "png_sha256": "e3a964847651d783d6727bcfc22f8fd64a6bc58fe654ce30958b6a13936da2f6",
+    "ref_sha256": "d453bdce3793e066b71ffdc3996e7e4930842a679b3d9c4b53410780bc74f2a8",
+    "ref_webp_sha256": "224171a8bd3361775f1d6d0b0f6d0f06f3117bc7dde02b5d09b8aa560e502c10",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "webp_sha256": "da7383bafadb70f4dfda7efb82d542658cc97608ff67b70d75e1dabba0be8f3d",
+    "retries": [],
+    "actual_prompt": "Use the attached image as the reference: the same adult American woman — the personification of San Francisco — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in San Francisco as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's San Francisco with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a little cable car two centuries on, its old wooden body kept polished on a silent maglev cable line climbing the steep hill, riders standing on its open running boards, glass garden towers and the foggy bay falling away below.\nAround her, as her world makes them: a holographic transit pass; a reflective sling bag with a glowing zip line; a self-heating tumbler with a glowing band.\nEVENT — the picture is about this instant, caught mid-way: the old hill tram has just crested the top and tipped down the steep street — she is hanging off its running board with one hand on the pole, hair whipping back.\nSeason: summer — June to August, the coolest summer of any big American city, cool winds and thick fog pouring in through the Golden Gate.\nWeather: fog piled up against the hills in the middle of the city — the west side grey and windy, the east side still in sunshine.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a music-festival outfit — a crochet crop top with a delicate body chain, frayed denim micro shorts and ankle boots; styled with a close, body-hugging bodycon fit, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a second space shows beyond her through an opening — a door, an arch or a window; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim chrome light-paint brush trailing a ribbon of glowing colour from its tip — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the other riders on the step whoop — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body."
+  },
+  "execution": "city-sf-cyber-a133",
+  "imported": "2026-12-03",
+  "acceptance": "사용자 선택 1번. 일상컷 생성·도감 등록·커밋·main 일반 반영 승인. 생성 원본 유지.",
+  "qa": {
+    "reviewer": "GPT city-sf-cyber-a133",
+    "image_sha256": "e3a964847651d783d6727bcfc22f8fd64a6bc58fe654ce30958b6a13936da2f6",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "인물 비중이 계획의 1/3보다 크며 셀카 대신 텀블러가 표현됨.",
+      "참고 그림의 얼굴·머리색·체형 유지. 얼굴 광택과 장신구가 일부 이어짐. 원본을 재생성하지 않고 기록함."
+    ],
+    "cause": "계획의 구도·소품·의상 줄과 생성 결과의 차이를 기록. 지시문 변경 없음."
+  }
+}
