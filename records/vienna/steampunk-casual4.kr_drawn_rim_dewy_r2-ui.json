@@ -1,0 +1,162 @@
+{
+  "atelier": "city",
+  "card": "vienna",
+  "slot": "casual4",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "vienna_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "bangles",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "home_veranda",
+    "ofam": "roleplay",
+    "item": "rp_casino_dealer_crop_set",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "window",
+    "turn": "left",
+    "time": "commute_am",
+    "event": "wear_dealer_coin",
+    "season": "spring",
+    "light": "two_tone",
+    "depth": "flat",
+    "expr": "playful",
+    "preset": "stand_window",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "mischievous",
+      "second": "charming"
+    },
+    "reaction": {
+      "id": "charming.ev",
+      "sit": "ev.challenge",
+      "lead": "second",
+      "gap": false,
+      "ko": "멋쩍은 보조개 웃음",
+      "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+      "expr": "playful"
+    }
+  },
+  "file": "vienna_steampunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+  "prompt": "Use the attached image as the reference: the same adult Austrian woman — the personification of Vienna — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Vienna as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a sunny enclosed veranda with drying racks overhead, floor cushions and a sliding glass door\nEVENT — the picture is about this instant, caught mid-way: she is walking a coin across the backs of her knuckles, not even looking at it, her eyes on someone just out of frame.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; morning light slanting through the window across the floor.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a casino dealer costume cut as a cropped top with a short skirt or hot pants — a bow tie, white cuffs and card-suit trim; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she tilts her head right over with a sheepish dimpled smile, as if that could fix it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim brass baton topped with a tiny spoked wheel that spins as she twirls it — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-03",
+  "record": "records/vienna/steampunk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "vienna",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 4,
+    "scenes": {
+      "vienna": {
+        "era": "now",
+        "place": "home_veranda",
+        "ofam": "roleplay",
+        "treeV": 2,
+        "prop": "",
+        "preset": "stand_window",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "waist_up",
+        "body": "side",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "natural",
+        "left": "natural",
+        "legs": "",
+        "gaze": "window",
+        "item": "rp_casino_dealer_crop_set",
+        "expr": "playful",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "ostyle": {
+          "acc": "bangles",
+          "pattern": "plain"
+        },
+        "event": "wear_dealer_coin",
+        "time": "commute_am",
+        "light": "two_tone",
+        "depth": "flat",
+        "season": "spring",
+        "turn": "left",
+        "temper": {
+          "base": "mischievous",
+          "second": "charming"
+        },
+        "reaction": {
+          "id": "charming.ev",
+          "sit": "ev.challenge",
+          "lead": "second",
+          "gap": false,
+          "ko": "멋쩍은 보조개 웃음",
+          "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+          "expr": "playful"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1254,
+      1254
+    ],
+    "output_size": [
+      1024,
+      1024
+    ],
+    "png_sha256": "376a16a21e4df672c7c086f4ec18e28619da5e796cb8e0756808bc1c4638e683",
+    "ref_sha256": "b7403e87b379b61723717926d9e64441e5b6215ea5e39a2b5ec66188da13c8d5",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "prompt_sha256": "9a46515cabc1076d4ea49fe3288bd62a26fdfdd27614132ab28815b92c1a24bc"
+  },
+  "execution": "vienna-steampunk-a364",
+  "imported": "2026-12-03",
+  "acceptance": "User selected world sheet 6; authorized publication without further confirmation.",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "376a16a21e4df672c7c086f4ec18e28619da5e796cb8e0756808bc1c4638e683",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Square waist-up image, coin trick with two connected arms and visible hands; brass veranda.",
+      "Profile request became three-quarter/front-facing; expression is a broad smile rather than a restrained dimple smile."
+    ],
+    "cause": "Generated pose, framing or outfit details differ from the requested plan; output preserved."
+  }
+}
