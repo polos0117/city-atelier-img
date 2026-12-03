@@ -1,28 +1,51 @@
 {
- "key": "kyoto_fantasy",
- "runs": [
-  {
-   "key": "kyoto_fantasy",
-   "execution": "city-kyoto-fantasy-572361",
-   "status": "complete",
-   "claimed_at": "2026-11-26T13:39:13.021Z",
-   "date_kst": "2026-11-26",
-   "date_utc": "2026-11-26",
-   "missing": [
-    "kyoto_fantasy_kr_drawn_rim_dewy_f.webp",
-    "kyoto_fantasy_kr_drawn_rim_dewy_f_casual1.webp",
-    "kyoto_fantasy_kr_drawn_rim_dewy_f_casual2.webp",
-    "kyoto_fantasy_kr_drawn_rim_dewy_f_casual3.webp",
-    "kyoto_fantasy_kr_drawn_rim_dewy_f_casual4.webp",
-    "kyoto_fantasy_kr_drawn_rim_dewy_f_casual5.webp",
-    "kyoto_fantasy_kr_drawn_rim_dewy_f_casual6.webp",
-    "kyoto_fantasy_kr_drawn_rim_dewy_f_casual7.webp",
-    "kyoto_fantasy_kr_drawn_rim_dewy_f_casual8.webp",
-    "kyoto_fantasy_kr_drawn_rim_dewy_f_casual9.webp",
-    "kyoto_fantasy_kr_drawn_rim_dewy_f_casual10.webp"
-   ],
-   "done_at": "2026-11-26T14:09:14.921Z",
-   "done_by": "city-kyoto-fantasy-572361"
-  }
- ]
+  "key": "kyoto_fantasy",
+  "runs": [
+    {
+      "key": "kyoto_fantasy",
+      "execution": "city-kyoto-fantasy-572361",
+      "status": "complete",
+      "claimed_at": "2026-11-26T13:39:13.021Z",
+      "date_kst": "2026-11-26",
+      "date_utc": "2026-11-26",
+      "missing": [
+        "kyoto_fantasy_kr_drawn_rim_dewy_f.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_f_casual1.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_f_casual2.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_f_casual3.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_f_casual4.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_f_casual5.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_f_casual6.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_f_casual7.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_f_casual8.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_f_casual9.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_f_casual10.webp"
+      ],
+      "done_at": "2026-11-26T14:09:14.921Z",
+      "done_by": "city-kyoto-fantasy-572361"
+    },
+    {
+      "key": "kyoto_fantasy",
+      "execution": "city-kyoto-fantasy-c0cc",
+      "status": "working",
+      "claimed_at": "2026-12-03T21:13:33.836830+00:00",
+      "date_kst": "2026-12-04",
+      "date_utc": "2026-12-03",
+      "stage": "world-selection",
+      "missing": [
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
+        "kyoto_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp"
+      ]
+    }
+  ]
 }
