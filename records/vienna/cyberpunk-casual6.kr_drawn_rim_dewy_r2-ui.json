@@ -1,0 +1,165 @@
+{
+ "atelier": "city",
+ "card": "vienna",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "vienna_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "ribbed",
+   "acc": "hair_scarf",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "sports_court",
+  "ofam": "active",
+  "item": "golf_skort",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "lap",
+  "use": "towel_neck",
+  "legs": "",
+  "gaze": "at_prop",
+  "turn": "right",
+  "time": "midday",
+  "season": "spring",
+  "hair": "half_up",
+  "light": "back",
+  "color": "neutral",
+  "situ": "wet",
+  "expr": "curious",
+  "preset": "kneel_high_prop",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "drowsy.gap.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": true,
+   "ko": "기분 반전 — 눈 번쩍 · 어깨 폄",
+   "en": "for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back",
+   "expr": "surprised"
+  }
+ },
+ "file": "vienna_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Austrian woman — the personification of Vienna — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Vienna as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Vienna with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an outdoor court for tennis or basketball\nSeason: spring — changeable days of sun and passing cloud, the parks greening and the last frosts of April fading.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a sleeveless golf polo with a pleated skort, a visor and a glove on one hand — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; styled with close-fitting ribbed fabric and a printed scarf tied as a headband; right now — a sudden rain shower or a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds one end of a towel hung around her neck; it is all she holds.\nLEGS: both knees side by side on the ground, her lower legs folded straight back beneath her.\nREACTION: for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small round silver tray balancing a cup of milky coffee under a cap of foam beside a glass of cold water — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-03",
+ "record": "records/vienna/cyberpunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "vienna",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "vienna": {
+    "era": "now",
+    "place": "sports_court",
+    "ofam": "active",
+    "treeV": 2,
+    "prop": "",
+    "preset": "kneel_high_prop",
+    "use": "towel_neck",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "prop",
+    "left": "lap",
+    "legs": "",
+    "gaze": "at_prop",
+    "item": "golf_skort",
+    "expr": "curious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "neutral",
+    "ostyle": {
+     "material": "ribbed",
+     "acc": "hair_scarf",
+     "pattern": "plain"
+    },
+    "situ": "wet",
+    "time": "midday",
+    "hair": "half_up",
+    "light": "back",
+    "season": "spring",
+    "turn": "right",
+    "temper": {
+     "base": "drowsy",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "drowsy.gap.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": true,
+     "ko": "기분 반전 — 눈 번쩍 · 어깨 폄",
+     "en": "for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back",
+     "expr": "surprised"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "fc7e897aec513320013ee304ff962bf346c4811b5e33d2920da77c938239a22b",
+  "reference_file": "vienna_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "0671096fd3f2f5b98cbe64e022853679c463a55c2814a38bcdb9c9fe3c3a135b",
+  "webp": {
+   "quality": 90,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "retries": [],
+  "note": "Original PNG preserved; WebP only committed."
+ },
+ "execution": "city-vienna-cyberpunk-e52d",
+ "imported": "2026-12-03",
+ "acceptance": "User authorized images, registration and normal main push; no regeneration for exposure review.",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "0671096fd3f2f5b98cbe64e022853679c463a55c2814a38bcdb9c9fe3c3a135b",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Square rainy sports-court shot, towel grip and knee-supported left hand; golf outfit depicted on tennis court; adult facial identity maintained.",
+   "One adult main subject; no disconnected or extra limbs observed; preserved without regeneration."
+  ],
+  "cause": ""
+ }
+}

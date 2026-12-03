@@ -1,0 +1,165 @@
+{
+ "atelier": "city",
+ "card": "vienna",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "vienna_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "baseball_cap",
+   "pattern": "animal"
+  },
+  "era": "now",
+  "place": "street_market",
+  "ofam": "subculture",
+  "item": "sc_grunge",
+  "posture": "walk",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "worm",
+  "right": "prop",
+  "left": "down",
+  "use": "camera_carry",
+  "legs": "walk_pause",
+  "gaze": "camera",
+  "time": "commute_am",
+  "event": "flock_burst",
+  "season": "winter",
+  "cityWeather": "frost",
+  "light": "back",
+  "color": "metallic",
+  "denier": "d40",
+  "expr": "flustered",
+  "preset": "walk_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "drowsy.face.1",
+   "sit": "ev.encounter",
+   "lead": "base",
+   "gap": false,
+   "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+   "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+   "expr": "heavy_lidded"
+  }
+ },
+ "file": "vienna_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference: the same adult Austrian woman — the personification of Vienna — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Vienna as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Vienna with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a busy street market of food stalls and strung bulbs\nEVENT — the picture is about this instant, caught mid-way: a whole flock of pigeons has just burst into the air around her — she is ducking in the middle of the beating wings, one arm up over her head.\nSeason: winter — fairly cold and relatively dry, days around freezing, frost on the gardens and the ball season in full swing.\nWeather: a frosty morning — white frost on the lawns and railings and breath showing in the cold air.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a slouchy knit cardigan over a slip dress with combat boots — in a metallic finish such as champagne gold, rose gold, liquid silver or gunmetal with a tasteful leopard print; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with a soft baseball cap, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small round silver tray balancing a cup of milky coffee under a cap of foam beside a glass of cold water — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-03",
+ "record": "records/vienna/cyberpunk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "vienna",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "vienna": {
+    "era": "now",
+    "place": "street_market",
+    "ofam": "subculture",
+    "treeV": 2,
+    "prop": "",
+    "preset": "walk_lookback",
+    "use": "camera_carry",
+    "posture": "walk",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "worm",
+    "right": "prop",
+    "left": "down",
+    "legs": "walk_pause",
+    "gaze": "camera",
+    "item": "sc_grunge",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "metallic",
+    "denier": "d40",
+    "ostyle": {
+     "acc": "baseball_cap",
+     "pattern": "animal"
+    },
+    "event": "flock_burst",
+    "time": "commute_am",
+    "light": "back",
+    "season": "winter",
+    "cityWeather": "frost",
+    "temper": {
+     "base": "drowsy",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "drowsy.face.1",
+     "sit": "ev.encounter",
+     "lead": "base",
+     "gap": false,
+     "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+     "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+     "expr": "heavy_lidded"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "fc7e897aec513320013ee304ff962bf346c4811b5e33d2920da77c938239a22b",
+  "reference_file": "vienna_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "8f0e717395c5f35d9981d1a35790549d15530ea49d5f635957131e2a1b928519",
+  "webp": {
+   "quality": 90,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "retries": [],
+  "note": "Original PNG preserved; WebP only committed."
+ },
+ "execution": "city-vienna-cyberpunk-e52d",
+ "imported": "2026-12-03",
+ "acceptance": "User authorized images, registration and normal main push; no regeneration for exposure review.",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "8f0e717395c5f35d9981d1a35790549d15530ea49d5f635957131e2a1b928519",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Pigeons and raised blocking hand; camera prop omitted and front view differs from planned rear three-quarter view.",
+   "One adult main subject; no disconnected or extra limbs observed; preserved without regeneration."
+  ],
+  "cause": "Reference costume details or planned framing sometimes carry over; temperament reactions override preset expressions."
+ }
+}

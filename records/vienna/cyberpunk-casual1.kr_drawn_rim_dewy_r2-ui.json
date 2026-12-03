@@ -1,0 +1,167 @@
+{
+ "atelier": "city",
+ "card": "vienna",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "vienna_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_clip",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "vienna_ball_night",
+  "ofam": "evening",
+  "item": "strapless_gloves",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "v_sign",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "event": "c_vienna_first_waltz",
+  "season": "winter",
+  "hair": "tied",
+  "light": "top",
+  "color": "denim",
+  "lifeMust": true,
+  "expr": "soft_smile",
+  "preset": "vsign_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "caring.ev.2",
+   "sit": "ev.festive",
+   "lead": "second",
+   "gap": false,
+   "ko": "사람 없으면 둘레 것부터 챙김",
+   "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+   "expr": "gentle"
+  }
+ },
+ "file": "vienna_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Austrian woman — the personification of Vienna — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Vienna as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Vienna with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a vast gilded ballroom kept as it was two centuries on, real chandeliers blazing on a winter ball night, debutantes in white and couples whirling in a fast waltz over a softly glowing floor.\nAround her, as her world makes them: a whirring palm-sized electric fan; a bouquet of real fresh flowers in a clear wrap with a softly glowing band; a glass of glowing liquor on a lit base.\nEVENT — the picture is about this instant, caught mid-way: the ballroom orchestra has just struck up the opening waltz — a partner mostly outside the frame has swept her onto the floor and she is mid-turn, her gown swirling.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: her hair tied up in a loose bun or ponytail — same colour and length as the attached image, a few strands loose.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a strapless satin gown with long gloves — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly below, looking up at her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small round silver tray balancing a cup of milky coffee under a cap of foam beside a glass of cold water — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — couples whirl past all around them — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-03",
+ "record": "records/vienna/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "vienna",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "vienna": {
+    "era": "now",
+    "place": "vienna_ball_night",
+    "ofam": "evening",
+    "treeV": 2,
+    "prop": "",
+    "preset": "vsign_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "v_sign",
+    "left": "",
+    "legs": "",
+    "gaze": "camera",
+    "item": "strapless_gloves",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "lifeMust": true,
+    "color": "denim",
+    "ostyle": {
+     "acc": "hair_clip",
+     "pattern": "plain"
+    },
+    "event": "c_vienna_first_waltz",
+    "time": "past_midnight",
+    "hair": "tied",
+    "light": "top",
+    "season": "winter",
+    "turn": "front",
+    "temper": {
+     "base": "drowsy",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "caring.ev.2",
+     "sit": "ev.festive",
+     "lead": "second",
+     "gap": false,
+     "ko": "사람 없으면 둘레 것부터 챙김",
+     "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "fc7e897aec513320013ee304ff962bf346c4811b5e33d2920da77c938239a22b",
+  "reference_file": "vienna_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "94ff8e74fc2959ef31a989c221ffa555b61f02d6fa4a7185f233dcd6ebdd5a34",
+  "webp": {
+   "quality": 90,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "retries": [],
+  "note": "Original PNG preserved; WebP only committed."
+ },
+ "execution": "city-vienna-cyberpunk-e52d",
+ "imported": "2026-12-03",
+ "acceptance": "User authorized images, registration and normal main push; no regeneration for exposure review.",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "94ff8e74fc2959ef31a989c221ffa555b61f02d6fa4a7185f233dcd6ebdd5a34",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Vienna ball event with dance partner hand and spilled glass; reference boots retained and face slightly tilted.",
+   "One adult main subject; no disconnected or extra limbs observed; preserved without regeneration."
+  ],
+  "cause": "Reference costume details or planned framing sometimes carry over; temperament reactions override preset expressions."
+ }
+}
