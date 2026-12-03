@@ -16,7 +16,7 @@
   {
    "key": "sanfrancisco_steampunk",
    "execution": "city-sanfrancisco-steampunk-a17b",
-   "status": "working",
+   "status": "done",
    "claimed_at": "2026-12-03T12:30:44.121Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-03",
@@ -33,7 +33,17 @@
     "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
     "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
-   ]
+   ],
+   "done_at": "2026-12-03T13:27:53.592Z",
+   "result": {
+    "world_selection": 6,
+    "design": "gpt2",
+    "images": 13,
+    "commit": "dd69f374ba514fa898ffee76a7f84ec57f965125",
+    "registration_commit": "17f0a2b6806ee08cb1533a95f9a57b8a2fd54163",
+    "thumbs_run": 47115417936,
+    "registration_run": 47115561432
+   }
   }
  ]
 }
