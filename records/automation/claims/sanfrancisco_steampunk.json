@@ -1,17 +1,39 @@
 {
-  "key": "sanfrancisco_steampunk",
-  "runs": [
-    {
-      "key": "sanfrancisco_steampunk",
-      "execution": "city-sanfrancisco-steampunk-871000",
-      "status": "done",
-      "claimed_at": "2026-11-25T06:44:54.669Z",
-      "done_at": "2026-11-25T08:25:53.796Z",
-      "result": {
-        "world_selection": 8,
-        "images": 12,
-        "commit": "7dbe9c8853edc211a011b24a81c2dd12c667f450"
-      }
-    }
-  ]
+ "key": "sanfrancisco_steampunk",
+ "runs": [
+  {
+   "key": "sanfrancisco_steampunk",
+   "execution": "city-sanfrancisco-steampunk-871000",
+   "status": "done",
+   "claimed_at": "2026-11-25T06:44:54.669Z",
+   "done_at": "2026-11-25T08:25:53.796Z",
+   "result": {
+    "world_selection": 8,
+    "images": 12,
+    "commit": "7dbe9c8853edc211a011b24a81c2dd12c667f450"
+   }
+  },
+  {
+   "key": "sanfrancisco_steampunk",
+   "execution": "city-sanfrancisco-steampunk-a17b",
+   "status": "working",
+   "claimed_at": "2026-12-03T12:30:44.121Z",
+   "date_kst": "2026-12-03",
+   "date_utc": "2026-12-03",
+   "missing": [
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
+    "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
+   ]
+  }
+ ]
 }
