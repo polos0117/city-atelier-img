@@ -1,0 +1,169 @@
+{
+  "atelier": "city",
+  "card": "edinburgh",
+  "slot": "casual7",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "edinburgh_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "choker",
+      "pattern": "lace"
+    },
+    "era": "now",
+    "place": "pool_party",
+    "ofam": "evening",
+    "item": "ev_tuxedo_jumpsuit",
+    "posture": "lean_counter",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "use": "towel_dry",
+    "kind": "both",
+    "legs": "",
+    "gaze": "",
+    "turn": "right",
+    "time": "dawn",
+    "event": "first_try.water_gun",
+    "season": "spring",
+    "cityWeather": "windy",
+    "spot": "left_third",
+    "depth": "deep",
+    "view": "foreground",
+    "color": "deep",
+    "expr": "focused",
+    "preset": "counter_work",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "mischievous",
+      "second": "curious"
+    },
+    "reaction": {
+      "id": "mischievous.any.1",
+      "sit": "ev.challenge",
+      "lead": "base",
+      "gap": false,
+      "ko": "어깨 으쓱 · 몸 삐딱",
+      "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+      "expr": "knowing_smirk"
+    }
+  },
+  "file": "edinburgh_steampunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+  "prompt": "Use the attached image as the reference: the same adult Scottish woman — the personification of Edinburgh — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Edinburgh as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a rooftop pool party at golden hour — floats drifting on turquoise water, a DJ table under string lights and loungers along the deck\nEVENT — the picture is about this instant, caught mid-way: she is trying her brass pump water pistol for the very first time — caught mid-attempt, fully concentrating, a moment before it goes right or wrong.\nSeason: spring — cool, fresh days and brisk winds off the hills, cold sea fog sometimes rolling in from the firth.\nWeather: a windy day — a strong south-west wind whipping coats and hair and racing the clouds over the castle.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a satin-lapel tuxedo jumpsuit with wide legs — in deep dark tones such as midnight navy, pine green, oxblood or aubergine with delicate tone-on-tone lace panels; the outfit colour reads clearly at first glance; styled with a thin velvet choker, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a polished brass hand lens on a long telescoping handle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-03",
+  "record": "records/edinburgh/steampunk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "edinburgh",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 7,
+    "scenes": {
+      "edinburgh": {
+        "era": "now",
+        "place": "pool_party",
+        "ofam": "evening",
+        "treeV": 2,
+        "prop": "",
+        "preset": "counter_work",
+        "use": "towel_dry",
+        "kind": "both",
+        "posture": "lean_counter",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "front_3q",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "prop",
+        "left": "prop",
+        "legs": "",
+        "gaze": "",
+        "item": "ev_tuxedo_jumpsuit",
+        "expr": "focused",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "color": "deep",
+        "ostyle": {
+          "acc": "choker",
+          "pattern": "lace"
+        },
+        "event": "first_try.water_gun",
+        "time": "dawn",
+        "spot": "left_third",
+        "depth": "deep",
+        "view": "foreground",
+        "season": "spring",
+        "cityWeather": "windy",
+        "turn": "right",
+        "temper": {
+          "base": "mischievous",
+          "second": "curious"
+        },
+        "reaction": {
+          "id": "mischievous.any.1",
+          "sit": "ev.challenge",
+          "lead": "base",
+          "gap": false,
+          "ko": "어깨 으쓱 · 몸 삐딱",
+          "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+          "expr": "knowing_smirk"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "437e2751224daafa1c0c35880cff8aedd8f9f6ae0a1a773f8082e10581a51d9a",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "293ef606f9494b7c10a32274546f8cd493b83a2662a8b41d980740f43f7f92b4",
+    "webp": {
+      "quality": 90,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "retries": []
+  },
+  "execution": "city-edinburgh-steampunk-b5c0",
+  "imported": "2026-12-03",
+  "qa": {
+    "reviewer": "gpt",
+    "passed": false,
+    "anatomy": "ok",
+    "image_sha256": "293ef606f9494b7c10a32274546f8cd493b83a2662a8b41d980740f43f7f92b4",
+    "observations": [
+      "참고 그림의 딸기 금발·녹색 눈·주근깨 유지. 자연스럽게 이어진 두 팔과 손 확인. 가스등·황동 중심 재질.",
+      "배경 음악 장치에 현대 DJ 콘솔 같은 작은 발광점이 나타남. 장소 줄에 없는 성 전경이 배경에 추가됨."
+    ],
+    "cause": "생성 결과가 지시문의 시간·소품·의상 제외 항목을 일부 따르지 않음."
+  },
+  "acceptance": "사용자 선택 2번; 생성·등록·main 일반 반영 사전 승인"
+}
