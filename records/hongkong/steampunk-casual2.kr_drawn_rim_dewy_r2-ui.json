@@ -1,0 +1,162 @@
+{
+  "atelier": "city",
+  "card": "hongkong",
+  "slot": "casual2",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "hongkong_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "hair_ribbon"
+    },
+    "era": "now",
+    "place": "steam_balloon",
+    "ofam": "lingerie",
+    "item": "silk_pajama",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "wave",
+    "left": "rail",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "turn": "left",
+    "time": "commute_am",
+    "moment": "lipstick_fresh",
+    "season": "spring",
+    "light": "back",
+    "color": "neutral",
+    "expr": "confident",
+    "preset": "sp_basket_wave",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "tenacious"
+    },
+    "reaction": {
+      "id": "bold.camera.3",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "렌즈 정면 · 턱 듦 · 활짝",
+      "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+      "expr": "confident"
+    }
+  },
+  "file": "hongkong_steampunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+  "prompt": "Use the attached image as the reference: the same adult Chinese woman — the personification of Hong Kong — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Hong Kong as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the wicker basket of a hot-air balloon drifting high above the clouds — a brass burner roaring overhead, ropes and sandbags on the rim\nSeason: spring — March and April, pleasant days broken by spells of heavy humidity, with fog and drizzle rolling over the hills.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: her lips glossy with freshly applied deep-red lipstick.\nOutfit: a silk pajama set — a short satin camisole with lace trim and matching tap shorts, the long-sleeved pajama shirt worn open over it — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is raised beside her face, waving — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on the railing — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a long — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-03",
+  "record": "records/hongkong/steampunk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "hongkong",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 2,
+    "scenes": {
+      "hongkong": {
+        "era": "now",
+        "place": "steam_balloon",
+        "ofam": "lingerie",
+        "treeV": 2,
+        "prop": "",
+        "preset": "sp_basket_wave",
+        "use": "",
+        "posture": "lean_rail",
+        "support": "none",
+        "frame": "waist_up",
+        "body": "front",
+        "head": "tilt",
+        "camera": "eye",
+        "right": "wave",
+        "left": "rail",
+        "legs": "",
+        "gaze": "camera",
+        "item": "silk_pajama",
+        "expr": "confident",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "color": "neutral",
+        "ostyle": {
+          "acc": "hair_ribbon"
+        },
+        "time": "commute_am",
+        "light": "back",
+        "season": "spring",
+        "turn": "left",
+        "moment": "lipstick_fresh",
+        "temper": {
+          "base": "bold",
+          "second": "tenacious"
+        },
+        "reaction": {
+          "id": "bold.camera.3",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "렌즈 정면 · 턱 듦 · 활짝",
+          "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+          "expr": "confident"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "32f9705bb4aa78f9ea30a00cd5c707dd2d0ed2221e8f8c9e423f376b5c1a9f76",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "398c4efaedd3c5dcbec2c148f40c361a86f1457f7efa14991af649ae8964c388",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "actual_prompt_sha256": "568e75e16b6e05a4da98dc931e904658e831479acf22993e0e05c1d115bccf1c",
+    "note": "Original kept. No regeneration for exposure or visual deviations."
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "398c4efaedd3c5dcbec2c148f40c361a86f1457f7efa14991af649ae8964c388",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "Reference face, teal braid and body retained; adult woman in focus.",
+      "No obvious extra, detached or disconnected limbs seen.",
+      "Intimate areas covered.",
+      "Some jewellery, lace, or boot detailing echoes the world image; retained.",
+      "Painterly/realistic balance and skin finish vary; retained.",
+      "Harbour skyline visible from balloon; chest framing and silk pajama set rendered."
+    ]
+  },
+  "execution": "city-hongkong-steampunk-5a4a",
+  "imported": "2026-12-03",
+  "acceptance": "User approved generation, commit and normal main update; no exposure-driven regeneration."
+}
