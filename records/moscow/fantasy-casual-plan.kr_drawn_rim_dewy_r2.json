@@ -1,0 +1,562 @@
+{
+ "card": "moscow",
+ "world": "fantasy",
+ "seed": 612041,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:moscow_ballet_night · lingerie · swimwear · roleplay · cosplay:demon_slayer/Kanae Kocho/faithful · situ:tie_loose · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/b3c9c7cab304/usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "moscow_ballet_night",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "rt_flapper",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "dusty",
+   "ostyle": {
+    "wear": "belted",
+    "acc": "fedora"
+   },
+   "event": "c_moscow_bouquet_reach",
+   "time": "commute_pm",
+   "light": "low_warm",
+   "depth": "deep",
+   "season": "winter",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "potion_lab",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_arch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "hip",
+   "left": "down",
+   "legs": "pinup_knee",
+   "gaze": "camera",
+   "item": "lg_garter_highwaist",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "hair": "one_side",
+   "light": "top",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "right",
+   "moment": "magic_circle",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "yacht_helm",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "sw_hw_buckle",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "metallic",
+   "ostyle": {
+    "pattern": "dot"
+   },
+   "event": "ball_spike",
+   "time": "midday",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "greenhouse",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "backrest_both",
+   "left": "backrest_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_bartender_jumpsuit",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "jewel",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "fan_drawing",
+   "time": "dawn",
+   "hair": "down",
+   "light": "two_tone",
+   "season": "summer",
+   "turn": "front",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "cinema_lobby",
+   "ofam": "game_cosplay",
+   "item": "gc_faithful",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "gyaru_peace",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "demon_slayer",
+    "character": "Kanae Kocho",
+    "cut": "faithful",
+    "round": 1
+   },
+   "time": "night_out",
+   "light": "side",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "roller_boardwalk",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "sc_grunge",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "denier": "d40",
+   "ostyle": {
+    "wear": "layer_peek",
+    "pattern": "plain"
+   },
+   "time": "commute_am",
+   "light": "back",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "glamping_deck",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "cocoa_sip",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_fisherman_knit",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "denier": "d60",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "event": "wear_camp_boot_stone",
+   "time": "dawn",
+   "depth": "deep",
+   "season": "spring",
+   "cityWeather": "thaw",
+   "turn": "right",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "zipline",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_vsign",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "line_one",
+   "left": "v_sign",
+   "legs": "",
+   "gaze": "camera",
+   "item": "desert_nomad",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "layer": "waist_tied",
+    "pattern": "plain"
+   },
+   "situ": "tie_loose",
+   "time": "commute_pm",
+   "light": "dappled",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "front",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.camera.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 턱 옆 작은 브이",
+    "en": "she tips her head to one side and holds a small V sign low near her chin with her left hand, two fingers clearly up, her shoulders soft and rounded toward the lens",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "ride_teacup",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "sw_techwear_shell",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "acc": "belt",
+    "pattern": "check"
+   },
+   "event": "qt_petal_cheek",
+   "time": "past_midnight",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "gentle.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 풀림",
+    "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+    "expr": "nostalgic"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hilltop lookout over a wide valley — holds a long dyer's brush of pale bamboo in both hands in front of her",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — flips open a brass pocket watch on a chain to check the time",
+    "crossing the stepping stones over the shallow Kamo River — swimming breaststroke",
+    "a bright art museum gallery of white walls hung with large abstract paintings — standing",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — sitting on the ground",
+    "the plaza at the foot of a roller coaster — standing at a waist-high railing or sill",
+    "a stairwell landing with a tall window — brings a painted enamel mug to her lips",
+    "a glassy turquoise cove in the morning — standing balanced on her board",
+    "an evening at the ballet in Moscow's grand historic theatre — standing at a waist-high railing or sill",
+    "an alchemist's potion workshop — standing with her back gently arched and her weight shifted onto one hip",
+    "the carved helm of a small sailing ship on a blue sea — perched on a ledge or edge",
+    "a glass greenhouse full of plants with a wooden potting bench — sitting astride a chair turned backwards",
+    "a cinema lobby with a popcorn counter — standing",
+    "a sunny seaside promenade of smooth pale flagstones lined with palms — standing",
+    "a glamping deck beside a lake — blows on a clay mug of spiced hot chocolate before a sip",
+    "a rope slide across a forested gorge — seated in the flight harness high above the ground",
+    "a giant painted porcelain teacup ride of a festival of the realm — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "commute_am",
+   "evkind": "stillness",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_bartender_jumpsuit",
+   "gsitu": "free",
+   "recent": [
+    "a hilltop lookout over a wide valley — holds a long dyer's brush of pale bamboo in both hands in front of her",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — flips open a brass pocket watch on a chain to check the time",
+    "crossing the stepping stones over the shallow Kamo River — swimming breaststroke",
+    "a bright art museum gallery of white walls hung with large abstract paintings — standing",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — sitting on the ground",
+    "the plaza at the foot of a roller coaster — standing at a waist-high railing or sill",
+    "a stairwell landing with a tall window — brings a painted enamel mug to her lips",
+    "a glassy turquoise cove in the morning — standing balanced on her board",
+    "an evening at the ballet in Moscow's grand historic theatre — standing at a waist-high railing or sill",
+    "an alchemist's potion workshop — standing with her back gently arched and her weight shifted onto one hip",
+    "the carved helm of a small sailing ship on a blue sea — perched on a ledge or edge",
+    "a glass greenhouse full of plants with a wooden potting bench — sitting astride a chair turned backwards",
+    "a cinema lobby with a popcorn counter — standing",
+    "a sunny seaside promenade of smooth pale flagstones lined with palms — standing",
+    "a glamping deck beside a lake — blows on a clay mug of spiced hot chocolate before a sip",
+    "a rope slide across a forested gorge — seated in the flight harness high above the ground",
+    "a giant painted porcelain teacup ride of a festival of the realm — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "gentle",
+    "second": "collector"
+   }
+  }
+ ]
+}
