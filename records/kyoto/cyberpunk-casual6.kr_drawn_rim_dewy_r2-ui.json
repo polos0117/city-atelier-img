@@ -1,0 +1,168 @@
+{
+ "atelier": "city",
+ "card": "kyoto",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "leather",
+   "layer": "cropped_jacket",
+   "acc": "baseball_cap",
+   "pattern": "floral"
+  },
+  "era": "now",
+  "place": "kyoto_pottery_fair",
+  "ofam": "dongtan",
+  "item": "club_cutout",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "horizon",
+  "time": "midday",
+  "event": "c_kyoto_cup_stack",
+  "season": "summer",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "mono",
+  "expr": "flustered",
+  "preset": "stand_rear_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "tidy.ev",
+   "sit": "ev.challenge",
+   "lead": "second",
+   "gap": false,
+   "ko": "어질러진 데 눈살",
+   "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+   "expr": "mildly_annoyed"
+  }
+ },
+ "file": "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Japanese woman — the personification of Kyoto — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Kyoto as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Kyoto with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a long summer fair of pottery stalls on the sloping street two centuries on, delicate handmade porcelain in vivid glassy colours on softly lit tables.\nAround her, as her world makes them: a delicate handmade porcelain tea cup painted in vivid, glassy colours, so thin it glows against the light; a whirring palm-sized electric fan; a holographic phone screen projected from her wrist.\nEVENT — the picture is about this instant, caught mid-way: she could not choose between the handmade teacups and is now balancing a stack of six of them, wobbling, tongue between her teeth.\nSeason: high summer in the basin — hot and humid, the latter half of the season hot and sunny after the rains.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a club outfit — a body-hugging bodycon dress with geometric cut-outs at the waist and a low back — in a monochrome palette of black and charcoal with at most one white or grey accent and a small scattered floral print; the outfit colour reads clearly at first glance; styled with supple matte leather, a short cropped jacket worn open over it and a soft baseball cap, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her brows pinch at the mess of it, her shoulders drawn up primly. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender weaving shuttle of white ceramic and gold — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the potter behind the stall reaches out both hands, ready to catch — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-04",
+ "record": "records/kyoto/cyberpunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "kyoto",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "kyoto": {
+    "era": "now",
+    "place": "kyoto_pottery_fair",
+    "ofam": "dongtan",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stand_rear_env",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "back",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "legs": "stand_relaxed",
+    "gaze": "horizon",
+    "item": "club_cutout",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "mono",
+    "ostyle": {
+     "material": "leather",
+     "layer": "cropped_jacket",
+     "acc": "baseball_cap",
+     "pattern": "floral"
+    },
+    "event": "c_kyoto_cup_stack",
+    "time": "midday",
+    "depth": "deep",
+    "view": "foreground",
+    "season": "summer",
+    "temper": {
+     "base": "haughty",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "tidy.ev",
+     "sit": "ev.challenge",
+     "lead": "second",
+     "gap": false,
+     "ko": "어질러진 데 눈살",
+     "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+     "expr": "mildly_annoyed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "85140a5ff569ef4ef463f1ffeb670f2f6ba7b4154c4a400868ada53e318f4a68",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "2c57dfb5c4be55dbea660fbb66beb0ec979efc18e59ca2e70a207f6f026df4d8",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "retries": [],
+  "note": "Selected candidate 6 original attached to every generation; original PNG not committed."
+ },
+ "execution": "city-kyoto-cyberpunk-0cb865",
+ "imported": "2026-12-04",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "2c57dfb5c4be55dbea660fbb66beb0ec979efc18e59ca2e70a207f6f026df4d8",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult teal-haired woman, natural connected limbs and hands as visible; planned aspect ratio matched.",
+   "Face has shinier highlights and less visible painterly brushwork than requested.",
+   "Six stacked cups and concerned adult vendor visible; figure much larger than planned environmental framing; seasonal blossoms appear in summer scene."
+  ],
+  "cause": "STYLE and SKIN FINISH not fully followed; additional deviations listed in observations."
+ },
+ "acceptance": "User selected 6 and authorized completion and normal main push; no regeneration for exposure censorship."
+}

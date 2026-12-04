@@ -1,0 +1,166 @@
+{
+ "atelier": "city",
+ "card": "kyoto",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_clip",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "spa_footbath",
+  "ofam": "bath",
+  "item": "ba_bath_poncho",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "towel_dry",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_pm",
+  "moment": "foam_crown",
+  "season": "winter",
+  "cityWeather": "light_snow",
+  "light": "back",
+  "color": "pastel",
+  "situ": "wind",
+  "expr": "pensive",
+  "preset": "wrap_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "haughty.camera.4",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+   "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+   "expr": "unimpressed"
+  }
+ },
+ "file": "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Japanese woman — the personification of Kyoto — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Kyoto as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Kyoto with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a hot-spring town footbath under a wooden roof\nSeason: winter — relatively cold for the region, trapped in the mountain-ringed basin, with occasional snowfall.\nWeather: an occasional snowfall — soft flakes settling on the dark roof tiles and the bare branches.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; light glittering off the water, dappling her skin.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a soft crown of bath foam sits on top of her head.\nOutfit: a hooded terry bath poncho over a matching wrap — in a soft pastel palette such as powder pink, baby blue, mint or lavender; the outfit colour reads clearly at first glance; styled with a small jewelled hair clip; right now — a strong gust of wind catches her clothes — the hem and every loose piece of fabric lift and flutter, pressing tight against her body line on the windward side, her hair blown to one side, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she dries her hair with a towel — her own right hand presses the towel to the top of her head, her own left hand holds the towel at the side of her hair.\nREACTION: she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention. Her face shape and features stay exactly as in the attached image.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender weaving shuttle of white ceramic and gold — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-04",
+ "record": "records/kyoto/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "kyoto",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "kyoto": {
+    "era": "now",
+    "place": "spa_footbath",
+    "ofam": "bath",
+    "treeV": 2,
+    "prop": "",
+    "preset": "wrap_close",
+    "use": "towel_dry",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "legs": "",
+    "gaze": "camera",
+    "item": "ba_bath_poncho",
+    "expr": "pensive",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "pastel",
+    "ostyle": {
+     "acc": "hair_clip",
+     "pattern": "plain"
+    },
+    "situ": "wind",
+    "time": "commute_pm",
+    "light": "back",
+    "season": "winter",
+    "cityWeather": "light_snow",
+    "turn": "front",
+    "moment": "foam_crown",
+    "temper": {
+     "base": "haughty",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "haughty.camera.4",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+     "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+     "expr": "unimpressed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "85140a5ff569ef4ef463f1ffeb670f2f6ba7b4154c4a400868ada53e318f4a68",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "f3d4db54bce24f01432ba21cc86584644f0e69b4503c997d39376a8031743ce6",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "retries": [],
+  "note": "Selected candidate 6 original attached to every generation; original PNG not committed."
+ },
+ "execution": "city-kyoto-cyberpunk-0cb865",
+ "imported": "2026-12-04",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "f3d4db54bce24f01432ba21cc86584644f0e69b4503c997d39376a8031743ce6",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult teal-haired woman, natural connected limbs and hands as visible; planned aspect ratio matched.",
+   "Face has shinier highlights and less visible painterly brushwork than requested.",
+   "Towel and windblown hair visible; robe replaces hooded bath poncho; background has a larger city view than requested."
+  ],
+  "cause": "STYLE and SKIN FINISH not fully followed; additional deviations listed in observations."
+ },
+ "acceptance": "User selected 6 and authorized completion and normal main push; no regeneration for exposure censorship."
+}
