@@ -1,0 +1,175 @@
+{
+  "atelier": "city",
+  "card": "havana",
+  "slot": "casual5",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "havana_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "night_karaoke",
+    "ofam": "game_cosplay",
+    "item": "gc_bikini",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "use": "cup_wrap",
+    "legs": "stand_relaxed",
+    "gaze": "",
+    "turn": "right",
+    "time": "past_midnight",
+    "event": "arm_wrestle",
+    "season": "storm_autumn",
+    "view": "foreground",
+    "cosplay": {
+      "source": "anime",
+      "game": "dragon_ball",
+      "character": "Chi-Chi (adult)",
+      "cut": "bikini",
+      "round": 1
+    },
+    "expr": "determined",
+    "preset": "stand_use",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "aloof",
+      "second": "tidy"
+    },
+    "reaction": {
+      "id": "tidy.ev",
+      "sit": "ev.challenge",
+      "lead": "second",
+      "gap": false,
+      "ko": "어질러진 데 눈살",
+      "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+      "expr": "mildly_annoyed"
+    }
+  },
+  "file": "havana_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+  "prompt": "Use the attached image as the reference: the same adult Cuban woman — the personification of Havana — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Havana as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a private karaoke room with spinning coloured lights\nEVENT — the picture is about this instant, caught mid-way: she is at the deciding instant of an arm-wrestle across a table — teeth gritted, her free hand gripping the edge, the opponent's forearm (only the forearm in frame) bending back under hers.\nSeason: the stormy autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Chi-Chi (adult) from Dragon Ball — the costume's recognisable colours and parts, cut as a bikini with a sheer sarong in the costume's colours, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Chi-Chi (adult)'s single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her brows pinch at the mess of it, her shoulders drawn up primly. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — onlookers lean in around the table — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-04",
+  "record": "records/havana/steampunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "havana",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 5,
+    "scenes": {
+      "havana": {
+        "era": "now",
+        "place": "night_karaoke",
+        "ofam": "game_cosplay",
+        "item": "gc_bikini",
+        "treeV": 2,
+        "prop": "",
+        "preset": "stand_use",
+        "use": "cup_wrap",
+        "posture": "stand",
+        "support": "none",
+        "frame": "environmental",
+        "body": "side",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "prop",
+        "left": "prop",
+        "legs": "stand_relaxed",
+        "gaze": "",
+        "expr": "determined",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "cosplay": {
+          "source": "anime",
+          "game": "dragon_ball",
+          "character": "Chi-Chi (adult)",
+          "cut": "bikini",
+          "round": 1
+        },
+        "event": "arm_wrestle",
+        "time": "past_midnight",
+        "view": "foreground",
+        "season": "storm_autumn",
+        "turn": "right",
+        "temper": {
+          "base": "aloof",
+          "second": "tidy"
+        },
+        "reaction": {
+          "id": "tidy.ev",
+          "sit": "ev.challenge",
+          "lead": "second",
+          "gap": false,
+          "ko": "어질러진 데 눈살",
+          "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+          "expr": "mildly_annoyed"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "77fa9f38f9933b09ad4bc2d508243127c48d9a1ee603d49b5b3dba1ed7267888",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "776b888c50bdf974affc4c1da09e0462a3a0efcb11e62d23b877fc172aa151b3",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "retries": [],
+    "note": "Reference: user-selected world cut 2. No regeneration for exposure.",
+    "cosplay": {
+      "source": "anime",
+      "game": "dragon_ball",
+      "character": "Chi-Chi (adult)",
+      "cut": "bikini",
+      "round": 1
+    }
+  },
+  "execution": "city-havana-steampunk-31f1",
+  "imported": "2026-12-05",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "776b888c50bdf974affc4c1da09e0462a3a0efcb11e62d23b877fc172aa151b3",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "Same adult woman referenced from selected world cut 2.",
+      "Hands and visible limbs reviewed; intimate areas covered.",
+      "Adult arm-wrestling scene with opponent forearm and adult spectators.",
+      "Costume uses the planned purple/gold adult cosplay palette."
+    ]
+  },
+  "acceptance": "User authorized generation, QA, registration and normal main push; no exposure-based regeneration."
+}

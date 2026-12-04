@@ -1,0 +1,160 @@
+{
+  "atelier": "city",
+  "card": "havana",
+  "slot": "casual7",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "havana_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "matte_tech",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "sports_court",
+    "ofam": "active",
+    "item": "unitard",
+    "posture": "half_kneel",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "prop",
+    "left": "floor_brace",
+    "use": "towel_hold",
+    "legs": "",
+    "gaze": "at_prop",
+    "turn": "left",
+    "time": "midday",
+    "season": "wet_summer",
+    "cityWeather": "downpour",
+    "depth": "flat",
+    "color": "deep",
+    "expr": "proud",
+    "preset": "half_kneel_use",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "aloof",
+      "second": "tidy"
+    },
+    "reaction": {
+      "id": "aloof.stranger.1",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "소란에 등 반쯤 · 고개 돌림",
+      "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+      "expr": "unimpressed"
+    }
+  },
+  "file": "havana_steampunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+  "prompt": "Use the attached image as the reference: the same adult Cuban woman — the personification of Havana — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Havana as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: an outdoor court for tennis or basketball\nSeason: the rainy summer — May to August, hot and humid at around 28°C, heavy rain setting in from June.\nWeather: a sudden heavy tropical downpour drumming on the streets and running in the gutters, the stones steaming as the sun comes back.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a fitted unitard — in deep dark tones such as midnight navy, pine green, oxblood or aubergine; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera slightly above, looking down at her; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is planted on the ground beside her — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a towel folded against her chest; it is all she holds.\nREACTION: she has turned her back halfway on the bustle, her shoulders loose and her head turned away. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a crescent-shaped roller's knife of polished steel with a brass-capped handle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-04",
+  "record": "records/havana/steampunk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "havana",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 7,
+    "scenes": {
+      "havana": {
+        "era": "now",
+        "place": "sports_court",
+        "ofam": "active",
+        "treeV": 2,
+        "prop": "",
+        "preset": "half_kneel_use",
+        "use": "towel_hold",
+        "posture": "half_kneel",
+        "support": "none",
+        "frame": "full_body",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "high",
+        "right": "prop",
+        "left": "floor_brace",
+        "legs": "",
+        "gaze": "at_prop",
+        "item": "unitard",
+        "expr": "proud",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "deep",
+        "ostyle": {
+          "material": "matte_tech",
+          "pattern": "plain"
+        },
+        "time": "midday",
+        "depth": "flat",
+        "season": "wet_summer",
+        "cityWeather": "downpour",
+        "turn": "left",
+        "temper": {
+          "base": "aloof",
+          "second": "tidy"
+        },
+        "reaction": {
+          "id": "aloof.stranger.1",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "소란에 등 반쯤 · 고개 돌림",
+          "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+          "expr": "unimpressed"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "77fa9f38f9933b09ad4bc2d508243127c48d9a1ee603d49b5b3dba1ed7267888",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "16905981be64c5e08a42a5bd8fd33e338c9a84e9f282cd90c3c414002b0d34a9",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "retries": [],
+    "note": "Reference: user-selected world cut 2. No regeneration for exposure."
+  },
+  "execution": "city-havana-steampunk-31f1",
+  "imported": "2026-12-05",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "16905981be64c5e08a42a5bd8fd33e338c9a84e9f282cd90c3c414002b0d34a9",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "Same adult woman referenced from selected world cut 2.",
+      "Hands and visible limbs reviewed; intimate areas covered."
+    ]
+  },
+  "acceptance": "User authorized generation, QA, registration and normal main push; no exposure-based regeneration."
+}
