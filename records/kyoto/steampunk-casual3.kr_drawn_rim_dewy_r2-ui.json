@@ -1,0 +1,163 @@
+{
+ "atelier": "city",
+ "card": "kyoto",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "kyoto_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "fit": "high_waist",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "sup_cove",
+  "ofam": "swimwear",
+  "item": "sw_sculpt_shell",
+  "posture": "board_stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "wave",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "midday",
+  "season": "tsuyu",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "dusty",
+  "expr": "candid",
+  "preset": "board_wave",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "curious",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "curious.camera.4",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 옆으로 꺾고 렌즈 관찰",
+   "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+   "expr": "candid"
+  }
+ },
+ "file": "kyoto_steampunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Japanese woman — the personification of Kyoto — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Kyoto as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a glassy turquoise cove in the morning, a long varnished wooden paddleboard with brass fittings gliding over clear water\nSeason: the rainy season — from mid-June to the end of July, soft steady rain under low grey skies over the basin.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nOutfit: a bikini with moulded shell-shaped cups and sculpted high-cut bikini bottoms — in soft muted dusty tones such as dusty blue, sage, lilac or clay pink; the outfit colour reads clearly at first glance; styled with a glossy wet-look swim fabric and a high-waisted line, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: standing balanced on her board, feet set apart across it, knees softly bent, her silhouette steady.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is raised beside her face, waving — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nREACTION: she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a heavy brass winding crank with a polished oak grip — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-04",
+ "record": "records/kyoto/steampunk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "kyoto",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "kyoto": {
+    "era": "now",
+    "place": "sup_cove",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "board_wave",
+    "use": "",
+    "posture": "board_stand",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "wave",
+    "left": "natural",
+    "legs": "",
+    "gaze": "camera",
+    "item": "sw_sculpt_shell",
+    "expr": "candid",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "dusty",
+    "ostyle": {
+     "material": "glossy_swim",
+     "fit": "high_waist",
+     "pattern": "plain"
+    },
+    "time": "midday",
+    "spot": "left_third",
+    "depth": "deep",
+    "view": "foreground",
+    "season": "tsuyu",
+    "turn": "right",
+    "temper": {
+     "base": "curious",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "curious.camera.4",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "고개 옆으로 꺾고 렌즈 관찰",
+     "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+     "expr": "candid"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "0d3f930254b9207775d9f7fcb5d1b2671c9431fe2dff8bc4cb7c0c48c59d0c6e",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "be847b73de87a82c1dc5d6dcd142a5216a135d306ce91631922e8ac18f7b1285",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": [],
+  "note": "Same selected world image attached as the identity reference; original PNG hash retained."
+ },
+ "execution": "city-kyoto-steampunk-30a426",
+ "imported": "2026-12-04",
+ "acceptance": "User approved images and ordinary main push; no exposure-based regeneration.",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "be847b73de87a82c1dc5d6dcd142a5216a135d306ce91631922e8ac18f7b1285",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Shell bikini, wooden paddleboard and waving hand visible; feet outside three-quarter crop.",
+   "Adult reference identity retained. Main figure has connected arms and legs where in frame; no obvious extra limb or detached hand.",
+   "Face highlights are glossier than the requested matte face finish. Retained and recorded without regeneration.",
+   "Intimate areas covered; no prominent logo, watermark or speech bubble."
+  ],
+  "cause": "Image renderer tends toward glossy faces and decorative cherry-blossom motifs; scene-specific deviations noted above."
+ }
+}
