@@ -23,7 +23,7 @@
   {
    "key": "moscow_cyberpunk",
    "execution": "city-moscow-cyberpunk-5add",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-04T05:16:46.065Z",
    "date_kst": "2026-12-04",
    "date_utc": "2026-12-04",
@@ -40,7 +40,18 @@
     "moscow_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
     "moscow_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "moscow_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
-   ]
+   ],
+   "done_at": "2026-12-04T06:29:34.921Z",
+   "done_by": "city-moscow-cyberpunk-5add",
+   "selected_number": 5,
+   "delivered": {
+    "world": 1,
+    "casual": 11,
+    "own": 1
+   },
+   "image_commit": "285a29cb557b1aa29fc3d4929cabff2963e41e75",
+   "records_commit": "9d3380b54a16394f165135f72dffe2b2c9289c15",
+   "code_commit": "5dfb5415c67aecf9516248ede39782cd28a772a9"
   }
  ]
 }
