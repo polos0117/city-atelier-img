@@ -1,0 +1,167 @@
+{
+  "atelier": "city",
+  "card": "capetown",
+  "slot": "casual2",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "capetown_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "hair_clip"
+    },
+    "era": "now",
+    "place": "moon_glade",
+    "ofam": "lingerie",
+    "item": "lg_boudoir_marabou",
+    "posture": "stand",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "floor",
+    "right": "prop",
+    "left": "natural",
+    "use": "potion_light",
+    "kind": "raise",
+    "legs": "",
+    "gaze": "at_prop",
+    "turn": "left",
+    "time": "past_midnight",
+    "event": "wear_feather_nose",
+    "season": "summer",
+    "light": "side",
+    "spot": "left_third",
+    "depth": "deep",
+    "color": "jewel",
+    "expr": "calm",
+    "preset": "mg_potion",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "drowsy",
+      "second": "calm"
+    },
+    "reaction": {
+      "id": "calm.any.2",
+      "sit": "ev.mishap",
+      "lead": "second",
+      "gap": false,
+      "ko": "숨 고르고 어깨 내려앉음",
+      "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+      "expr": "calm"
+    }
+  },
+  "file": "capetown_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+  "prompt": "Use the attached image as the reference: the same adult South African woman — the personification of Cape Town — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cape Town as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a moonlit forest glade carpeted with softly glowing mushrooms and flowers, two moons above the trees\nEVENT — the picture is about this instant, caught mid-way: a loose feather from her outfit has drifted up and landed on the tip of her nose — she is holding very still, eyes lowered to it, about to blow it away.\nSeason: summer — December to March, warm, dry and sunny, the strong south-east wind blowing for days and the tablecloth of cloud lying on the mountain.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a vintage boudoir lingerie set with a sheer marabou-trimmed bed jacket — in rich jewel tones such as emerald, sapphire, amethyst or wine red; the outfit colour reads clearly at first glance; styled with a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she draws one slow breath, her shoulders settling and her back straight, perfectly composed. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender silver weaving shuttle trailing a long skein of soft white cloud thread — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-04",
+  "record": "records/capetown/fantasy-casual2.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "capetown",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 2,
+    "scenes": {
+      "capetown": {
+        "era": "now",
+        "place": "moon_glade",
+        "ofam": "lingerie",
+        "treeV": 2,
+        "prop": "",
+        "preset": "mg_potion",
+        "use": "potion_light",
+        "kind": "raise",
+        "posture": "stand",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "floor",
+        "right": "prop",
+        "left": "natural",
+        "legs": "",
+        "gaze": "at_prop",
+        "item": "lg_boudoir_marabou",
+        "expr": "calm",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "color": "jewel",
+        "ostyle": {
+          "acc": "hair_clip"
+        },
+        "event": "wear_feather_nose",
+        "time": "past_midnight",
+        "light": "side",
+        "spot": "left_third",
+        "depth": "deep",
+        "season": "summer",
+        "turn": "left",
+        "temper": {
+          "base": "drowsy",
+          "second": "calm"
+        },
+        "reaction": {
+          "id": "calm.any.2",
+          "sit": "ev.mishap",
+          "lead": "second",
+          "gap": false,
+          "ko": "숨 고르고 어깨 내려앉음",
+          "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+          "expr": "calm"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "d6ded98ebc5cb73e1002d474f048cdc37896fef5899d12ff3b01a43268c52c7d",
+    "size": [
+      1254,
+      1254
+    ],
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "png_sha256": "2c40b6daa615cb38bc7fc9498a540c11e04456c30506c1af95917a5a575bfcb3",
+    "retries": []
+  },
+  "execution": "capetown-fantasy-ff17b3",
+  "imported": "2026-12-04",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "2c40b6daa615cb38bc7fc9498a540c11e04456c30506c1af95917a5a575bfcb3",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Same adult woman, blue braids, bronze-brown skin and green eyes retained.",
+      "No visible extra or detached limbs; visible hands connected at natural joints. Intimate areas covered.",
+      "Seated instead of standing; potion omitted as feather event dominates; two moon-like spheres and distant mountain added. No regeneration."
+    ],
+    "cause": "Reference styling and event instructions dominate some framing and world-background restrictions."
+  },
+  "acceptance": "User selected 3; normal main updates authorized; completed images retained without exposure-based regeneration."
+}
