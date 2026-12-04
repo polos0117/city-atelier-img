@@ -1,0 +1,162 @@
+{
+ "atelier": "city",
+ "card": "moscow",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "moscow_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "pattern": "check"
+  },
+  "era": "now",
+  "place": "ride_droptower",
+  "ofam": "streetwear",
+  "item": "sw_harness_shirt",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "bar_both",
+  "left": "bar_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_pm",
+  "season": "winter",
+  "depth": "deep",
+  "color": "neutral",
+  "situ": "undone",
+  "expr": "candid",
+  "preset": "ride_bar_seat",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "curious"
+  },
+  "reaction": {
+   "id": "curious.camera.4",
+   "sit": "camera",
+   "lead": "second",
+   "gap": false,
+   "ko": "고개 옆으로 꺾고 렌즈 관찰",
+   "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+   "expr": "candid"
+  }
+ },
+ "file": "moscow_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Russian woman — the personification of Moscow — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Moscow as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the seat of a steam-lift tower ride paused at the very top, brass gears beside her and the fairground far below\nSeason: winter — long and cold from mid-November to late March, days around minus ten degrees, snow lying thirty to forty centimetres deep and short, dim days with little sun.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nOutfit: an oversized poplin shirt worn open over a fitted tank with a slim webbing chest harness — in clean neutrals such as white, ivory, oatmeal or soft grey with a subtle tonal check; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric; right now — she wears her top half undone — the zip or the top buttons open much lower than usual, so the neckline falls open over her collarbones and the inner curve of her chest, the loose edges slipping apart, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands grip the bar in front of her.\nREACTION: she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall brass-and-crystal lantern holding a tiny captured sun of warm golden light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-04",
+ "record": "records/moscow/steampunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "moscow",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "moscow": {
+    "era": "now",
+    "place": "ride_droptower",
+    "ofam": "streetwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "ride_bar_seat",
+    "use": "",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "with_body",
+    "camera": "low",
+    "right": "bar_both",
+    "left": "bar_both",
+    "legs": "",
+    "gaze": "camera",
+    "item": "sw_harness_shirt",
+    "expr": "candid",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "neutral",
+    "ostyle": {
+     "material": "matte_tech",
+     "pattern": "check"
+    },
+    "situ": "undone",
+    "time": "commute_pm",
+    "depth": "deep",
+    "season": "winter",
+    "turn": "front",
+    "temper": {
+     "base": "earnest",
+     "second": "curious"
+    },
+    "reaction": {
+     "id": "curious.camera.4",
+     "sit": "camera",
+     "lead": "second",
+     "gap": false,
+     "ko": "고개 옆으로 꺾고 렌즈 관찰",
+     "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+     "expr": "candid"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "a9db9b8814247cb03cf2dc5ce854d49f9fe7fb974221d86011c8df3ed5dc9230",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "8abe1cbfcb635ad3275bea8efc2cde009e99cf262fb79967e5ecfcf50683df5b",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "retries": [],
+  "note": "No exposure-based regeneration. Original PNG hash retained; WebP published."
+ },
+ "execution": "city-moscow-steampunk-668b",
+ "imported": "2026-12-04",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "8abe1cbfcb635ad3275bea8efc2cde009e99cf262fb79967e5ecfcf50683df5b",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Strong glossy, near-photographic surface finish; painterly brushwork less visible than requested.",
+   "No obvious duplicated or disconnected limbs; visible hands naturally connected.",
+   "Seated with both hands on brass safety bar; shirt open over opaque inner top, scenery of steam amusement park."
+  ],
+  "cause": "Style drift from painterly 2D to glossy rendered appearance; scene-specific deviations described above."
+ },
+ "acceptance": "User selection 5 and authorization to commit images, records and catalog to main without further confirmation."
+}
