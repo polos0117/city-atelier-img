@@ -1,30 +1,52 @@
 {
-  "key": "kyoto_cyberpunk",
-  "runs": [
-    {
-      "key": "kyoto_cyberpunk",
-      "execution": "city-kyoto-cyberpunk-5acb",
-      "status": "complete",
-      "claimed_at": "2026-11-26T14:11:36.243Z",
-      "date_kst": "2026-11-26",
-      "date_utc": "2026-11-26",
-      "missing": [
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f.webp",
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual1.webp",
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual2.webp",
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual3.webp",
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual4.webp",
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual5.webp",
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual6.webp",
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual7.webp",
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual8.webp",
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual9.webp",
-        "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual10.webp"
-      ],
-      "done_at": "2026-11-26T14:51:54.660Z",
-      "done_by": "city-kyoto-cyberpunk-5acb",
-      "selected_candidate": 3,
-      "image_commit": "08c68c148dd53698c0f43e03d52f40bcd786f955"
-    }
-  ]
+ "key": "kyoto_cyberpunk",
+ "runs": [
+  {
+   "key": "kyoto_cyberpunk",
+   "execution": "city-kyoto-cyberpunk-5acb",
+   "status": "complete",
+   "claimed_at": "2026-11-26T14:11:36.243Z",
+   "date_kst": "2026-11-26",
+   "date_utc": "2026-11-26",
+   "missing": [
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual1.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual2.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual3.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual4.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual5.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual6.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual7.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual8.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual9.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_f_casual10.webp"
+   ],
+   "done_at": "2026-11-26T14:51:54.660Z",
+   "done_by": "city-kyoto-cyberpunk-5acb",
+   "selected_candidate": 3,
+   "image_commit": "08c68c148dd53698c0f43e03d52f40bcd786f955"
+  },
+  {
+   "key": "kyoto_cyberpunk",
+   "execution": "city-kyoto-cyberpunk-0cb865",
+   "status": "working",
+   "claimed_at": "2026-12-04T00:37:44.669Z",
+   "date_kst": "2026-12-04",
+   "date_utc": "2026-12-04",
+   "missing": [
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
+    "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
+   ]
+  }
+ ]
 }
