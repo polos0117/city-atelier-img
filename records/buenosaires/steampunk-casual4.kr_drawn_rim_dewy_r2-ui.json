@@ -129,7 +129,7 @@
  "generation": {
   "tool": "image_gen (GPT 세션)",
   "endpoint": "images/edits",
-  "ref_sha256": "2d0b72d428b58ce8cd2f9a9bba52298fc0540481a2e1a7b469753b22c307b8b9",
+  "ref_sha256": "59785e518238cad1e4e1d1b9cc4bf3574cc724e19eae590620a33e023a6f6f39",
   "size": [
    1254,
    1254
@@ -143,7 +143,9 @@
     1024
    ]
   },
-  "note": "원본 PNG는 올리지 않는다 — sha256만 남긴다"
+  "note": "원본 PNG는 올리지 않는다 — sha256만 남긴다",
+  "registered_ref_sha256": "2d0b72d428b58ce8cd2f9a9bba52298fc0540481a2e1a7b469753b22c307b8b9",
+  "reference_source": "Selected world candidate 4 original PNG, attached to image edit"
  },
  "execution": "city-buenosaires-steampunk-4d1c",
  "imported": "2026-12-04",
