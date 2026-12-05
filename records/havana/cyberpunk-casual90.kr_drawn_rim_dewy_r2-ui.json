@@ -1,0 +1,100 @@
+{
+ "atelier": "city",
+ "card": "havana",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "havana_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "repair_kiosk",
+  "ofam": "everyday",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "floor_brace",
+  "use": "sig_hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "own": "cyberpunk",
+  "placeText": "an open-fronted street garage under the old colonnade of her far-future city two centuries on — a big rounded almond-shaped car of the old century in two-tone candy mint and cream floating on its lift, chrome tail fins gleaming, glowing tools on the walls and the coral and lemon street bright beyond",
+  "ownProp": "a gleaming chrome hood ornament shaped like a swept-back rocket, its edges lit with a thin mint glow",
+  "light": "side",
+  "expr": "relieved",
+  "preset": "half_kneel_use",
+  "prop": "0",
+  "outfit": "a hover-taxi mechanic look fitted to her body — a sleeveless rider jumpsuit in two-tone candy mint and cream piped with chrome, unzipped to a deep neckline and cut short at the thigh, little chrome tail-fin points at the shoulders, a belt with a round whitewall-wheel buckle, big gloves, a visor hanging at her neck and tall boots",
+  "scene": "she is the restorer and driver of the old almond-shaped hover-taxis, kneeling on one knee at the front of the floating car to fit its polished rocket-shaped hood ornament back in place before her first fare of the day",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "mischievous",
+   "second": "frugal"
+  },
+  "reaction": {
+   "id": "frugal.familiar.2",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "조용한 만족",
+   "en": "her shoulders are settled with quiet contentment, wanting nothing more than what is in front of her",
+   "expr": "relieved"
+  }
+ },
+ "file": "havana_cyberpunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult Cuban woman — the personification of Havana — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Havana as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Havana with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an open-fronted street garage under the old colonnade of her far-future city two centuries on — a big rounded almond-shaped car of the old century in two-tone candy mint and cream floating on its lift, chrome tail fins gleaming, glowing tools on the walls and the coral and lemon street bright beyond\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a hover-taxi mechanic look fitted to her body — a sleeveless rider jumpsuit in two-tone candy mint and cream piped with chrome, unzipped to a deep neckline and cut short at the thigh, little chrome tail-fin points at the shoulders, a belt with a round whitewall-wheel buckle, big gloves, a visor hanging at her neck and tall boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; head tilted slightly; camera slightly above, looking down at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is planted on the ground beside her — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds a gleaming chrome hood ornament shaped like a swept-back rocket, its edges lit with a thin mint glow at chest height; it is all she holds.\nREACTION: her shoulders are settled with quiet contentment, wanting nothing more than what is in front of her. Her face shape and features stay exactly as in the attached image.\nScene note: she is the restorer and driver of the old almond-shaped hover-taxis, kneeling on one knee at the front of the floating car to fit its polished rocket-shaped hood ornament back in place before her first fare of the day\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a gleaming chrome hood ornament shaped like a swept-back rocket — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-05",
+ "record": "records/havana/cyberpunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "알멘드론 호버 택시 정비사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "d9939f4b053f4c9103b3bd45402dc4c1fd9e361441a55c954ebe54f4850d0072",
+  "ref_file": "havana_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "ae1d11aad3cd27b506a62d9de9cb02117b3f043c763762086dc666fe5b639a1e",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "Original retained; no censorship-based regeneration."
+ },
+ "execution": "city-havana-cyberpunk-20261205-bdcdd482",
+ "imported": "2026-12-05",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "ae1d11aad3cd27b506a62d9de9cb02117b3f043c763762086dc666fe5b639a1e",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "One adult protagonist; consistent magenta hair, blue eyes and face silhouette.",
+   "No extra or disconnected arms/legs observed; visible hands have natural finger structure.",
+   "Face and body finish are glossier than specified soft facial finish.",
+   "Holds reference rocket ornament rather than planned diagnostic tool; costume carries over world styling."
+  ],
+  "cause": "Observed pose, outfit or style drift recorded without altering the generated image."
+ },
+ "acceptance": "User selected world number 3 and authorized image and catalog main updates."
+}

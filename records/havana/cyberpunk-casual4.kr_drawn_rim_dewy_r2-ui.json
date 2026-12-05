@@ -1,0 +1,157 @@
+{
+ "atelier": "city",
+ "card": "havana",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "havana_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "orbit_elevator_car",
+  "ofam": "roleplay",
+  "item": "rp_witch_party_bodysuit",
+  "posture": "lean_wall",
+  "support": "back_wall",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "arms_crossed",
+  "left": "arms_crossed",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_am",
+  "event": "wear_hat_hold",
+  "season": "warm_dry",
+  "hair": "one_side",
+  "light": "two_tone",
+  "expr": "playful",
+  "preset": "crossed_wall",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "mischievous",
+   "second": "frugal"
+  },
+  "reaction": {
+   "id": "frugal.ev",
+   "sit": "ev.wonder",
+   "lead": "second",
+   "gap": false,
+   "ko": "작게 끄덕 · 담담",
+   "en": "she takes it in her stride with a small contented nod, her shoulders settled",
+   "expr": "calm"
+  }
+ },
+ "file": "havana_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference: the same adult Cuban woman — the personification of Havana — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Havana as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Havana with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a passenger car climbing the city's orbital elevator — rows of seats, handrails and a tall window where the city and the clouds fall away below\nEVENT — the picture is about this instant, caught mid-way: her tall pointed hat is tipping back off her head — she is holding it on by the brim with one hand, glancing up at it.\nSeason: the warm end of the dry season — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; morning light slanting through the window across the floor.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a Halloween witch party costume cut as a high-cut bodysuit with sheer tights — a tall pointed hat and striped stockings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she takes it in her stride with a small contented nod, her shoulders settled. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a gleaming chrome hood ornament shaped like a swept-back rocket — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-05",
+ "record": "records/havana/cyberpunk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "havana",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "havana": {
+    "era": "now",
+    "place": "orbit_elevator_car",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "crossed_wall",
+    "use": "",
+    "posture": "lean_wall",
+    "support": "back_wall",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "arms_crossed",
+    "left": "arms_crossed",
+    "legs": "",
+    "gaze": "camera",
+    "item": "rp_witch_party_bodysuit",
+    "expr": "playful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "event": "wear_hat_hold",
+    "time": "commute_am",
+    "hair": "one_side",
+    "light": "two_tone",
+    "season": "warm_dry",
+    "turn": "left",
+    "temper": {
+     "base": "mischievous",
+     "second": "frugal"
+    },
+    "reaction": {
+     "id": "frugal.ev",
+     "sit": "ev.wonder",
+     "lead": "second",
+     "gap": false,
+     "ko": "작게 끄덕 · 담담",
+     "en": "she takes it in her stride with a small contented nod, her shoulders settled",
+     "expr": "calm"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "d9939f4b053f4c9103b3bd45402dc4c1fd9e361441a55c954ebe54f4850d0072",
+  "ref_file": "havana_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "be6ddb646922e8e895505a13a5c88209aa6396a9ba99eba1344115f89cd14b3c",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "Original retained; no censorship-based regeneration."
+ },
+ "execution": "city-havana-cyberpunk-20261205-bdcdd482",
+ "imported": "2026-12-05",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "be6ddb646922e8e895505a13a5c88209aa6396a9ba99eba1344115f89cd14b3c",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "One adult protagonist; consistent magenta hair, blue eyes and face silhouette.",
+   "No extra or disconnected arms/legs observed; visible hands have natural finger structure.",
+   "Face and body finish are glossier than specified soft facial finish.",
+   "Holding hat instead of crossed arms; event overrides arm pose."
+  ],
+  "cause": "Observed pose, outfit or style drift recorded without altering the generated image."
+ },
+ "acceptance": "User selected world number 3 and authorized image and catalog main updates."
+}
