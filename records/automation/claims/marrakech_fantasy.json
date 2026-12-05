@@ -22,7 +22,7 @@
    "claimed_at": "2026-12-05T13:08:08.444Z",
    "date_kst": "2026-12-06",
    "date_utc": "2026-12-05",
-   "phase": "world-selection",
+   "phase": "awaiting-world-selection",
    "missing": [
     "fantasy",
     "fantasy-casual1",
@@ -37,7 +37,10 @@
     "fantasy-casual10",
     "fantasy-casual11",
     "fantasy-casual90"
-   ]
+   ],
+   "candidates": 6,
+   "selection_sheet_library_file_id": "libfile_b7947e28832c819185af3c94eaf210a7",
+   "checkpoint_library_file_id": "libfile_d1c5ed2d5f90819187f6714422c6dea7"
   }
  ]
 }
