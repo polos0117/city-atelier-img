@@ -1,0 +1,213 @@
+{
+  "city": "marrakech",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "status": "awaiting_user_selection",
+  "execution": "city-marrakech-steampunk-c6d257",
+  "selection": null,
+  "created_kst": "2026-12-06",
+  "sheet": "marrakech-steampunk-selection.png",
+  "sheet_size": [
+    3136,
+    3368
+  ],
+  "source_size": [
+    1024,
+    1536
+  ],
+  "sheet_images_resized": false,
+  "candidates": [
+    {
+      "number": 1,
+      "design": "ours1",
+      "file": "world-1.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "fecf2e61803a5ff9361ee823b199d338bcb58bc9ceefb076dfd5f8680b8277ca",
+      "prompt_file": "world-1-prompt.txt",
+      "prompt_sha256": "1e430f740fb03fd358d95b019a3e8d0c396eaac37d3ddc6ed6eb3434bcf6b63f",
+      "qa": {
+        "anatomy": "ok",
+        "passed": true,
+        "observations": [
+          "1024×1536 세로 전신, 한 명의 성인 여성. 팔 둘·다리 둘과 양손 연결을 확인함. 황동 잔·급수관·붉은 벽·설산을 확인함.",
+          "모자와 의상이 세밀하며 주름·금속에 회화적 질감이 보이나 전체 마감은 반실사에 가까움. 배경 군중이 있음."
+        ]
+      },
+      "generation": {
+        "tool": "image_gen",
+        "design": "ours1",
+        "size": [
+          1024,
+          1536
+        ],
+        "png_sha256": "fecf2e61803a5ff9361ee823b199d338bcb58bc9ceefb076dfd5f8680b8277ca",
+        "retries": []
+      }
+    },
+    {
+      "number": 2,
+      "design": "ours1",
+      "file": "world-2.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "88dc51f8b220abb800bffe713bf82ecb885a56b38942fe5ff2991f801c74f3ea",
+      "prompt_file": "world-1-prompt.txt",
+      "prompt_sha256": "1e430f740fb03fd358d95b019a3e8d0c396eaac37d3ddc6ed6eb3434bcf6b63f",
+      "qa": {
+        "anatomy": "ok",
+        "passed": true,
+        "observations": [
+          "1024×1536 세로 전신, 한 명의 성인 여성. 팔 둘·다리 둘과 양손 연결을 확인함. 황동 잔·급수관·붉은 벽·설산을 확인함.",
+          "모자와 의상이 세밀하며 주름·금속에 회화적 질감이 보이나 전체 마감은 반실사에 가까움. 배경 군중이 있음."
+        ]
+      },
+      "generation": {
+        "tool": "image_gen",
+        "design": "ours1",
+        "size": [
+          1024,
+          1536
+        ],
+        "png_sha256": "88dc51f8b220abb800bffe713bf82ecb885a56b38942fe5ff2991f801c74f3ea",
+        "retries": []
+      }
+    },
+    {
+      "number": 3,
+      "design": "ours2",
+      "file": "world-3.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "f0469d5f8347aed719af0e2b289a0766a188b1e901f9c1fd5152f23b93acedf5",
+      "prompt_file": "world-3-prompt.txt",
+      "prompt_sha256": "157459430474240260ac0fa35d3923e3c11e649541bfe04be8fcac8aa0ee7d7d",
+      "qa": {
+        "anatomy": "ok",
+        "passed": false,
+        "observations": [
+          "1024×1536 세로 전신, 한 명의 성인 여성. 팔 둘·다리 둘과 양손 연결을 확인함. 황동 잔·급수관·붉은 벽·설산을 확인함.",
+          "모자와 의상이 세밀하며 주름·금속에 회화적 질감이 보이나 전체 마감은 반실사에 가까움. 배경 군중이 있음.",
+          "2안의 작은 체구 지정보다 다리가 길고 신장이 크게 표현됨."
+        ]
+      },
+      "generation": {
+        "tool": "image_gen",
+        "design": "ours2",
+        "size": [
+          1024,
+          1536
+        ],
+        "png_sha256": "f0469d5f8347aed719af0e2b289a0766a188b1e901f9c1fd5152f23b93acedf5",
+        "retries": []
+      }
+    },
+    {
+      "number": 4,
+      "design": "ours2",
+      "file": "world-4.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "086329a2f5616fc4c24f8503ad4c1d934ddaa8775b585c4a78fd92176958b798",
+      "prompt_file": "world-3-prompt.txt",
+      "prompt_sha256": "157459430474240260ac0fa35d3923e3c11e649541bfe04be8fcac8aa0ee7d7d",
+      "qa": {
+        "anatomy": "ok",
+        "passed": false,
+        "observations": [
+          "1024×1536 세로 전신, 한 명의 성인 여성. 팔 둘·다리 둘과 양손 연결을 확인함. 황동 잔·급수관·붉은 벽·설산을 확인함.",
+          "모자와 의상이 세밀하며 주름·금속에 회화적 질감이 보이나 전체 마감은 반실사에 가까움. 배경 군중이 있음.",
+          "2안의 작은 체구 지정보다 다리가 길고 신장이 크게 표현됨."
+        ]
+      },
+      "generation": {
+        "tool": "image_gen",
+        "design": "ours2",
+        "size": [
+          1024,
+          1536
+        ],
+        "png_sha256": "086329a2f5616fc4c24f8503ad4c1d934ddaa8775b585c4a78fd92176958b798",
+        "retries": []
+      }
+    },
+    {
+      "number": 5,
+      "design": "gpt1",
+      "file": "world-5.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "75ed319adff4d222e9ce993356a74ae9ff6e5dd50bcdfa7961322ea072d7629e",
+      "prompt_file": "world-5-prompt.txt",
+      "prompt_sha256": "95808fafd7013d803969b01d2484575b0d9a33177deffb47ed1dfa5952b22595",
+      "qa": {
+        "anatomy": "ok",
+        "passed": true,
+        "observations": [
+          "1024×1536 세로 전신, 한 명의 성인 여성. 팔 둘·다리 둘과 양손 연결을 확인함. 황동 잔·급수관·붉은 벽·설산을 확인함.",
+          "모자와 의상이 세밀하며 주름·금속에 회화적 질감이 보이나 전체 마감은 반실사에 가까움. 배경 군중이 있음.",
+          "올림머리와 보닝·치마의 분기 급수관 구조 확인. 드레스 앞부분은 짧게 표현됨."
+        ]
+      },
+      "generation": {
+        "tool": "image_gen",
+        "design": "gpt1",
+        "size": [
+          1024,
+          1536
+        ],
+        "png_sha256": "75ed319adff4d222e9ce993356a74ae9ff6e5dd50bcdfa7961322ea072d7629e",
+        "retries": [],
+        "summary": "SUMMARY: hairstyle a high sculptural spiral chignon made from waist-length hair, a precise center part and two short curled temple strands; costume silhouette a fitted bodice with visible brass boning and a gown hemmed with little gear ornaments — clockwork detailing traces her shape; costume details a sweetheart neckline; a belt hung with pocket-watch chains; design idea The bodice brass boning branches like the underground water channels into a ring-shaped waist manifold, with layered cobalt skirt panels opening like garden sluice gates.; face an elegant, refined presence; expression confident smile.",
+        "hair_family": "updo"
+      }
+    },
+    {
+      "number": 6,
+      "design": "gpt2",
+      "file": "world-6.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "55bb9d4552d5bb55a7a127001ed0f736c34d95cac24e80cdd9e0bd909b2c786b",
+      "prompt_file": "world-6-prompt.txt",
+      "prompt_sha256": "f4dd1fd5a701f8b523e62885f9f31f7dc9f691511cc680e7f3fbca62d266d5d0",
+      "qa": {
+        "anatomy": "ok",
+        "passed": false,
+        "observations": [
+          "1024×1536 세로 전신, 한 명의 성인 여성. 팔 둘·다리 둘과 양손 연결을 확인함. 황동 잔·급수관·붉은 벽·설산을 확인함.",
+          "모자와 의상이 세밀하며 주름·금속에 회화적 질감이 보이나 전체 마감은 반실사에 가까움. 배경 군중이 있음.",
+          "지시문의 fitted trousers가 짧은 반바지로 표현됨. 정면 얼굴이나 고개가 약간 기울어져 있음."
+        ]
+      },
+      "generation": {
+        "tool": "image_gen",
+        "design": "gpt2",
+        "size": [
+          1024,
+          1536
+        ],
+        "png_sha256": "55bb9d4552d5bb55a7a127001ed0f736c34d95cac24e80cdd9e0bd909b2c786b",
+        "retries": [],
+        "summary": "SUMMARY: hairstyle a geometric hime cut with blunt jaw-length sidelocks, a straight brow-length fringe and a flat curtain of hair reaching mid-back; costume silhouette a sleeveless brass-buttoned waistcoat, fine leather gloves, fitted trousers, laced boots and a slim tool belt — an airship engineer's trim, capable shape; costume details a wide pleated satin sash; slim brass braces along the calves; design idea The fitted waistcoat closes with interlocking stepped brass channels that carry thin copper tubing from the shoulder flask harness down to a concentric waist valve, its overlapping closures shaped like zellige tile joints.; face a boyish, mischievous tomboy energy; expression confident smile.",
+        "hair_family": "striking"
+      }
+    }
+  ],
+  "deliverables": {
+    "sheet_library_file_id": "libfile_ccaff10ff35881918d04e7b7f14b43da",
+    "checkpoint_library_file_id": "libfile_ad3564cb562481919da4a702e085b1fd"
+  }
+}
