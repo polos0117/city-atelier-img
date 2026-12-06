@@ -31,7 +31,7 @@
     {
       "key": "taipei_cyberpunk",
       "execution": "city-taipei-cyberpunk-bda136",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-07T06:22:00Z",
       "date_kst": "2026-12-07",
       "date_utc": "2026-12-07",
@@ -50,8 +50,11 @@
         11,
         90
       ],
-      "note": "세계컷 6장 생성 완료, 사용자 대표번호 선택 대기. 선택 시트와 체크포인트 저장 완료."
+      "note": "세계컷 3번·일상컷 11장·전용컷 90번, 썸네일 및 도감 자동 등록 성공",
+      "done_at": "2026-12-06T21:56:35.744Z",
+      "done_by": "city-taipei-cyberpunk-bda136",
+      "selected_number": 3,
+      "registered_images": 13
     }
   ]
 }
-
