@@ -1,0 +1,101 @@
+{
+ "atelier": "city",
+ "card": "reykjavik",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "reykjavik_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_open_air",
+  "ofam": "everyday",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "high",
+  "right": "prop",
+  "left": "hip",
+  "use": "sig_hold",
+  "legs": "contrapposto",
+  "gaze": "camera",
+  "own": "cyberpunk",
+  "placeText": "the wide harbour steps before the faceted glass concert hall of her far-future city two centuries on at night — thousands of geometric glass panes glowing and shifting colour behind her, the dark water reflecting them and green aurora over the bay",
+  "ownProp": "a palm-sized glass prism of geometric facets that glows and shifts colour with every note she plays across the waterfront",
+  "light": "side",
+  "expr": "focused",
+  "preset": "stand_hold_full",
+  "prop": "0",
+  "outfit": "a facade light-player look fitted to her body — a cropped strapless stage top pieced from small geometric glass facets, a short layered skirt whose tiers glow and shift colour with the music, tall boots and a slim silver mic headset curved like a ribbed dream-ship's hull",
+  "scene": "she is the facade light-player of the glass concert hall, standing on the harbour steps with her glowing prism held out as she turns the music inside into waves of colour rolling across thousands of glass panes",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "curious"
+  },
+  "reaction": {
+   "id": "curious.familiar.1",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "조각 하나를 눈앞에 바짝",
+   "en": "she holds one small piece of her own things right up to one eye in her left hand, her head tilted under it",
+   "expr": "focused"
+  }
+ },
+ "file": "reykjavik_cyberpunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult Icelandic woman — the personification of Reykjavik — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Reykjavik as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Reykjavik with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the wide harbour steps before the faceted glass concert hall of her far-future city two centuries on at night — thousands of geometric glass panes glowing and shifting colour behind her, the dark water reflecting them and green aurora over the bay\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a facade light-player look fitted to her body — a cropped strapless stage top pieced from small geometric glass facets, a short layered skirt whose tiers glow and shift colour with the music, tall boots and a slim silver mic headset curved like a ribbed dream-ship's hull, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera slightly above, looking down at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she holds one small piece of her own things right up to one eye in her left hand, her head tilted under it. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nPROP: with her own right hand she holds a palm-sized glass prism of geometric facets that glows and shifts colour with every note she plays across the waterfront at chest height; it is all she holds.\nLEGS: weight on one leg, the other knee softly bent.\nScene note: she is the facade light-player of the glass concert hall, standing on the harbour steps with her glowing prism held out as she turns the music inside into waves of colour rolling across thousands of glass panes\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a palm-sized glass prism of geometric facets that glows and shifts colour with every note she plays across the waterfront — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-06",
+ "record": "records/reykjavik/cyberpunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "유리 면 외벽 빛 연주자",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "0ce04fc152f90073f5e0543f27e9e8911e9144399a2dad17ef4119c504eb53a2",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "41c165fdf541885931d335dd3bdea7b91502e770937f1de3b4fa7ff4ab8282bd",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "Original PNG retained in checkpoint; repository receives WebP only; no regeneration."
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "41c165fdf541885931d335dd3bdea7b91502e770937f1de3b4fa7ff4ab8282bd",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "공연장 외벽 빛 연주자",
+   "Same adult identity, pale blue layered hair and body proportions retained.",
+   "No obvious added or disconnected limbs; some fingers are occluded or outside the planned crop.",
+   "No visible logo, watermark, speech bubble or framing border.",
+   "Face highlights and surfaces read smoother and glossier than the prescribed painted matte face.",
+   "Two prisms are visible, one in each hand; the prop line names a single held prism while the reaction line requests another own object near her eye."
+  ],
+  "cause": "Generation diverged from the unchanged pose, outfit, reaction or prop lines. Preserved and reported without regeneration."
+ },
+ "execution": "city-reykjavik-cyberpunk-19689",
+ "imported": "2026-12-06",
+ "acceptance": "User selected world candidate 2 and authorized image/data commits and normal main publication."
+}
