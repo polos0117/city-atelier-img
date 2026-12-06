@@ -36,11 +36,31 @@
     {
       "key": "taipei_fantasy",
       "execution": "taipei-fantasy-371b",
-      "status": "working",
+      "status": "done",
       "claimed_at": "2026-12-06T15:20:31.389Z",
       "date_kst": "2026-12-07",
       "date_utc": "2026-12-06",
-      "style": "kr_drawn_rim_dewy_r2"
+      "style": "kr_drawn_rim_dewy_r2",
+      "completed_at": "2026-12-06T15:54:57.343Z",
+      "completed_casual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        90
+      ],
+      "missing": [],
+      "selected_candidate": 2,
+      "registration_code_commit": "f32372d5864f1c471ebbfc33026452ab06656fa9",
+      "image_commit": "10e087971d91e9ac03384c7243db4224acfea75e",
+      "record_commit": "5495e6c4aae0a1be07c7e39b49791d5de367eae3"
     }
   ]
 }
