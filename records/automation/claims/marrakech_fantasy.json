@@ -18,11 +18,11 @@
   {
    "key": "marrakech_fantasy",
    "execution": "city-marrakech-fantasy-5eede456",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-05T13:08:08.444Z",
    "date_kst": "2026-12-06",
    "date_utc": "2026-12-05",
-   "phase": "awaiting-world-selection",
+   "phase": "complete",
    "missing": [
     "fantasy",
     "fantasy-casual1",
@@ -40,7 +40,21 @@
    ],
    "candidates": 6,
    "selection_sheet_library_file_id": "libfile_b7947e28832c819185af3c94eaf210a7",
-   "checkpoint_library_file_id": "libfile_d1c5ed2d5f90819187f6714422c6dea7"
+   "checkpoint_library_file_id": "libfile_d1c5ed2d5f90819187f6714422c6dea7",
+   "done_at": "2026-12-06T04:43:55.200Z",
+   "done_by": "city-marrakech-fantasy-5eede456",
+   "selected_number": 6,
+   "selected_design": "gpt2",
+   "registered": {
+    "world": 1,
+    "casual": 11,
+    "own": 1
+   },
+   "code_registration_commit": "f5f4f7e9fe4615cfb8b15a13576c7b0be2b4bcee",
+   "images_commit": "30b8dcc62f0fdde19d9dc153bbb87a8353e48c9c",
+   "records_commit": "682b754498a5cd5b4a5a75bde002ffa5a173d8b6",
+   "overview_library_file_id": "libfile_01c9fab2d5888191ac88479871fb39f5",
+   "completed_checkpoint_library_file_id": "libfile_e8c1724bc1708191a727eaee52fbe1d3"
   }
  ]
 }
