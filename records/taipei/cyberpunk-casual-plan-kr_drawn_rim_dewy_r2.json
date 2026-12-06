@@ -1,0 +1,553 @@
+{
+  "card": "taipei",
+  "world": "cyberpunk",
+  "seed": 7313206,
+  "tree": 2,
+  "style": "kr_drawn_rim_dewy_r2",
+  "size": 11,
+  "required": "life:taipei_maokong_teahouse · lingerie · swimwear · roleplay · cosplay:league_of_legends/Xayah/bikini · situ:strap · ofree · gfree:lingerie+free",
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "fresh": false,
+  "cosplayRead": "/workspace/scratch/818bd66ecb6e/taipei-steampunk/usage,../city-atelier-img",
+  "cuts": [
+    {
+      "n": 1,
+      "era": "now",
+      "place": "taipei_maokong_teahouse",
+      "ofam": "retro",
+      "treeV": 2,
+      "prop": "",
+      "preset": "counter_work",
+      "use": "teapot_pour",
+      "posture": "lean_counter",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "legs": "",
+      "gaze": "",
+      "item": "flapper",
+      "expr": "determined",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "lifeMust": true,
+      "color": "jewel",
+      "ostyle": {
+        "fit": "tailored",
+        "acc": "hair_clip"
+      },
+      "event": "arm_wrestle",
+      "time": "night_out",
+      "season": "summer",
+      "turn": "right",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      },
+      "reaction": {
+        "id": "bold.any.1",
+        "sit": "ev.challenge",
+        "lead": "base",
+        "gap": false,
+        "ko": "어깨 펴고 턱 듦",
+        "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+        "expr": "proud"
+      }
+    },
+    {
+      "n": 2,
+      "era": "now",
+      "place": "home_veranda",
+      "ofam": "lingerie",
+      "treeV": 2,
+      "prop": "",
+      "preset": "shelf_high_look",
+      "use": "",
+      "posture": "reach_up",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "side",
+      "head": "over_shoulder",
+      "camera": "high",
+      "right": "reach_high",
+      "left": "natural",
+      "legs": "",
+      "gaze": "camera",
+      "item": "garter_set",
+      "expr": "",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "color": "neutral",
+      "ostyle": {
+        "material": "embroidery",
+        "pattern": "plain"
+      },
+      "time": "midday",
+      "light": "dappled",
+      "season": "spring",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      },
+      "reaction": {
+        "id": "glutton.face.1",
+        "sit": "camera",
+        "lead": "second",
+        "gap": false,
+        "ko": "오물오물 · 행복한 눈",
+        "en": "her cheeks are round and full as she chews, her eyes half closed with bliss",
+        "expr": "relieved"
+      }
+    },
+    {
+      "n": 3,
+      "era": "now",
+      "place": "beach_club",
+      "ofam": "swimwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "squat_side_high",
+      "use": "",
+      "posture": "squat",
+      "support": "none",
+      "frame": "full_body",
+      "body": "side",
+      "head": "with_body",
+      "camera": "high",
+      "right": "lap",
+      "left": "natural",
+      "legs": "squat_heels",
+      "gaze": "down",
+      "item": "sw_dive_longsleeve",
+      "expr": "focused",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "color": "denim",
+      "ostyle": {
+        "layer": "sheer_shirt",
+        "pattern": "plain"
+      },
+      "event": "wear_rash_peel",
+      "time": "commute_pm",
+      "light": "back",
+      "view": "foreground",
+      "season": "plum_rain",
+      "turn": "left",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 4,
+      "era": "now",
+      "place": "dive_den",
+      "ofam": "roleplay",
+      "treeV": 2,
+      "prop": "",
+      "preset": "lie_front_side",
+      "use": "",
+      "posture": "lie_front",
+      "support": "front_floor",
+      "frame": "environmental",
+      "body": "side",
+      "head": "with_body",
+      "camera": "floor",
+      "right": "chin_both",
+      "left": "chin_both",
+      "legs": "feet_up",
+      "gaze": "screen_left",
+      "item": "rp_police_gown",
+      "expr": "playful",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "ostyle": {
+        "pattern": "plain"
+      },
+      "event": "hide_peek",
+      "time": "past_midnight",
+      "spot": "right_third",
+      "depth": "flat",
+      "season": "winter",
+      "turn": "right",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      },
+      "reaction": {
+        "id": "bold.ev.prank",
+        "sit": "ev.prank",
+        "lead": "base",
+        "gap": false,
+        "ko": "대놓고 · 턱 들고 어깨 폄",
+        "en": "she owns it completely, her chin up and her shoulders back, as if daring anyone to object",
+        "expr": "confident"
+      }
+    },
+    {
+      "n": 5,
+      "era": "now",
+      "place": "stage_dance",
+      "ofam": "game_cosplay",
+      "item": "gc_bikini",
+      "treeV": 2,
+      "prop": "",
+      "preset": "gyaru_chest",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "chest_up",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "high",
+      "right": "gyaru_peace",
+      "left": "out",
+      "legs": "",
+      "gaze": "camera",
+      "expr": "confident",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "cosplay": {
+        "source": "game",
+        "game": "league_of_legends",
+        "character": "Xayah",
+        "cut": "bikini",
+        "round": 1
+      },
+      "time": "commute_am",
+      "light": "top",
+      "depth": "flat",
+      "season": "new_year",
+      "turn": "left",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      },
+      "reaction": {
+        "id": "bold.camera.1",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "팔꿈치 벌리고 브이를 렌즈에 들이밂",
+        "en": "she leans into the lens with her elbows wide, her right hand thrusting a V sign right at the camera, two fingers clearly up and spread, chin up and shoulders squared",
+        "expr": "confident"
+      }
+    },
+    {
+      "n": 6,
+      "era": "now",
+      "place": "taipei_pingxi_lantern",
+      "ofam": "everyday",
+      "treeV": 2,
+      "prop": "",
+      "preset": "sip_close",
+      "use": "phone_selfie",
+      "posture": "sit_chair",
+      "support": "back_seat",
+      "frame": "full_body",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "",
+      "legs": "",
+      "gaze": "camera",
+      "item": "overalls",
+      "expr": "soft_smile",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "ostyle": {
+        "wear": "sleeves_up",
+        "pattern": "stripe"
+      },
+      "event": "c_taipei_sky_lantern",
+      "time": "night_out",
+      "hair": "twin_tails",
+      "light": "side",
+      "depth": "deep",
+      "view": "foreground",
+      "season": "new_year",
+      "cityWeather": "winter_fog",
+      "turn": "left",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 7,
+      "era": "now",
+      "place": "taipei_xiangshan_sunset",
+      "ofam": "everyday",
+      "treeV": 2,
+      "prop": "",
+      "preset": "edge_brace",
+      "use": "",
+      "posture": "sit_edge",
+      "support": "hip_edge",
+      "frame": "three_quarter",
+      "body": "front",
+      "head": "with_body",
+      "camera": "top",
+      "right": "edge_brace_both",
+      "left": "edge_brace_both",
+      "legs": "knees_together",
+      "gaze": "camera",
+      "item": "overalls",
+      "expr": "flustered",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "ostyle": {
+        "wear": "cuffed",
+        "acc": "silk_scarf",
+        "pattern": "check"
+      },
+      "event": "shy_offer.sun_hat",
+      "time": "commute_pm",
+      "light": "dappled",
+      "depth": "deep",
+      "season": "plum_rain",
+      "cityWeather": "muggy_heat",
+      "turn": "front",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      },
+      "reaction": {
+        "id": "bold.gap.2",
+        "sit": "ev.encounter",
+        "lead": "base",
+        "gap": true,
+        "ko": "기분 반전 — 움츠리고 수줍음",
+        "en": "for once she shrinks a little, her shoulders drawn in and her chin ducked, suddenly bashful",
+        "expr": "flustered"
+      }
+    },
+    {
+      "n": 8,
+      "era": "now",
+      "place": "street_bookstall",
+      "ofam": "halloween",
+      "treeV": 2,
+      "prop": "",
+      "preset": "wrap_close",
+      "use": "flute_play",
+      "posture": "stand",
+      "support": "none",
+      "frame": "chest_up",
+      "body": "front",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "legs": "",
+      "gaze": "camera",
+      "item": "hw2_skeleton_tailored",
+      "expr": "sensual",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "ostyle": {
+        "acc": "bangles"
+      },
+      "time": "dawn",
+      "light": "back",
+      "depth": "flat",
+      "season": "spring",
+      "turn": "front",
+      "moment": "cream_nose",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 9,
+      "era": "now",
+      "place": "gallery_white",
+      "ofam": "dongtan",
+      "treeV": 2,
+      "prop": "",
+      "preset": "stand_rear_3q_env",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "rear_3q",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "natural",
+      "left": "natural",
+      "legs": "stand_relaxed",
+      "gaze": "horizon",
+      "item": "dt_corset_jeans",
+      "expr": "curious",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "color": "neon",
+      "ostyle": {
+        "fit": "cropped"
+      },
+      "situ": "strap",
+      "time": "commute_am",
+      "light": "low_warm",
+      "depth": "deep",
+      "season": "winter",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      },
+      "reaction": {
+        "id": "glutton.stranger.2",
+        "sit": "stranger",
+        "lead": "second",
+        "gap": false,
+        "ko": "음식 냄새 쪽으로 고개",
+        "en": "her nose has lifted toward the smell of food nearby, her head turning to follow it and her eyes bright",
+        "expr": "curious"
+      }
+    },
+    {
+      "n": 10,
+      "treeV": 2,
+      "sfree": true,
+      "ofree": true,
+      "recent": [
+        "a lakeside of flat rocks and still water — holds a slender wand of pale yellowish-white spring crystal glowing faintly from within up beside her face",
+        "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+        "a clear spring glowing with soft blue light in a mossy grotto — standing",
+        "the cushioned foredeck of a moored yacht — perched on a ledge or edge",
+        "grabbing breakfast at a busy little breakfast shop before work — standing",
+        "a private karaoke room with spinning coloured lights — holds a pewter cup in both hands",
+        "a rooftop drying terrace with laundry lines overhead — sitting on the ground",
+        "soaking in a hot-spring bath on the volcanic foothills — chest-deep in the water",
+        "sipping roasted oolong at a hillside teahouse among the tea fields — pours tea from a small teapot into a cup on the table",
+        "a sunny enclosed veranda with drying racks overhead — standing close to a high shelf or line",
+        "a beach club of white daybeds and parasols on the sand — crouching down low",
+        "a dim neural-dive den — lying on her front",
+        "a lit dance stage or milonga floor — standing",
+        "an outing to a little mountain railway village outside the city at the Lantern Festival — holds a holographic phone screen projected from her wrist up at arm's length to take a selfie",
+        "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — perched on a ledge or edge",
+        "a second-hand book stall under an awning on a quiet street — plays a sleek transparent flute lit softly from within",
+        "a bright art museum gallery of white walls hung with large abstract paintings — standing"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "lantern"
+      ],
+      "time": "midday",
+      "evkind": "discovery",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      }
+    },
+    {
+      "n": 11,
+      "treeV": 2,
+      "sfree": true,
+      "gfree": "lingerie",
+      "gnot": "garter_set",
+      "gsitu": "free",
+      "recent": [
+        "a lakeside of flat rocks and still water — holds a slender wand of pale yellowish-white spring crystal glowing faintly from within up beside her face",
+        "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+        "a clear spring glowing with soft blue light in a mossy grotto — standing",
+        "the cushioned foredeck of a moored yacht — perched on a ledge or edge",
+        "grabbing breakfast at a busy little breakfast shop before work — standing",
+        "a private karaoke room with spinning coloured lights — holds a pewter cup in both hands",
+        "a rooftop drying terrace with laundry lines overhead — sitting on the ground",
+        "soaking in a hot-spring bath on the volcanic foothills — chest-deep in the water",
+        "sipping roasted oolong at a hillside teahouse among the tea fields — pours tea from a small teapot into a cup on the table",
+        "a sunny enclosed veranda with drying racks overhead — standing close to a high shelf or line",
+        "a beach club of white daybeds and parasols on the sand — crouching down low",
+        "a dim neural-dive den — lying on her front",
+        "a lit dance stage or milonga floor — standing",
+        "an outing to a little mountain railway village outside the city at the Lantern Festival — holds a holographic phone screen projected from her wrist up at arm's length to take a selfie",
+        "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — perched on a ledge or edge",
+        "a second-hand book stall under an awning on a quiet street — plays a sleek transparent flute lit softly from within",
+        "a bright art museum gallery of white walls hung with large abstract paintings — standing"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "lantern"
+      ],
+      "time": "past_midnight",
+      "temper": {
+        "base": "bold",
+        "second": "glutton"
+      }
+    }
+  ]
+}

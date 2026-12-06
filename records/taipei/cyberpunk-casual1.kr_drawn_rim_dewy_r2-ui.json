@@ -1,0 +1,158 @@
+{
+  "atelier": "city",
+  "card": "taipei",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "taipei_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "fit": "tailored",
+      "acc": "hair_clip"
+    },
+    "era": "now",
+    "place": "taipei_maokong_teahouse",
+    "ofam": "retro",
+    "item": "flapper",
+    "posture": "lean_counter",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "use": "teapot_pour",
+    "legs": "",
+    "gaze": "",
+    "turn": "right",
+    "time": "night_out",
+    "event": "arm_wrestle",
+    "season": "summer",
+    "color": "jewel",
+    "lifeMust": true,
+    "expr": "determined",
+    "preset": "counter_work",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "glutton"
+    },
+    "reaction": {
+      "id": "bold.any.1",
+      "sit": "ev.challenge",
+      "lead": "base",
+      "gap": false,
+      "ko": "어깨 펴고 턱 듦",
+      "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+      "expr": "proud"
+    }
+  },
+  "file": "taipei_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "Use the attached image as the reference: the same adult Taiwanese woman — the personification of Taipei — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Taipei as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Taipei with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a hillside teahouse among the tea terraces two centuries on, the little clay teapot and tiny cups kept as they were and the glowing basin city spread below.\nAround her, as her world makes them: a little clay teapot and tiny cups of reddish-brown roasted oolong on a softly warming tray; a holographic phone screen projected from her wrist.\nEVENT — the picture is about this instant, caught mid-way: she is at the deciding instant of an arm-wrestle across a table — teeth gritted, her free hand gripping the edge, the opponent's forearm (only the forearm in frame) bending back under hers.\nSeason: the long summer — very hot and humid, with sudden heavy rainstorms and typhoons.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nOutfit: a 1920s flapper fringe dress with a dropped waist and a beaded headband — in rich jewel tones such as emerald, sapphire, amethyst or wine red; the outfit colour reads clearly at first glance; styled with a close, neatly tailored fit and a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she has squared her shoulders to it with her chin up and her chest out, owning the moment. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall sealed cup of brown-sugar pearl milk tea with a wide straw — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — onlookers lean in around the table — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-06",
+  "record": "records/taipei/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "taipei",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 1,
+    "scenes": {
+      "taipei": {
+        "era": "now",
+        "place": "taipei_maokong_teahouse",
+        "ofam": "retro",
+        "treeV": 2,
+        "prop": "",
+        "preset": "counter_work",
+        "use": "teapot_pour",
+        "posture": "lean_counter",
+        "support": "none",
+        "frame": "waist_up",
+        "body": "front_3q",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "prop",
+        "left": "prop",
+        "legs": "",
+        "gaze": "",
+        "item": "flapper",
+        "expr": "determined",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "lifeMust": true,
+        "color": "jewel",
+        "ostyle": {
+          "fit": "tailored",
+          "acc": "hair_clip"
+        },
+        "event": "arm_wrestle",
+        "time": "night_out",
+        "season": "summer",
+        "turn": "right",
+        "temper": {
+          "base": "bold",
+          "second": "glutton"
+        },
+        "reaction": {
+          "id": "bold.any.1",
+          "sit": "ev.challenge",
+          "lead": "base",
+          "gap": false,
+          "ko": "어깨 펴고 턱 듦",
+          "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+          "expr": "proud"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "e7736c16a0a248d6c535bbc9afe73d517219eb33a6d5c3c425ddbeedc69ddc2f",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "f8faae3c7954ae42b9d4ba9619abf4af6a51a75acc8bebdf2373d81d106fa56a",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "note": "Reference is selected world image #3. Original PNG retained in checkpoint, only WebP published."
+  },
+  "execution": "city-taipei-cyberpunk-bda136",
+  "imported": "2026-12-07",
+  "acceptance": "사용자 3번 선택 및 이미지·도감 main 일반 반영 승인",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "f8faae3c7954ae42b9d4ba9619abf4af6a51a75acc8bebdf2373d81d106fa56a",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "Arm-wrestling scene with opponent forearm and adult spectators; teapot on tray; hands joined coherently.",
+      "Aspect ratio matches planned output; same blue-grey hair and adult face; intimate areas covered."
+    ],
+    "cause": ""
+  }
+}
