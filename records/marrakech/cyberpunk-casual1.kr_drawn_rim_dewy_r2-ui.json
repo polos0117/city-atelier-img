@@ -1,0 +1,96 @@
+{
+ "atelier": "city",
+ "card": "marrakech",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "marrakech_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "marrakech_film_festival",
+  "ofam": "drape",
+  "item": "dr_wrap_cape",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "",
+  "use": "fan_raise",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "night_out",
+  "event": "wear_cape_swirl",
+  "season": "spring",
+  "light": "side",
+  "depth": "flat",
+  "color": "neon",
+  "lifeMust": true,
+  "expr": "confident",
+  "preset": "sip_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "curious"
+  },
+  "reaction": {
+   "id": "gentle.any.1",
+   "sit": "ev.festive",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 기울이고 어깨 둥글게",
+   "en": "she tilts her head with her shoulders rounded and soft, her whole body gentle and unhurried",
+   "expr": "gentle"
+  }
+ },
+ "file": "marrakech_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Moroccan woman — the personification of Marrakesh — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Marrakesh as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Marrakesh with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a grand festival evening two centuries on, a long red carpet between orange trees and a vast floating screen of light above the crowd.\nAround her, as her world makes them: a palm-sized camera drone; a glass of glowing liquor on a lit base; a whirring palm-sized electric fan.\nEVENT — the picture is about this instant, caught mid-way: she has just turned on her heel and her cape is still swirling out around her in a wide arc.\nSeason: spring — the days warming and the orchards green, snow still lying on the high peaks of the mountains to the south.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a draped gown with a cape falling from both shoulders, held by a jewelled brooch — in one fluorescent neon colour such as neon lime, hot pink or electric blue; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she tilts her head with her shoulders rounded and soft, her whole body gentle and unhurried. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; a wall or backdrop of the place close behind her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small round cactus in a glazed pot of intense cobalt blue — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-06",
+ "record": "records/marrakech/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "generation": {
+  "endpoint": "images/edits",
+  "tool": "built-in image_gen",
+  "ref_sha256": "cc69057d48e17d005511ba00335dda18760c7e7cc3edb26e03a702f80184b2ed",
+  "original_sha256": "6cfd1becd1157834e00869c1a27324cb609ddaf4bc38d6ae421b16c76f10426c",
+  "webp_sha256": "a755215c43c7d73a5b042034eb0f318502db14168f847c1d783f7fefa20a247b",
+  "source_size": [
+   1536,
+   1024
+  ],
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "tool default",
+  "conversion": {
+   "format": "webp",
+   "quality": 90,
+   "method": 6
+  }
+ },
+ "qa": {
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Cape sweeping outward at the film festival. Figure larger than the requested one-third frame. A drink and fan both appear. Inherited reference jewellery and boots remain."
+  ],
+  "retry": false,
+  "review": "Non-anatomy deviations preserved and recorded as required. No exposure-based regeneration."
+ }
+}

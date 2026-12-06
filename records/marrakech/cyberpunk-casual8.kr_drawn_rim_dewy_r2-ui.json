@@ -1,0 +1,97 @@
+{
+ "atelier": "city",
+ "card": "marrakech",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "marrakech_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "sleeves_up",
+   "acc": "clear_glasses",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "marrakech_souk_lanes",
+  "ofam": "dongtan",
+  "item": "dongtan_turtleneck_pencil",
+  "posture": "squat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "high",
+  "right": "lap",
+  "left": "natural",
+  "use": "",
+  "legs": "squat_heels",
+  "gaze": "down",
+  "turn": "right",
+  "time": "commute_am",
+  "event": "c_marrakech_carpet_unroll",
+  "season": "autumn",
+  "spot": "right_third",
+  "view": "foreground",
+  "color": "mono",
+  "expr": "curious",
+  "preset": "squat_side_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "curious"
+  },
+  "reaction": {
+   "id": "gentle.any.2",
+   "sit": "ev.wonder",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 풀고 고개 기울임",
+   "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+   "expr": "gentle"
+  }
+ },
+ "file": "marrakech_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference: the same adult Moroccan woman — the personification of Marrakesh — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Marrakesh as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Marrakesh with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a narrow covered market lane kept two centuries on, slatted shade striping the ground, stalls of leather bags, woven rugs and pierced lanterns with soft light cores.\nAround her, as her world makes them: a traditional lantern of metal and coloured glass with a soft light core glowing inside; a glossy shopping bag with a glowing handle; a reflective sling bag with a glowing zip line.\nEVENT — the picture is about this instant, caught mid-way: the merchant has just flung a huge carpet out at her feet with a snap, its colours rolling open across the floor — she is stepping back.\nSeason: autumn — the long summer heat easing into warm golden days before the wetter, cooler half of the year.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nOutfit: a thin fitted turtleneck knit tucked into a tight high-waisted pencil skirt with a side slit, and heels — in a monochrome palette of black and charcoal with at most one white or grey accent; the outfit colour reads clearly at first glance; styled with sleeves pushed up to the elbows and clear acetate-framed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small round cactus in a glazed pot of intense cobalt blue — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — more carpets hang all around — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-06",
+ "record": "records/marrakech/cyberpunk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "generation": {
+  "endpoint": "images/edits",
+  "tool": "built-in image_gen",
+  "ref_sha256": "cc69057d48e17d005511ba00335dda18760c7e7cc3edb26e03a702f80184b2ed",
+  "original_sha256": "11b9a45b12aa5a1d21e5bb1c07ad1c65ce7a82e381c312eb1198af48dd3d5e15",
+  "webp_sha256": "2fd179fc79a4fa9dcba632c8cd8f70b95926963c85247c129a0d6168dca2500b",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "tool default",
+  "conversion": {
+   "format": "webp",
+   "quality": 90,
+   "method": 6
+  }
+ },
+ "qa": {
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Rug unrolling at her feet, both open hands responding; standing reaction instead of the initial crouch because the event action takes precedence. Future souk details present."
+  ],
+  "retry": false,
+  "review": "Non-anatomy deviations preserved and recorded as required. No exposure-based regeneration."
+ }
+}

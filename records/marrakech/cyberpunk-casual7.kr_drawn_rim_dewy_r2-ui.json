@@ -1,0 +1,87 @@
+{
+ "atelier": "city",
+ "card": "marrakech",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "marrakech_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "wrap_side",
+   "acc": "earrings",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "marrakech_hammam_steam",
+  "ofam": "bath",
+  "item": "ba_hammam_set",
+  "posture": "lie_front",
+  "support": "front_floor",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "chin_both",
+  "left": "chin_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "midday",
+  "season": "winter",
+  "hair": "one_side",
+  "light": "top",
+  "color": "vivid",
+  "expr": "wink",
+  "preset": "lie_front_face",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "curious"
+  },
+  "reaction": null
+ },
+ "file": "marrakech_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference: the same adult Moroccan woman — the personification of Marrakesh — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Marrakesh as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Marrakesh with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a warm domed steam room of polished deep-red plaster two centuries on, star-shaped openings glowing softly, warm water flowing from smooth brass spouts.\nAround her, as her world makes them: a thin cotton bath wrap and a brass bathing bowl with a softly glowing rim; pink and cyan neon tubes and light strips; a self-heating tumbler with a glowing band.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a linen hammam wrap tied at the hip over a matching fully covering bandeau top — in one bright, saturated colour such as cherry red, cobalt blue, sunflower yellow or kelly green; the outfit colour reads clearly at first glance; styled with wrapped and fastened at one side and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: lying on her front.\nSUPPORT: she lies on her front, propped on her forearms.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nBOTH HANDS: both hands cup her chin, her forearms propped beneath her.\nGAZE: she looks into the camera.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small round cactus in a glazed pot of intense cobalt blue — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-06",
+ "record": "records/marrakech/cyberpunk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "generation": {
+  "endpoint": "images/edits",
+  "tool": "built-in image_gen",
+  "ref_sha256": "cc69057d48e17d005511ba00335dda18760c7e7cc3edb26e03a702f80184b2ed",
+  "original_sha256": "13ca823a5da4d256dbc158f199e7f8cd839767e8dbe1aaf504fcae7571cd8cb3",
+  "webp_sha256": "a408368f7b4f2b476a26084f9ec36594dbe2f5deb4addfa17d2a9fc529f6bfbf",
+  "source_size": [
+   1536,
+   1024
+  ],
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "tool default",
+  "conversion": {
+   "format": "webp",
+   "quality": 90,
+   "method": 6
+  }
+ },
+ "qa": {
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Prone hammam portrait, both hands cradle chin, separate elbows and forearms visible. Winking expression. Slight carryover of blue fabric palette and jewellery."
+  ],
+  "retry": false,
+  "review": "Non-anatomy deviations preserved and recorded as required. No exposure-based regeneration."
+ }
+}

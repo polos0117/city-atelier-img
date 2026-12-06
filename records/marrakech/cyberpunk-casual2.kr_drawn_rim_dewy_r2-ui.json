@@ -1,0 +1,91 @@
+{
+ "atelier": "city",
+ "card": "marrakech",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "marrakech_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "neon_roof",
+  "ofam": "lingerie",
+  "item": "lg_boudoir_knicker",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "past_midnight",
+  "season": "summer",
+  "color": "neutral",
+  "expr": "candid",
+  "preset": "cp_roof_rail",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "curious"
+  },
+  "reaction": {
+   "id": "curious.camera.4",
+   "sit": "camera",
+   "lead": "second",
+   "gap": false,
+   "ko": "고개 옆으로 꺾고 렌즈 관찰",
+   "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+   "expr": "candid"
+  }
+ },
+ "file": "marrakech_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference: the same adult Moroccan woman — the personification of Marrakesh — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Marrakesh as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Marrakesh with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a rain-slick rooftop under towering holographic billboards, neon light reflecting in the puddles\nSeason: summer — long, hot and dry, white sun on the red walls and the air shimmering over the plain.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a vintage boudoir lingerie set with a soft-cup bra and high-waisted silk knickers — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera; looking back over her own left shoulder — the shoulder on the image's left side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera at her eye level; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nREACTION: she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small round cactus in a glazed pot of intense cobalt blue — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-06",
+ "record": "records/marrakech/cyberpunk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "generation": {
+  "endpoint": "images/edits",
+  "tool": "built-in image_gen",
+  "ref_sha256": "cc69057d48e17d005511ba00335dda18760c7e7cc3edb26e03a702f80184b2ed",
+  "original_sha256": "f62a0b775f43c9d0f1d1e51fcda428bcfc7b286ec98aeab65a5ed1032145314f",
+  "webp_sha256": "6f2ed90e43e0091ff9ebca29a8d1151fa6f73932dc575f62a970d868901938f2",
+  "source_size": [
+   1254,
+   1254
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "tool default",
+  "conversion": {
+   "format": "webp",
+   "quality": 90,
+   "method": 6
+  }
+ },
+ "qa": {
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Three-quarter rear pose, face turned to camera, left hand visible on railing; other hand occluded. Square composition. Roof rebuilt with elevated future architecture."
+  ],
+  "retry": false,
+  "review": "Non-anatomy deviations preserved and recorded as required. No exposure-based regeneration."
+ }
+}

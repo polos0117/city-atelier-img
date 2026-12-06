@@ -1,0 +1,551 @@
+{
+ "card": "marrakech",
+ "world": "cyberpunk",
+ "seed": 612061,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:marrakech_film_festival · lingerie · swimwear · roleplay · cosplay:marvel_endgame/Gamora/bodysuit · situ:knot · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../city-atelier-img/records",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "marrakech_film_festival",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "fan_raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dr_wrap_cape",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "neon",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "wear_cape_swirl",
+   "time": "night_out",
+   "light": "side",
+   "depth": "flat",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "gentle",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "gentle.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 둥글게",
+    "en": "she tilts her head with her shoulders rounded and soft, her whole body gentle and unhurried",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "neon_roof",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cp_roof_rail",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_boudoir_knicker",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "season": "summer",
+   "temper": {
+    "base": "gentle",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 옆으로 꺾고 렌즈 관찰",
+    "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "train_sleeper",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_low",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "sw_sculpt_shell",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "anklet",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "right",
+   "temper": {
+    "base": "gentle",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "gentle.camera.4+curious.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를 · 손끝을 옆 물건으로",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend; her right hand reaches one fingertip out toward the nearest thing",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "lip_touch",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_cat_cafe_bodysuit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "denier": "d60",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "time": "commute_pm",
+   "light": "two_tone",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "left",
+   "moment": "cream_nose",
+   "temper": {
+    "base": "gentle",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_snack",
+   "ofam": "game_cosplay",
+   "item": "gc_bodysuit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "camera_carry",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "marvel_endgame",
+    "character": "Gamora",
+    "cut": "bodysuit",
+    "round": 1
+   },
+   "time": "commute_am",
+   "light": "dappled",
+   "spot": "low_small",
+   "season": "spring"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "marrakech_cobalt_garden",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "cup_wrap",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "rs_short_kaftan",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "material": "crinkle_silk"
+   },
+   "event": "wear_cover_knot",
+   "time": "midday",
+   "hair": "side_tail",
+   "light": "back",
+   "depth": "deep",
+   "season": "summer",
+   "cityWeather": "dry_heat",
+   "turn": "front",
+   "temper": {
+    "base": "gentle",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "gentle.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 풀림",
+    "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+    "expr": "nostalgic"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "marrakech_hammam_steam",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ba_hammam_set",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "hair": "one_side",
+   "light": "top",
+   "season": "winter",
+   "turn": "front",
+   "temper": {
+    "base": "gentle",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "marrakech_souk_lanes",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_side_high",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "squat_heels",
+   "gaze": "down",
+   "item": "dongtan_turtleneck_pencil",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "clear_glasses",
+    "pattern": "plain"
+   },
+   "event": "c_marrakech_carpet_unroll",
+   "time": "commute_am",
+   "spot": "right_third",
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "gentle",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "pet_fish",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "book_read",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "sweater_leggings",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "denier": "d40",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "tailored",
+    "pattern": "paisley"
+   },
+   "situ": "knot",
+   "time": "dawn",
+   "spot": "left_third",
+   "depth": "layered",
+   "season": "spring",
+   "turn": "right",
+   "moment": "bedhead",
+   "temper": {
+    "base": "gentle",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "gentle.familiar.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 둥글게 숙여 감쌈",
+    "en": "she bends tenderly over her own things, her shoulders rounded and her head tilted close to them",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a busy street market of food stalls and strung bulbs — holds a round frame drum painted in both hands in front of her",
+    "a hot-spring resort's open-air pool — chest-deep in the water",
+    "a retro bowling alley — pops a piece from a striped paper bag of buttered popcorn into her mouth",
+    "breakfast in the courtyard of a riad — seated on a chair",
+    "watching the sunset from a roof terrace over the medina — shakes a brass-rimmed tambourine with little cog-shaped jingles high above her head",
+    "a festival street of lanterns — carries a folding wooden bellows camera by its grip at her side",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "a seaside sporting club sand court — holds a corked glass bottle in a wicker sleeve at chest height",
+    "a night at the city's international film festival — lifts a whirring palm-sized electric fan open to just below her eyes",
+    "a rain-slick rooftop under towering holographic billboards — standing at a waist-high railing or sill",
+    "a night-train sleeper compartment with a narrow berth — standing and leaning her upper body forward toward the camera from the hips",
+    "a themed concept café of pastel booths — standing",
+    "an amusement-park snack street of striped stalls selling cotton candy — carries a palm-sized camera drone by its grip at her side",
+    "a morning in the garden of cacti from five continents — holds a self-heating tumbler with a glowing band in both hands",
+    "an afternoon at the neighbourhood hammam — lying on her front",
+    "haggling in the covered lanes of the souks — crouching down low",
+    "her quiet room beside a large home aquarium of green water plants — reads a thin glowing e-paper slate held open in both hands"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "time": "commute_pm",
+   "evkind": "prank",
+   "temper": {
+    "base": "gentle",
+    "second": "curious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_boudoir_knicker",
+   "gsitu": "free",
+   "recent": [
+    "a busy street market of food stalls and strung bulbs — holds a round frame drum painted in both hands in front of her",
+    "a hot-spring resort's open-air pool — chest-deep in the water",
+    "a retro bowling alley — pops a piece from a striped paper bag of buttered popcorn into her mouth",
+    "breakfast in the courtyard of a riad — seated on a chair",
+    "watching the sunset from a roof terrace over the medina — shakes a brass-rimmed tambourine with little cog-shaped jingles high above her head",
+    "a festival street of lanterns — carries a folding wooden bellows camera by its grip at her side",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "a seaside sporting club sand court — holds a corked glass bottle in a wicker sleeve at chest height",
+    "a night at the city's international film festival — lifts a whirring palm-sized electric fan open to just below her eyes",
+    "a rain-slick rooftop under towering holographic billboards — standing at a waist-high railing or sill",
+    "a night-train sleeper compartment with a narrow berth — standing and leaning her upper body forward toward the camera from the hips",
+    "a themed concept café of pastel booths — standing",
+    "an amusement-park snack street of striped stalls selling cotton candy — carries a palm-sized camera drone by its grip at her side",
+    "a morning in the garden of cacti from five continents — holds a self-heating tumbler with a glowing band in both hands",
+    "an afternoon at the neighbourhood hammam — lying on her front",
+    "haggling in the covered lanes of the souks — crouching down low",
+    "her quiet room beside a large home aquarium of green water plants — reads a thin glowing e-paper slate held open in both hands"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "gentle",
+    "second": "curious"
+   }
+  }
+ ]
+}
