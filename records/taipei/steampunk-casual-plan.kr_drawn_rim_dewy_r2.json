@@ -1,0 +1,552 @@
+{
+ "card": "taipei",
+ "world": "steampunk",
+ "seed": 592644296,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:taipei_bubble_tea · lingerie · swimwear · roleplay · cosplay:dead_or_alive_5/Rig/slit_gown · situ:splash · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../taipei-steampunk/usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "taipei_bubble_tea",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_lookback",
+   "use": "bag_carry",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "overalls",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "ostyle": {
+    "acc": "fedora",
+    "pattern": "plain"
+   },
+   "event": "c_taipei_pearl_spill",
+   "time": "night_out",
+   "light": "side",
+   "season": "spring",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "안 움직임 · 고개만 돌림",
+    "en": "she has not moved at all except to turn her head away, her body still angled aside",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "water_dive_pool",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_boudoir_marabou",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "choker"
+   },
+   "time": "dawn",
+   "hair": "tucked",
+   "season": "winter",
+   "turn": "front",
+   "moment": "water_trail",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "jetski_jetty",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "sport_onepiece",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "acc": "wide_hat",
+    "pattern": "plain"
+   },
+   "event": "wear_ball_spin",
+   "time": "past_midnight",
+   "hair": "down",
+   "season": "new_year",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bookstall",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_clasp",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "knees_together",
+   "gaze": "camera",
+   "item": "cat_cafe",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "wear_tail_hold",
+   "time": "commute_pm",
+   "hair": "braid",
+   "light": "dappled",
+   "season": "summer",
+   "cityWeather": "muggy_heat",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "item": "gc_slit_gown",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "dead_or_alive_5",
+    "character": "Rig",
+    "cut": "slit_gown",
+    "round": 1
+   },
+   "time": "commute_am",
+   "depth": "deep",
+   "season": "plum_rain",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "taipei_xiangshan_sunset",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "overalls",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ostyle": {
+    "acc": "round_glasses",
+    "pattern": "houndstooth"
+   },
+   "time": "night_out",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.familiar.3",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 기울여 줄 맞나 봄",
+    "en": "her head is tilted critically over her own things, checking that every one sits perfectly straight",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "diving_bell",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "cup_sip",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_pencil_suit",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "denier": "d80",
+   "ostyle": {
+    "acc": "square_glasses"
+   },
+   "event": "window_rush",
+   "light": "back",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개만 돌림 · 몸은 비낀 채",
+    "en": "she turns only her head toward it, her body still angled away and her shoulders loose",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "taipei_thermal_valley",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "raise_chest",
+   "use": "sunhat_fan",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_square_neck",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "ostyle": {
+    "material": "leather",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "event": "hide_behind.sun_hat",
+   "time": "midday",
+   "hair": "side_tail",
+   "light": "dappled",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 젖혀 비낌 · 고개 돌림",
+    "en": "she leans back with her shoulders loose and her head tilted away, her body angled off to one side",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "wave_pool_surf",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_ride_far",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "board_knees",
+   "gaze": "horizon",
+   "item": "ac_cycling_set",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "layer": "waist_tied",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "situ": "splash",
+   "time": "dawn",
+   "season": "plum_rain",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a lakeside of flat rocks and still water — holds a slender wand of pale yellowish-white spring crystal glowing faintly from within up beside her face",
+    "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "a clear spring glowing with soft blue light in a mossy grotto — standing",
+    "the cushioned foredeck of a moored yacht — perched on a ledge or edge",
+    "grabbing breakfast at a busy little breakfast shop before work — standing",
+    "a private karaoke room with spinning coloured lights — holds a pewter cup in both hands",
+    "a rooftop drying terrace with laundry lines overhead — sitting on the ground",
+    "soaking in a hot-spring bath on the volcanic foothills — chest-deep in the water",
+    "picking up a milk tea shaken with ice over chewy brown-sugar tapioca pearls — carries a brown paper parcel tied with string at her side",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke",
+    "a sunny harbour jetty — perched on a ledge or edge",
+    "a second-hand book stall under an awning on a quiet street — kneeling on the ground",
+    "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+    "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — standing",
+    "inside a brass diving bell resting on the sea floor — brings a painted enamel mug to her lips",
+    "walking the railed path around a steaming — fans her face with a wide-brimmed straw boater with a striped silk band",
+    "a steam-driven wave pool — standing balanced on her board"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "time": "commute_am",
+   "evkind": "romance",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sport_onepiece",
+   "gsitu": "free",
+   "recent": [
+    "a lakeside of flat rocks and still water — holds a slender wand of pale yellowish-white spring crystal glowing faintly from within up beside her face",
+    "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "a clear spring glowing with soft blue light in a mossy grotto — standing",
+    "the cushioned foredeck of a moored yacht — perched on a ledge or edge",
+    "grabbing breakfast at a busy little breakfast shop before work — standing",
+    "a private karaoke room with spinning coloured lights — holds a pewter cup in both hands",
+    "a rooftop drying terrace with laundry lines overhead — sitting on the ground",
+    "soaking in a hot-spring bath on the volcanic foothills — chest-deep in the water",
+    "picking up a milk tea shaken with ice over chewy brown-sugar tapioca pearls — carries a brown paper parcel tied with string at her side",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke",
+    "a sunny harbour jetty — perched on a ledge or edge",
+    "a second-hand book stall under an awning on a quiet street — kneeling on the ground",
+    "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+    "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — standing",
+    "inside a brass diving bell resting on the sea floor — brings a painted enamel mug to her lips",
+    "walking the railed path around a steaming — fans her face with a wide-brimmed straw boater with a striped silk band",
+    "a steam-driven wave pool — standing balanced on her board"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "time": "commute_pm",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  }
+ ]
+}

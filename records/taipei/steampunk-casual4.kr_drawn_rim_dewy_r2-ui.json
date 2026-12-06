@@ -1,0 +1,159 @@
+{
+ "atelier": "city",
+ "card": "taipei",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "taipei_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "street_bookstall",
+  "ofam": "roleplay",
+  "item": "cat_cafe",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "lap",
+  "left": "natural",
+  "use": "",
+  "legs": "knees_together",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_pm",
+  "event": "wear_tail_hold",
+  "season": "summer",
+  "cityWeather": "muggy_heat",
+  "hair": "braid",
+  "light": "dappled",
+  "color": "denim",
+  "expr": "amused",
+  "preset": "kneel_clasp",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "aloof.gap.2",
+   "sit": "ev.wonder",
+   "lead": "base",
+   "gap": true,
+   "ko": "기분 반전 — 대놓고 기쁨",
+   "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+   "expr": "laughing"
+  }
+ },
+ "file": "taipei_steampunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference: the same adult Taiwanese woman — the personification of Taipei — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Taipei as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a second-hand book stall under an awning on a quiet street, crates of books on trestle tables and a folding stool\nEVENT — the picture is about this instant, caught mid-way: she is walking with the tail of her costume gathered in one hand so it stops knocking into things, glancing back at it.\nSeason: the long summer — very hot and humid, with sudden heavy rainstorms and typhoons.\nWeather: the heavy, humid heat of the basin — still, damp air and a haze softening the hills.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a cat cafe event costume — a cat-ear headband, a bow choker and a frilled apron dress — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: for once she is openly delighted, her face lit up and her shoulders lifted. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim brass tea-sampling scoop heaped with tightly rolled dark oolong leaves — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-06",
+ "record": "records/taipei/steampunk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "taipei",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "taipei": {
+    "era": "now",
+    "place": "street_bookstall",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "kneel_clasp",
+    "use": "",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "with_body",
+    "camera": "high",
+    "right": "lap",
+    "left": "natural",
+    "legs": "knees_together",
+    "gaze": "camera",
+    "item": "cat_cafe",
+    "expr": "amused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "denim",
+    "ostyle": {
+     "pattern": "plain"
+    },
+    "event": "wear_tail_hold",
+    "time": "commute_pm",
+    "hair": "braid",
+    "light": "dappled",
+    "season": "summer",
+    "cityWeather": "muggy_heat",
+    "turn": "front",
+    "temper": {
+     "base": "aloof",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "aloof.gap.2",
+     "sit": "ev.wonder",
+     "lead": "base",
+     "gap": true,
+     "ko": "기분 반전 — 대놓고 기쁨",
+     "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+     "expr": "laughing"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "fab3d0a67aca601b4f72e571cba1b8cc1c4e3361cb0b81cca0720ef509e96bb5",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "6904791bc9328174857d6cb19622b3e6d89031a861770fc586a5328956359c71",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original source PNG is retained in the checkpoint; only WebP is uploaded."
+ },
+ "execution": "city-taipei-steampunk-818bd66ecb6e",
+ "imported": "2026-12-07",
+ "qa": {
+  "reviewer": "city-taipei-steampunk-818bd66ecb6e",
+  "image_sha256": "6904791bc9328174857d6cb19622b3e6d89031a861770fc586a5328956359c71",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Both arms visibly connect to shoulders; left-side hand holds the cloth costume tail, the other rests near the book stall. Cat costume and distinct fabric cat ears are visible.",
+   "Standing three-quarter pose replaces planned kneeling; mouth opens into a smile beyond the restrained reaction. Small decorative book glyphs are recorded without upload hold."
+  ]
+ },
+ "acceptance": "User selected candidate 4 and preapproved ordinary main updates."
+}
