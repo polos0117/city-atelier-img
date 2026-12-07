@@ -1,0 +1,216 @@
+{
+ "atelier": "city",
+ "card": "budapest",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "budapest_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_festival",
+  "ofam": "game_cosplay",
+  "item": "gc_mini_dress__pt_ruched_mini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "camera_shoot",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "autumn",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Boa Hancock",
+   "cut": "mini_dress",
+   "round": 1,
+   "outfit": {
+    "key": "gc_mini_dress__pt_ruched_mini",
+    "design": "party.pt_ruched_mini",
+    "ko": "셔링 원숄더 미니",
+    "en": "a ruched one-shoulder mini dress that hugs the figure, with strappy heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "party",
+     "item": "pt_ruched_mini"
+    }
+   }
+  },
+  "expr": "calm",
+  "preset": "stand_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "calm.stranger.1",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "등 곧게 · 흔들림 없음",
+   "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+   "expr": "calm"
+  }
+ },
+ "file": "budapest_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Hungarian woman — the personification of Budapest — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Budapest as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a festival street of lanterns, food stalls and paper decorations\nSeason: autumn — cooling days, the hillside trees of Buda turning gold over the river and mist on the water in the mornings.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Boa Hancock from One Piece (post-timeskip looks), reinterpreted as a ruched one-shoulder mini dress that hugs the figure, with strappy heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Boa Hancock's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she raises a folding wooden bellows camera to her eye to take a photo — her own right hand on the grip, finger on the shutter, her own left hand supports the lens from below.\nLEGS: weight even on both legs.\nREACTION: she keeps her back straight and her shoulders level, her head unhurried while everything moves around her. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/budapest/steampunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "budapest",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "budapest": {
+    "era": "now",
+    "place": "stage_festival",
+    "ofam": "game_cosplay",
+    "item": "gc_mini_dress__pt_ruched_mini",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stand_use",
+    "use": "camera_shoot",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "legs": "stand_relaxed",
+    "gaze": "",
+    "expr": "calm",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "source": "anime",
+     "game": "one_piece",
+     "character": "Boa Hancock",
+     "cut": "mini_dress",
+     "round": 1,
+     "outfit": {
+      "key": "gc_mini_dress__pt_ruched_mini",
+      "design": "party.pt_ruched_mini",
+      "ko": "셔링 원숄더 미니",
+      "en": "a ruched one-shoulder mini dress that hugs the figure, with strappy heels",
+      "features": [
+       "allure",
+       "heels"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "party",
+       "item": "pt_ruched_mini"
+      }
+     }
+    },
+    "time": "past_midnight",
+    "depth": "deep",
+    "season": "autumn",
+    "turn": "right",
+    "temper": {
+     "base": "calm",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "calm.stranger.1",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "등 곧게 · 흔들림 없음",
+     "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+     "expr": "calm"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "ref_sha256": "d479189a6b3ef44bb94b252f7c6b810305f4b70b273daa9a76c7351464258792",
+  "reference_file": "world-6.png",
+  "png_sha256": "237d562f0ee556931beb26de3885c7e276e332769f36f476e5f0f951fb25fdaa",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "retries": [],
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Boa Hancock",
+   "cut": "mini_dress",
+   "round": 1,
+   "outfit": {
+    "key": "gc_mini_dress__pt_ruched_mini",
+    "design": "party.pt_ruched_mini",
+    "ko": "셔링 원숄더 미니",
+    "en": "a ruched one-shoulder mini dress that hugs the figure, with strappy heels",
+    "features": [
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "party",
+     "item": "pt_ruched_mini"
+    }
+   }
+  }
+ },
+ "execution": "city-budapest-steampunk-5780938",
+ "imported": "2026-12-07",
+ "acceptance": "User selected representative 6 and authorized main publication; keep generated images.",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "237d562f0ee556931beb26de3885c7e276e332769f36f476e5f0f951fb25fdaa",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult red-haired Hungarian woman as selected reference; no obvious extra or detached limbs.",
+   "Full-body side profile with wooden bellows camera, purple one-shoulder cosplay dress and snake earrings.",
+   "Costume skull motif visible; planned signature motif, no watermark."
+  ],
+  "cause": ""
+ }
+}
