@@ -1,0 +1,169 @@
+{
+ "atelier": "city",
+ "card": "lisbon",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "lisbon_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "acc": "hair_scarf",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "zipline",
+  "ofam": "active",
+  "item": "golf_wear",
+  "posture": "sit_harness",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "tilt",
+  "camera": "low",
+  "right": "lines_both",
+  "left": "lines_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "dawn",
+  "moment": "grass_skirt",
+  "season": "summer",
+  "cityWeather": "sunny",
+  "light": "back",
+  "depth": "deep",
+  "color": "deep",
+  "situ": "sheer_light",
+  "expr": "proud",
+  "preset": "harness_side",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "haughty.face.2",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 비끼고 코 높이 · 입 꾹",
+   "en": "she turns her face slightly aside with her nose in the air, her lips pressed in a thin unimpressed line",
+   "expr": "unimpressed"
+  }
+ },
+ "file": "lisbon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference: the same adult Portuguese woman — the personification of Lisbon — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Lisbon as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Lisbon with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a glowing cable line across a gorge between towers, the line stretching ahead and treetops far below\nSeason: summer — the dry season, warm to hot cloudless days with highs around twenty-five to thirty-two degrees in August and long golden evenings over the river.\nWeather: a bright, clear day — strong sunshine on the pale stone and painted tiles and the estuary glittering below.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a few blades of grass cling to the hem of her clothes.\nOutfit: a fitted golf polo with a pleated mini skirt and a visor — in deep dark tones such as midnight navy, pine green, oxblood or aubergine; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric and a printed scarf tied as a headband; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: seated in the flight harness high above the ground, her legs hanging free.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands hold the lines above her shoulders.\nREACTION: she turns her face slightly aside with her nose in the air, her lips pressed in a thin unimpressed line. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a hand-sized blue-and-white painted tile glowing softly in her palm and a fine light-brush trailing a thread of cobalt-blue light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-07",
+ "record": "records/lisbon/cyberpunk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "lisbon",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "lisbon": {
+    "era": "now",
+    "place": "zipline",
+    "ofam": "active",
+    "treeV": 2,
+    "prop": "",
+    "preset": "harness_side",
+    "use": "",
+    "posture": "sit_harness",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "tilt",
+    "camera": "low",
+    "right": "lines_both",
+    "left": "lines_both",
+    "legs": "",
+    "gaze": "camera",
+    "item": "golf_wear",
+    "expr": "proud",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "deep",
+    "ostyle": {
+     "material": "matte_tech",
+     "acc": "hair_scarf",
+     "pattern": "plain"
+    },
+    "situ": "sheer_light",
+    "time": "dawn",
+    "light": "back",
+    "depth": "deep",
+    "season": "summer",
+    "cityWeather": "sunny",
+    "turn": "right",
+    "moment": "grass_skirt",
+    "temper": {
+     "base": "haughty",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "haughty.face.2",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "고개 비끼고 코 높이 · 입 꾹",
+     "en": "she turns her face slightly aside with her nose in the air, her lips pressed in a thin unimpressed line",
+     "expr": "unimpressed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "2a9e8e964429f54cc156f9641e4250212a78d6c764a70ddf77c18ad72bbbf551",
+  "ref_file": "lisbon_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "4f538cdefe8379fcfc6a16e99da9fd04cc61afb0f765acadb422bdbd05ac3cc8",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "note": "No exposure-driven regeneration; original PNG retained in completed checkpoint."
+ },
+ "execution": "lisbon-cyberpunk-dd194-20261207",
+ "imported": "2026-12-07",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "4f538cdefe8379fcfc6a16e99da9fd04cc61afb0f765acadb422bdbd05ac3cc8",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Landscape, two hands each hold harness straps; seated aerial pose.",
+   "Future city and skyline occupy more of the background than a simple cable gorge."
+  ],
+  "cause": ""
+ },
+ "acceptance": "user selected candidate 2; generation, upload and normal main update preauthorized"
+}

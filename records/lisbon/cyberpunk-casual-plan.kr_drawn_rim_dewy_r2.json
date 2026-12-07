@@ -1,0 +1,543 @@
+{
+ "card": "lisbon",
+ "world": "cyberpunk",
+ "seed": 2026120702,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:lisbon_river_ferry · lingerie · swimwear · roleplay · cosplay:naruto_boruto_era/Shikamaru Nara (adult)/cutout_dress · situ:sheer_light · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/818bd66ecb6e/taipei-steampunk/usage,/workspace/scratch/dd1948802fbf/city-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "lisbon_river_ferry",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "coverall_tied",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "mono",
+   "denier": "d40",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "qt_whisper",
+   "time": "commute_pm",
+   "light": "back",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "evening_penthouse",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_top",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "floor_brace",
+   "left": "lap",
+   "legs": "legs_bent_side",
+   "gaze": "camera",
+   "item": "lg_out_blazer",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "lace"
+   },
+   "time": "past_midnight",
+   "light": "low_warm",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "orbit_elevator_top",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_cross_sip",
+   "use": "pouch_sip",
+   "kind": "raise",
+   "posture": "float_cross",
+   "support": "zero_g",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "crochet_bikini",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "layer": "sheer_robe",
+    "acc": "hair_ribbon"
+   },
+   "time": "commute_am",
+   "light": "side",
+   "depth": "flat",
+   "season": "spring",
+   "turn": "front",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "greenhouse",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "arms_crossed",
+   "left": "arms_crossed",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_flight_attendant_sculpt",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_event",
+   "ofam": "game_cosplay",
+   "item": "gc_cutout_dress",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "naruto_boruto_era",
+    "character": "Shikamaru Nara (adult)",
+    "cut": "cutout_dress",
+    "round": 1
+   },
+   "event": "filling_squirt",
+   "time": "midday",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼿꼿이 턱 들고 모른 척",
+    "en": "she has drawn herself up perfectly straight with her chin high and her body turned aside, as if nothing happened",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "lisbon_bairro_alto",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "gyaru_peace",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "raver",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "acc": "baseball_cap"
+   },
+   "event": "spotlight_caught",
+   "time": "night_out",
+   "light": "top",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "front",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "lisbon_yellow_tram",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stride_prop",
+   "use": "book_hold",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "dongtan_crop_skirt",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "denier": "d80",
+   "ostyle": {
+    "acc": "clear_glasses",
+    "pattern": "plain"
+   },
+   "event": "c_lisbon_tram_squeeze",
+   "time": "commute_pm",
+   "light": "two_tone",
+   "spot": "right_third",
+   "depth": "layered",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 턱 높이",
+    "en": "she tosses her head back, chin high and shoulders back, as if the result were obvious",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "zipline",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_side",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "lines_both",
+   "left": "lines_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "golf_wear",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "deep",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "situ": "sheer_light",
+   "time": "dawn",
+   "light": "back",
+   "depth": "deep",
+   "season": "summer",
+   "cityWeather": "sunny",
+   "turn": "right",
+   "moment": "grass_skirt",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "haughty.face.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 비끼고 코 높이 · 입 꾹",
+    "en": "she turns her face slightly aside with her nose in the air, her lips pressed in a thin unimpressed line",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "amuse_snack",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "close_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pinup_swimsuit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "fit": "tailored",
+    "pattern": "dot"
+   },
+   "time": "commute_am",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "winter",
+   "cityWeather": "winter_shower",
+   "moment": "balloon_string",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "crossing the wide Tagus on a commuter ferry — standing",
+    "a penthouse window wall over the city at night — sitting on the ground",
+    "the glass-walled passenger car of a space elevator near the top of its tether — sips from a squeezable drink pouch through its short straw",
+    "a glass greenhouse full of plants with a wooden potting bench — standing",
+    "a themed costume event venue with props and a photo wall — standing",
+    "a night out in the Bairro Alto — seated on a chair",
+    "riding one of Lisbon's little yellow trams as it grinds up a steep — holds a thin glowing e-paper slate closed against her chest",
+    "a glowing cable line across a gorge between towers — seated in the flight harness high above the ground",
+    "an amusement-park snack street of striped stalls selling cotton candy — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "past_midnight",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "crochet_bikini",
+   "gsitu": "free",
+   "recent": [
+    "crossing the wide Tagus on a commuter ferry — standing",
+    "a penthouse window wall over the city at night — sitting on the ground",
+    "the glass-walled passenger car of a space elevator near the top of its tether — sips from a squeezable drink pouch through its short straw",
+    "a glass greenhouse full of plants with a wooden potting bench — standing",
+    "a themed costume event venue with props and a photo wall — standing",
+    "a night out in the Bairro Alto — seated on a chair",
+    "riding one of Lisbon's little yellow trams as it grinds up a steep — holds a thin glowing e-paper slate closed against her chest",
+    "a glowing cable line across a gorge between towers — seated in the flight harness high above the ground",
+    "an amusement-park snack street of striped stalls selling cotton candy — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "midday",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "haughty",
+    "second": "tidy"
+   }
+  }
+ ]
+}
