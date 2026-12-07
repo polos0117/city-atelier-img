@@ -1,0 +1,543 @@
+{
+ "card": "seville",
+ "world": "steampunk",
+ "seed": 9364076,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seville_triana_pottery · lingerie · swimwear · roleplay · cosplay:witcher_3/Geralt of Rivia/faithful · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/cea800aa3a3a/usage-snapshot,../city-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seville_triana_pottery",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "window_chin",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_coverall",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "vivid",
+   "denier": "d60",
+   "ostyle": {
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "event": "surprise_party",
+   "time": "midday",
+   "hair": "pinned_up",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "mischievous.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 쑥 내밀고 꾸미는 중",
+    "en": "she leans way out over the edge with her shoulders hunched up gleefully, her head cocked as if plotting something",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "clock_gears",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_tilt",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_feather_robe",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "cobalt_lemon",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "event": "wear_feather_nose",
+   "time": "commute_am",
+   "hair": "tucked",
+   "light": "back",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "waterski_bay",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_ride",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "board_knees",
+   "gaze": "horizon",
+   "item": "sw_sideribbon_cutout",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "ostyle": {
+    "pattern": "animal"
+   },
+   "time": "dawn",
+   "hair": "hat",
+   "light": "dappled",
+   "season": "spring",
+   "cityWeather": "sunny",
+   "turn": "left",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "mischievous.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 반쯤 돌려 어깨로 숨김",
+    "en": "she has turned half away from the people around her, one shoulder hunched up as if hiding a secret, her head cocked",
+    "expr": "mischievous"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_stairs",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_ceremonial_instructor_cape_layer",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "hair": "tied",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "front",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "mischievous.camera.4+nimble.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "비밀 나누듯 비뚜름한 웃음 · 손등 위로 동전 굴림",
+    "en": "she flashes the lens a sly sideways smirk with one eyebrow cocked, as if sharing a secret; her left hand spins a small coin across her knuckles",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "home_living",
+   "ofam": "game_cosplay",
+   "item": "gc_faithful",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "witcher_3",
+    "character": "Geralt of Rivia",
+    "cut": "faithful",
+    "round": 1
+   },
+   "time": "past_midnight",
+   "light": "low_warm",
+   "spot": "low_small",
+   "depth": "layered",
+   "season": "spring",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_wall",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "ac_running_singlet",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "seville_betis_river",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "tuxedo_cami_trousers",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "oat_emerald",
+   "denier": "d40",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "gradient"
+   },
+   "time": "commute_pm",
+   "light": "dappled",
+   "season": "autumn",
+   "turn": "front",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "mischievous.camera.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "프레임 구석에서 브이 쏙 · 윙크",
+    "en": "she ducks low into the corner of the frame and pops her right hand up over the edge in a V sign, two fingers clearly up, one eye squeezed shut in a wink",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "amuse_snack",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "icecream_taste",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "rt_fifties_swing",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "wide_hat",
+    "pattern": "houndstooth"
+   },
+   "situ": "wind",
+   "time": "midday",
+   "light": "back",
+   "season": "winter",
+   "turn": "right",
+   "moment": "crumb_lip",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "seville_palace_gardens",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "linen_shirt_shorts",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "fit": "high_waist",
+    "acc": "anklet",
+    "pattern": "plain"
+   },
+   "event": "c_seville_peacock_fan",
+   "time": "commute_am",
+   "hair": "braid",
+   "light": "side",
+   "spot": "right_third",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 휙 비틀어 피함",
+    "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "browsing a pottery and tile workshop in Triana — standing at a waist-high railing or sill",
+    "inside a great clock tower — standing",
+    "a sunny bay behind a brass steam speedboat — standing balanced on her board",
+    "the boarding steps of a biplane on a sunny grass airfield — standing",
+    "her living room with a deep sofa — sitting on the ground",
+    "an indoor climbing wall of coloured holds — standing",
+    "sitting on the river wall of the waterfront street in Triana at dusk — standing",
+    "an amusement-park snack street of striped stalls selling cotton candy — brings an ice cream cone to her lips",
+    "strolling through the old palace gardens past a long pond — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_ceremonial_instructor_cape_layer",
+   "gsitu": "free",
+   "recent": [
+    "browsing a pottery and tile workshop in Triana — standing at a waist-high railing or sill",
+    "inside a great clock tower — standing",
+    "a sunny bay behind a brass steam speedboat — standing balanced on her board",
+    "the boarding steps of a biplane on a sunny grass airfield — standing",
+    "her living room with a deep sofa — sitting on the ground",
+    "an indoor climbing wall of coloured holds — standing",
+    "sitting on the river wall of the waterfront street in Triana at dusk — standing",
+    "an amusement-park snack street of striped stalls selling cotton candy — brings an ice cream cone to her lips",
+    "strolling through the old palace gardens past a long pond — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "past_midnight",
+   "evkind": "rush",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   }
+  }
+ ]
+}
