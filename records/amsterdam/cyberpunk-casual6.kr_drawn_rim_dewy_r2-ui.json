@@ -1,0 +1,156 @@
+{
+ "atelier": "city",
+ "card": "amsterdam",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "amsterdam_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "sheer_layer",
+   "pattern": "lace"
+  },
+  "era": "now",
+  "place": "street_bus_stop",
+  "ofam": "bridal",
+  "item": "slip_wedding",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_pm",
+  "season": "spring",
+  "light": "back",
+  "color": "deep",
+  "expr": "soft_smile",
+  "preset": "lean_in_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "bold"
+  },
+  "reaction": {
+   "id": "bold.camera.4",
+   "sit": "camera",
+   "lead": "second",
+   "gap": false,
+   "ko": "고개 살짝 젖히고 거만한 웃음",
+   "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+   "expr": "smug"
+  }
+ },
+ "file": "amsterdam_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Dutch woman — the personification of Amsterdam — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Amsterdam as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Amsterdam with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a bus shelter on a quiet street, a narrow bench, a glass side panel and the road beyond\nSeason: spring — cool, brightening days with the sunniest skies of the year in May, tulips in every window box and the canals sparkling between passing showers.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a simple slip wedding dress with a long veil — in deep dark tones such as midnight navy, pine green, oxblood or aubergine with delicate tone-on-tone lace panels; the outfit colour reads clearly at first glance; styled with a translucent chiffon overlayer, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly, her face turned a little toward the left of the frame; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nREACTION: she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a featherlight folded bicycle of pale glowing alloy carried in one hand by its frame — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-07",
+ "record": "records/amsterdam/cyberpunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "amsterdam",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "amsterdam": {
+    "era": "now",
+    "place": "street_bus_stop",
+    "ofam": "bridal",
+    "treeV": 2,
+    "prop": "",
+    "preset": "lean_in_high",
+    "use": "",
+    "posture": "lean_in",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "natural",
+    "left": "natural",
+    "legs": "",
+    "gaze": "camera",
+    "item": "slip_wedding",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "deep",
+    "ostyle": {
+     "material": "sheer_layer",
+     "pattern": "lace"
+    },
+    "time": "commute_pm",
+    "light": "back",
+    "season": "spring",
+    "turn": "left",
+    "temper": {
+     "base": "earnest",
+     "second": "bold"
+    },
+    "reaction": {
+     "id": "bold.camera.4",
+     "sit": "camera",
+     "lead": "second",
+     "gap": false,
+     "ko": "고개 살짝 젖히고 거만한 웃음",
+     "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+     "expr": "smug"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "3dbc8673ad9dddfee079c9370d1889cd8352c5718caac364aeceac58b5a51c40",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "5ed4ea71fb84756f3c1e81e4d143b9f10bd6eb75ffdc7cde3d0ebb1709f8c4c8",
+  "webp": {
+   "quality": 90
+  },
+  "prompt_source": "cyberpunk-casual6-prompt.txt"
+ },
+ "execution": "amsterdam-cyberpunk-f7f22",
+ "imported": "2026-12-07",
+ "acceptance": "user_approval_2026-12-07",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "5ed4ea71fb84756f3c1e81e4d143b9f10bd6eb75ffdc7cde3d0ebb1709f8c4c8",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "참고 이미지의 청록 머리·눈·얼굴 특징을 유지",
+   "보이는 두 팔·손의 연결 확인, 추가 팔다리 없음",
+   "지정 2D 붓칠보다 매끈한 피부·금속 광택이 강함",
+   "정류장·웨딩 차림·카메라를 향한 상체 기울임 확인",
+   "기준 그림의 장신구가 남음"
+  ],
+  "cause": "화풍·장면·자세·장신구 세부 불일치; 생성본 보존"
+ }
+}

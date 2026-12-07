@@ -1,0 +1,94 @@
+{
+ "atelier": "city",
+ "card": "amsterdam",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "amsterdam_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "street_bike_path",
+  "ofam": "everyday",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "down",
+  "use": "sig_hold",
+  "legs": "walk_stride",
+  "gaze": "camera",
+  "own": "cyberpunk",
+  "placeText": "a luminous cycle lane floating above a canal of the old ring of her far-future city at dusk — the tall gabled houses kept exactly as they are glowing warmly below, the clear canal softly lit and other riders gliding past in layers of light",
+  "ownProp": "a featherlight folded bicycle of pale glowing alloy, its slim wheels ringed with soft orange light",
+  "expr": "",
+  "preset": "stride_prop",
+  "prop": "0",
+  "outfit": "a sky-courier look fitted to her body — a cropped many-pocketed smart-fabric vest traced with bands of festival-orange light, a cargo harness across her body etched with glowing gable outlines, high-cut fitted shorts and thruster boots ringed at the heels with spoked hoops of light",
+  "scene": "she is the sky courier who carries the city's parcels over the canals, striding along the floating lane with her folded featherlight bicycle in one hand, about to snap it open and ride",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "bold"
+  },
+  "reaction": {
+   "id": "bold.familiar.1",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "팔꿈치 벌리고 젖혀 앉음 · 물건 펼침",
+   "en": "she leans back with her elbows thrown wide, her left hand slung over whatever is nearest, her own things spread all around her",
+   "expr": "confident"
+  }
+ },
+ "file": "amsterdam_cyberpunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult Dutch woman — the personification of Amsterdam — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Amsterdam as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Amsterdam with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a luminous cycle lane floating above a canal of the old ring of her far-future city at dusk — the tall gabled houses kept exactly as they are glowing warmly below, the clear canal softly lit and other riders gliding past in layers of light\nOutfit: a sky-courier look fitted to her body — a cropped many-pocketed smart-fabric vest traced with bands of festival-orange light, a cargo harness across her body etched with glowing gable outlines, high-cut fitted shorts and thruster boots ringed at the heels with spoked hoops of light, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera slightly below, looking up at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she leans back with her elbows thrown wide, her left hand slung over whatever is nearest, her own things spread all around her. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nPROP: with her own right hand she holds a featherlight folded bicycle of pale glowing alloy, its slim wheels ringed with soft orange light at chest height; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nScene note: she is the sky courier who carries the city's parcels over the canals, striding along the floating lane with her folded featherlight bicycle in one hand, about to snap it open and ride\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a featherlight folded bicycle of pale glowing alloy carried in one hand by its frame — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-07",
+ "record": "records/amsterdam/cyberpunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "두 세기 뒤 하늘 자전거 배달부",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "3dbc8673ad9dddfee079c9370d1889cd8352c5718caac364aeceac58b5a51c40",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "cb13b1d59c29d6ff1ce04ce71b99256131a393e470f1c261baec3808e32e76e0",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "execution": "amsterdam-cyberpunk-f7f22",
+ "imported": "2026-12-07",
+ "acceptance": "user_approval_2026-12-07",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "cb13b1d59c29d6ff1ce04ce71b99256131a393e470f1c261baec3808e32e76e0",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "참고 이미지의 청록 머리·얼굴 특징 유지",
+   "보이는 팔 둘·다리 둘·손 연결 확인, 추가 팔다리 없음",
+   "지정 2D 붓칠보다 매끈한 피부·금속 광택이 강함",
+   "전용컷: 접은 자전거를 한 손에 들고 운하 도로를 걷는 두 다리 확인",
+   "기질의 팔 벌림·왼팔 기대기 대신 왼팔 자연스럽게 내림",
+   "작은 의상 문자 모양이 보임 — 기록만 하고 업로드"
+  ],
+  "cause": "화풍·장면·자세·장신구 세부 불일치; 생성본 보존"
+ }
+}

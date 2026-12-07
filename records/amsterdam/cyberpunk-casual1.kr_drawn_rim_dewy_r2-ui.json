@@ -1,0 +1,162 @@
+{
+ "atelier": "city",
+ "card": "amsterdam",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "amsterdam_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "square_glasses",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "amsterdam_ij_ferry",
+  "ofam": "workwear",
+  "item": "lab_coat_crop",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "face_close",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_am",
+  "event": "qt_whisper",
+  "season": "winter",
+  "denier": "d60",
+  "lifeMust": true,
+  "expr": "surprised",
+  "preset": "sip_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "bold"
+  },
+  "reaction": {
+   "id": "earnest.any.1",
+   "sit": "ev.encounter",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 반듯 · 정면으로",
+   "en": "she squares her shoulders and straightens her back, facing everything head-on",
+   "expr": "serious"
+  },
+  "poseBy": "event"
+ },
+ "file": "amsterdam_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Dutch woman — the personification of Amsterdam — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Amsterdam as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Amsterdam with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a silent flat ferry two centuries on gliding across the wide harbour water from the old twin-turreted station, riders with glowing bicycles on the open deck and pale glass towers on the far bank.\nAround her, as her world makes them: a slim upright bicycle with softly glowing rims and a light cargo crate on the front; a holographic phone screen projected from her wrist; a reflective sling bag with a glowing zip line.\nEVENT — the picture is about this instant, caught mid-way: someone just out of frame has leaned in to whisper something — she has gone still.\nSeason: winter — cool, cloudy and damp, short grey days with the canal-house windows lit early, and now and then a frost or a dusting of snow.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nOutfit: a short white lab coat worn open over a cropped knit top and a pencil mini skirt; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 60-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 40-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with black square-framed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she squares her shoulders and straightens her back, facing everything head-on, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a close-up of her face and hair; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a featherlight folded bicycle of pale glowing alloy carried in one hand by its frame — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-07",
+ "record": "records/amsterdam/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "amsterdam",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "amsterdam": {
+    "era": "now",
+    "place": "amsterdam_ij_ferry",
+    "ofam": "workwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "sip_close",
+    "use": "",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "face_close",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "lab_coat_crop",
+    "expr": "surprised",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "lifeMust": true,
+    "denier": "d60",
+    "ostyle": {
+     "acc": "square_glasses",
+     "pattern": "plain"
+    },
+    "event": "qt_whisper",
+    "time": "commute_am",
+    "season": "winter",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "earnest",
+     "second": "bold"
+    },
+    "reaction": {
+     "id": "earnest.any.1",
+     "sit": "ev.encounter",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 반듯 · 정면으로",
+     "en": "she squares her shoulders and straightens her back, facing everything head-on",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "3dbc8673ad9dddfee079c9370d1889cd8352c5718caac364aeceac58b5a51c40",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "6e61ea3487101adff62246dcb81b3a2e9792fd6034cf6a760dd4056be81bd9df",
+  "webp": {
+   "quality": 90
+  },
+  "prompt_source": "cyberpunk-casual1-prompt.txt"
+ },
+ "execution": "amsterdam-cyberpunk-f7f22",
+ "imported": "2026-12-07",
+ "acceptance": "user_approval_2026-12-07",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "6e61ea3487101adff62246dcb81b3a2e9792fd6034cf6a760dd4056be81bd9df",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "참고 이미지의 청록 머리·눈·얼굴 특징을 유지",
+   "보이는 두 팔·손의 연결 확인, 추가 팔다리 없음",
+   "지정 2D 붓칠보다 매끈한 피부·금속 광택이 강함",
+   "귓속말 사건과 페리 장소는 보이나 지정 face_close보다 넓은 구도",
+   "기준 그림의 건물형 귀걸이가 남음"
+  ],
+  "cause": "화풍·장면·자세·장신구 세부 불일치; 생성본 보존"
+ }
+}
