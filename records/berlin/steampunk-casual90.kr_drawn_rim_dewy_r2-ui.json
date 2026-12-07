@@ -1,0 +1,100 @@
+{
+ "atelier": "city",
+ "card": "berlin",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "berlin_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "street_station",
+  "ofam": "everyday",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "prop",
+  "left": "down",
+  "use": "sig_low",
+  "legs": "walk_stride",
+  "gaze": "camera",
+  "own": "steampunk",
+  "placeText": "the iron platform of an elevated station high on the ornamented iron viaduct of her steam city in the morning sun — a little bright-yellow train of brass and polished wood waiting with a puff of clean white steam, the red-brick double-deck bridge of pointed arches crossing the river beyond",
+  "ownProp": "a polished brass driver's control handle with a wooden grip worn smooth",
+  "light": "side",
+  "depth": "flat",
+  "expr": "serious",
+  "preset": "stride_prop",
+  "prop": "0",
+  "outfit": "a train-driver look fitted to her body — a fitted low-cut cream bodice, an open crinoline cage of riveted brass hoops at her hips under a short sheer bright-yellow overskirt showing her legs, a tiny brass-and-red-enamel double-deck bridge brooch on the collar, brass-buckled gloves and laced boots to the knee",
+  "scene": "she is the driver of the little yellow elevated train, striding along the platform toward her cab with the polished brass control handle swinging low in one hand, ready for the first run of the day",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "defiant"
+  },
+  "reaction": {
+   "id": "defiant.familiar.1",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "제 것 꽉 · 턱 내밂",
+   "en": "she grips her own thing tightly in her left hand, her chin jutted out as if someone might try to take it",
+   "expr": "determined"
+  }
+ },
+ "file": "berlin_steampunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult German woman — the personification of Berlin — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Berlin as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the iron platform of an elevated station high on the ornamented iron viaduct of her steam city in the morning sun — a little bright-yellow train of brass and polished wood waiting with a puff of clean white steam, the red-brick double-deck bridge of pointed arches crossing the river beyond\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a train-driver look fitted to her body — a fitted low-cut cream bodice, an open crinoline cage of riveted brass hoops at her hips under a short sheer bright-yellow overskirt showing her legs, a tiny brass-and-red-enamel double-deck bridge brooch on the collar, brass-buckled gloves and laced boots to the knee, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nREACTION: she grips her own thing tightly in her left hand, her chin jutted out as if someone might try to take it. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nPROP: with her own right hand she carries a polished brass driver's control handle with a wooden grip worn smooth low at her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nScene note: she is the driver of the little yellow elevated train, striding along the platform toward her cab with the polished brass control handle swinging low in one hand, ready for the first run of the day\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a polished brass driver's control handle from the little elevated train — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/berlin/steampunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "고가 철길 노란 꼬마 열차의 기관사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "b1e1e3f4cacc9718bfcb28548dd5d4ac9c40bba07fa121e841c003a6caaef69e",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "d56b0649d4c844465f3404c2cb3fa7d4425b0b0d72b39cc214651619c3f4262c",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "actual_prompt": "Use the attached image as the reference: the same adult German woman — the personification of Berlin — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Berlin as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the iron platform of an elevated station high on the ornamented iron viaduct of her steam city in the morning sun — a little bright-yellow train of brass and polished wood waiting with a puff of clean white steam, the red-brick double-deck bridge of pointed arches crossing the river beyond\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a train-driver look fitted to her body — a fitted low-cut cream bodice, an open crinoline cage of riveted brass hoops at her hips under a short sheer bright-yellow overskirt showing her legs, a tiny brass-and-red-enamel double-deck bridge brooch on the collar, brass-buckled gloves and laced boots to the knee, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nREACTION: she grips her own thing tightly in her left hand, her chin jutted out as if someone might try to take it. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nPROP: with her own right hand she carries a polished brass driver's control handle with a wooden grip worn smooth low at her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nScene note: she is the driver of the little yellow elevated train, striding along the platform toward her cab with the polished brass control handle swinging low in one hand, ready for the first run of the day\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a polished brass driver's control handle from the little elevated train — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "retries": []
+ },
+ "execution": "city-berlin-steampunk-f753",
+ "imported": "2026-12-07",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "d56b0649d4c844465f3404c2cb3fa7d4425b0b0d72b39cc214651619c3f4262c",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "노란 고가열차 기관사·크림색 의상·조종 손잡이·걷는 전신 확인",
+   "손잡이는 오른손에 들고 왼손은 가슴 가까이 주먹; 양손 소유물 기질 줄과 소품 줄이 상충",
+   "얼굴에 요청보다 강한 물광; 원본 유지, 재생성 없음"
+  ],
+  "cause": "화풍의 얼굴 무광 지시와 생성 결과 차이; 추가 장면 차이는 observations 참조"
+ },
+ "acceptance": "사용자 대표 3번 선택 및 이미지·도감 변경 일반 push 사전 승인"
+}
