@@ -1,0 +1,33 @@
+{
+  "card": "seville",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "execution": "seville-steampunk-936cd4",
+  "selected": 6,
+  "counts": {
+    "world": 1,
+    "casual": 11,
+    "own90": 1
+  },
+  "image_commit": "edd713891bb1aaa7f40c1662e059b590b13675cc",
+  "record_commit": "07105fc90517e762586742f05c6fbfbc992ec01a",
+  "thumbnail_run": 47853304797,
+  "thumbnail_status": "success",
+  "validation": {
+    "aspect_ratios": "all passed",
+    "uploaded_hashes": "all 12 match local Git hashes",
+    "image_decode": "all passed",
+    "own_bundle": "passed 11 slots; free prompts and cosplay metadata included",
+    "all_world_records": "one duplicate: steampunk casual5 floor_rear_3q also used by concurrently generated cyberpunk casual6",
+    "resolution": "Preserve generated images and existing other-world work; disclose duplicate rather than rewriting plan or regenerating."
+  },
+  "anatomy_retry": {
+    "casual2": {
+      "reason": "initial image had three hands",
+      "same_prompt": true,
+      "same_reference": true,
+      "retries": 1,
+      "result": "two hands and two legs normal"
+    }
+  }
+}
