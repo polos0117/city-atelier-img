@@ -1,0 +1,206 @@
+{
+ "atelier": "city",
+ "card": "seville",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seville_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_parade",
+  "ofam": "game_cosplay",
+  "item": "gc_slit_gown__tango_dress",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "rail",
+  "left": "hair_tuck",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "left",
+  "time": "dawn",
+  "season": "autumn",
+  "situ": "strap",
+  "cosplay": {
+   "source": "anime",
+   "game": "delicious_in_dungeon",
+   "character": "Falin Touden",
+   "cut": "slit_gown",
+   "round": 1,
+   "outfit": {
+    "key": "gc_slit_gown__tango_dress",
+    "design": "costume.tango_dress",
+    "ko": "탱고 드레스",
+    "en": "a backless high-slit tango dress",
+    "features": [
+     "allure"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "costume",
+     "item": "tango_dress"
+    }
+   }
+  },
+  "expr": "focused",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "fiery.stranger.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+   "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+   "expr": "determined"
+  }
+ },
+ "file": "seville_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Spanish woman — the personification of Seville — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seville as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: an amusement-park parade street lined with spectators, a bright float and drifting confetti passing in the background\nSeason: autumn — still hot at first, then the first rains returning and the light turning soft and golden.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a daring adult cosplay of Falin Touden from Delicious in Dungeon, reinterpreted as a backless high-slit tango dress; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Falin Touden's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly, her face turned a little toward the left of the frame; camera slightly below, looking up at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests on the railing — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand tucks hair behind her ear — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/seville/fantasy-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seville",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "seville": {
+    "era": "now",
+    "place": "amuse_parade",
+    "ofam": "game_cosplay",
+    "item": "gc_slit_gown__tango_dress",
+    "treeV": 2,
+    "prop": "",
+    "preset": "rail_sky_low",
+    "use": "",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "rail",
+    "left": "hair_tuck",
+    "legs": "",
+    "gaze": "up",
+    "expr": "focused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "source": "anime",
+     "game": "delicious_in_dungeon",
+     "character": "Falin Touden",
+     "cut": "slit_gown",
+     "round": 1,
+     "outfit": {
+      "key": "gc_slit_gown__tango_dress",
+      "design": "costume.tango_dress",
+      "ko": "탱고 드레스",
+      "en": "a backless high-slit tango dress",
+      "features": [
+       "allure"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "costume",
+       "item": "tango_dress"
+      }
+     }
+    },
+    "situ": "strap",
+    "time": "dawn",
+    "season": "autumn",
+    "turn": "left",
+    "temper": {
+     "base": "fiery",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "fiery.stranger.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+     "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+     "expr": "determined"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "80abfb2f41ce7fe5886f87c9b2aaf6ff56759c17e1e865db35684e308df062f3",
+  "ref_png_sha256": "a06d89f380bb33036d2d91020a74cdb08a8ebba6eeb562cd8cd8deeb2cb99560",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "b97aa46ae2bf85d23648891a0ddf14d95c677de8522e4653b17e052adcd5deac",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "cosplay": {
+   "source": "anime",
+   "game": "delicious_in_dungeon",
+   "character": "Falin Touden",
+   "cut": "slit_gown",
+   "round": 1,
+   "outfit": {
+    "key": "gc_slit_gown__tango_dress",
+    "design": "costume.tango_dress",
+    "ko": "탱고 드레스",
+    "en": "a backless high-slit tango dress",
+    "features": [
+     "allure"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "costume",
+     "item": "tango_dress"
+    }
+   }
+  }
+ },
+ "execution": "city-seville-fantasy-cea800",
+ "imported": "2026-12-07",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "b97aa46ae2bf85d23648891a0ddf14d95c677de8522e4653b17e052adcd5deac",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "던전밥 파린 코스튬은 깃털 모티프가 추가된 자유 재단으로 표현."
+  ],
+  "cause": "계획과 생성 결과 차이; 재생성하지 않고 기록"
+ },
+ "acceptance": "User selected sheet 3 and authorized ordinary main push."
+}
