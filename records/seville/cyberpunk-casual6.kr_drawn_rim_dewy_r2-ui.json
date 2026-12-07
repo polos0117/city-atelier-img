@@ -1,0 +1,167 @@
+{
+  "atelier": "city",
+  "card": "seville",
+  "slot": "casual6",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "seville_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "velvet",
+      "wear": "belted",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "seville_plaza_bench",
+    "ofam": "retro",
+    "item": "mod_mini",
+    "posture": "sit_floor",
+    "support": "none",
+    "frame": "environmental",
+    "body": "rear_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "time": "commute_pm",
+    "event": "c_seville_orange_bonk",
+    "season": "summer",
+    "spot": "right_third",
+    "view": "foreground",
+    "color": "pop",
+    "shade": "grey_pink",
+    "expr": "surprised",
+    "preset": "floor_rear_3q",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "defiant"
+    },
+    "reaction": {
+      "id": "defiant.ev",
+      "sit": "ev.mishap",
+      "lead": "second",
+      "gap": false,
+      "ko": "어깨 펴고 턱 내밀어 맞섬",
+      "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+      "expr": "mildly_annoyed"
+    },
+    "poseBy": "event"
+  },
+  "file": "seville_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "prompt": "Use the attached image as the reference: the same adult Spanish woman — the personification of Seville — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seville as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Seville with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a restored painted-tile alcove bench of the great half-circle plaza two centuries on, the tiled bridges over the moat softly lit and the long brick arcade curving away behind her.\nAround her, as her world makes them: a holographic phone screen projected from her wrist; a palm-sized camera drone; a reflective sling bag with a glowing zip line.\nEVENT — the picture is about this instant, caught mid-way: a bitter orange has just dropped from the tree above and bounced off her head — she is catching it as it falls.\nSeason: summer — the hottest in continental Europe, cloudless days with highs around thirty-six degrees in July and the city waiting for the cool of late evening.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nOutfit: a 1960s mod shift mini dress with geometric colour blocks and go-go boots — mostly dove grey with one hot-pink piece or trim; the single accent piece stands out clearly at first glance; styled with rich, light-catching velvet and cinched at the waist with a tie belt, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim hand microphone of pale timber latticed like the city's giant honeycomb parasols — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — people on the bench beside her smile — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-07",
+  "record": "records/seville/cyberpunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "seville",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 6,
+    "scenes": {
+      "seville": {
+        "era": "now",
+        "place": "seville_plaza_bench",
+        "ofam": "retro",
+        "treeV": 2,
+        "prop": "",
+        "preset": "floor_rear_3q",
+        "use": "",
+        "posture": "sit_floor",
+        "support": "none",
+        "frame": "environmental",
+        "body": "rear_3q",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "mod_mini",
+        "expr": "surprised",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "3:2",
+        "unlocked": [],
+        "color": "pop",
+        "shade": "grey_pink",
+        "ostyle": {
+          "material": "velvet",
+          "wear": "belted",
+          "pattern": "plain"
+        },
+        "event": "c_seville_orange_bonk",
+        "time": "commute_pm",
+        "spot": "right_third",
+        "view": "foreground",
+        "season": "summer",
+        "poseBy": "event",
+        "temper": {
+          "base": "bold",
+          "second": "defiant"
+        },
+        "reaction": {
+          "id": "defiant.ev",
+          "sit": "ev.mishap",
+          "lead": "second",
+          "gap": false,
+          "ko": "어깨 펴고 턱 내밀어 맞섬",
+          "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+          "expr": "mildly_annoyed"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "f9e1c066745b640f89e91251002a7c55fefee39dfcc40436ddba126fecb56aff",
+    "size": [
+      1536,
+      1024
+    ],
+    "png_sha256": "61f9694c082abc617f14283acd429d8a58c11b6d6514363d2429b31682886831",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "prompt_sha256": "c511f075c3968592a3955f8d51514d7c231d4e18130897c54141be24aa2ccf31",
+    "note": "선택 4번 세계컷을 참고해 생성. 원본 보존. 노출을 이유로 재생성하지 않음."
+  },
+  "qa": {
+    "reviewer": "city-seville-cyberpunk-ee19",
+    "image_sha256": "61f9694c082abc617f14283acd429d8a58c11b6d6514363d2429b31682886831",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "가로 3:2, 두 손을 뻗어 떨어지는 오렌지를 받는 도시 사건 확인",
+      "어깨에서 팔·손, 양다리·부츠가 각각 자연스럽게 이어짐",
+      "타일 벤치·반원 광장·미래 소품과 같은 인물 유지",
+      "인물이 프레임 높이 대부분을 차지해 계획의 약 1/3 크기보다 크게 표현됨"
+    ],
+    "cause": "COMPOSITION의 인물 크기 약 1/3 지시와 실제 큰 전신 크기의 차이"
+  },
+  "execution": "city-seville-cyberpunk-ee19",
+  "imported": "2026-12-07",
+  "acceptance": "사용자 4번 선택 및 커밋·main 일반 반영 사전 승인"
+}

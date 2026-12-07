@@ -1,0 +1,570 @@
+{
+ "card": "seville",
+ "world": "cyberpunk",
+ "seed": 712074,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seville_parasol_walkway · lingerie · swimwear · roleplay · cosplay:fate_grand_order/Consort Yu/festival · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-cache",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seville_parasol_walkway",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "veye_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "v_eye",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sc_cyber_y2k",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "dusty",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "square_glasses"
+   },
+   "time": "commute_pm",
+   "season": "winter",
+   "turn": "front",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "orbit_elevator_top",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_glass_wave",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_out_blazer",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "black_camel",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "event": "cork_pop",
+   "time": "commute_am",
+   "light": "dappled",
+   "view": "glass_space",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "bold.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "한가운데서 어깨 크게",
+    "en": "she is right in the middle of it with her head thrown back and her shoulders swinging wide",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "dive_den",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_couture_pearl",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "bangles",
+    "pattern": "gradient"
+   },
+   "time": "night_out",
+   "season": "spring",
+   "turn": "front",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "bold.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 정면 · 턱 듦 · 활짝",
+    "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "drying_terrace",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "rp_flight_attendant_sculpt",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "season": "autumn",
+   "moment": "grass_skirt",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 고집",
+    "en": "her chin juts out and her shoulders are squared over her own things, unwilling to be told how to do it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_snack",
+   "ofam": "game_cosplay",
+   "item": "gc_festival__yukata_offshoulder",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_rear",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "fate_grand_order",
+    "character": "Consort Yu",
+    "cut": "festival",
+    "round": 1,
+    "outfit": {
+     "key": "gc_festival__yukata_offshoulder",
+     "design": "cosplay.festival.yukata_offshoulder",
+     "ko": "오프숄더 유카타",
+     "en": "a short off-shoulder yukata with bare shoulders, wide sleeves and a fitted obi",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "wear_robe_fan_petal",
+   "time": "dawn",
+   "light": "back",
+   "depth": "deep",
+   "season": "winter",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "seville_plaza_bench",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "mod_mini",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "grey_pink",
+   "ostyle": {
+    "material": "velvet",
+    "wear": "belted",
+    "pattern": "plain"
+   },
+   "event": "c_seville_orange_bonk",
+   "time": "commute_pm",
+   "spot": "right_third",
+   "view": "foreground",
+   "season": "summer",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밀어 맞섬",
+    "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "home_closet",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "fae_ball",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "jewel",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "event": "gift_surprise",
+   "time": "past_midnight",
+   "hair": "hairband",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "seville_river_rowing",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_paddle",
+   "use": "paddle_stroke",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "wetsuit_half",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neon",
+   "ostyle": {
+    "material": "matte_tech",
+    "pattern": "plain"
+   },
+   "situ": "strap",
+   "time": "dawn",
+   "hair": "side_tail",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "orbit_lounge",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_window_close",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wall_palm",
+   "left": "natural",
+   "legs": "",
+   "gaze": "window",
+   "item": "sundress_backless",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "material": "sheer_layer",
+    "pattern": "stripe"
+   },
+   "hair": "messy_bun",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.familiar.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "제 것 꽉 · 턱 내밂",
+    "en": "she grips her own thing tightly in her left hand, her chin jutted out as if someone might try to take it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a lit dance stage or milonga floor — holds a pair of dark polished chestnut castanets carved up beside her face",
+    "walking the curving panoramic walkway on top of the giant timber parasols at sunset — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "the carved helm of a small sailing ship on a blue sea — holds a pair of smoked-crystal spectacles in thin gold frames",
+    "a training gym with a heavy bag — holds one end of a towel hung around her neck",
+    "pouring chilled gazpacho at home at midday in high summer — seated on a chair",
+    "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+    "a sunny enclosed veranda with drying racks overhead — standing close to a high shelf or line",
+    "an alchemist's potion workshop — standing",
+    "walking the curving panoramic walkway on top of the giant timber parasols at sunset — standing",
+    "the glass-walled passenger car of a space elevator near the top of its tether — floating weightless in mid-air with nothing beneath her",
+    "a dim neural-dive den — lying on her front",
+    "a rooftop drying terrace with laundry lines overhead — standing at a waist-high railing or sill",
+    "an amusement-park snack street of striped stalls selling cotton candy — standing close to a high shelf or line",
+    "resting on one of the painted-tile alcove benches of the great half-circle plaza — sitting on the ground",
+    "a walk-in closet with open shelves — strums a compact clear-bodied four-string guitar lit from inside held against her chest",
+    "rowing on the calm Guadalquivir in the early morning — dips a light paddle with a glowing grip into the water in a slow stroke",
+    "a weightless lounge at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "midday",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_flight_attendant_sculpt",
+   "gsitu": "free",
+   "recent": [
+    "a lit dance stage or milonga floor — holds a pair of dark polished chestnut castanets carved up beside her face",
+    "walking the curving panoramic walkway on top of the giant timber parasols at sunset — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "the carved helm of a small sailing ship on a blue sea — holds a pair of smoked-crystal spectacles in thin gold frames",
+    "a training gym with a heavy bag — holds one end of a towel hung around her neck",
+    "pouring chilled gazpacho at home at midday in high summer — seated on a chair",
+    "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+    "a sunny enclosed veranda with drying racks overhead — standing close to a high shelf or line",
+    "an alchemist's potion workshop — standing",
+    "walking the curving panoramic walkway on top of the giant timber parasols at sunset — standing",
+    "the glass-walled passenger car of a space elevator near the top of its tether — floating weightless in mid-air with nothing beneath her",
+    "a dim neural-dive den — lying on her front",
+    "a rooftop drying terrace with laundry lines overhead — standing at a waist-high railing or sill",
+    "an amusement-park snack street of striped stalls selling cotton candy — standing close to a high shelf or line",
+    "resting on one of the painted-tile alcove benches of the great half-circle plaza — sitting on the ground",
+    "a walk-in closet with open shelves — strums a compact clear-bodied four-string guitar lit from inside held against her chest",
+    "rowing on the calm Guadalquivir in the early morning — dips a light paddle with a glowing grip into the water in a slow stroke",
+    "a weightless lounge at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "commute_am",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   }
+  }
+ ]
+}
