@@ -1,0 +1,162 @@
+{
+  "atelier": "city",
+  "card": "lasvegas",
+  "slot": "casual9",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "lasvegas_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "crushed_velvet",
+      "pattern": "dot"
+    },
+    "era": "now",
+    "place": "home_balcony",
+    "ofam": "homewear",
+    "item": "oversized_shirt",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "cheek",
+    "left": "out",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "turn": "right",
+    "time": "past_midnight",
+    "season": "summer",
+    "hair": "hairband",
+    "color": "neon",
+    "expr": "curious",
+    "preset": "cheek_close",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "aloof",
+      "second": "nimble"
+    },
+    "reaction": {
+      "id": "aloof.camera.4",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "렌즈를 겨우 한 번",
+      "en": "she barely glances at the lens, her chin level and her face carefully bored",
+      "expr": "bored"
+    }
+  },
+  "file": "lasvegas_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+  "prompt": "Use the attached image as the reference: the same adult American woman — the personification of Las Vegas — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Las Vegas as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Las Vegas with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a small balcony with potted plants, a railing and the city beyond\nSeason: summer — long and extremely hot, afternoon highs around forty degrees, very dry air and blazing light off the stone.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: a soft hairband pushing her hair back from her face — same colour and length as the attached image.\nOutfit: only an oversized button shirt worn like a short dress, sleeves rolled — in one fluorescent neon colour such as neon lime, hot pink or electric blue with small scattered polka dots in a lighter tone; the outfit colour reads clearly at first glance; styled with crushed velvet with a soft broken sheen, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing.\nCOMPOSITION: a close-up of her face and hair; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right fingertips rest lightly on her cheek — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nREACTION: she barely glances at the lens, her chin level and her face carefully bored. Her face shape and features stay exactly as in the attached image.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender glass restoration wand whose tip pulses with cyan light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-07",
+  "record": "records/lasvegas/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "lasvegas",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 9,
+    "scenes": {
+      "lasvegas": {
+        "era": "now",
+        "place": "home_balcony",
+        "ofam": "homewear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "cheek_close",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "face_close",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "eye",
+        "right": "cheek",
+        "left": "out",
+        "legs": "",
+        "gaze": "camera",
+        "item": "oversized_shirt",
+        "expr": "curious",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "neon",
+        "ostyle": {
+          "material": "crushed_velvet",
+          "pattern": "dot"
+        },
+        "time": "past_midnight",
+        "hair": "hairband",
+        "season": "summer",
+        "turn": "right",
+        "temper": {
+          "base": "aloof",
+          "second": "nimble"
+        },
+        "reaction": {
+          "id": "aloof.camera.4",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "렌즈를 겨우 한 번",
+          "en": "she barely glances at the lens, her chin level and her face carefully bored",
+          "expr": "bored"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "e12395c6c95f419252b1018c0d5877435ccf367915686280f3e23617564a5497",
+    "reference_file": "exec-031ff700-cedc-4243-85a5-fc679c291602.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "8ae1d3d0f811d3fc7e391b9ac5945faa8bc70599a1685bc50b99a73adb592de2",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "note": "Reference is selected world candidate 3; source PNG retained in checkpoint only."
+  },
+  "execution": "ea9a3364-lasvegas-cyberpunk",
+  "imported": "2026-12-07",
+  "acceptance": "User approved generation, registration and non-force main updates; world candidate 3 selected.",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "8ae1d3d0f811d3fc7e391b9ac5945faa8bc70599a1685bc50b99a73adb592de2",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Balcony close-up with hand touching cheek and oversized pink shirt.",
+      "Same adult woman and dark indigo hair as reference; skin highlights and future materials retained.",
+      "No obvious extra or disconnected limbs in the final output; intimate areas covered.",
+      "Highly polished finish with subtler brushwork than requested.",
+      "Background adds a future skyline beyond the balcony although the named place did not request skyline."
+    ],
+    "cause": "Place-only background guard is weaker than requested."
+  }
+}

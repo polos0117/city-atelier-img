@@ -1,0 +1,571 @@
+{
+ "card": "lasvegas",
+ "world": "cyberpunk",
+ "seed": 731903,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:lasvegas_quick_wedding · lingerie · swimwear · roleplay · cosplay:legend_of_zelda/Link/crop_set · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "lasvegas_quick_wedding",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chin_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "br_mermaid",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "material": "lace_trim",
+    "layer": "shawl",
+    "acc": "pearls",
+    "pattern": "plain"
+   },
+   "event": "qt_cold_cup_cheek",
+   "time": "commute_pm",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "cyber_clinic",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "can_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "longline_bra",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "stockings_garter",
+    "pattern": "plain"
+   },
+   "time": "commute_am",
+   "hair": "braid",
+   "light": "low_warm",
+   "spot": "left_third",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.gap",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 입 막고 어깨 들썩",
+    "en": "for once she has cracked: her left hand clapped over her mouth to hide a laugh, her shoulders shaking",
+    "expr": "laughing_open"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "capsule_hotel",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "sax_play",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "heritage_pattern_swim",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "layer": "boyfriend_shirt",
+    "acc": "sunglasses_on_head"
+   },
+   "hair": "tucked",
+   "light": "top",
+   "season": "spring",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.familiar.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 빼고 비스듬히 옆눈질",
+    "en": "she leans back away from her own things, her body angled aside, giving them one sideways look",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "hair_salon",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "uniform_inspired",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "hair": "twin_tails",
+   "light": "two_tone",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_festival",
+   "ofam": "game_cosplay",
+   "item": "gc_crop_set__halter_shorts",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stride_prop",
+   "use": "icecream_hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "legend_of_zelda",
+    "character": "Link",
+    "cut": "crop_set",
+    "round": 1,
+    "outfit": {
+     "key": "gc_crop_set__halter_shorts",
+     "design": "everyday.halter_shorts",
+     "ko": "홀터 탑 + 짧은 반바지",
+     "en": "a halter top and short shorts",
+     "features": [
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "halter_shorts"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "commute_pm",
+   "light": "side",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "lasvegas_first_friday",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "boho_crochet",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "ostyle": {
+    "fit": "tailored",
+    "layer": "cardigan"
+   },
+   "event": "c_lasvegas_spin_splash",
+   "time": "commute_pm",
+   "spot": "right_third",
+   "season": "spring",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "lasvegas_red_rock",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_jungle",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "qt_sunbeam_eyes",
+   "time": "dawn",
+   "light": "dappled",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 휙 비틀어 피함",
+    "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "lasvegas_monorail",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_stand",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "strap_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "amuse_date",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "oat_emerald",
+   "denier": "d40",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "home_balcony",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "oversized_shirt",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "pattern": "dot"
+   },
+   "time": "past_midnight",
+   "hair": "hairband",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a lit dance stage or milonga floor — holds a single enormous sweeping plume of rose-pink and gold feathers at chest height",
+    "a glassy turquoise cove in the morning — chest-deep in the water",
+    "a sunny ranch — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "leaning on the balustrade by the man-made lake to watch the free fountain show — sitting on the ground",
+    "a day out boating and swimming on Lake Mead east of the city — standing",
+    "her bedroom — sweeps the floor beside her with a small hand brush",
+    "walking the downtown pedestrian street under its vaulted canopy as the nightly light show rolls overhead and a band plays on one of the free stages — standing",
+    "the splash pool at the foot of tall twisting water slides — perched on a ledge or edge",
+    "a spur-of-the-moment wedding in the Marriage Capital of the World — seated on a chair",
+    "a cramped cyber-clinic — holds a can of soda loosely",
+    "the inside of a capsule-hotel pod — plays a chrome saxophone with neon lines along its bell",
+    "a bright hair salon — standing and leaning her upper body forward toward the camera from the hips",
+    "a festival street of lanterns — holds an ice cream cone at chest height",
+    "First Friday in the downtown 18b Arts District — standing close to a high shelf or line",
+    "hiking the trails of Red Rock Canyon west of the city — brings a self-heating tumbler with a glowing band to her lips",
+    "riding the automated monorail on its elevated track behind the resorts — standing",
+    "a small balcony with potted plants — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "uniform_inspired",
+   "gsitu": "free",
+   "recent": [
+    "a lit dance stage or milonga floor — holds a single enormous sweeping plume of rose-pink and gold feathers at chest height",
+    "a glassy turquoise cove in the morning — chest-deep in the water",
+    "a sunny ranch — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "leaning on the balustrade by the man-made lake to watch the free fountain show — sitting on the ground",
+    "a day out boating and swimming on Lake Mead east of the city — standing",
+    "her bedroom — sweeps the floor beside her with a small hand brush",
+    "walking the downtown pedestrian street under its vaulted canopy as the nightly light show rolls overhead and a band plays on one of the free stages — standing",
+    "the splash pool at the foot of tall twisting water slides — perched on a ledge or edge",
+    "a spur-of-the-moment wedding in the Marriage Capital of the World — seated on a chair",
+    "a cramped cyber-clinic — holds a can of soda loosely",
+    "the inside of a capsule-hotel pod — plays a chrome saxophone with neon lines along its bell",
+    "a bright hair salon — standing and leaning her upper body forward toward the camera from the hips",
+    "a festival street of lanterns — holds an ice cream cone at chest height",
+    "First Friday in the downtown 18b Arts District — standing close to a high shelf or line",
+    "hiking the trails of Red Rock Canyon west of the city — brings a self-heating tumbler with a glowing band to her lips",
+    "riding the automated monorail on its elevated track behind the resorts — standing",
+    "a small balcony with potted plants — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_am",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   }
+  }
+ ]
+}
