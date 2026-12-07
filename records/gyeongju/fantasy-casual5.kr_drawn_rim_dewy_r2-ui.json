@@ -1,0 +1,200 @@
+{
+ "atelier": "city",
+ "card": "gyeongju",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "gyeongju_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "photo_studio",
+  "ofam": "game_cosplay",
+  "item": "gc_sheer_robe",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_pm",
+  "event": "slip_catch.tambourine",
+  "season": "summer",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "black_lagoon",
+   "character": "Revy",
+   "cut": "sheer_robe",
+   "round": 1
+  },
+  "expr": "determined",
+  "preset": "walk_side_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "wary.ev",
+   "sit": "ev.mishap",
+   "lead": "second",
+   "gap": false,
+   "ko": "고개 · 어깨 뺌",
+   "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+   "expr": "serious"
+  },
+  "poseBy": "event",
+  "eventPose": "move"
+ },
+ "file": "gyeongju_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Gyeongju — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Gyeongju as her world knows it — a golden capital of an eastern myth-world in a basin of low green hills: pale granite and dark pine wood, red-lacquered pillars under gently upswept dark-tiled eaves, thin hammered gold hung with trembling gold spangles, curved green jade, silk and lacquered wood, lantern-light and drifting spirit lights, cherry blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the star tower, the great grass mounds or a skyline unless the place below names them.\n\nPlace: a photo studio with a seamless paper backdrop sweeping onto the floor, softbox lights on stands, a round reflector and a posing stool\nEVENT — the picture is about this instant, caught mid-way: her wooden frame drum ringed with tiny silver bells has just slipped from her fingers — she is lunging to catch it in mid-air before it hits the ground.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Revy from Black Lagoon — the costume's recognisable colours and parts, cut as a sheer short robe left open over matching lace lingerie, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Revy's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/gyeongju/fantasy-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "gyeongju",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "gyeongju": {
+    "era": "now",
+    "place": "photo_studio",
+    "ofam": "game_cosplay",
+    "item": "gc_sheer_robe",
+    "treeV": 2,
+    "prop": "",
+    "preset": "walk_side_low",
+    "use": "",
+    "posture": "walk",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "expr": "determined",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "low",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "source": "anime",
+     "game": "black_lagoon",
+     "character": "Revy",
+     "cut": "sheer_robe",
+     "round": 1
+    },
+    "event": "slip_catch.tambourine",
+    "time": "commute_pm",
+    "light": "top",
+    "spot": "left_third",
+    "depth": "deep",
+    "season": "summer",
+    "turn": "",
+    "poseBy": "event",
+    "eventPose": "move",
+    "temper": {
+     "base": "bold",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "wary.ev",
+     "sit": "ev.mishap",
+     "lead": "second",
+     "gap": false,
+     "ko": "고개 · 어깨 뺌",
+     "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "7a834ddeb480cb206646b23813dc59972f1837049f3a6528125b874f58f48e5e",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "a521aedb210054852f21bee196e857c04d3e5a2633970f5cff814a836a0132a7",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 PNG는 올리지 않음. 완성 이미지 노출검열 재생성 없음.",
+  "cosplay": {
+   "source": "anime",
+   "game": "black_lagoon",
+   "character": "Revy",
+   "cut": "sheer_robe"
+  },
+  "retries": [
+   {
+    "n": 1,
+    "exposure": "bold",
+    "result": "filtered",
+    "stage": "input",
+    "image_created": false
+   },
+   {
+    "n": 2,
+    "exposure": "bold",
+    "result": "filtered",
+    "stage": "input",
+    "image_created": false
+   },
+   {
+    "n": 3,
+    "exposure": "low",
+    "result": "ok",
+    "png_sha256": "a521aedb210054852f21bee196e857c04d3e5a2633970f5cff814a836a0132a7"
+   }
+  ]
+ },
+ "execution": "city-gyeongju-fantasy-a41cb",
+ "imported": "2026-12-07",
+ "acceptance": "user approved upload and main fast-forward; world reference selected 6",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "a521aedb210054852f21bee196e857c04d3e5a2633970f5cff814a836a0132a7",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "탬버린이 공중에서 떨어지고 두 팔을 뻗어 잡는 동작 확인",
+   "low 노출 설정에도 로브가 열려 원래 의상 디테일이 우선됨",
+   "스튜디오 소프트박스와 삼각대는 판타지 재료 변환이 불충분함",
+   "주인공은 성인 여성, 은밀한 부위 가림, 뚜렷한 추가 팔·다리·손가락 오류 없음"
+  ],
+  "cause": "프레이밍·의상·장면 지시문과 실제 결과의 차이: 위 observations 참조. 규칙대로 재생성 없이 기록·등록."
+ }
+}
