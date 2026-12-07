@@ -1,0 +1,562 @@
+{
+  "card": "gyeongju",
+  "world": "steampunk",
+  "seed": 202612075,
+  "tree": 2,
+  "style": "kr_drawn_rim_dewy_r2",
+  "size": 11,
+  "required": "life:gyeongju_museum_gold · lingerie · swimwear · roleplay · cosplay:witcher_3/Geralt of Rivia/street · situ:sheer_light · ofree · gfree:lingerie+free",
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "fresh": false,
+  "cosplayRead": "../gyeongju-steampunk/usage-live",
+  "cuts": [
+    {
+      "n": 1,
+      "era": "now",
+      "place": "gyeongju_museum_gold",
+      "ofam": "evening",
+      "treeV": 2,
+      "prop": "",
+      "preset": "veye_close",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "face_close",
+      "body": "front",
+      "head": "tilt",
+      "camera": "high",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "ev_cape_gown",
+      "expr": "amused",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "lifeMust": true,
+      "color": "jewel",
+      "ostyle": {
+        "acc": "choker",
+        "pattern": "plain"
+      },
+      "event": "hide_peek",
+      "time": "commute_pm",
+      "hair": "hairband",
+      "light": "side",
+      "depth": "flat",
+      "season": "jangma",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      },
+      "reaction": {
+        "id": "curious.gap.2",
+        "sit": "ev.prank",
+        "lead": "base",
+        "gap": true,
+        "ko": "기분 반전 — 관심 없음",
+        "en": "for once she could not care less, her eyes half-lidded and her head turned away",
+        "expr": "bored"
+      }
+    },
+    {
+      "n": 2,
+      "era": "now",
+      "place": "diving_bell",
+      "ofam": "lingerie",
+      "treeV": 2,
+      "prop": "",
+      "preset": "pin_straddle",
+      "use": "",
+      "posture": "chair_straddle",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "front",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "backrest_both",
+      "left": "backrest_both",
+      "legs": "",
+      "gaze": "camera",
+      "item": "lg_jewel_crystal",
+      "expr": "heavy_lidded",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "color": "neutral",
+      "ostyle": {
+        "material": "embroidery",
+        "layer": "boyfriend_shirt"
+      },
+      "hair": "messy_bun",
+      "light": "dappled",
+      "spot": "right_third",
+      "season": "summer",
+      "turn": "right",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 3,
+      "era": "now",
+      "place": "lodge_terrace",
+      "ofam": "swimwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "lean_in_close",
+      "use": "",
+      "posture": "lean_in",
+      "support": "none",
+      "frame": "chest_up",
+      "body": "front",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "natural",
+      "left": "natural",
+      "legs": "",
+      "gaze": "camera",
+      "item": "sw_dive_zip_high",
+      "expr": "curious",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "color": "pattern",
+      "ostyle": {
+        "material": "glossy_swim",
+        "acc": "earrings",
+        "pattern": "animal"
+      },
+      "time": "commute_am",
+      "depth": "flat",
+      "season": "winter",
+      "turn": "front",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      },
+      "reaction": {
+        "id": "curious.camera.3",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "렌즈 속을 들여다보듯",
+        "en": "she peers into the lens with her head cocked and her eyes wide, as if trying to see inside it",
+        "expr": "curious"
+      }
+    },
+    {
+      "n": 4,
+      "era": "now",
+      "place": "tube_post",
+      "ofam": "roleplay",
+      "treeV": 2,
+      "prop": "",
+      "preset": "counter_rear",
+      "use": "",
+      "posture": "lean_counter",
+      "support": "none",
+      "frame": "full_body",
+      "body": "rear_3q",
+      "head": "turn_side",
+      "camera": "eye",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "rp_police_leotard",
+      "expr": "focused",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "denier": "d40",
+      "ostyle": {
+        "acc": "bangles"
+      },
+      "event": "blackout_candle",
+      "time": "commute_pm",
+      "hair": "down",
+      "light": "top",
+      "depth": "deep",
+      "season": "spring",
+      "poseBy": "event",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      },
+      "reaction": {
+        "id": "curious.ev.mishap",
+        "sit": "ev.mishap",
+        "lead": "base",
+        "gap": false,
+        "ko": "고개 바짝 · 목 쭉",
+        "en": "she has dropped her head right down to see what went wrong, her shoulders hunched in and her neck craned",
+        "expr": "candid"
+      }
+    },
+    {
+      "n": 5,
+      "era": "now",
+      "place": "amuse_parade",
+      "ofam": "game_cosplay",
+      "item": "gc_street_adult",
+      "treeV": 2,
+      "prop": "",
+      "preset": "half_kneel_both",
+      "use": "sung_puton",
+      "posture": "half_kneel",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "legs": "",
+      "gaze": "",
+      "expr": "half_smile",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "cosplay": {
+        "source": "game",
+        "game": "witcher_3",
+        "character": "Geralt of Rivia",
+        "cut": "street",
+        "round": 1
+      },
+      "time": "night_out",
+      "season": "autumn",
+      "cityWeather": "typhoon_rain",
+      "turn": "left",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 6,
+      "era": "now",
+      "place": "subway_platform",
+      "ofam": "drape",
+      "treeV": 2,
+      "prop": "",
+      "preset": "stand_rear_3q_env",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "rear_3q",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "natural",
+      "left": "natural",
+      "legs": "stand_relaxed",
+      "gaze": "horizon",
+      "item": "toga_mini",
+      "expr": "candid",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "color": "denim",
+      "denier": "d60",
+      "ostyle": {
+        "pattern": "plain"
+      },
+      "time": "dawn",
+      "hair": "tucked",
+      "light": "low_warm",
+      "season": "winter",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      },
+      "reaction": {
+        "id": "curious.face.2",
+        "sit": "stranger",
+        "lead": "base",
+        "gap": false,
+        "ko": "눈 가늘게 · 고개 내밂",
+        "en": "she squints at it with her brows knitted in fascination, her head pushed a little forward",
+        "expr": "candid"
+      }
+    },
+    {
+      "n": 7,
+      "era": "now",
+      "place": "maintenance_shed",
+      "ofam": "costume",
+      "treeV": 2,
+      "prop": "",
+      "preset": "shelf_rear",
+      "use": "",
+      "posture": "reach_up",
+      "support": "none",
+      "frame": "full_body",
+      "body": "rear_3q",
+      "head": "turn_side",
+      "camera": "eye",
+      "right": "reach_high",
+      "left": "natural",
+      "legs": "stand_relaxed",
+      "gaze": "down",
+      "item": "vampire_gala",
+      "expr": "sensual",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "color": "pastel",
+      "ostyle": {
+        "acc": "bangles",
+        "pattern": "plain"
+      },
+      "situ": "sheer_light",
+      "time": "dawn",
+      "hair": "pinned_up",
+      "light": "back",
+      "depth": "layered",
+      "season": "autumn",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      },
+      "reaction": {
+        "id": "curious.stranger.2",
+        "sit": "stranger",
+        "lead": "base",
+        "gap": false,
+        "ko": "멈칫 · 고개 내밀고 손가락질",
+        "en": "she has frozen to stare at something new, her head pushed forward and her left hand pointing straight at it",
+        "expr": "surprised"
+      }
+    },
+    {
+      "n": 8,
+      "era": "now",
+      "place": "subway_car",
+      "ofam": "bridal",
+      "treeV": 2,
+      "prop": "",
+      "preset": "stand_raise_3q",
+      "use": "toast_mouth",
+      "posture": "stand",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "low",
+      "right": "prop",
+      "left": "natural",
+      "legs": "",
+      "gaze": "",
+      "item": "slip_wedding",
+      "expr": "nostalgic",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "color": "dusty",
+      "ostyle": {
+        "material": "sheer_layer",
+        "acc": "pearls",
+        "pattern": "plain"
+      },
+      "time": "past_midnight",
+      "spot": "left_third",
+      "depth": "layered",
+      "season": "spring",
+      "turn": "right",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 9,
+      "era": "now",
+      "place": "gyeongju_lake_cherry_ride",
+      "ofam": "active",
+      "treeV": 2,
+      "prop": "",
+      "preset": "astride_handle_prop",
+      "use": "",
+      "kind": "hold",
+      "posture": "ride_astride",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "top",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "basketball_jersey",
+      "expr": "surprised",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "color": "vivid",
+      "ostyle": {
+        "fit": "cropped",
+        "layer": "waist_tied",
+        "acc": "hair_clip",
+        "pattern": "plain"
+      },
+      "event": "c_gyeongju_petal_ride",
+      "time": "midday",
+      "light": "back",
+      "depth": "deep",
+      "season": "spring",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      },
+      "reaction": {
+        "id": "drowsy.face.2",
+        "sit": "ev.mishap",
+        "lead": "second",
+        "gap": false,
+        "ko": "하품 참기 · 눈 질끈",
+        "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+        "expr": "sleepy"
+      }
+    },
+    {
+      "n": 10,
+      "treeV": 2,
+      "sfree": true,
+      "ofree": true,
+      "recent": [
+        "a small shop — holds a slender wand of pale yellowish-white spring crystal glowing faintly from within in both hands in front of her",
+        "a steam-driven wave pool — standing balanced on her board",
+        "walking the railed path around a steaming — fans her face with a wide-brimmed straw boater with a striped silk band",
+        "inside a brass diving bell resting on the sea floor — brings a painted enamel mug to her lips",
+        "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — standing",
+        "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+        "a second-hand book stall under an awning on a quiet street — kneeling on the ground",
+        "a sunny harbour jetty — perched on a ledge or edge",
+        "looking at a gold crown and jade ornaments in a dim museum gallery — standing",
+        "inside a brass diving bell resting on the sea floor — sitting astride a chair turned backwards",
+        "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — standing and leaning her upper body forward toward the camera from the hips",
+        "a pneumatic-tube post room — standing at a work surface",
+        "an amusement-park parade street lined with spectators — slips on a pair of round tinted spectacles in brass rims",
+        "an underground subway platform — standing",
+        "a maintenance shed with a long workbench — standing close to a high shelf or line",
+        "the inside of a quiet subway car — lets go of a slice of buttered toast now held in her mouth by one bitten corner",
+        "cycling the lakeside path around a wide reservoir lake in April — holds a corked glass bottle in a wicker sleeve at chest height"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "pastry",
+        "lantern"
+      ],
+      "time": "night_out",
+      "evkind": "challenge",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      }
+    },
+    {
+      "n": 11,
+      "treeV": 2,
+      "sfree": true,
+      "gfree": "lingerie",
+      "gnot": "lg_jewel_crystal",
+      "gsitu": "free",
+      "recent": [
+        "a small shop — holds a slender wand of pale yellowish-white spring crystal glowing faintly from within in both hands in front of her",
+        "a steam-driven wave pool — standing balanced on her board",
+        "walking the railed path around a steaming — fans her face with a wide-brimmed straw boater with a striped silk band",
+        "inside a brass diving bell resting on the sea floor — brings a painted enamel mug to her lips",
+        "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — standing",
+        "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+        "a second-hand book stall under an awning on a quiet street — kneeling on the ground",
+        "a sunny harbour jetty — perched on a ledge or edge",
+        "looking at a gold crown and jade ornaments in a dim museum gallery — standing",
+        "inside a brass diving bell resting on the sea floor — sitting astride a chair turned backwards",
+        "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — standing and leaning her upper body forward toward the camera from the hips",
+        "a pneumatic-tube post room — standing at a work surface",
+        "an amusement-park parade street lined with spectators — slips on a pair of round tinted spectacles in brass rims",
+        "an underground subway platform — standing",
+        "a maintenance shed with a long workbench — standing close to a high shelf or line",
+        "the inside of a quiet subway car — lets go of a slice of buttered toast now held in her mouth by one bitten corner",
+        "cycling the lakeside path around a wide reservoir lake in April — holds a corked glass bottle in a wicker sleeve at chest height"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "pastry",
+        "lantern"
+      ],
+      "time": "midday",
+      "temper": {
+        "base": "curious",
+        "second": "drowsy"
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "atelier": "city",
+  "card": "gyeongju",
+  "slot": "casual3",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "gyeongju_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "glossy_swim",
+      "acc": "earrings",
+      "pattern": "animal"
+    },
+    "era": "now",
+    "place": "lodge_terrace",
+    "ofam": "swimwear",
+    "item": "sw_dive_zip_high",
+    "posture": "lean_in",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "turn": "front",
+    "time": "commute_am",
+    "season": "winter",
+    "depth": "flat",
+    "color": "pattern",
+    "expr": "curious",
+    "preset": "lean_in_close",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "curious",
+      "second": "drowsy"
+    },
+    "reaction": {
+      "id": "curious.camera.3",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "렌즈 속을 들여다보듯",
+      "en": "she peers into the lens with her head cocked and her eyes wide, as if trying to see inside it",
+      "expr": "curious"
+    }
+  },
+  "file": "gyeongju_steampunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+  "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Gyeongju — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Gyeongju as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley\nSeason: winter — cool rather than bitter, milder than the inland thanks to the nearby coast, bare trees over the brown winter mounds.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nOutfit: a sleek high-neck sleeveless swimsuit with a front zip and a high-cut leg — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with a glossy wet-look swim fabric and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: standing and leaning her upper body forward toward the camera from the hips, her back gently arched and her shoulders lowered toward the viewer, as if leaning in close.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nREACTION: she peers into the lens with her head cocked and her eyes wide, as if trying to see inside it. Her face shape and features stay exactly as in the attached image.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a palm-sized brass star dial shaped like a little bottle-shaped tower of stacked rings — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-07",
+  "record": "records/gyeongju/steampunk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "gyeongju",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 3,
+    "scenes": {
+      "gyeongju": {
+        "era": "now",
+        "place": "lodge_terrace",
+        "ofam": "swimwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "lean_in_close",
+        "use": "",
+        "posture": "lean_in",
+        "support": "none",
+        "frame": "chest_up",
+        "body": "front",
+        "head": "tilt",
+        "camera": "eye",
+        "right": "natural",
+        "left": "natural",
+        "legs": "",
+        "gaze": "camera",
+        "item": "sw_dive_zip_high",
+        "expr": "curious",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "pattern",
+        "ostyle": {
+          "material": "glossy_swim",
+          "acc": "earrings",
+          "pattern": "animal"
+        },
+        "time": "commute_am",
+        "depth": "flat",
+        "season": "winter",
+        "turn": "front",
+        "temper": {
+          "base": "curious",
+          "second": "drowsy"
+        },
+        "reaction": {
+          "id": "curious.camera.3",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "렌즈 속을 들여다보듯",
+          "en": "she peers into the lens with her head cocked and her eyes wide, as if trying to see inside it",
+          "expr": "curious"
+        }
+      }
+    }
+  },
+  "execution": "city-gyeongju-steampunk-d85a",
+  "imported": "2026-12-07",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "b900f6c8274e04e411f1e4dac29d10062325cc8a1e4719f1970f6d56bd4ea175",
+    "ref_sha256": "fb91909a04faa1161f3383006f572fa65bc08dbf8ac790f06b1cc4354728bded",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "retries": [],
+    "note": "원본 보존. 등록 이미지는 WebP. 같은 비율의 큰 원본은 규격으로 축소."
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "b900f6c8274e04e411f1e4dac29d10062325cc8a1e4719f1970f6d56bd4ea175",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "눈 덮인 산장 테라스와 지퍼 수영복, 상체를 앞으로 기울인 가슴 위 구도.",
+      "지시보다 프레임 아래에 몸통이 더 보임.",
+      "주인공 성인 여성 1명, 구리빛 머리와 얼굴 특징을 참고 이미지에서 유지.",
+      "보이는 팔·다리 연결과 손에 뚜렷한 해부학적 이상 없음. 가려진 부위는 확인 범위 밖.",
+      "은밀한 부위 가림.",
+      "2D 붓결보다 매끈하고 사진 같은 피부 질감, 강한 얼굴 광택이 나타남."
+    ],
+    "cause": "스타일 지시의 2D 붓결과 얼굴 무광보다 매끈한 표현."
+  },
+  "acceptance": "user_authorized_2026-12-07_selected_5"
+}
