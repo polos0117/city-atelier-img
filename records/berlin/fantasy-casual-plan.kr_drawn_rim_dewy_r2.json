@@ -1,0 +1,562 @@
+{
+ "card": "berlin",
+ "world": "fantasy",
+ "seed": 202612071,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:berlin_mueggelsee · lingerie · swimwear · roleplay · cosplay:my_hero_academia/Mirko/lingerie · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/818bd66ecb6e/taipei-steampunk/usage,/workspace/scratch/dd1948802fbf/city-atelier-img,/workspace/scratch/691473405d99/city-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "berlin_mueggelsee",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "fur_coat_mini",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "mono",
+   "ostyle": {
+    "wear": "collar_open",
+    "pattern": "plain"
+   },
+   "event": "qt_whisper",
+   "time": "commute_pm",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "magic_library",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_lantern",
+   "use": "",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_sheer_mesh_dress",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "event": "cork_pop",
+   "time": "dawn",
+   "light": "top",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "shy.ev.festive",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "가장자리에서 고개만 까딱",
+    "en": "she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "moon_glade",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_lev_read",
+   "use": "spellbook_read",
+   "kind": "both",
+   "posture": "levitate_cross",
+   "support": "levitate",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "sw_resort_widepants",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "fit": "high_waist",
+    "pattern": "dot"
+   },
+   "time": "past_midnight",
+   "light": "side",
+   "season": "autumn",
+   "cityWeather": "light_rain",
+   "turn": "left",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "repair_kiosk",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "cup_wrap",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_cabaret_dancer_crop_set",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "time": "midday",
+   "hair": "braid",
+   "season": "winter",
+   "turn": "front",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_dance",
+   "ofam": "game_cosplay",
+   "item": "gc_lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "close_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "my_hero_academia",
+    "character": "Mirko",
+    "cut": "lingerie",
+    "round": 1
+   },
+   "time": "commute_am",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "spring",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "shy.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨로 얼굴 반 가리고 눈만",
+    "en": "she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "berlin_spaeti",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "y2k_lowrise",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "jewel",
+   "ostyle": {
+    "wear": "half_tuck",
+    "pattern": "check"
+   },
+   "event": "sneak_bite",
+   "time": "night_out",
+   "hair": "tucked",
+   "light": "low_warm",
+   "depth": "flat",
+   "season": "winter",
+   "cityWeather": "snow",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "travel_camp",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "behind_head",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "camera",
+   "item": "club_metallic",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "layer": "cardigan"
+   },
+   "situ": "strap",
+   "time": "commute_am",
+   "light": "dappled",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "front",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "drowsy.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "졸린 반웃음 · 고개 어깨에",
+    "en": "she gives the lens a slow, sleepy half-smile, her head resting against her own shoulder",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "berlin_lightfest",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "halter_evening",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "material": "velvet",
+    "fit": "tailored",
+    "acc": "earrings",
+    "pattern": "floral"
+   },
+   "event": "slip_catch.tambourine",
+   "time": "night_out",
+   "depth": "flat",
+   "season": "autumn",
+   "cityWeather": "sunny",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "drowsy.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈 번쩍 · 어깨 폄",
+    "en": "for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "berlin_museuminsel",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "painter_dungaree",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "belt",
+    "pattern": "plain"
+   },
+   "event": "c_berlin_wall_light",
+   "time": "commute_pm",
+   "light": "side",
+   "season": "summer",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a city rooftop with a water tank — holds a small round-bodied twelve-string guitar of pale wood in both hands in front of her",
+    "a lakeside of flat rocks and still water — standing",
+    "riding one of Lisbon's little yellow trams as it grinds up a steep — holds a cloth-bound book with brass corner guards closed against her chest",
+    "a sunny enclosed veranda with drying racks overhead — standing close to a high shelf or line",
+    "a quick stop at a tiny ginjinha bar on a little square — standing",
+    "an amusement-park snack street of striped stalls selling cotton candy — brings an ice cream cone to her lips",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny harbour jetty — seated sideways on a stool or bench",
+    "a summer day on the shore of the Müggelsee — standing",
+    "a towering magic library where books drift slowly through the air between tall shelves — carries a star-shaped lantern glowing softly low at her side",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a small repair kiosk with a cluttered workbench — holds a pewter cup in both hands",
+    "a lit dance stage or milonga floor — standing",
+    "a late evening at a Späti — carries a woven willow basket at her side",
+    "a quiet campsite with a small tent and a cooking kit — reclining on her back",
+    "an autumn evening walk through the city's annual festival of light — standing at a waist-high railing or sill",
+    "an afternoon on Museum Island — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "dawn",
+   "evkind": "stillness",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_cabaret_dancer_crop_set",
+   "gsitu": "free",
+   "recent": [
+    "a city rooftop with a water tank — holds a small round-bodied twelve-string guitar of pale wood in both hands in front of her",
+    "a lakeside of flat rocks and still water — standing",
+    "riding one of Lisbon's little yellow trams as it grinds up a steep — holds a cloth-bound book with brass corner guards closed against her chest",
+    "a sunny enclosed veranda with drying racks overhead — standing close to a high shelf or line",
+    "a quick stop at a tiny ginjinha bar on a little square — standing",
+    "an amusement-park snack street of striped stalls selling cotton candy — brings an ice cream cone to her lips",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny harbour jetty — seated sideways on a stool or bench",
+    "a summer day on the shore of the Müggelsee — standing",
+    "a towering magic library where books drift slowly through the air between tall shelves — carries a star-shaped lantern glowing softly low at her side",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a small repair kiosk with a cluttered workbench — holds a pewter cup in both hands",
+    "a lit dance stage or milonga floor — standing",
+    "a late evening at a Späti — carries a woven willow basket at her side",
+    "a quiet campsite with a small tent and a cooking kit — reclining on her back",
+    "an autumn evening walk through the city's annual festival of light — standing at a waist-high railing or sill",
+    "an afternoon on Museum Island — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "midday",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   }
+  }
+ ]
+}
