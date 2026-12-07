@@ -1,0 +1,164 @@
+{
+ "atelier": "city",
+ "card": "lisbon",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "lisbon_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "cardigan",
+   "acc": "earrings",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "lisbon_river_ferry",
+  "ofam": "dongtan",
+  "item": "dt_ribbed_maxi",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "cheek",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "midday",
+  "event": "qt_raindrop_nose",
+  "season": "winter",
+  "cityWeather": "autumn_rain",
+  "color": "pattern",
+  "lifeMust": true,
+  "expr": "calm",
+  "preset": "cheek_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "shy.any.1",
+   "sit": "ev.wonder",
+   "lead": "base",
+   "gap": false,
+   "ko": "몸 작게 말고 고개 푹",
+   "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+   "expr": "pensive"
+  }
+ },
+ "file": "lisbon_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Portuguese woman — the personification of Lisbon — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Lisbon as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a broad wooden ferry boat crossing the wide shining estuary under a great white sail, the seven hills of the capital and its walled hilltop castle spread along the water.\nAround her, as her world makes them: an embroidered silk pouch on a braided cord; a leather-bound book with gilt edges; a pewter cup.\nEVENT — the picture is about this instant, caught mid-way: a single raindrop has just landed on the tip of her nose — she is looking up at the grey sky, one palm turned up to feel for the next.\nSeason: winter — mild and rainy, cool days around fourteen to nineteen degrees, wet cobbles shining between bright spells.\nWeather: a rainy late-autumn day — steady rain on the terracotta roofs and the stone pavements gleaming wet.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nOutfit: a body-hugging ribbed maxi dress with a high slit — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with a light fine-knit cardigan layered over it and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she has made herself as small as she can, shoulders curled forward and her head ducked low. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a close-up of her face and hair; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small round-bodied twelve-string guitar of pale wood with a scrolled head — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/lisbon/fantasy-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "lisbon",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "lisbon": {
+    "era": "now",
+    "place": "lisbon_river_ferry",
+    "ofam": "dongtan",
+    "treeV": 2,
+    "prop": "",
+    "preset": "cheek_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "cheek",
+    "left": "out",
+    "legs": "",
+    "gaze": "camera",
+    "item": "dt_ribbed_maxi",
+    "expr": "calm",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "lifeMust": true,
+    "color": "pattern",
+    "ostyle": {
+     "layer": "cardigan",
+     "acc": "earrings",
+     "pattern": "plain"
+    },
+    "event": "qt_raindrop_nose",
+    "time": "midday",
+    "season": "winter",
+    "cityWeather": "autumn_rain",
+    "turn": "right",
+    "temper": {
+     "base": "shy",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "shy.any.1",
+     "sit": "ev.wonder",
+     "lead": "base",
+     "gap": false,
+     "ko": "몸 작게 말고 고개 푹",
+     "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+     "expr": "pensive"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "3fa766ad527b1a9d0ce99f7c35ca9e8b299ffe55d00f77bb568480dcc97c5c78",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "1052221ddb1429b601194d12189dc3968b2b6343d688a7232ee29c211ac9f0e5",
+  "webp": {
+   "quality": 90,
+   "sha256": "6bf24bfe07a0077c9186e091d080e6f43f8b6d60196c60783a90d0919183cf11"
+  },
+  "source_path": "/workspace/scratch/691473405d99/generated_images/exec-2cae1faa-6665-4981-98c4-04a413b32c8f.png"
+ },
+ "execution": "city-lisbon-fantasy-20261207-691473",
+ "imported": "2026-12-07",
+ "acceptance": "User selected candidate 5 and authorized publication without additional confirmation.",
+ "qa": {
+  "reviewer": "GPT image inspection",
+  "image_sha256": "1052221ddb1429b601194d12189dc3968b2b6343d688a7232ee29c211ac9f0e5",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same reference face, silver bob and brown eyes.",
+   "Two connected arms and two visible hands; no clear anatomical defect.",
+   "Requested face close-up rendered as seated three-quarter portrait; shy ducked-head reaction replaced by an upward gaze.",
+   "Rain and palm-up action readable, clothes covered."
+  ],
+  "cause": "EVENT upward gaze conflicts with REACTION head ducked low; composition face_close not followed."
+ }
+}
