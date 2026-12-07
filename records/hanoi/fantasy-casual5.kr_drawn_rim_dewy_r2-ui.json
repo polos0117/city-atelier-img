@@ -1,0 +1,135 @@
+{
+ "atelier": "city",
+ "card": "hanoi",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "hanoi_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_coaster",
+  "ofam": "game_cosplay",
+  "item": "gc_slit_gown__high_slit_gown",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "floor",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "time": "past_midnight",
+  "event": "qt_whisper",
+  "season": "autumn",
+  "depth": "flat",
+  "cosplay": {
+   "source": "game",
+   "game": "castlevania_sotn",
+   "character": "Alucard",
+   "cut": "slit_gown",
+   "round": 1,
+   "outfit": {
+    "key": "gc_slit_gown__high_slit_gown",
+    "design": "evening.high_slit_gown",
+    "ko": "하이슬릿 가운",
+    "en": "a long gown with a high leg slit",
+    "features": [
+     "act_evening",
+     "act_train",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "high_slit_gown"
+    }
+   }
+  },
+  "expr": "flustered",
+  "preset": "lookback_raise",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "fiery.face.1",
+   "sit": "ev.encounter",
+   "lead": "base",
+   "gap": false,
+   "ko": "눈썹 내리꽂고 턱 꽉",
+   "en": "her brows are slammed down in a fierce scowl, her jaw set and her nostrils flared",
+   "expr": "mildly_annoyed"
+  },
+  "poseBy": "event"
+ },
+ "file": "hanoi_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Vietnamese woman — the personification of Hanoi — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Hanoi as her world knows it — a capital of a river-delta myth-world of misty lakes: dark lacquered wood inlaid with mother-of-pearl, woven bamboo and pale palm leaf, glazed blue-and-white pottery, silk in lotus pink and lake green, paper lotus lights and drifting spirit lights, and lotus blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the lakes, the river or a skyline unless the place below names them.\n\nPlace: the plaza at the foot of a roller coaster, its looping track rising high behind her and a railing at the exit gate\nEVENT — the picture is about this instant, caught mid-way: someone just out of frame has leaned in to whisper something — she has gone still.\nSeason: autumn — October and November, cooling and drier, the days mostly warm and mild.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Alucard from Castlevania: Symphony of the Night, reinterpreted as a long gown with a high leg slit; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Alucard's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: her brows are slammed down in a fierce scowl, her jaw set and her nostrils flared, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/hanoi/fantasy-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "7527ea10400fb0b30a5cde02c66affa941cc81e85175dff48d7ed779b7950d57",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "d6b5461e9172d0b2e64a06db9c397866d3df76da39f79064c3f41f8bfecc2eb9",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "cosplay": {
+   "source": "game",
+   "game": "castlevania_sotn",
+   "character": "Alucard",
+   "cut": "slit_gown",
+   "round": 1,
+   "outfit": {
+    "key": "gc_slit_gown__high_slit_gown",
+    "design": "evening.high_slit_gown",
+    "ko": "하이슬릿 가운",
+    "en": "a long gown with a high leg slit",
+    "features": [
+     "act_evening",
+     "act_train",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "high_slit_gown"
+    }
+   }
+  }
+ },
+ "execution": "city-hanoi-fantasy-4d879",
+ "imported": "2026-12-08",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "d6b5461e9172d0b2e64a06db9c397866d3df76da39f79064c3f41f8bfecc2eb9",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Adult costume portrait with whispering companion and sharp reaction; travel-token prop absent."
+  ],
+  "cause": "Plan or composition deviation, retained without regeneration."
+ },
+ "acceptance": "User authorized upload; no exposure-based regeneration"
+}
