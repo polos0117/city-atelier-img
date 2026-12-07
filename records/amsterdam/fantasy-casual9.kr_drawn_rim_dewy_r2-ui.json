@@ -1,0 +1,162 @@
+{
+ "atelier": "city",
+ "card": "amsterdam",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "amsterdam_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "tweed",
+   "pattern": "check"
+  },
+  "era": "now",
+  "place": "amsterdam_herring_stall",
+  "ofam": "workwear",
+  "item": "ww_safety_vest",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "rear_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "horizon",
+  "time": "commute_pm",
+  "season": "spring",
+  "depth": "deep",
+  "color": "block",
+  "shade": "block_tangerine",
+  "situ": "undone",
+  "expr": "serious",
+  "preset": "stand_rear_3q_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "aloof"
+  },
+  "reaction": {
+   "id": "haughty.stranger.1",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 돌리고 머리 넘김",
+   "en": "she has turned her shoulder to the people around her, chin lifted high, her right hand flicking her hair back over her shoulder",
+   "expr": "cold_smile"
+  }
+ },
+ "file": "amsterdam_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Dutch woman — the personification of Amsterdam — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Amsterdam as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a little painted fish stall by a canal bridge of the capital, silver herring laid out on ice beside bowls of diced onion and small flags of paper.\nAround her, as her world makes them: a silver raw herring held up by its tail, sprinkled with diced white onion; a few silver and gold coins; an embroidered silk pouch on a braided cord.\nSeason: spring — cool, brightening days with the sunniest skies of the year in May, tulips in every window box and the canals sparkling between passing showers.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nOutfit: a reflective safety vest over a fitted long-sleeve top and cargo work trousers — colour-blocked in tangerine, teal and white with a subtle tonal check, bold separate panels of each; every colour reads clearly at first glance; styled with textured tweed weave; right now — she wears her top half undone — the zip or the top buttons open much lower than usual, so the neckline falls open over her collarbones and the inner curve of her chest, the loose edges slipping apart, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters away from the camera, her face turned away with her body too — only her cheek line and the edge of her profile show; camera at her eye level; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she has turned her shoulder to the people around her, chin lifted high, her right hand flicking her hair back over her shoulder. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nLEGS: weight even on both legs.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a single flame-striped tulip — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/amsterdam/fantasy-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "amsterdam",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "amsterdam": {
+    "era": "now",
+    "place": "amsterdam_herring_stall",
+    "ofam": "workwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stand_rear_3q_env",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "rear_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "legs": "stand_relaxed",
+    "gaze": "horizon",
+    "item": "ww_safety_vest",
+    "expr": "serious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "block",
+    "shade": "block_tangerine",
+    "ostyle": {
+     "material": "tweed",
+     "pattern": "check"
+    },
+    "situ": "undone",
+    "time": "commute_pm",
+    "depth": "deep",
+    "season": "spring",
+    "temper": {
+     "base": "haughty",
+     "second": "aloof"
+    },
+    "reaction": {
+     "id": "haughty.stranger.1",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 돌리고 머리 넘김",
+     "en": "she has turned her shoulder to the people around her, chin lifted high, her right hand flicking her hair back over her shoulder",
+     "expr": "cold_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "a7f036cc7066f76f63442c16cc6056faa5dead2ef22d94b6eadc0ffe7734fd47",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "c8133ebbb0f9a955556210510bb8f431a54d9f9e43fdeffd81381a22cf44f7f7",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "retries": [],
+  "note": "No exposure-driven regeneration; original PNG retained in completed checkpoint only"
+ },
+ "execution": "amsterdam-fantasy-f7a861",
+ "imported": "2026-12-07",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "c8133ebbb0f9a955556210510bb8f431a54d9f9e43fdeffd81381a22cf44f7f7",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "동일 성인 여성·코발트 머리·몸 비율 유지, 보이는 팔·다리·손 연결 확인",
+   "운하 곁 청어 노점·양파·생선과 배경 성인들",
+   "표지판에 읽기 어려운 글자 유사 흔적 있음"
+  ],
+  "cause": ""
+ },
+ "acceptance": "User selected world sheet 2 and authorized remaining generation and non-force main updates"
+}
