@@ -1,0 +1,164 @@
+{
+  "atelier": "city",
+  "card": "hanoi",
+  "slot": "casual9",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "hanoi_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "ribbed",
+      "acc": "hair_scarf",
+      "pattern": "stripe"
+    },
+    "era": "now",
+    "place": "sports_studio",
+    "ofam": "active",
+    "item": "ski_set",
+    "posture": "yoga_tree",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "yoga_arms",
+    "left": "yoga_arms",
+    "use": "",
+    "legs": "",
+    "gaze": "horizon",
+    "turn": "front",
+    "time": "commute_am",
+    "season": "tet",
+    "light": "top",
+    "spot": "right_third",
+    "color": "pop",
+    "shade": "camel_burgundy",
+    "expr": "proud",
+    "preset": "yoga_tree_full",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "drowsy",
+      "second": "glutton"
+    },
+    "reaction": {
+      "id": "drowsy.stranger.1",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 젖히고 크게 하품",
+      "en": "she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her",
+      "expr": "exhausted"
+    }
+  },
+  "file": "hanoi_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+  "prompt": "Use the attached image as the reference: the same adult Vietnamese woman — the personification of Hanoi — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Hanoi as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Hanoi with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a mirrored dance, yoga or Pilates studio with a wooden floor\nSeason: Tết, the Lunar New Year — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a fitted ski jacket and padded ski pants — mostly camel with one burgundy piece or trim and a crisp narrow stripe in a lighter tone; the single accent piece stands out clearly at first glance; styled with close-fitting ribbed fabric and a printed scarf tied as a headband, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing in tree pose on a yoga mat — balanced on one leg, the sole of the other foot pressed to her inner calf, both arms raised overhead and open like branches.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: her arms are held exactly as the yoga pose describes, steady and long.\nREACTION: she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a steaming bowl of clear-broth beef noodle soup with long chopsticks resting across it — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-07",
+  "record": "records/hanoi/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "hanoi",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 9,
+    "scenes": {
+      "hanoi": {
+        "era": "now",
+        "place": "sports_studio",
+        "ofam": "active",
+        "treeV": 2,
+        "prop": "",
+        "preset": "yoga_tree_full",
+        "use": "",
+        "posture": "yoga_tree",
+        "support": "none",
+        "frame": "full_body",
+        "body": "front",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "yoga_arms",
+        "left": "yoga_arms",
+        "legs": "",
+        "gaze": "horizon",
+        "item": "ski_set",
+        "expr": "proud",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "pop",
+        "shade": "camel_burgundy",
+        "ostyle": {
+          "material": "ribbed",
+          "acc": "hair_scarf",
+          "pattern": "stripe"
+        },
+        "time": "commute_am",
+        "light": "top",
+        "spot": "right_third",
+        "season": "tet",
+        "turn": "front",
+        "temper": {
+          "base": "drowsy",
+          "second": "glutton"
+        },
+        "reaction": {
+          "id": "drowsy.stranger.1",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "고개 젖히고 크게 하품",
+          "en": "she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her",
+          "expr": "exhausted"
+        }
+      }
+    }
+  },
+  "execution": "city-hanoi-cyberpunk-24737",
+  "imported": "2026-12-08",
+  "acceptance": "User selected sheet 2; authorized all casual images and normal main push",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "83bc26b895bf85a19e49786984d7a75cdf45b2540d755695b98ab142dff73720",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "70d395775544d8179170a32bdf4c788af5b16875c024eaa0e6bb36a590eeae9f",
+    "webp": {
+      "quality": 90,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "retries": []
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "70d395775544d8179170a32bdf4c788af5b16875c024eaa0e6bb36a590eeae9f",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Full figure in tree posture, both arms raised; visible yawn and futuristic practice room.",
+      "Face keeps glossy sheen; outfit is stylized beyond ski clothing.",
+      "Face highlights and smooth rendering deviate from matte-face, visibly painted style requirement."
+    ],
+    "cause": "Reference identity/rendering influences face highlights and some original accessories; specific scene deviations recorded above."
+  }
+}
