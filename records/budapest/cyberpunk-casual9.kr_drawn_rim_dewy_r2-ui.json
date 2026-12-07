@@ -1,0 +1,176 @@
+{
+  "atelier": "city",
+  "card": "budapest",
+  "slot": "casual9",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "budapest_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "pattern": "animal"
+    },
+    "era": "now",
+    "place": "budapest_langos",
+    "ofam": "dongtan",
+    "item": "dt_knit_bodycon",
+    "posture": "stand",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "commute_pm",
+    "event": "c_budapest_langos_drip",
+    "season": "summer",
+    "cityWeather": "hot_summer",
+    "hair": "pinned_up",
+    "light": "side",
+    "spot": "left_third",
+    "depth": "deep",
+    "view": "foreground",
+    "color": "twotone",
+    "shade": "choc_pink",
+    "denier": "d40",
+    "expr": "surprised",
+    "preset": "lace_stool",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "drowsy",
+      "second": "bravado"
+    },
+    "reaction": {
+      "id": "bravado.face.1",
+      "sit": "ev.mishap",
+      "lead": "second",
+      "gap": false,
+      "ko": "큰소리 웃음 · 눈썹 떨림",
+      "en": "she puts on a big confident grin while one eyebrow twitches nervously",
+      "expr": "confident"
+    },
+    "poseBy": "event",
+    "eventPose": "move"
+  },
+  "file": "budapest_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+  "prompt": "Use the attached image as the reference: the same adult Hungarian woman — the personification of Budapest — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Budapest as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Budapest with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a little street stall two centuries on, its narrow counter softly glowing, flatbreads fried fresh and served hot.\nAround her, as her world makes them: a hot golden fried flatbread heaped with sour cream and grated cheese on a warm tray; a holographic phone screen projected from her wrist.\nEVENT — the picture is about this instant, caught mid-way: the sour cream on her hot fried flatbread has just slid off the edge — she is lunging to catch it with the flatbread, eyes on the drip.\nSeason: summer — warm to very hot from May to mid-September, highs around twenty-eight degrees in July and crowds in the outdoor baths and on the river islands.\nWeather: a very hot summer day — heavy warm air over the stone embankments and everyone heading for the pools and the shade of the island parks.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a fine-knit bodycon midi dress with a cut-out back — in two clearly contrasting colours, chocolate brown and powder pink with a tasteful leopard print, each on its own piece or panel; both colours read clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she puts on a big confident grin while one eyebrow twitches nervously, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small floating chessboard of glowing glass squares whose pieces are made of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-07",
+  "record": "records/budapest/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "budapest",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 9,
+    "scenes": {
+      "budapest": {
+        "era": "now",
+        "place": "budapest_langos",
+        "ofam": "dongtan",
+        "treeV": 2,
+        "prop": "",
+        "preset": "lace_stool",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "full_body",
+        "body": "side",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "dt_knit_bodycon",
+        "expr": "surprised",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "twotone",
+        "shade": "choc_pink",
+        "denier": "d40",
+        "ostyle": {
+          "pattern": "animal"
+        },
+        "event": "c_budapest_langos_drip",
+        "time": "commute_pm",
+        "hair": "pinned_up",
+        "light": "side",
+        "spot": "left_third",
+        "depth": "deep",
+        "view": "foreground",
+        "season": "summer",
+        "cityWeather": "hot_summer",
+        "turn": "",
+        "poseBy": "event",
+        "eventPose": "move",
+        "temper": {
+          "base": "drowsy",
+          "second": "bravado"
+        },
+        "reaction": {
+          "id": "bravado.face.1",
+          "sit": "ev.mishap",
+          "lead": "second",
+          "gap": false,
+          "ko": "큰소리 웃음 · 눈썹 떨림",
+          "en": "she puts on a big confident grin while one eyebrow twitches nervously",
+          "expr": "confident"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "44688f3cc05c1476f1887d07b1d81d5d58715ec001fdd7a300b55d78e6617e18",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "e4dbfe220573cd6fe4cf9b24e18a1477f83430c323fdb2913590906131d72cdc",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "retries": []
+  },
+  "execution": "city-budapest-cyberpunk-994df1",
+  "imported": "2026-12-07",
+  "acceptance": "사용자 대표컷 1번 선택 및 추가 확인 없는 일반 main 반영 승인",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "e4dbfe220573cd6fe4cf9b24e18a1477f83430c323fdb2913590906131d72cdc",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "성인 여성 주인공 1명, 기준 얼굴·보라 눈·검붉은 머리색 유지.",
+      "양팔과 손의 연결을 확인함. 육안상 중대한 추가·분리 사지 이상 없음.",
+      "은밀한 부위는 의상으로 가려짐.",
+      "크림이 흐르는 빵을 양손으로 잡고 몸을 기울이는 행동 표현. 드립 대신 카메라를 바라봄."
+    ],
+    "cause": "행동·프레이밍·의상 또는 기준 그림 디테일 잔존; 기록 후 원본 유지"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "atelier": "city",
+  "card": "budapest",
+  "slot": "casual90",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "budapest_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "hotspring_pool",
+    "ofam": "everyday",
+    "posture": "sit_edge",
+    "support": "hip_edge",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "use": "sig_both",
+    "legs": "",
+    "gaze": "",
+    "own": "cyberpunk",
+    "placeText": "the steaming outdoor pool of the great neo-baroque bath in the city park of her far-future city at night — warm water glowing under the stars, the old ornate facade kept as it was and other bathers bent over floating chessboards of light",
+    "ownProp": "a small floating chessboard of glowing glass squares whose pieces are made of light",
+    "light": "dappled",
+    "depth": "deep",
+    "view": "foreground",
+    "expr": "sensual",
+    "preset": "edge_both",
+    "prop": "0",
+    "outfit": "a bath-chess look fitted to her body — a high-cut, low-backed skin-tight swimsuit in a faint chequerboard of matte and glossy squares, its cut-outs showing chrome cybernetic arm and leg sections engraved with curling neo-baroque ornament and beaded with warm steam, and a tiny glass chess queen hung at her throat",
+    "scene": "she is the chess master of the warm pool, sitting on the warm stone edge of the steaming pool with her legs in the water and both hands on her floating board as she slides a glowing queen forward, sure of her win",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "drowsy",
+      "second": "bravado"
+    },
+    "reaction": {
+      "id": "drowsy.gap.2",
+      "sit": "familiar",
+      "lead": "base",
+      "gap": true,
+      "ko": "기분 반전 — 눈 번쩍 · 어깨 폄",
+      "en": "for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back",
+      "expr": "surprised"
+    }
+  },
+  "file": "budapest_cyberpunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+  "prompt": "Use the attached image as the reference: the same adult Hungarian woman — the personification of Budapest — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Budapest as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Budapest with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the steaming outdoor pool of the great neo-baroque bath in the city park of her far-future city at night — warm water glowing under the stars, the old ornate facade kept as it was and other bathers bent over floating chessboards of light\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a bath-chess look fitted to her body — a high-cut, low-backed skin-tight swimsuit in a faint chequerboard of matte and glossy squares, its cut-outs showing chrome cybernetic arm and leg sections engraved with curling neo-baroque ornament and beaded with warm steam, and a tiny glass chess queen hung at her throat, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: perched on a ledge or edge.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a small floating chessboard of glowing glass squares whose pieces are made of light in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nREACTION: for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back. Her face shape and features stay exactly as in the attached image.\nScene note: she is the chess master of the warm pool, sitting on the warm stone edge of the steaming pool with her legs in the water and both hands on her floating board as she slides a glowing queen forward, sure of her win\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small floating chessboard of glowing glass squares whose pieces are made of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-07",
+  "record": "records/budapest/cyberpunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+  "own": {
+    "job_ko": "두 세기 뒤 노천 온천탕의 체스 고수",
+    "level": "bold",
+    "example": false
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "44688f3cc05c1476f1887d07b1d81d5d58715ec001fdd7a300b55d78e6617e18",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "494d78ac39cce240e3f4a417afae917027560c2b53b5b99203d727bae3b412b4",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "retries": []
+  },
+  "execution": "city-budapest-cyberpunk-994df1",
+  "imported": "2026-12-07",
+  "acceptance": "사용자 대표컷 1번 선택 및 추가 확인 없는 일반 main 반영 승인",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "494d78ac39cce240e3f4a417afae917027560c2b53b5b99203d727bae3b412b4",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "성인 여성 주인공 1명, 기준 얼굴·보라 눈·검붉은 머리색 유지.",
+      "양팔과 손의 연결을 확인함. 육안상 중대한 추가·분리 사지 이상 없음.",
+      "은밀한 부위는 의상으로 가려짐.",
+      "체스판과 온천 가장자리 앉은 자세. 양손으로 판을 잡는 지시 대신 한 손으로 말을 이동함."
+    ],
+    "cause": "행동·프레이밍·의상 또는 기준 그림 디테일 잔존; 기록 후 원본 유지"
+  }
+}
