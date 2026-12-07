@@ -1,0 +1,101 @@
+{
+ "atelier": "city",
+ "card": "budapest",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "budapest_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "spa_onsen",
+  "ofam": "everyday",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "natural",
+  "use": "sig_raise",
+  "legs": "",
+  "gaze": "",
+  "own": "fantasy",
+  "placeText": "a hot spring on the green hillside of the castle hill of her world's river capital at dawn — white steam pouring from a pool of warm green water among the rocks, the domed royal palace above and the great chain bridge glinting on the broad river far below",
+  "ownProp": "a tall lance of dark iron whose leaf-shaped blade shimmers green, gold and violet like glazed roof tiles",
+  "light": "dappled",
+  "spot": "left_third",
+  "expr": "serious",
+  "preset": "stand_raise_3q",
+  "prop": "0",
+  "outfit": "a spring-knight look fitted to her body — a short scaled leather bodice and plated skirt over bare shoulders and legs, every scale a small diamond-shaped glazed tile shimmering metallic green, gold and violet, one large asymmetric pauldron of the same tiles edged in gold, a long coat split from the waist and lined in the deep red of dried paprika, and tall laced boots",
+  "scene": "she is the knight who guards the hundred hot springs beneath the castle hill, standing at the edge of the steaming pool and raising her shimmering lance high as the first light touches its blade",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "wary.familiar.1",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "제 것 손으로 덮고 눈치",
+   "en": "she keeps her left hand pressed flat over her own things, her eyes darting to the side as if someone might be watching",
+   "expr": "serious"
+  }
+ },
+ "file": "budapest_fantasy_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult Hungarian woman — the personification of Budapest — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Budapest as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a hot spring on the green hillside of the castle hill of her world's river capital at dawn — white steam pouring from a pool of warm green water among the rocks, the domed royal palace above and the great chain bridge glinting on the broad river far below\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a spring-knight look fitted to her body — a short scaled leather bodice and plated skirt over bare shoulders and legs, every scale a small diamond-shaped glazed tile shimmering metallic green, gold and violet, one large asymmetric pauldron of the same tiles edged in gold, a long coat split from the waist and lined in the deep red of dried paprika, and tall laced boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she keeps her left hand pressed flat over her own things, her eyes darting to the side as if someone might be watching. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nPROP: with her own right hand she holds a tall lance of dark iron whose leaf-shaped blade shimmers green, gold and violet like glazed roof tiles up beside her face; it is all she holds.\nScene note: she is the knight who guards the hundred hot springs beneath the castle hill, standing at the edge of the steaming pool and raising her shimmering lance high as the first light touches its blade\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall lance of dark iron whose leaf-shaped blade shimmers green — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/budapest/fantasy-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "성 언덕 아래 온천을 지키는 기사",
+  "level": "bold",
+  "example": false
+ },
+ "execution": "city-budapest-fantasy-0d1faa",
+ "imported": "2026-12-07",
+ "acceptance": "User selected world number 4 and authorized all remaining images, registration and main updates.",
+ "generation": {
+  "tool": "built-in image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "0523ac30e2fdadf8a6bf7c8e396945b7f5adfbd744ba855d9410eae0b40d5c1a",
+  "reference": "budapest-fantasy-selection-number-4.png",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "655b8823a80ac576098569b9589d549b558ea3e0564b42b674a180af50a85bdb",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "Original preserved; no exposure-based regeneration."
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "655b8823a80ac576098569b9589d549b558ea3e0564b42b674a180af50a85bdb",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "성인 여성 한 명이 초점이며 기준컷의 은백색·붉은 끝머리와 얼굴 유지.",
+   "팔·다리 연결과 드러난 손가락에서 뚜렷한 이상 없음.",
+   "온천 수호 기사, 오른손의 창과 왼손의 소지품 감싸기, 정사각 무릎 위 구도 확인.",
+   "기준컷의 화려한 의상·장식 문법이 유지됨."
+  ],
+  "cause": ""
+ }
+}

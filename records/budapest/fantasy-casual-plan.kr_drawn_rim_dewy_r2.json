@@ -1,0 +1,588 @@
+{
+ "card": "budapest",
+ "world": "fantasy",
+ "seed": 126120704,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:budapest_nouveaubath · lingerie · swimwear · roleplay · cosplay:my_hero_academia/Hawks/slit_gown · situ:wind · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/0d1faab5eb94/usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "budapest_nouveaubath",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "veye_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_seventies",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "block",
+   "shade": "block_mint",
+   "denier": "d40",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "stripe"
+   },
+   "event": "w_fa_glow_petal",
+   "time": "commute_pm",
+   "hair": "pinned_up",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 · 어깨 뺌",
+    "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "evening_penthouse",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "behind_head",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "camera",
+   "item": "lg_harness_body",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "depth": "layered",
+   "season": "spring",
+   "turn": "right",
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "yacht_helm",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_hw_buckle",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "sheer_robe",
+    "pattern": "plain"
+   },
+   "event": "gull_snack",
+   "time": "midday",
+   "season": "summer",
+   "cityWeather": "hot_summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "fiery.face.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈썹 내리꽂고 턱 꽉",
+    "en": "her brows are slammed down in a fierce scowl, her jaw set and her nostrils flared",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "tailor_room",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "lip_touch",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_bunny_jumpsuit",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "time": "commute_am",
+   "light": "two_tone",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "left",
+   "moment": "paint_streak",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_snack",
+   "ofam": "game_cosplay",
+   "item": "gc_slit_gown__high_slit_gown",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_walk",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "my_hero_academia",
+    "character": "Hawks",
+    "cut": "slit_gown",
+    "round": 1,
+    "outfit": {
+     "key": "gc_slit_gown__high_slit_gown",
+     "design": "evening.high_slit_gown",
+     "ko": "하이슬릿 가운",
+     "en": "a long gown with a high leg slit",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "high_slit_gown"
+     }
+    }
+   },
+   "situ": "wind",
+   "time": "dawn",
+   "light": "dappled",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "ride_droptower",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ride_bar_seat",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "bar_both",
+   "left": "bar_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_tech_skirt",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "black_cobalt",
+   "ostyle": {
+    "material": "ribbed",
+    "wear": "half_tuck",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "summer",
+   "cityWeather": "sudden_shower",
+   "turn": "front",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "budapest_icerink",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_square_neck",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "event": "hide_peek",
+   "time": "commute_pm",
+   "light": "top",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "budapest_langos",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sc_harajuku",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "metallic",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "event": "c_budapest_langos_drip",
+   "time": "night_out",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.face.1",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈 가늘게 · 턱 당김",
+    "en": "her eyes have narrowed and her chin has pulled back a little, her brows knitted in suspicion",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "zipline",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_far",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "lines_both",
+   "left": "lines_both",
+   "legs": "harness_dangle",
+   "gaze": "screen_left",
+   "item": "desert_nomad",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "denier": "d60",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "hair": "side_tail",
+   "light": "dappled",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨로 감싸고 경계",
+    "en": "her shoulders are drawn in close around her own things and her chin pulled back, guarded",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a small shop — holds a slender wand of pale yellowish-white spring crystal glowing faintly from within in both hands in front of her",
+    "a steam-driven wave pool — standing balanced on her board",
+    "walking the railed path around a steaming — fans her face with a wide-brimmed straw boater with a striped silk band",
+    "inside a brass diving bell resting on the sea floor — brings a painted enamel mug to her lips",
+    "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — standing",
+    "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+    "a second-hand book stall under an awning on a quiet street — kneeling on the ground",
+    "a sunny harbour jetty — perched on a ledge or edge",
+    "a swim in the Art Nouveau thermal bath at the foot of the hill on the Buda riverside — standing",
+    "a penthouse window wall over the city at night — reclining on her back",
+    "the carved helm of a small sailing ship on a blue sea — perched on a ledge or edge",
+    "a sewing and alteration room with a cutting table — standing",
+    "an amusement-park snack street of striped stalls selling cotton candy — walking",
+    "the seat of a tall carved festival tower-ride paused at the very top — seated on a chair",
+    "skating on the City Park Ice Rink — blows on a clay mug of spiced hot chocolate before a sip",
+    "a hot lángos from a market stall — plays a curved brass horn with a reed mouthpiece and leaf-engraved bell",
+    "a rope slide across a forested gorge — seated in the flight harness high above the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "commute_am",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_harness_body",
+   "gsitu": "free",
+   "recent": [
+    "a small shop — holds a slender wand of pale yellowish-white spring crystal glowing faintly from within in both hands in front of her",
+    "a steam-driven wave pool — standing balanced on her board",
+    "walking the railed path around a steaming — fans her face with a wide-brimmed straw boater with a striped silk band",
+    "inside a brass diving bell resting on the sea floor — brings a painted enamel mug to her lips",
+    "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — standing",
+    "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+    "a second-hand book stall under an awning on a quiet street — kneeling on the ground",
+    "a sunny harbour jetty — perched on a ledge or edge",
+    "a swim in the Art Nouveau thermal bath at the foot of the hill on the Buda riverside — standing",
+    "a penthouse window wall over the city at night — reclining on her back",
+    "the carved helm of a small sailing ship on a blue sea — perched on a ledge or edge",
+    "a sewing and alteration room with a cutting table — standing",
+    "an amusement-park snack street of striped stalls selling cotton candy — walking",
+    "the seat of a tall carved festival tower-ride paused at the very top — seated on a chair",
+    "skating on the City Park Ice Rink — blows on a clay mug of spiced hot chocolate before a sip",
+    "a hot lángos from a market stall — plays a curved brass horn with a reed mouthpiece and leaf-engraved bell",
+    "a rope slide across a forested gorge — seated in the flight harness high above the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "midday",
+   "temper": {
+    "base": "fiery",
+    "second": "wary"
+   }
+  }
+ ]
+}

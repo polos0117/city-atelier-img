@@ -1,0 +1,173 @@
+{
+ "atelier": "city",
+ "card": "budapest",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "budapest_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "ribbed",
+   "wear": "half_tuck",
+   "acc": "square_glasses",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "ride_droptower",
+  "ofam": "streetwear",
+  "item": "sw_tech_skirt",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "bar_both",
+  "left": "bar_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "night_out",
+  "season": "summer",
+  "cityWeather": "sudden_shower",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "pop",
+  "shade": "black_cobalt",
+  "expr": "wistful",
+  "preset": "ride_bar_seat",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "fiery.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "턱 내밀고 렌즈를 노려봄",
+   "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+   "expr": "determined"
+  }
+ },
+ "file": "budapest_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Hungarian woman — the personification of Budapest — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Budapest as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: the seat of a tall carved festival tower-ride paused at the very top, padded bars and the carnival far below\nSeason: summer — warm to very hot from May to mid-September, highs around twenty-eight degrees in July and crowds in the outdoor baths and on the river islands.\nWeather: a sudden heavy shower — dark clouds rolling over the hills and warm rain pouring on the streets before the sun breaks out again.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a nylon wrap mini skirt with buckled side straps, a fitted half-zip top and lug-sole boots — mostly black with one cobalt-blue piece or trim; the single accent piece stands out clearly at first glance; styled with close-fitting ribbed fabric, the top half-tucked at the front and black square-framed glasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands grip the bar in front of her.\nREACTION: she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall lance of dark iron whose leaf-shaped blade shimmers green — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-07",
+ "record": "records/budapest/fantasy-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "budapest",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "budapest": {
+    "era": "now",
+    "place": "ride_droptower",
+    "ofam": "streetwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "ride_bar_seat",
+    "use": "",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "bar_both",
+    "left": "bar_both",
+    "legs": "",
+    "gaze": "camera",
+    "item": "sw_tech_skirt",
+    "expr": "wistful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "pop",
+    "shade": "black_cobalt",
+    "ostyle": {
+     "material": "ribbed",
+     "wear": "half_tuck",
+     "acc": "square_glasses",
+     "pattern": "plain"
+    },
+    "time": "night_out",
+    "light": "side",
+    "spot": "right_third",
+    "depth": "deep",
+    "season": "summer",
+    "cityWeather": "sudden_shower",
+    "turn": "front",
+    "temper": {
+     "base": "fiery",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "fiery.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "턱 내밀고 렌즈를 노려봄",
+     "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+     "expr": "determined"
+    }
+   }
+  }
+ },
+ "execution": "city-budapest-fantasy-0d1faa",
+ "imported": "2026-12-07",
+ "acceptance": "User selected world number 4 and authorized all remaining images, registration and main updates.",
+ "generation": {
+  "tool": "built-in image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "0523ac30e2fdadf8a6bf7c8e396945b7f5adfbd744ba855d9410eae0b40d5c1a",
+  "reference": "budapest-fantasy-selection-number-4.png",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "6b84c8fcdee16dcaac0f8987d02f18c456ba3123631dacfcecc837240d398f8b",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "Original preserved; no exposure-based regeneration."
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "6b84c8fcdee16dcaac0f8987d02f18c456ba3123631dacfcecc837240d398f8b",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "성인 여성 한 명이 초점이며 기준컷의 은백색·붉은 끝머리와 얼굴 유지.",
+   "팔·다리 연결과 드러난 손가락에서 뚜렷한 이상 없음.",
+   "정사각 상반신, 안경과 두 손의 안전바 파지 확인.",
+   "청색 옷에 자수·버클이 강하고 계획 외 비가 표현됨."
+  ],
+  "cause": "의상·프레이밍·행동 일부가 계획 글과 다름. 관찰 기록을 남기고 원본 보존."
+ }
+}
