@@ -1,0 +1,165 @@
+{
+  "atelier": "city",
+  "card": "berlin",
+  "slot": "casual2",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "berlin_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "cyber_clinic",
+    "ofam": "lingerie",
+    "item": "lg_sheer_tulle_cape",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "rear_3q",
+    "head": "with_body",
+    "camera": "floor",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "time": "commute_am",
+    "event": "yarn_tangle",
+    "season": "winter",
+    "spot": "low_small",
+    "color": "metallic",
+    "expr": "mildly_annoyed",
+    "preset": "stand_rear_3q_env",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "low",
+      "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "temper": {
+      "base": "aloof",
+      "second": "drowsy"
+    },
+    "reaction": {
+      "id": "aloof.face.1",
+      "sit": "ev.mishap",
+      "lead": "base",
+      "gap": false,
+      "ko": "무심한 얼굴 · 눈 비낌",
+      "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+      "expr": "bored"
+    },
+    "poseBy": "event"
+  },
+  "file": "berlin_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+  "prompt": "Use the attached image as the reference: the same adult German woman — the personification of Berlin — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Berlin as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Berlin with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a cramped cyber-clinic — a reclining treatment chair, robotic arms and screens of body scans\nEVENT — the picture is about this instant, caught mid-way: her knitting has just come apart into a huge tangle — loops of yarn around her wrists and knees, a needle sticking out, as she hunts for the loose end.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work.\nOutfit: a lingerie set under a short sheer tulle cape tied at the throat — in a metallic finish such as champagne gold, rose gold, liquid silver or gunmetal; the outfit colour reads clearly at first glance, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is small in the lower part of the frame, the place rising above her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a translucent record disc of light whose spiralling grooves pulse with the beat — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-07",
+  "record": "records/berlin/cyberpunk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "berlin",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 2,
+    "scenes": {
+      "berlin": {
+        "era": "now",
+        "place": "cyber_clinic",
+        "ofam": "lingerie",
+        "treeV": 2,
+        "prop": "",
+        "preset": "stand_rear_3q_env",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "environmental",
+        "body": "rear_3q",
+        "head": "with_body",
+        "camera": "floor",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "lg_sheer_tulle_cape",
+        "expr": "mildly_annoyed",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "low",
+          "action_level": "mostly active"
+        },
+        "aspect": "3:2",
+        "unlocked": [],
+        "color": "metallic",
+        "event": "yarn_tangle",
+        "time": "commute_am",
+        "spot": "low_small",
+        "season": "winter",
+        "poseBy": "event",
+        "temper": {
+          "base": "aloof",
+          "second": "drowsy"
+        },
+        "reaction": {
+          "id": "aloof.face.1",
+          "sit": "ev.mishap",
+          "lead": "base",
+          "gap": false,
+          "ko": "무심한 얼굴 · 눈 비낌",
+          "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+          "expr": "bored"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "295d3c7cd59c81a1096962cc581dad5f60fbf3ef91215a5c99f2a1b5f726838c",
+    "size": [
+      1536,
+      1024
+    ],
+    "png_sha256": "6096a91cdd13fb8d9de85fbefaf58ada4773915d51f4629eb3c91df9565b2154",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "note": "원본 PNG 보존; Git에는 WebP만 등록",
+    "retries": [
+      {
+        "n": 1,
+        "exposure": "bold",
+        "result": "filtered",
+        "request_id": "84d4b9a2-ea58-469f-9121-630bbf2e0968"
+      },
+      {
+        "n": 2,
+        "exposure": "low",
+        "result": "ok",
+        "png_sha256": "6096a91cdd13fb8d9de85fbefaf58ada4773915d51f4629eb3c91df9565b2154"
+      }
+    ]
+  },
+  "execution": "city-berlin-cyberpunk-5d402892",
+  "imported": "2026-12-07",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "6096a91cdd13fb8d9de85fbefaf58ada4773915d51f4629eb3c91df9565b2154",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "실타래를 양손으로 풀며 미래 클리닉 바닥에 앉음",
+      "원계획 서기 대신 앉기; low 설정의 대부분 가림은 반영이 약함",
+      "선택 5번과 동일 얼굴·눈·은색 머리 기준으로 확인; 생성 원본 보존"
+    ],
+    "cause": "원계획 서기 대신 앉기; low 설정의 대부분 가림은 반영이 약함"
+  },
+  "acceptance": "사용자 대표 5번 선택 및 일반 main 반영 승인"
+}
