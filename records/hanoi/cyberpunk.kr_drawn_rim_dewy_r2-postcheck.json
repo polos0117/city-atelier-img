@@ -1,0 +1,13 @@
+{
+  "execution": "city-hanoi-cyberpunk-24737",
+  "reviewer": "gpt",
+  "checked_at_kst": "2026-12-08",
+  "initial_bundle_check": "passed against available local Hanoi records before generation",
+  "latest_records_check": "3 cross-world overlaps after synchronizing newer Hanoi records",
+  "observations": [
+    "casual1 hair_close pose recommendation also used by another world/bundle",
+    "casual7 hanoi_bridge_walk with everyday family also used by another world/bundle",
+    "casual7 everyday/trench_coat also used by another world/bundle"
+  ],
+  "action": "Preserve completed generated images and original QA records; no arbitrary regeneration; supplement records with these late cross-world overlap findings."
+}
