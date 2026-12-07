@@ -1,0 +1,552 @@
+{
+ "card": "gyeongju",
+ "world": "cyberpunk",
+ "seed": 616908720,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:gyeongju_hanok_village · lingerie · swimwear · roleplay · cosplay:marvel_endgame/Gamora/faithful · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../gyeongju-cyberpunk/usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "gyeongju_hanok_village",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hanbok_formal",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "ostyle": {
+    "material": "embroidery",
+    "pattern": "plain"
+   },
+   "event": "qt_strand_tuck",
+   "time": "night_out",
+   "hair": "hairband",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "mischievous.gap.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 들킨 얼굴",
+    "en": "for once she is the one caught out: her shoulders hunched, her eyes wide and guilty",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "home_closet",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_low_squat",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "low_shelf",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "item": "lg_couture_peplum",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "commute_am",
+   "hair": "one_side",
+   "depth": "deep",
+   "season": "jangma",
+   "turn": "right",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "orbit_cupola",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_glass_planet",
+   "use": "",
+   "posture": "float_cross",
+   "support": "zero_g",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_resort_cape",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "light": "dappled",
+   "spot": "right_third",
+   "depth": "layered",
+   "view": "glass_space",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.familiar.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "트로피처럼 듦 · 웃음 흔들",
+    "en": "she holds up her own thing in her right hand like a trophy, her chin high, while her smile wobbles a little",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "sky_dome",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_teacher_sculpt",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "wear_uni_pen_ear",
+   "time": "past_midnight",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "다 계획이었다는 듯 가슴 폄",
+    "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "item": "gc_faithful",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "marvel_endgame",
+    "character": "Gamora",
+    "cut": "faithful",
+    "round": 1
+   },
+   "time": "commute_pm",
+   "season": "summer",
+   "turn": "front",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "mischievous.camera.4+bravado.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "비밀 나누듯 비뚜름한 웃음 · 어깨 옆 주먹 불끈",
+    "en": "she flashes the lens a sly sideways smirk with one eyebrow cocked, as if sharing a secret; her right hand flexes into a fist held up by her shoulder",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "orbit_berth",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_hair_tuck",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cs_flamenco_leotard",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "denier": "d60",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "situ": "strap",
+   "hair": "messy_bun",
+   "light": "side",
+   "season": "summer",
+   "turn": "right",
+   "moment": "zg_droplets",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "gyeongju_mound_park",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "unitard",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "wear_dance_shoe_sew",
+   "time": "dawn",
+   "hair": "pinned_up",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "gyeongju_harbour_seafood",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sundress_backless",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "material": "sheer_layer",
+    "layer": "shawl",
+    "acc": "hat_on_back",
+    "pattern": "plain"
+   },
+   "event": "c_gyeongju_sea_squirt",
+   "time": "midday",
+   "light": "back",
+   "spot": "low_small",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "bakery_kitchen",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "egyptian_linen",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "bangles"
+   },
+   "time": "dawn",
+   "season": "jangma"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a small shop — holds a slender wand of pale yellowish-white spring crystal glowing faintly from within in both hands in front of her",
+    "a steam-driven wave pool — standing balanced on her board",
+    "walking the railed path around a steaming — fans her face with a wide-brimmed straw boater with a striped silk band",
+    "inside a brass diving bell resting on the sea floor — brings a painted enamel mug to her lips",
+    "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — standing",
+    "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+    "a second-hand book stall under an awning on a quiet street — kneeling on the ground",
+    "a sunny harbour jetty — perched on a ledge or edge",
+    "strolling the lanes of a village of tiled-roof traditional houses by the stream — standing",
+    "a walk-in closet with open shelves — crouching down low",
+    "a domed observation cupola at the top of the city's orbital elevator — floating cross-legged in mid-air as if seated on nothing",
+    "a park under a giant dome whose ceiling shows a projected blue sky — sitting on the ground",
+    "an escape room dressed as an old study — standing and leaning her upper body forward toward the camera from the hips",
+    "a narrow capsule berth at the orbital elevator's top station — floating weightless in mid-air with nothing beneath her",
+    "walking the quiet paths of a park where great round grass-covered mounds rise like soft green hills — tips up the front brim of a wide-brimmed sun hat of glossy woven fibre-optic straw",
+    "a seafood meal at a harbour-front restaurant in a small east-coast fishing town — perched on a ledge or edge",
+    "a small bakery workroom with a floury wooden worktable and warm ovens — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_resort_cape",
+   "gsitu": "free",
+   "recent": [
+    "a small shop — holds a slender wand of pale yellowish-white spring crystal glowing faintly from within in both hands in front of her",
+    "a steam-driven wave pool — standing balanced on her board",
+    "walking the railed path around a steaming — fans her face with a wide-brimmed straw boater with a striped silk band",
+    "inside a brass diving bell resting on the sea floor — brings a painted enamel mug to her lips",
+    "climbing the steep stone steps of a small hill at the city's edge at sunset for the view of the tall tower and the city lighting up — standing",
+    "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+    "a second-hand book stall under an awning on a quiet street — kneeling on the ground",
+    "a sunny harbour jetty — perched on a ledge or edge",
+    "strolling the lanes of a village of tiled-roof traditional houses by the stream — standing",
+    "a walk-in closet with open shelves — crouching down low",
+    "a domed observation cupola at the top of the city's orbital elevator — floating cross-legged in mid-air as if seated on nothing",
+    "a park under a giant dome whose ceiling shows a projected blue sky — sitting on the ground",
+    "an escape room dressed as an old study — standing and leaning her upper body forward toward the camera from the hips",
+    "a narrow capsule berth at the orbital elevator's top station — floating weightless in mid-air with nothing beneath her",
+    "walking the quiet paths of a park where great round grass-covered mounds rise like soft green hills — tips up the front brim of a wide-brimmed sun hat of glossy woven fibre-optic straw",
+    "a seafood meal at a harbour-front restaurant in a small east-coast fishing town — perched on a ledge or edge",
+    "a small bakery workroom with a floury wooden worktable and warm ovens — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "past_midnight",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   }
+  }
+ ]
+}
