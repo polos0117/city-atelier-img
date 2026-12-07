@@ -27,7 +27,7 @@
   {
    "key": "lisbon_cyberpunk",
    "execution": "lisbon-cyberpunk-dd194-20261207",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-07T00:33:32.135Z",
    "date_kst": "2026-12-07",
    "date_utc": "2026-12-07",
@@ -45,7 +45,7 @@
     "lisbon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "lisbon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
    ],
-   "stage": "awaiting_world_selection",
+   "stage": "complete",
    "world_candidates": 6,
    "selection_sheet": {
     "library_file_id": "libfile_f8f7599aa1d08191835102af5113bd15",
@@ -55,7 +55,28 @@
     "library_file_id": "libfile_10a803892b6881919e25c2d085658d9d",
     "name": "lisbon-cyberpunk-checkpoint.zip"
    },
-   "note": "Six world candidates generated once; awaiting user choice 1–6. Preserve originals; no exposure-driven regeneration. Final selected-image upload and automatic dex registration follow choice."
+   "note": "Representative 2 and all 12 casual/own files registered; 13 thumbnails verified. Only own-cut arm error retried once with unchanged prompt/reference.",
+   "done_at": "2026-12-07T01:02:56.533Z",
+   "done_by": "lisbon-cyberpunk-dd194-20261207",
+   "selected_candidate": 2,
+   "design": "ours1",
+   "completed": {
+    "world": 1,
+    "casual": 11,
+    "own": 1
+   },
+   "workflow": {
+    "thumbs": 47726062705,
+    "registration": 47726173656
+   },
+   "overview": {
+    "library_file_id": "libfile_5fc2c287421c8191810ae7931584b69d",
+    "name": "lisbon-cyberpunk-casual-overview.jpg"
+   },
+   "completed_checkpoint": {
+    "library_file_id": "libfile_1c5c1a2598348191b666d4576ea50235",
+    "name": "lisbon-cyberpunk-completed-checkpoint.zip"
+   }
   }
  ]
 }
