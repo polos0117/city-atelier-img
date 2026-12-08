@@ -1,5 +1,25 @@
 {
  "key": "osaka_cyberpunk",
+ "status": "working",
+ "commit": "6347d444dd38e2a41ca95031dcbe4a0add1fda3d",
+ "missing": [
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
+  "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
+ ]
+}
+19562dafa06998d30a887e995510313c94584d89
+{
+ "key": "osaka_cyberpunk",
  "runs": [
   {
    "key": "osaka_cyberpunk",
@@ -24,6 +44,28 @@
    "done_at": "2026-11-29T11:52:35.483Z",
    "done_by": "city-osaka-cyberpunk-5f604",
    "registration_commit": "5a07fc1910cda819a63d9813b0830d3d9b1fafad"
+  },
+  {
+   "key": "osaka_cyberpunk",
+   "execution": "city-osaka-cyberpunk-r2-20261208-b9ab",
+   "status": "working",
+   "claimed_at": "2026-12-08T01:39:54.166Z",
+   "date_kst": "2026-12-08",
+   "date_utc": "2026-12-08",
+   "missing": [
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
+    "osaka_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
+   ]
   }
  ]
 }
