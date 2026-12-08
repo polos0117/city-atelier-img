@@ -1,0 +1,562 @@
+{
+ "card": "neworleans",
+ "world": "fantasy",
+ "seed": 806673,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:neworleans_steamboat_cruise · lingerie · swimwear · roleplay · cosplay:frieren/Frieren/slit_gown · situ:sleeves_up · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "neworleans_steamboat_cruise",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "bowling_shirt_dress",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "ostyle": {
+    "material": "knit",
+    "wear": "sleeves_up",
+    "layer": "vest",
+    "acc": "fedora",
+    "pattern": "check"
+   },
+   "time": "midday",
+   "hair": "tied",
+   "light": "side",
+   "season": "winter",
+   "cityWeather": "rare_snow",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "isle_edge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_orb",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "conjure_orb",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "cotton_set",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "choker",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "hair": "pinned_up",
+   "season": "spring",
+   "cityWeather": "warm_clear",
+   "turn": "right",
+   "moment": "petals_rise",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 고집",
+    "en": "her chin juts out and her shoulders are squared over her own things, unwilling to be told how to do it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "potion_lab",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "boyshort_swim",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "boyfriend_shirt",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "hair": "twin_tails",
+   "season": "autumn",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.familiar.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "제 것 꽉 · 턱 내밂",
+    "en": "she grips her own thing tightly in her right hand, her chin jutted out as if someone might try to take it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "neworleans_carnival_parade",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_librarian_bodysuit",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "green_ivory",
+   "denier": "d80",
+   "event": "c_neworleans_bead_catch",
+   "time": "night_out",
+   "season": "winter",
+   "cityWeather": "mild_winter",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "night_karaoke",
+   "ofam": "game_cosplay",
+   "item": "gc_slit_gown__tango_dress",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "lip_touch",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "frieren",
+    "character": "Frieren",
+    "cut": "slit_gown",
+    "round": 1,
+    "outfit": {
+     "key": "gc_slit_gown__tango_dress",
+     "design": "costume.tango_dress",
+     "ko": "탱고 드레스",
+     "en": "a backless high-slit tango dress",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "tango_dress"
+     }
+    }
+   },
+   "time": "past_midnight",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "neworleans_french_market",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_lookback",
+   "use": "bag_carry",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_pause",
+   "gaze": "camera",
+   "item": "thin_blouse_skirt",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "material": "satin",
+    "pattern": "paisley"
+   },
+   "situ": "sleeves_up",
+   "time": "commute_am",
+   "light": "dappled",
+   "depth": "deep",
+   "season": "spring",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "carriage_ride",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "bouquet_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "at_prop",
+   "item": "cinema_date",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "denier": "d40",
+   "ostyle": {
+    "fit": "oversized_cropped",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "hair": "half_up",
+   "light": "back",
+   "season": "summer",
+   "cityWeather": "muggy_heat",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "fiery.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "돌아서서 손가락으로 따짐",
+    "en": "she has rounded on someone just out of frame, her left hand jabbing a finger at them, her shoulders pushed forward",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "neworleans_streetcar_ride",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_chore_jacket",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "denier": "d60",
+   "ostyle": {
+    "material": "tweed",
+    "acc": "belt",
+    "pattern": "plain"
+   },
+   "event": "wear_tool_tape",
+   "time": "midday",
+   "light": "two_tone",
+   "depth": "layered",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "neworleans_garden_district",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ski_suit",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "event": "wear_ski_goggle_ring",
+   "time": "commute_pm",
+   "hair": "down",
+   "light": "dappled",
+   "spot": "low_small",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a cruise on the Mississippi aboard a sternwheel steamboat — standing",
+    "the grassy edge of a floating island high in the sky — standing",
+    "an alchemist's potion workshop — standing",
+    "catching throws at a Mardi Gras parade — holds an ice cream cone at chest height",
+    "a private karaoke room with spinning coloured lights — standing",
+    "browsing the French Market along the river — carries a woven willow basket at her side",
+    "the cushioned seat of an open carriage on a park road — holds a small bouquet at chest height",
+    "riding the green streetcar on the oldest continuously operating streetcar line in the world — standing and leaning her upper body forward toward the camera from the hips",
+    "strolling the Garden District past one of the best-preserved collections of historic mansions in the South — holds a leather-bound book with gilt edges closed against her chest"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night_out",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "cotton_set",
+   "gsitu": "free",
+   "recent": [
+    "a cruise on the Mississippi aboard a sternwheel steamboat — standing",
+    "the grassy edge of a floating island high in the sky — standing",
+    "an alchemist's potion workshop — standing",
+    "catching throws at a Mardi Gras parade — holds an ice cream cone at chest height",
+    "a private karaoke room with spinning coloured lights — standing",
+    "browsing the French Market along the river — carries a woven willow basket at her side",
+    "the cushioned seat of an open carriage on a park road — holds a small bouquet at chest height",
+    "riding the green streetcar on the oldest continuously operating streetcar line in the world — standing and leaning her upper body forward toward the camera from the hips",
+    "strolling the Garden District past one of the best-preserved collections of historic mansions in the South — holds a leather-bound book with gilt edges closed against her chest"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "temper": {
+    "base": "fiery",
+    "second": "defiant"
+   }
+  }
+ ]
+}
