@@ -1,0 +1,579 @@
+{
+ "card": "osaka",
+ "world": "fantasy",
+ "seed": 2026120803,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:osaka_okonomiyaki_teppan · lingerie · swimwear · roleplay · cosplay:dark_souls/the Chosen Undead in Elite Knight armour/crop_set · situ:sheer_light · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../osaka-usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "osaka_okonomiyaki_teppan",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "y2k_lowrise",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "material": "tweed",
+    "wear": "half_tuck",
+    "layer": "vest",
+    "acc": "belt",
+    "pattern": "floral"
+   },
+   "event": "c_osaka_takoyaki_flip",
+   "time": "midday",
+   "hair": "tied",
+   "light": "top",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "backstage_dressing",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "bouquet_wrap",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_out_bralette_suit",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "time": "commute_pm",
+   "light": "low_warm",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "right",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.familiar.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크려 몰아치듯",
+    "en": "she hunches over her task with her shoulders bunched, going at it faster than it needs",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "moon_glade",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_drape_twist",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "material": "textured_swim",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "light": "side",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.camera.4+tenacious.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림 · 쥔 것을 하얗게 움켜쥠",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over; her right hand keeps a white-knuckled grip on what she was holding",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bus_stop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_low",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_diner_waitress_sculpt",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "layer": "stockings_garter",
+    "pattern": "plain"
+   },
+   "event": "snowball_ambush",
+   "time": "dawn",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "",
+   "cityWeather": "rare_snow",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "item": "gc_crop_set__halter_shorts",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "dark_souls",
+    "character": "the Chosen Undead in Elite Knight armour",
+    "cut": "crop_set",
+    "round": 1,
+    "outfit": {
+     "key": "gc_crop_set__halter_shorts",
+     "design": "everyday.halter_shorts",
+     "ko": "홀터 탑 + 짧은 반바지",
+     "en": "a halter top and short shorts",
+     "features": [
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "halter_shorts"
+     }
+    }
+   },
+   "event": "qt_cold_cup_cheek",
+   "time": "commute_am",
+   "light": "dappled",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 이글 · 이 드러냄",
+    "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "osaka_namba_theatre",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "kimono_formal",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "event": "qt_strand_tuck",
+   "time": "night_out",
+   "light": "low_warm",
+   "season": "tsuyu",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.face.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈썹 내리꽂고 턱 꽉",
+    "en": "her brows are slammed down in a fierce scowl, her jaw set and her nostrils flared",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "water_indoor_pool",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "cs_jazz_leotard_cape_layer",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "situ": "sheer_light",
+   "time": "midday",
+   "light": "back",
+   "season": "winter",
+   "turn": "right",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "sup_cove",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ac_running_singlet",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "hair": "hairband",
+   "light": "dappled",
+   "season": "spring",
+   "turn": "front",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "water_dive_pool",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "egyptian_linen",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "black_camel",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "time": "commute_pm",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "front",
+   "moment": "water_trail",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an art or pottery studio of easels — holds a hundred-petalled pink lotus on its long stem in both hands in front of her",
+    "out for an early walk on the willow-lined shore of the small green-water lake at the heart of the old city — perched on a ledge or edge",
+    "a roller rink under coloured lights — standing",
+    "the front row of a fashion show beside a lit runway — seated on a chair",
+    "the stands of a baseball stadium on a summer evening — standing",
+    "an escape room dressed as an old study — standing",
+    "a night-train sleeper compartment with a narrow berth — standing",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — unrolls a rolled blueprint in both hands",
+    "sitting at a restaurant table with a built-in hot iron griddle — standing",
+    "a backstage dressing room with a bulb-lit mirror — straightens the wrapping paper around a small bouquet",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing and leaning her upper body forward toward the camera from the hips",
+    "a bus shelter on a quiet street — standing and leaning her upper body forward toward the camera from the hips",
+    "the plaza at the foot of a roller coaster — plays a carved wooden fiddle and its bow",
+    "an evening at a theatre near Namba station — lifts a painted silk folding fan open to just below her eyes",
+    "an indoor lap pool with lane ropes — perched on a ledge or edge",
+    "a glassy turquoise cove in the morning — swimming breaststroke",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_out_bralette_suit",
+   "gsitu": "free",
+   "recent": [
+    "an art or pottery studio of easels — holds a hundred-petalled pink lotus on its long stem in both hands in front of her",
+    "out for an early walk on the willow-lined shore of the small green-water lake at the heart of the old city — perched on a ledge or edge",
+    "a roller rink under coloured lights — standing",
+    "the front row of a fashion show beside a lit runway — seated on a chair",
+    "the stands of a baseball stadium on a summer evening — standing",
+    "an escape room dressed as an old study — standing",
+    "a night-train sleeper compartment with a narrow berth — standing",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — unrolls a rolled blueprint in both hands",
+    "sitting at a restaurant table with a built-in hot iron griddle — standing",
+    "a backstage dressing room with a bulb-lit mirror — straightens the wrapping paper around a small bouquet",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing and leaning her upper body forward toward the camera from the hips",
+    "a bus shelter on a quiet street — standing and leaning her upper body forward toward the camera from the hips",
+    "the plaza at the foot of a roller coaster — plays a carved wooden fiddle and its bow",
+    "an evening at a theatre near Namba station — lifts a painted silk folding fan open to just below her eyes",
+    "an indoor lap pool with lane ropes — perched on a ledge or edge",
+    "a glassy turquoise cove in the morning — swimming breaststroke",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "commute_am",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
