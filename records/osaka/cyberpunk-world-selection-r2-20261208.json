@@ -1,0 +1,152 @@
+{
+  "city": "osaka",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "execution": "city-osaka-cyberpunk-r2-20261208-b9ab",
+  "status": "awaiting_user_selection",
+  "sheet_size": [
+    6144,
+    1664
+  ],
+  "date_kst": "2026-12-08",
+  "generation_tool": "image_gen",
+  "items": [
+    {
+      "number": 1,
+      "world": "cyberpunk",
+      "design": "ours1",
+      "file": "cyberpunk-01.webp",
+      "source_png_sha256": "1784a5c822acb5149a24ccc8ee6d30ba3c0d1131af4cf73dbad3a45360ad77c1",
+      "webp_sha256": "40cda8e9ab055229219c7d617b7196bfc53ab01adb79103595094cb88a6952c8",
+      "prompt_file": "cyberpunk-prompt.txt",
+      "qa": {
+        "anatomy": "ok",
+        "observations": [
+          "Full figure and both feet within frame.",
+          "Two arms and two legs; no obvious limb disconnection.",
+          "Heated griddle spatulas and hemispherical griddle cells visible.",
+          "Flying traffic and sky rings support far-future canal setting.",
+          "Rendering is smoother and more glossy than requested visible 2D brushwork.",
+          "Spatulas hang side by side rather than crossed."
+        ],
+        "passed": false,
+        "cause": "Style/prop arrangement differs; preserved for user selection without regeneration."
+      }
+    },
+    {
+      "number": 2,
+      "world": "cyberpunk",
+      "design": "ours1",
+      "file": "cyberpunk-02.webp",
+      "source_png_sha256": "733bb86c594e323d2c7f97ffb793e7391a1259854affecb80826290fe2fab60e",
+      "webp_sha256": "af8303718dfb838ddf5f7013cbe0e4ccff71cef10ce5a507fa42260627de746f",
+      "prompt_file": "cyberpunk-prompt.txt",
+      "qa": {
+        "anatomy": "ok",
+        "observations": [
+          "Full figure and both feet within frame.",
+          "Two arms and two legs; no obvious limb disconnection.",
+          "Heated griddle spatulas and hemispherical griddle cells visible.",
+          "Flying traffic and sky rings support far-future canal setting.",
+          "Rendering is smoother and more glossy than requested visible 2D brushwork.",
+          "Spatulas hang side by side rather than crossed."
+        ],
+        "passed": false,
+        "cause": "Style/prop arrangement differs; preserved for user selection without regeneration."
+      }
+    },
+    {
+      "number": 3,
+      "world": "cyberpunk",
+      "design": "ours2",
+      "file": "cyberpunk-03.webp",
+      "source_png_sha256": "1845bd0b8d7ca86da52318363b2c920d910254d7b31709268170d281bc85a78b",
+      "webp_sha256": "29828f793b53ff0d8bd263fca337bda7277487236e4dd85b8c5ce31d26dea921",
+      "prompt_file": "cyberpunk-prompt2.txt",
+      "qa": {
+        "anatomy": "ok",
+        "observations": [
+          "Full figure and both feet within frame.",
+          "Two arms and two legs; no obvious limb disconnection.",
+          "Heated griddle spatulas and hemispherical griddle cells visible.",
+          "Flying traffic and sky rings support far-future canal setting.",
+          "Rendering is smoother and more glossy than requested visible 2D brushwork.",
+          "Spatulas hang side by side rather than crossed.",
+          "Rigid capsule mini dress interpreted as fitted minidress with open neckline."
+        ],
+        "passed": false,
+        "cause": "Style/prop arrangement differs; preserved for user selection without regeneration."
+      }
+    },
+    {
+      "number": 4,
+      "world": "cyberpunk",
+      "design": "ours2",
+      "file": "cyberpunk-04.webp",
+      "source_png_sha256": "6c5590b570ac6927182779930bc500fbab8548242510f838f67f0802c1f06e96",
+      "webp_sha256": "b73d1200205f9812bbd7023261ef7aefbdf46b52c70f523e4d0cf7940dc92e71",
+      "prompt_file": "cyberpunk-prompt2.txt",
+      "qa": {
+        "anatomy": "ok",
+        "observations": [
+          "Full figure and both feet within frame.",
+          "Two arms and two legs; no obvious limb disconnection.",
+          "Heated griddle spatulas and hemispherical griddle cells visible.",
+          "Flying traffic and sky rings support far-future canal setting.",
+          "Rendering is smoother and more glossy than requested visible 2D brushwork.",
+          "Spatulas hang side by side rather than crossed.",
+          "Rigid capsule mini dress interpreted as fitted minidress with open neckline."
+        ],
+        "passed": false,
+        "cause": "Style/prop arrangement differs; preserved for user selection without regeneration."
+      }
+    },
+    {
+      "number": 5,
+      "world": "cyberpunk",
+      "design": "gpt1",
+      "file": "cyberpunk-05.webp",
+      "source_png_sha256": "ea3777ded96ca2c03cb764ea2859344251f8e40db45f74d523959149056770f0",
+      "webp_sha256": "f8ba9a4a35eab2f8092ac49a7e92342761d5ab7358d7f9328f10c8db9255a6ad",
+      "prompt_file": "cyberpunk-gpt1.txt",
+      "qa": {
+        "anatomy": "ok",
+        "observations": [
+          "Full figure and both feet within frame.",
+          "Two arms and two legs; no obvious limb disconnection.",
+          "Heated griddle spatulas and hemispherical griddle cells visible.",
+          "Flying traffic and sky rings support far-future canal setting.",
+          "Rendering is smoother and more glossy than requested visible 2D brushwork.",
+          "Spatulas hang side by side rather than crossed."
+        ],
+        "passed": false,
+        "cause": "Style/prop arrangement differs; preserved for user selection without regeneration."
+      }
+    },
+    {
+      "number": 6,
+      "world": "cyberpunk",
+      "design": "gpt2",
+      "file": "cyberpunk-06.webp",
+      "source_png_sha256": "aea9fd70f2761ff9de21d5a71016bd537fd53d2486954c1d8127ea732837b5bf",
+      "webp_sha256": "be9555e9a190ef99c2dff22653489b58e7a98b252cd4d7c08d529e93e1f7ce78",
+      "prompt_file": "cyberpunk-gpt2.txt",
+      "qa": {
+        "anatomy": "ok",
+        "observations": [
+          "Full figure and both feet within frame.",
+          "Two arms and two legs; no obvious limb disconnection.",
+          "Heated griddle spatulas and hemispherical griddle cells visible.",
+          "Flying traffic and sky rings support far-future canal setting.",
+          "Rendering is smoother and more glossy than requested visible 2D brushwork.",
+          "Spatulas hang side by side rather than crossed.",
+          "Wide trouser silhouette is partly obscured and reads as skirt-like flowing fabric."
+        ],
+        "passed": false,
+        "cause": "Style/prop arrangement differs; preserved for user selection without regeneration."
+      }
+    }
+  ],
+  "next_step": "User chooses 1–6; then register only the selected world image and continue casual cuts.",
+  "git_note": "CLI push lacks credentials; GitHub connector used for non-force main updates. Shared Git object stores and isolated sparse worktrees reused."
+}
