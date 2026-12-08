@@ -1,0 +1,228 @@
+{
+ "atelier": "city",
+ "card": "jaipur",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "jaipur_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_event",
+  "ofam": "game_cosplay",
+  "item": "gc_sporty__sprint_kit",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "camera_shoot",
+  "kind": "both",
+  "legs": "knees_together",
+  "gaze": "",
+  "turn": "left",
+  "time": "commute_am",
+  "season": "winter",
+  "light": "top",
+  "cosplay": {
+   "source": "game",
+   "game": "league_of_legends",
+   "character": "Fiora",
+   "cut": "sporty",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sporty__sprint_kit",
+    "design": "active.sprint_kit",
+    "ko": "육상 차림",
+    "en": "a sprint crop top and briefs",
+    "features": [
+     "act_active",
+     "act_run",
+     "allure",
+     "cleavage",
+     "sportswear"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "active",
+     "item": "sprint_kit"
+    }
+   }
+  },
+  "expr": "",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "curious",
+   "second": "aloof"
+  },
+  "reaction": {
+   "id": "aloof.face.2",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "옆눈질 한 번 · 입 그대로",
+   "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+   "expr": "unimpressed"
+  }
+ },
+ "file": "jaipur_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Indian woman — the personification of Jaipur — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Jaipur as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a themed costume event venue with props and a photo wall\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Fiora from League of Legends, reinterpreted as a sprint crop top and briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Fiora's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she raises a folding wooden bellows camera to her eye to take a photo — her own right hand on the grip, finger on the shutter, her own left hand supports the lens from below.\nLEGS: knees together, feet slightly apart.\nREACTION: she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-08",
+ "record": "records/jaipur/steampunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "jaipur",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "jaipur": {
+    "era": "now",
+    "place": "stage_event",
+    "ofam": "game_cosplay",
+    "item": "gc_sporty__sprint_kit",
+    "treeV": 2,
+    "prop": "",
+    "preset": "table_lean_use",
+    "use": "camera_shoot",
+    "kind": "both",
+    "posture": "sit_lean",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "legs": "knees_together",
+    "gaze": "",
+    "expr": "",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "source": "game",
+     "game": "league_of_legends",
+     "character": "Fiora",
+     "cut": "sporty",
+     "round": 1,
+     "outfit": {
+      "key": "gc_sporty__sprint_kit",
+      "design": "active.sprint_kit",
+      "ko": "육상 차림",
+      "en": "a sprint crop top and briefs",
+      "features": [
+       "act_active",
+       "act_run",
+       "allure",
+       "cleavage",
+       "sportswear"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "active",
+       "item": "sprint_kit"
+      }
+     }
+    },
+    "time": "commute_am",
+    "light": "top",
+    "season": "winter",
+    "turn": "left",
+    "temper": {
+     "base": "curious",
+     "second": "aloof"
+    },
+    "reaction": {
+     "id": "aloof.face.2",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "옆눈질 한 번 · 입 그대로",
+     "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+     "expr": "unimpressed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "72d338b7664b986e7095cccff31abb3efd1c9556207ab21a10c1fbdb8138d7dc",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "89e450d5744ab3ab27a1d51820b86237f498d823e1c0b0db58d9e91594728943",
+  "webp": {
+   "quality": 90
+  },
+  "note": "Original PNG not uploaded; selected reference supplied separately to every edit.",
+  "retries": [
+   {
+    "n": 1,
+    "exposure": "bold",
+    "result": "ok"
+   }
+  ],
+  "cosplay": {
+   "source": "game",
+   "game": "league_of_legends",
+   "character": "Fiora",
+   "cut": "sporty",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sporty__sprint_kit",
+    "design": "active.sprint_kit",
+    "ko": "육상 차림",
+    "en": "a sprint crop top and briefs",
+    "features": [
+     "act_active",
+     "act_run",
+     "allure",
+     "cleavage",
+     "sportswear"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "active",
+     "item": "sprint_kit"
+    }
+   }
+  }
+ },
+ "execution": "city-jaipur-steampunk-05fe284e",
+ "imported": "2026-12-08",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "89e450d5744ab3ab27a1d51820b86237f498d823e1c0b0db58d9e91594728943",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Adult teal-haired Indian woman matches the selected reference.",
+   "Original generation preserved; no regeneration.",
+   "Clean brass and rose-stone gaslamp styling.",
+   "Cosplay has source palette and rapier; sports tailoring embellished beyond plan."
+  ]
+ },
+ "acceptance": "User authorized automatic QA and upload; selected world sheet 4."
+}
