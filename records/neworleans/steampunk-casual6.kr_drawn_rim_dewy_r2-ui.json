@@ -1,0 +1,165 @@
+{
+  "atelier": "city",
+  "card": "neworleans",
+  "slot": "casual6",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "neworleans_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "ribbed",
+      "wear": "cuffed",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "clock_gears",
+    "ofam": "streetwear",
+    "item": "sw_track_jacket",
+    "posture": "sit_edge",
+    "support": "hip_edge",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "commute_pm",
+    "event": "w_st_tube_canister",
+    "season": "spring",
+    "depth": "layered",
+    "color": "pop",
+    "shade": "grey_pink",
+    "expr": "focused",
+    "preset": "edge_env_side",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "temper": {
+      "base": "drowsy",
+      "second": "haughty"
+    },
+    "reaction": {
+      "id": "haughty.any.2",
+      "sit": "ev.wonder",
+      "lead": "second",
+      "gap": false,
+      "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+      "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+      "expr": "smug"
+    },
+    "poseBy": "event"
+  },
+  "file": "neworleans_steampunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "prompt": "Use the attached image as the reference: the same adult American woman — the personification of New Orleans — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in New Orleans as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: inside a great clock tower — giant turning brass gears, a narrow iron walkway and the back of the glowing clock face\nEVENT — the picture is about this instant, caught mid-way: a brass canister has just dropped out of the pneumatic tube in the wall into its wire basket — she is unscrewing the cap to slide out the note rolled inside.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; low gold light through the window, long warm stripes across the walls.\nOutfit: a retro track jacket zipped halfway over a bralette top with wide track trousers — mostly dove grey with one hot-pink piece or trim; the single accent piece stands out clearly at first glance; styled with close-fitting ribbed fabric and the hems neatly cuffed, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she tilts her head back and looks down her nose, one shoulder raised and turned aside, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; a second space shows beyond her through an opening — a door, an arch or a window; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a long strand of iridescent purple — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-08",
+  "record": "records/neworleans/steampunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "neworleans",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 6,
+    "scenes": {
+      "neworleans": {
+        "era": "now",
+        "place": "clock_gears",
+        "ofam": "streetwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "edge_env_side",
+        "use": "",
+        "posture": "sit_edge",
+        "support": "hip_edge",
+        "frame": "environmental",
+        "body": "side",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "sw_track_jacket",
+        "expr": "focused",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "3:2",
+        "unlocked": [],
+        "color": "pop",
+        "shade": "grey_pink",
+        "ostyle": {
+          "material": "ribbed",
+          "wear": "cuffed",
+          "pattern": "plain"
+        },
+        "event": "w_st_tube_canister",
+        "time": "commute_pm",
+        "depth": "layered",
+        "season": "spring",
+        "turn": "",
+        "poseBy": "event",
+        "temper": {
+          "base": "drowsy",
+          "second": "haughty"
+        },
+        "reaction": {
+          "id": "haughty.any.2",
+          "sit": "ev.wonder",
+          "lead": "second",
+          "gap": false,
+          "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+          "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+          "expr": "smug"
+        }
+      }
+    }
+  },
+  "execution": "city-neworleans-steampunk-f7c98",
+  "imported": "2026-12-09",
+  "acceptance": "User chose world candidate 6 and authorized upload and normal main updates without further confirmation.",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "ded4026069d21129edf4c156042d5a091ef32e843ff9a98655119011777980a1",
+    "reference_file": "original PNG of selected candidate 6",
+    "size": [
+      1536,
+      1024
+    ],
+    "png_sha256": "32f9a76d0f3c4bb498be18e8f6d51f6cf3136618516480a4ebae82d53203e33d",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "retries": []
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "32f9a76d0f3c4bb498be18e8f6d51f6cf3136618516480a4ebae82d53203e33d",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Two hands hold the brass capsule beside the pneumatic tube.",
+      "Standing frontal composition instead of side view in the plan."
+    ],
+    "cause": "Scene/pose/finish deviations retained without regeneration."
+  }
+}
