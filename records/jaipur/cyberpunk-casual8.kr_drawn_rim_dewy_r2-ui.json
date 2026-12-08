@@ -1,0 +1,162 @@
+{
+ "atelier": "city",
+ "card": "jaipur",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "jaipur_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "shawl",
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "jaipur_kite_rooftop",
+  "ofam": "traditional",
+  "item": "salwar_daily",
+  "posture": "squat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_am",
+  "event": "fam_tr_sash_wind",
+  "season": "winter",
+  "depth": "flat",
+  "color": "block",
+  "shade": "block_tangerine",
+  "expr": "surprised",
+  "preset": "squat_prop",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "mischievous"
+  },
+  "reaction": {
+   "id": "mischievous.ev.mishap",
+   "sit": "ev.mishap",
+   "lead": "second",
+   "gap": false,
+   "ko": "어깨 으쓱 · 시치미",
+   "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+   "expr": "half_smile"
+  },
+  "poseBy": "event"
+ },
+ "file": "jaipur_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference: the same adult Indian woman — the personification of Jaipur — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Jaipur as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Jaipur with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a flat rose-pink rooftop two centuries on, paper kites and luminous kites filling the bright sky together above the glowing old city.\nAround her, as her world makes them: a diamond-shaped paper kite of bright tissue with a thin glowing edge and a light spool of string; a self-heating tumbler with a glowing band; a palm-sized camera drone.\nEVENT — the picture is about this instant, caught mid-way: a gust has just lifted the long ribbon of her sash and streamed it out behind her — she is turning to catch the end of it, holding her collar closed with the other hand.\nSeason: winter — short, mild and dry, cool mornings and bright sunny days, the months when the sky fills with kites.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nOutfit: a daily salwar kameez — a long tunic with side slits over loose salwar trousers and a light dupatta — colour-blocked in tangerine, teal and white, bold separate panels of each; every colour reads clearly at first glance; styled with a soft shawl draped around the shoulders and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly above, looking down at her; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a hand-carved wooden printing block for hand block printing — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-08",
+ "record": "records/jaipur/cyberpunk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "jaipur",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "jaipur": {
+    "era": "now",
+    "place": "jaipur_kite_rooftop",
+    "ofam": "traditional",
+    "treeV": 2,
+    "prop": "",
+    "preset": "squat_prop",
+    "use": "",
+    "posture": "squat",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "salwar_daily",
+    "expr": "surprised",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "block",
+    "shade": "block_tangerine",
+    "ostyle": {
+     "layer": "shawl",
+     "acc": "bangles",
+     "pattern": "plain"
+    },
+    "event": "fam_tr_sash_wind",
+    "time": "commute_am",
+    "depth": "flat",
+    "season": "winter",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "drowsy",
+     "second": "mischievous"
+    },
+    "reaction": {
+     "id": "mischievous.ev.mishap",
+     "sit": "ev.mishap",
+     "lead": "second",
+     "gap": false,
+     "ko": "어깨 으쓱 · 시치미",
+     "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+     "expr": "half_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "038bc39f4321623ff47df5251e9227e47b02051b5e42e92e6a82860bf524dbc5",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "94dfadefd28aaec37ca67c7354901b1c62177aa0a9c0d50602fe88f15e673bff",
+  "webp": {
+   "quality": 90
+  },
+  "retries": []
+ },
+ "execution": "city-jaipur-cyberpunk-304267",
+ "imported": "2026-12-08",
+ "acceptance": "user approved upload after QA; no exposure-based regeneration",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "94dfadefd28aaec37ca67c7354901b1c62177aa0a9c0d50602fe88f15e673bff",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Wind-blown sash grasp event visible; standing instead of crouching pose is appropriate to event but not original scene pose."
+  ],
+  "cause": "Rendered output differs from requested wardrobe, reaction or matte face finish; kept as generated per rules."
+ }
+}

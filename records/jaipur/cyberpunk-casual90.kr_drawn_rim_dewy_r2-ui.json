@@ -1,0 +1,91 @@
+{
+ "atelier": "city",
+ "card": "jaipur",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "jaipur_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "studio_art",
+  "ofam": "everyday",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "own": "cyberpunk",
+  "placeText": "a vast light-filled block-printing hall in her far-future city two centuries on — long tables of white cloth stamped row after row with small glowing floral motifs, racks of carved wooden blocks and the rose-pink old city glowing through tall windows",
+  "ownProp": "a hand-carved wooden printing block cut with a fine floral butta and inked with glowing rose-pink dye",
+  "light": "dappled",
+  "expr": "proud",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a designer look fitted to her body — a sculptural cropped jacket with raised geometric shoulders faceted like cut emeralds in translucent green, a fitted white mini skirt printed with tiny glowing rose-pink floral motifs and sleek ankle boots",
+  "scene": "she is a block-print designer, pressing her carved wooden block down onto a length of white cloth with both hands to stamp one more small floral motif that blooms with rose-pink light",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "mischievous"
+  },
+  "reaction": {
+   "id": "drowsy.familiar.1",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": false,
+   "ko": "물건 위에 축 엎어짐",
+   "en": "she slumps half across her own things, her cheek resting on them and her shoulders loose",
+   "expr": "heavy_lidded"
+  }
+ },
+ "file": "jaipur_cyberpunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult Indian woman — the personification of Jaipur — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Jaipur as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Jaipur with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a vast light-filled block-printing hall in her far-future city two centuries on — long tables of white cloth stamped row after row with small glowing floral motifs, racks of carved wooden blocks and the rose-pink old city glowing through tall windows\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a designer look fitted to her body — a sculptural cropped jacket with raised geometric shoulders faceted like cut emeralds in translucent green, a fitted white mini skirt printed with tiny glowing rose-pink floral motifs and sleek ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a hand-carved wooden printing block cut with a fine floral butta and inked with glowing rose-pink dye in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nREACTION: she slumps half across her own things, her cheek resting on them and her shoulders loose. Her face shape and features stay exactly as in the attached image.\nScene note: she is a block-print designer, pressing her carved wooden block down onto a length of white cloth with both hands to stamp one more small floral motif that blooms with rose-pink light\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a hand-carved wooden printing block for hand block printing — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-08",
+ "record": "records/jaipur/cyberpunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "블록 프린트 디자이너",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "038bc39f4321623ff47df5251e9227e47b02051b5e42e92e6a82860bf524dbc5",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "e0234698e8f4a8a7fde931b7a99a22ec24370c356efd2ef9377e8e0c84162a55",
+  "webp": {
+   "quality": 90
+  },
+  "retries": []
+ },
+ "execution": "city-jaipur-cyberpunk-304267",
+ "imported": "2026-12-08",
+ "acceptance": "user approved upload after QA; no exposure-based regeneration",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "e0234698e8f4a8a7fde931b7a99a22ec24370c356efd2ef9377e8e0c84162a55",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Two hands press wooden floral block into fabric; source emerald shoulder armour reused despite everyday costume instruction."
+  ],
+  "cause": "Rendered output differs from requested wardrobe, reaction or matte face finish; kept as generated per rules."
+ }
+}
