@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "budapest",
+ "kind": "vista",
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "budapest_cyberpunk_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Budapest in a far-future cyberpunk world — environment key art for a game world map, with no people.\n\nThe place: Budapest two centuries from now, a far-future city on its broad river: the old chain bridge and the domed royal palace on its hill kept exactly as they stand; the great neo-baroque bath in the city park still steaming day and night, its outdoor pools glowing warm under the stars; slender new towers of glass rising on the plain bank; old courtyards of crumbling apartments turned into bars full of mismatched light; quiet flying vehicles gliding low over the river.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, mountains and sky far behind. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 308,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 308
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1440
+  },
+  "seconds": 25.996,
+  "png_sha256": "9724fb6db9790042c7e31fd2be6e65a9e9ae6fb3913da6c852f1360312ab2db8",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "a5b05381d45a078671761cb74ee78a098ab5e80eaeab696d216c02dbb90333bf"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/budapest/cyberpunk-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

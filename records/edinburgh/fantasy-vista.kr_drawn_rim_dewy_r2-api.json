@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "edinburgh",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "edinburgh_fantasy_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Edinburgh in a high-fantasy world — environment key art for a game world map, with no people.\n\nThe place: a windswept stone capital of a myth-world raised on old volcanoes above a grey northern firth: a great castle of dark stone crowning a sheer crag of black volcanic rock; a long stone street running down the ridge from its gate between towering grey stone tenements eight and ten storeys tall, steep narrow closes and stairways plunging off it on either side; across a green valley of gardens a planned new town of pale columned terraces and crescents; beyond, the bulk of an old volcano with red cliffs of columnar basalt; on the eastern hill a ring of tall unfinished classical columns; great iron braziers blazing on the castle battlements and torch-lit processions winding down the ridge on the last night of the year, fireworks bursting over the crag under a deep blue winter dusk.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, mountains and sky far behind. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, hologram, billboard, car, machinery, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 426,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 426
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1558
+  },
+  "seconds": 29.111,
+  "png_sha256": "81d638e12bbe480235459d82bc82c1d377f5acd6b0d45a68ac85c41f2097f44b",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "f75b73a1ce620a6dafd619d31fce20a6630b6b8eb1bd4c43eae5e2715c14f102"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/edinburgh/fantasy-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

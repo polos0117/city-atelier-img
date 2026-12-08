@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "neworleans",
+ "kind": "vista",
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "neworleans_cyberpunk_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of New Orleans in a far-future cyberpunk world — environment key art for a game world map, with no people.\n\nThe place: New Orleans two centuries from now, a far-future city on the great crescent bend of the river: the old quarter's cast-iron lace balconies and pastel cottages preserved exactly and lit from within by soft drifting light, slender towers of smart glass wrapped in ferns and vines rising beyond them; silent streetcars of glowing green glass gliding beneath the ancient moss-hung live oaks; sleek glass paddle-wheel riverboats on the wide brown water; live brass music spilling from every club door along a narrow street of old cottages; and on Carnival nights the sky over the avenues rolling with purple, green and gold light.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, a wide, flat horizon and open sky far behind — no mountains or hills. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 345,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 345
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1477
+  },
+  "seconds": 24.444,
+  "png_sha256": "948ba4c9f83259d3607c7026942cb02ff3d41b392ff72adeb71af93669aac3a5",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "86cc5105111ab89735ebb47ab57886cf5ea3a0454ece3679d739a6b8aab79200"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/neworleans/cyberpunk-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "amsterdam",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "amsterdam_steampunk_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Amsterdam in a storybook gaslamp-fantasy steampunk world — environment key art for a game world map, with no people.\n\nThe place: a storybook gaslamp Amsterdam: little brass-trimmed steam launches gliding along canals lined with tall gabled houses; an old windmill in a park at the city's edge turning its lattice sails of white canvas, a puff of clean white steam at its foot; a grand twin-turreted station of carved brick standing on islands in the wide harbour water, paddle-wheel ferries crossing behind it; a floating flower market lit by gas lamps along a canal; brass-belled bicycles leaning on every bridge; small airships drifting in a clear blue sky.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, a wide, flat horizon and open sky far behind — no mountains or hills. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, hologram, digital display, touchscreen, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 403,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 403
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1535
+  },
+  "seconds": 28.593,
+  "png_sha256": "e8ffce206514e9215fd8c5b88ee746597454f89b2181ba67a0d823160d31f7b7",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "977f34715d835233f8a88b15a40ac29cd5327119be02715d285ffef7123ab209"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/amsterdam/steampunk-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

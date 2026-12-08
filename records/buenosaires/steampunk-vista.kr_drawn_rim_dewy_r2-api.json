@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "buenosaires",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "buenosaires_steampunk_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Buenos Aires in a storybook gaslamp-fantasy steampunk world — environment key art for a game world map, with no people.\n\nThe place: a storybook gaslamp river port on a vast silver-brown estuary on a bright, breezy afternoon: along the mouth of a little river, rows of small houses painted scarlet, cobalt, sunflower yellow and leaf green stand shoulder to shoulder, their shutters and balconies wound with swirling hand-painted scrollwork of flowers, leaves, ribbons and diamonds; a towering iron transporter bridge strides across the river mouth, its little hanging gondola gliding over the water on gleaming cables; paddle steamers and tall ships crowd the quays under polished brass gaslamps, a great domed opera house and broad stone avenues rise behind, and white steam drifts from a street-organ cart playing a slow bellows tune.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, a wide, flat horizon and open sky far behind — no mountains or hills. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, hologram, digital display, touchscreen, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 435,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 435
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1567
+  },
+  "seconds": 28.697,
+  "png_sha256": "823185c8cc0ebf1d62377c1a3b5666e7d12bb4e4f6e6872b4bbfa4c01136b422",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "9a8b2a3c787b5e64d99a101dc90356ae7ca0b12d0929a8834f0a069ced51c475"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/buenosaires/steampunk-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

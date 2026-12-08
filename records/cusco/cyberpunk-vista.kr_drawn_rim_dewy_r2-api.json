@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "cusco",
+ "kind": "vista",
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "cusco_cyberpunk_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Cusco in a far-future cyberpunk world — environment key art for a game world map, with no people.\n\nThe place: a far-future mountain city high in a valley of the Andes two centuries on, at night: the old lanes of perfectly fitted grey stone still stand, fine threads of soft light glowing in every seamless joint; slender towers of glass and pale stone rise from the valley in stepped tiers like the old green terraces, each tier a hanging farm of softly glowing crops; up on the hill the colossal zigzag walls of the ancient fortress are lit from below; quiet maglev lines thread the valleys toward a stone citadel in the mountains, thousands of terraced salt pools shimmer pale white on the slopes beyond, and drifting light-banners woven with small geometric squares ripple over the great square.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, mountains and sky far behind. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 346,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 346
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1478
+  },
+  "seconds": 26.865,
+  "png_sha256": "636abdcac8d783243eb646779ec7070de710d027b8c2a96afa4c131121264ccd",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "299a1666e7be1cff7b2bbf19756cf9bf820168af964b6ce08f325d1c3b7c6eee"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/cusco/cyberpunk-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

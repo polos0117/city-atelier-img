@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "kyoto",
+ "kind": "vista",
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "kyoto_cyberpunk_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Kyoto in a far-future cyberpunk world — environment key art for a game world map, with no people.\n\nThe place: Kyoto two centuries from now, a far-future city that chose to stay low: the thousand-year grid of the old capital glows as lines of soft light seen from the sky, the long rows of preserved wooden townhouses now have fine lattices woven of warm light, sky gardens and groves of softly glowing bamboo rise between them, the great station has grown into a canyon of glass and light running across the south of the city, summer platforms of light float over the shallow, clear river, and quiet flying vehicles glide low over the basin, its three ring mountains dark against a clear, starry sky.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, mountains and sky far behind. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 332,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 332
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1464
+  },
+  "seconds": 27.017,
+  "png_sha256": "bbdb36cf0e14933f49d7e1a56435bd6f89591bb607851b6cb1e5edcf67a16e5b",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "2c8b0c4ebff4730d70cab72581dacebb8a1d430b57e8e5afd9c97c54c5164111"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/kyoto/cyberpunk-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

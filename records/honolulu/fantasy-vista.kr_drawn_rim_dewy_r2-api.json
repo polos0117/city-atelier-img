@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "honolulu",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "honolulu_fantasy_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Honolulu in a high-fantasy world — environment key art for a game world map, with no people.\n\nThe place: a radiant island capital of a myth-world between green mountain ridges and a turquoise lagoon: a long white-sand shore where great slow waves roll in glass-clear and break into foam; a vast green crater cone guarding the east end of the shore; a palace of pale coral stone with tall towers and gilded colonnaded verandas set among palms and flowering plumeria trees; fleets of carved outrigger canoes with tall woven sails racing across the lagoon; a warm trade wind always blowing, rainbows arching over the valleys after every passing shower, and garlands of fresh flowers worn by everyone.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, mountains and sky far behind. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, hologram, billboard, car, machinery, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 383,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 383
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1515
+  },
+  "seconds": 27.14,
+  "png_sha256": "1680f2a108db510a92b03a1b79ea724bc2d887a434dbecbd402dd804dd8a4357",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "4329f1eccb83b07573b5e2e47aa03f2800b5bcb23bf8ca68b2a14b75b4a1f296"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/honolulu/fantasy-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

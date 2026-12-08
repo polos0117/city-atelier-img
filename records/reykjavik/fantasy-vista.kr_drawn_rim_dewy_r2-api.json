@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "reykjavik",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "reykjavik_fantasy_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Reykjavik in a high-fantasy world — environment key art for a game world map, with no people.\n\nThe place: a radiant myth-world capital along a dark blue bay on a winter night: white plumes of steam rise like pillars from hot springs in the valleys and drift up among the stars; curtains of green aurora ripple across the sky, their hems tinged violet; across the water a long snow-capped ridge of dark basalt lies like a sleeping giant; little houses painted red, sky blue, yellow and green with gold-trimmed roofs climb the hills; on the harbour a great music hall built of crystal facets like basalt columns glitters in the aurora light; on a headland by the sea a silver-ribbed dream-ship sculpture lifts its prow toward the sun; and on a tiny islet reached only at low tide stands a white lighthouse.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, mountains and sky far behind. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, hologram, billboard, car, machinery, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 414,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 414
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1546
+  },
+  "seconds": 24.697,
+  "png_sha256": "682e567ab1a9f291edda236e6b9e04d2cd20fdfe75a70957116b2b5d36f241d7",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "b0b625d2a16553d87516b034bda9aab5aa6956adf32979dd93b441b7e877f5fe"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/reykjavik/fantasy-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

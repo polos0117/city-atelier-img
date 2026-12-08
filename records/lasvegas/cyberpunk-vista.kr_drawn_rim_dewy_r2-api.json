@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "lasvegas",
+ "kind": "vista",
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "lasvegas_cyberpunk_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Las Vegas in a far-future cyberpunk world — environment key art for a game world map, with no people.\n\nThe place: Las Vegas two centuries from now, a far-future city of light in its red-rock desert valley: the long boulevard of themed palaces rebuilt as terraced towers of pale glass and desert stone wrapped in drifting light; the great lake's fountains now towering columns of water and light that dance to music; the old downtown street under its vaulted canopy of light kept exactly as it was; the yard of old mid-century signs preserved beneath a transparent dome and lit again tube by tube; quiet flying vehicles tracing ribbons of light toward the red sandstone cliffs, solar fields glittering on the desert beyond.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, mountains and sky far behind. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 328,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 328
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1460
+  },
+  "seconds": 27.632,
+  "png_sha256": "89ca9ee75f38fe3e0a7447a1f5a04067355c3a667cc950507074a9e2bb590a72",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "d06bb8b3a333cfcddd1cac1d467aa99073bc2b4f6f097483e8fe83b9df06af41"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/lasvegas/cyberpunk-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

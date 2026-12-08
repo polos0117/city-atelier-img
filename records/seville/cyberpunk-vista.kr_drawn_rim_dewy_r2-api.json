@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "seville",
+ "kind": "vista",
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "seville_cyberpunk_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Seville in a far-future cyberpunk world — environment key art for a game world map, with no people.\n\nThe place: Seville two centuries from now, a far-future city on its broad river: the old palace, its tiled courts and the narrow lanes of orange trees kept exactly as they stand; six giant honeycomb-latticed timber parasols over the old market square, their curving rooftop walkways glowing amber at night; the great half-circle plaza of painted tiles restored and softly lit; a great cable-stayed bridge whose single tilted pylon leans back over the river like a harp; slender towers of pale glass and terracotta on the river islands; quiet flying vehicles gliding through a sky still warm at midnight.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, mountains and sky far behind. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 334,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 334
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1466
+  },
+  "seconds": 25.521,
+  "png_sha256": "5e7e8f6fc6f8e577640cbb2668de0ba06133902ef4e05f111160d9a50693f031",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "79dd3048a63c389d3a05f8bb39f85f5625f9ba9a7d593e7fd9b1bc7fd7ef2bd9"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/seville/cyberpunk-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

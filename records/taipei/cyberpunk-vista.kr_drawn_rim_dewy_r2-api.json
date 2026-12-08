@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "taipei",
+ "kind": "vista",
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "taipei_cyberpunk_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Taipei in a far-future cyberpunk world — environment key art for a game world map, with no people.\n\nThe place: Taipei two centuries from now, a far-future basin city: the great bamboo-segmented tower now stands at the heart of a forest of segmented towers of blue-green glass, a giant pendulum sphere glowing softly at the core of each, night markets float on tiers of light above the old streets, rivers of quiet hover scooters pour over the bridges at dawn, geothermal steam from the volcanic hills rises in soft white plumes to power the city, and gondolas of light glide out to tea terraces on the hills under a warm, humid night sky.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, mountains and sky far behind. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 320,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 320
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1452
+  },
+  "seconds": 22.727,
+  "png_sha256": "3a38deed19aee7719c605a9747e8e233160d4efef4d29690bfbcfe80d05adeb7",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "8d3d2141950503de9482a027982fed6468c67424c136f6a9abd1eeab24b3bb9a"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/taipei/cyberpunk-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}

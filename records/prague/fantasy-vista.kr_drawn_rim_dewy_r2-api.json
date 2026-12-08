@@ -1,0 +1,51 @@
+{
+ "atelier": "city",
+ "card": "prague",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "file": "prague_fantasy_kr_drawn_rim_dewy_r2_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of Prague in a high-fantasy world — environment key art for a game world map, with no people.\n\nThe place: a golden winter capital of a myth-world on a broad winding river: a long pale-stone castle-palace stretched along a hilltop ridge above terraced gardens; below it a medieval stone bridge of sixteen arches striding across the green river between dark Gothic gate towers; a sea of steep terracotta-red rooftops pierced by a hundred dark towers with gilded tips; an old square ringed by pastel gabled house fronts and arcades, where a tall Gothic town-hall tower bears a great astronomical clock of gold and deep blue; cut-crystal chandeliers blazing ruby and gold in every palace window; fresh snow on the rooftops and the bridge under a soft gold winter dusk.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the city spread across the middle ground, mountains and sky far behind. The whole city reads at a glance as one memorable skyline. Keep the lower quarter of the picture calm and slightly darker (water, terrace or treetops without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching Korean MMORPG character artwork — 2D painting with visible brushwork, layered strokes of colour, soft broken edges, a few crisp accents; rich atmospheric perspective and luminous light.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, hologram, billboard, car, machinery, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 남은 도시 전경 87)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 399,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 399
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1531
+  },
+  "seconds": 27.689,
+  "png_sha256": "8183816d820dd86d6ca1519aa383093aff5d2772fd778d0fab133dd0babb0fa0",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "98af986a0ca022300bad41cbe4ab1169793e88af3a42d09ac2c89ac47da4a879"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다. 지시문은 tools/vista-prompt.cjs 가 지금 짓는 글과 같다(그릴 때 대조). 그림은 셋째 그림 저장소 city-atelier-img-3"
+ },
+ "record": "records/prague/fantasy-vista.kr_drawn_rim_dewy_r2-api.json",
+ "acceptance": "사용자 2026-12-08 「도시전경 남은거 순서대로 작업해줘」"
+}
