@@ -1,0 +1,101 @@
+{
+ "atelier": "city",
+ "card": "vancouver",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "vancouver_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "tailored",
+   "layer": "cropped_jacket",
+   "pattern": "animal"
+  },
+  "era": "now",
+  "place": "vancouver_gastown_night",
+  "ofam": "evening",
+  "item": "ev_corset_gown",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "night_out",
+  "event": "c_vancouver_steam_clock",
+  "season": "autumn",
+  "spot": "left_third",
+  "view": "foreground",
+  "color": "pattern",
+  "lifeMust": true,
+  "expr": "amused",
+  "preset": "hair_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "fiery.face.1",
+   "sit": "ev.encounter",
+   "lead": "base",
+   "gap": false,
+   "ko": "눈썹 내리꽂고 턱 꽉",
+   "en": "her brows are slammed down in a fierce scowl, her jaw set and her nostrils flared",
+   "expr": "mildly_annoyed"
+  },
+  "poseBy": "event"
+ },
+ "file": "vancouver_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Canadian woman — the personification of Vancouver — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Vancouver as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a cobbled lane of the capital's oldest quarter at night, warm-lit taverns along the street and a tall glass-cased clock on the corner breathing white mist.\nAround her, as her world makes them: a small glazed porcelain wine cup; lantern-orbs of soft magical light floating overhead.\nEVENT — the picture is about this instant, caught mid-way: the old steam clock on the corner has just whistled the quarter hour in a burst of steam — she has turned toward it.\nSeason: autumn — the rains returning off the Pacific, wet leaves on the pavements and mist hanging in the forests on the mountainsides.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: a strapless corset gown with a full tulle skirt — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with a close, neatly tailored fit and a short cropped jacket worn open over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her brows are slammed down in a fierce scowl, her jaw set and her nostrils flared, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a long spear with a leaf-shaped blade of polished deep-green British Columbia jade on a rain-dark fir-wood shaft bound with leather — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — passers-by stop to watch the steam rise — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-09",
+ "record": "records/vancouver/fantasy-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "5259f25645739004d577f508901464d24f41171a44810e0884498cbf1921b759",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "110d5801257ceb363c141daa109def79e1fae15252edfc087ee65c2db00f882a",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 PNG는 올리지 않음; 선택한 6번 세계컷 첨부; 노출검열에 따른 재생성 없음"
+ },
+ "qa": {
+  "reviewer": "gpt-city-vancouver-fantasy-519762",
+  "image_sha256": "110d5801257ceb363c141daa109def79e1fae15252edfc087ee65c2db00f882a",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "동일 성인 여성, 녹색 머리·호박색 눈 유지",
+   "추가·끊긴 팔·다리·명백한 손가락 오류 없음",
+   "붓결보다 매끈하고 사실적인 마감 경향",
+   "시계 정각 증기 사건, 시선과 이동 동작 확인",
+   "시계 숫자가 보임 — 기록만 남기며 업로드 유지"
+  ],
+  "cause": ""
+ },
+ "execution": "city-vancouver-fantasy-519762",
+ "imported": "2026-12-09",
+ "acceptance": "사용자 6번 선택; 일상 생성과 main 반영 사전 승인"
+}

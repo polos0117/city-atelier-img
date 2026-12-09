@@ -1,0 +1,587 @@
+{
+ "card": "vancouver",
+ "world": "fantasy",
+ "seed": 51976260,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:vancouver_gastown_night · lingerie · swimwear · roleplay · cosplay:world_of_warcraft/a draenei shaman/winter · situ:sheer_light · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/virtual-city-usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "vancouver_gastown_night",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_corset_gown",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "pattern",
+   "ostyle": {
+    "fit": "tailored",
+    "layer": "cropped_jacket",
+    "pattern": "animal"
+   },
+   "event": "c_vancouver_steam_clock",
+   "time": "night_out",
+   "spot": "left_third",
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.face.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈썹 내리꽂고 턱 꽉",
+    "en": "her brows are slammed down in a fierce scowl, her jaw set and her nostrils flared",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "moon_glade",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_couture_cupsculpt",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "layer": "boyfriend_shirt",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "light": "side",
+   "season": "summer",
+   "turn": "front",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "spirit_spring",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_lookback",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "feet_up",
+   "gaze": "camera",
+   "item": "sw_hw_chain",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "grey_pink",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "sheer_shirt",
+    "acc": "anklet",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "winter",
+   "moment": "magic_circle",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "water_dive_pool",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cabaret_dancer_crop_set",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "event": "wear_stage_inear",
+   "time": "commute_am",
+   "hair": "hairband",
+   "depth": "flat",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 이글 · 이 드러냄",
+    "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "night_karaoke",
+   "ofam": "game_cosplay",
+   "item": "gc_winter__wk_puffer_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "world_of_warcraft",
+    "character": "a draenei shaman",
+    "cut": "winter",
+    "round": 1,
+    "outfit": {
+     "key": "gc_winter__wk_puffer_mini",
+     "design": "cosplay.winter.wk_puffer_mini",
+     "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+     "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "pocket"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "winter_knit",
+      "item": "wk_puffer_mini"
+     }
+    }
+   },
+   "event": "fam_wk_static_hair",
+   "time": "past_midnight",
+   "light": "top",
+   "spot": "right_third",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 수줍게 볼 붉음",
+    "en": "for once she is soft and shy, her shoulders dropped and her cheeks pink",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "vancouver_skytrain",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "romantic_goth",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "ostyle": {
+    "layer": "waist_tied",
+    "acc": "beret"
+   },
+   "situ": "sheer_light",
+   "time": "commute_pm",
+   "light": "back",
+   "view": "glass",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "golf_course",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "yoga_seated_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "basketball_jersey",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "dusty",
+   "denier": "d40",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "fam_ac_lace_retie",
+   "time": "dawn",
+   "light": "dappled",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "skate_park",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_mesh_layer",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "denier": "d60",
+   "ostyle": {
+    "wear": "half_tuck"
+   },
+   "time": "commute_am",
+   "light": "dappled",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "zipline",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_far",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_treasure",
+   "expr": "exhausted",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "deep",
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "belt",
+    "pattern": "plain"
+   },
+   "event": "heat_wave",
+   "time": "commute_am",
+   "spot": "low_small",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.face.1",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 악물고 눈 고정",
+    "en": "her jaw is clenched and her eyes locked on, her brows set in stubborn lines",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the grand lobby and staircase of an opera house — holds a tall black iron lance whose head is forged as an openwork iron-lace fleur-de-lis at chest height",
+    "a cruise on the Mississippi aboard a sternwheel steamboat — raises a folding wooden bellows camera to her eye to take a photo",
+    "a candlelit gala dinner hall — standing",
+    "a gaslit theatre kerb at dusk — pulls a brass-cornered steamer trunk along behind her by its handle",
+    "inside a great clock tower — perched on a ledge or edge",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — lying on her left side",
+    "a glass greenhouse full of plants with a wooden potting bench — kneeling on the ground",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "an evening out on the cobbled streets of the old quarter — standing",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing and leaning her upper body forward toward the camera from the hips",
+    "a clear spring glowing with soft blue light in a mossy grotto — lying on her front",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water",
+    "a private karaoke room with spinning coloured lights — standing with her back gently arched and her weight shifted onto one hip",
+    "riding the driverless automated train along its elevated guideway — standing",
+    "a golf course green on a sunny morning — seated cross-legged on a yoga mat in a gentle side stretch",
+    "a smooth stone plaza of gentle ramps where enchanted wave-boards hover a hand's width above the flagstones — standing and leaning her upper body forward toward the camera from the hips",
+    "a rope slide across a forested gorge — seated in the flight harness high above the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "night_out",
+   "evkind": "celebration",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_couture_cupsculpt",
+   "gsitu": "free",
+   "recent": [
+    "the grand lobby and staircase of an opera house — holds a tall black iron lance whose head is forged as an openwork iron-lace fleur-de-lis at chest height",
+    "a cruise on the Mississippi aboard a sternwheel steamboat — raises a folding wooden bellows camera to her eye to take a photo",
+    "a candlelit gala dinner hall — standing",
+    "a gaslit theatre kerb at dusk — pulls a brass-cornered steamer trunk along behind her by its handle",
+    "inside a great clock tower — perched on a ledge or edge",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — lying on her left side",
+    "a glass greenhouse full of plants with a wooden potting bench — kneeling on the ground",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "an evening out on the cobbled streets of the old quarter — standing",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing and leaning her upper body forward toward the camera from the hips",
+    "a clear spring glowing with soft blue light in a mossy grotto — lying on her front",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water",
+    "a private karaoke room with spinning coloured lights — standing with her back gently arched and her weight shifted onto one hip",
+    "riding the driverless automated train along its elevated guideway — standing",
+    "a golf course green on a sunny morning — seated cross-legged on a yoga mat in a gentle side stretch",
+    "a smooth stone plaza of gentle ramps where enchanted wave-boards hover a hand's width above the flagstones — standing and leaning her upper body forward toward the camera from the hips",
+    "a rope slide across a forested gorge — seated in the flight harness high above the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   }
+  }
+ ]
+}

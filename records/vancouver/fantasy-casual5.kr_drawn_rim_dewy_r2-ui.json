@@ -1,0 +1,141 @@
+{
+ "atelier": "city",
+ "card": "vancouver",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "vancouver_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "night_karaoke",
+  "ofam": "game_cosplay",
+  "item": "gc_winter__wk_puffer_mini",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "past_midnight",
+  "event": "fam_wk_static_hair",
+  "season": "winter",
+  "light": "top",
+  "spot": "right_third",
+  "cosplay": {
+   "source": "game",
+   "game": "world_of_warcraft",
+   "character": "a draenei shaman",
+   "cut": "winter",
+   "round": 1,
+   "outfit": {
+    "key": "gc_winter__wk_puffer_mini",
+    "design": "cosplay.winter.wk_puffer_mini",
+    "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+    "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+    "features": [
+     "act_winter_knit",
+     "allure",
+     "pocket"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "winter_knit",
+     "item": "wk_puffer_mini"
+    }
+   }
+  },
+  "expr": "flustered",
+  "preset": "pin_stretch",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "fiery.gap.2",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": true,
+   "ko": "기분 반전 — 수줍게 볼 붉음",
+   "en": "for once she is soft and shy, her shoulders dropped and her cheeks pink",
+   "expr": "soft_smile"
+  },
+  "poseBy": "event"
+ },
+ "file": "vancouver_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Canadian woman — the personification of Vancouver — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Vancouver as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a private karaoke room with spinning coloured lights\nEVENT — the picture is about this instant, caught mid-way: as she pulls her knit off over her head, a few strands of hair have lifted with static and are floating up — she is pressing them down with her palm, glancing up at them.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of a draenei shaman from World of Warcraft, reinterpreted as an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep a draenei shaman's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: for once she is soft and shy, her shoulders dropped and her cheeks pink, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-09",
+ "record": "records/vancouver/fantasy-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "5259f25645739004d577f508901464d24f41171a44810e0884498cbf1921b759",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "557476658e298b8ed2c46822d15afcc349270de75f61812842b9029ede361941",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 PNG는 올리지 않음; 선택한 6번 세계컷 첨부; 노출검열에 따른 재생성 없음",
+  "cosplay": {
+   "source": "game",
+   "game": "world_of_warcraft",
+   "character": "a draenei shaman",
+   "cut": "winter",
+   "round": 1,
+   "outfit": {
+    "key": "gc_winter__wk_puffer_mini",
+    "design": "cosplay.winter.wk_puffer_mini",
+    "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+    "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+    "features": [
+     "act_winter_knit",
+     "allure",
+     "pocket"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "winter_knit",
+     "item": "wk_puffer_mini"
+    }
+   }
+  }
+ },
+ "qa": {
+  "reviewer": "gpt-city-vancouver-fantasy-519762",
+  "image_sha256": "557476658e298b8ed2c46822d15afcc349270de75f61812842b9029ede361941",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "동일 성인 여성, 녹색 머리·호박색 눈 유지",
+   "추가·끊긴 팔·다리·명백한 손가락 오류 없음",
+   "붓결보다 매끈하고 사실적인 마감 경향",
+   "니트를 벗으며 정전기로 뜬 머리카락 표현",
+   "코스튬의 겨울 재단은 반영됐으나 드레나이 주술사 의상 정체성은 약함",
+   "마이크·패딩처럼 보이는 재료가 판타지 일상 어휘와 충돌"
+  ],
+  "cause": "계획·배경·구도 차이 — observations 참조"
+ },
+ "execution": "city-vancouver-fantasy-519762",
+ "imported": "2026-12-09",
+ "acceptance": "사용자 6번 선택; 일상 생성과 main 반영 사전 승인"
+}
