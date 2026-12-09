@@ -1,0 +1,99 @@
+{
+  "atelier": "city",
+  "card": "neworleans",
+  "slot": "casual90",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "neworleans_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "home_balcony",
+    "ofam": "everyday",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "low",
+    "right": "prop",
+    "left": "out",
+    "use": "sig_raise",
+    "legs": "",
+    "gaze": "",
+    "own": "cyberpunk",
+    "placeText": "a dark cast-iron lace balcony above a narrow street of music clubs in her far-future city at night — the old cottages below spilling warm light and brass music from their open doors, the crowd dancing in the street and soft drifting light caught in the iron lace",
+    "ownProp": "a slim trumpet of smoked dark glass whose bell glows soft gold",
+    "depth": "flat",
+    "expr": "nostalgic",
+    "preset": "raise_chest",
+    "prop": "0",
+    "outfit": "a shadow-trumpeter look fitted to her body — a matte black hooded bodysuit cut high on the hip and open at the back, light-bending panels shimmering with the openwork pattern of iron-lace balconies, a slim collar of tiny glowing purple, green and gold beads and thigh-high matte boots",
+    "scene": "she is the shadow trumpeter of the street, her suit melted into the dark of the balcony so only her face and the glowing bell of her trumpet show, lifting it to her lips to answer the band below",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "drowsy",
+      "second": "shy"
+    },
+    "reaction": {
+      "id": "shy.familiar.1",
+      "sit": "familiar",
+      "lead": "second",
+      "gap": false,
+      "ko": "몸 작게 말고 고개 숙임",
+      "en": "she curls small over her own things, shoulders hunched and her head bent low over them",
+      "expr": "soft_smile"
+    }
+  },
+  "file": "neworleans_cyberpunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+  "prompt": "Use the attached image as the reference: the same adult American woman — the personification of New Orleans — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in New Orleans as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's New Orleans with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a dark cast-iron lace balcony above a narrow street of music clubs in her far-future city at night — the old cottages below spilling warm light and brass music from their open doors, the crowd dancing in the street and soft drifting light caught in the iron lace\nOutfit: a shadow-trumpeter look fitted to her body — a matte black hooded bodysuit cut high on the hip and open at the back, light-bending panels shimmering with the openwork pattern of iron-lace balconies, a slim collar of tiny glowing purple, green and gold beads and thigh-high matte boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters toward the camera; head tilted slightly; camera slightly below, looking up at her; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nPROP: with her own right hand she holds a slim trumpet of smoked dark glass whose bell glows soft gold up beside her face; it is all she holds.\nREACTION: she curls small over her own things, shoulders hunched and her head bent low over them. Her face shape and features stay exactly as in the attached image.\nScene note: she is the shadow trumpeter of the street, her suit melted into the dark of the balcony so only her face and the glowing bell of her trumpet show, lifting it to her lips to answer the band below\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim trumpet of smoked dark glass whose bell glows soft gold — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-09",
+  "record": "records/neworleans/cyberpunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+  "own": {
+    "job_ko": "두 세기 뒤 음악 거리 발코니의 그림자 트럼펫 연주자",
+    "level": "bold",
+    "example": false
+  },
+  "execution": "city-neworleans-cyberpunk-8d935",
+  "imported": "2026-12-09",
+  "acceptance": "User selected world candidate 5 and authorized upload and normal main updates without further confirmation.",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "6377da9c9a9859b7e4c8fb58f8161a7131bf977051ed59b96433c7bdee78a16b",
+    "reference_file": "original PNG of selected candidate 5",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "c2bd6b5d41c7a335cf1d9aad18a76d932ffc4ee975d07e584c295a626e58f9ec",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "retries": []
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "c2bd6b5d41c7a335cf1d9aad18a76d932ffc4ee975d07e584c295a626e58f9ec",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "One visible connected arm and hand hold trumpet at lips; other hand outside frame.",
+      "Chest-up crop, hood and balcony scene visible; head less lowered than planned.",
+      "Face gloss is stronger than the soft natural finish requested; preserved without regeneration."
+    ],
+    "cause": "Face finish and noted scene/framing/pose deviations retained."
+  }
+}

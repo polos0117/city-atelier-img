@@ -1,0 +1,162 @@
+{
+  "atelier": "city",
+  "card": "neworleans",
+  "slot": "casual8",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "neworleans_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "bangles",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "spa_onsen",
+    "ofam": "bath",
+    "item": "ba_waffle_robe",
+    "posture": "sit_sideways",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "lace_tie",
+    "left": "lace_tie",
+    "use": "",
+    "legs": "",
+    "gaze": "down",
+    "turn": "left",
+    "time": "past_midnight",
+    "season": "spring",
+    "cityWeather": "warm_clear",
+    "hair": "down",
+    "color": "pattern",
+    "expr": "heavy_lidded",
+    "preset": "lace_stool",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "drowsy",
+      "second": "shy"
+    },
+    "reaction": {
+      "id": "drowsy.face.1",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+      "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+      "expr": "heavy_lidded"
+    }
+  },
+  "file": "neworleans_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "prompt": "Use the attached image as the reference: the same adult American woman — the personification of New Orleans — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in New Orleans as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's New Orleans with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an open-air hot spring among steaming rocks\nSeason: spring — warm, softly humid days and the season of the big outdoor jazz and heritage festival, brass music drifting through the streets.\nWeather: a warm, clear day — a blue sky, soft humid air and sunlight falling through the leaves of the live oaks.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: her hair let down loose over her shoulders — same colour and length as the attached image.\nOutfit: a waffle-weave spa robe belted at the waist — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: seated sideways on a stool or bench.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both hands tie the lace of one shoe, that foot drawn up toward her.\nREACTION: her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim trumpet of smoked dark glass whose bell glows soft gold — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-09",
+  "record": "records/neworleans/cyberpunk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "neworleans",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 8,
+    "scenes": {
+      "neworleans": {
+        "era": "now",
+        "place": "spa_onsen",
+        "ofam": "bath",
+        "treeV": 2,
+        "prop": "",
+        "preset": "lace_stool",
+        "use": "",
+        "posture": "sit_sideways",
+        "support": "none",
+        "frame": "full_body",
+        "body": "side",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "lace_tie",
+        "left": "lace_tie",
+        "legs": "",
+        "gaze": "down",
+        "item": "ba_waffle_robe",
+        "expr": "heavy_lidded",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "pattern",
+        "ostyle": {
+          "acc": "bangles",
+          "pattern": "plain"
+        },
+        "time": "past_midnight",
+        "hair": "down",
+        "season": "spring",
+        "cityWeather": "warm_clear",
+        "turn": "left",
+        "temper": {
+          "base": "drowsy",
+          "second": "shy"
+        },
+        "reaction": {
+          "id": "drowsy.face.1",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+          "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+          "expr": "heavy_lidded"
+        }
+      }
+    }
+  },
+  "execution": "city-neworleans-cyberpunk-8d935",
+  "imported": "2026-12-09",
+  "acceptance": "User selected world candidate 5 and authorized upload and normal main updates without further confirmation.",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "6377da9c9a9859b7e4c8fb58f8161a7131bf977051ed59b96433c7bdee78a16b",
+    "reference_file": "original PNG of selected candidate 5",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "b5f87d38cae2534223372bc1dc3752faad722b39565467ea54bd0f8e1c0ff929",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "retries": []
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "b5f87d38cae2534223372bc1dc3752faad722b39565467ea54bd0f8e1c0ff929",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Two arms lead into hands tying one boot; two legs and both boots visible.",
+      "Side-on seated robe scene; hair restyled loose.",
+      "Face gloss is stronger than the soft natural finish requested; preserved without regeneration."
+    ],
+    "cause": "Face finish and noted scene/framing/pose deviations retained."
+  }
+}

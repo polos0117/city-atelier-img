@@ -1,0 +1,586 @@
+{
+ "card": "neworleans",
+ "world": "cyberpunk",
+ "seed": 8935,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:neworleans_streetcar_ride · lingerie · swimwear · roleplay · cosplay:dc_justice_league/The Flash/mini_dress · situ:wet · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "neworleans_streetcar_ride",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "club_metallic",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "metallic",
+   "ostyle": {
+    "fit": "tailored",
+    "layer": "cardigan",
+    "acc": "choker"
+   },
+   "event": "qt_strand_tuck",
+   "time": "commute_pm",
+   "hair": "one_side",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "capsule_hotel",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "sax_play",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "lg_couture_cupsculpt",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "navy_white",
+   "ostyle": {
+    "material": "embroidery",
+    "wear": "off_shoulder",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "hair": "hairband",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "front",
+   "moment": "ar_window",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "travel_lake",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_sculpt_wireframe",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "bangles",
+    "pattern": "stripe"
+   },
+   "time": "commute_am",
+   "season": "spring",
+   "turn": "left",
+   "moment": "water_trail",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "bowling_lane",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "casino_dealer",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_red",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "event": "wear_dealer_shaker",
+   "time": "dawn",
+   "light": "top",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "drowsy.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈 번쩍 · 어깨 폄",
+    "en": "for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "item": "gc_mini_dress__pt_ruched_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "dc_justice_league",
+    "character": "The Flash",
+    "cut": "mini_dress",
+    "round": 1,
+    "outfit": {
+     "key": "gc_mini_dress__pt_ruched_mini",
+     "design": "party.pt_ruched_mini",
+     "ko": "셔링 원숄더 미니",
+     "en": "a ruched one-shoulder mini dress that hugs the figure, with strappy heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_ruched_mini"
+     }
+    }
+   },
+   "time": "past_midnight",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "drowsy.stranger.1+shy.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖히고 크게 하품 · 소매로 입 반쯤 가림",
+    "en": "she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her; her right hand tugs her sleeve over her fingers and half-covers her mouth",
+    "expr": "exhausted"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "car_wash_home",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_eye",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "item": "unitard",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "acc": "baseball_cap",
+    "pattern": "gradient"
+   },
+   "situ": "wet",
+   "time": "midday",
+   "light": "dappled",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "neworleans_carnival_parade",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sheer_blouse_skirt",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "ostyle": {
+    "wear": "collar_open",
+    "acc": "clear_glasses"
+   },
+   "event": "stopped_working.camera",
+   "time": "night_out",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "winter",
+   "cityWeather": "mild_winter",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "spa_onsen",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lace_stool",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "lace_tie",
+   "left": "lace_tie",
+   "legs": "",
+   "gaze": "down",
+   "item": "ba_waffle_robe",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "hair": "down",
+   "season": "spring",
+   "cityWeather": "warm_clear",
+   "turn": "left",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "drowsy.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+    "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "neworleans_oak_park",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "blazer_skirt",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neon",
+   "denier": "d80",
+   "ostyle": {
+    "material": "tweed",
+    "acc": "hat_on_back",
+    "pattern": "floral"
+   },
+   "event": "c_neworleans_tree_beads",
+   "time": "commute_am",
+   "hair": "hat",
+   "season": "spring",
+   "cityWeather": "warm_clear",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "drowsy.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "하품 참기 · 눈 질끈",
+    "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the grand lobby and staircase of an opera house — holds a tall black iron lance whose head is forged as an openwork iron-lace fleur-de-lis at chest height",
+    "a cruise on the Mississippi aboard a sternwheel steamboat — raises a folding wooden bellows camera to her eye to take a photo",
+    "a candlelit gala dinner hall — standing",
+    "a gaslit theatre kerb at dusk — pulls a brass-cornered steamer trunk along behind her by its handle",
+    "inside a great clock tower — perched on a ledge or edge",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — lying on her left side",
+    "a glass greenhouse full of plants with a wooden potting bench — kneeling on the ground",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "riding the green streetcar on the oldest continuously operating streetcar line in the world — holds a holographic phone screen projected from her wrist up at arm's length to take a selfie",
+    "the inside of a capsule-hotel pod — plays a chrome saxophone with neon lines along its bell",
+    "a lakeside of flat rocks and still water — standing and leaning her upper body forward toward the camera from the hips",
+    "a retro bowling alley — standing",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "a sunny rooftop wash pad — crouching down low",
+    "catching throws at a Mardi Gras parade — takes a bite from a cloud of glowing pink cotton candy on a stick",
+    "an open-air hot spring among steaming rocks — seated sideways on a stool or bench",
+    "an afternoon in City Park beneath the world's largest collection of mature live oaks — raises a palm-sized camera drone to her eye to take a photo"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_sculpt_wireframe",
+   "gsitu": "free",
+   "recent": [
+    "the grand lobby and staircase of an opera house — holds a tall black iron lance whose head is forged as an openwork iron-lace fleur-de-lis at chest height",
+    "a cruise on the Mississippi aboard a sternwheel steamboat — raises a folding wooden bellows camera to her eye to take a photo",
+    "a candlelit gala dinner hall — standing",
+    "a gaslit theatre kerb at dusk — pulls a brass-cornered steamer trunk along behind her by its handle",
+    "inside a great clock tower — perched on a ledge or edge",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — lying on her left side",
+    "a glass greenhouse full of plants with a wooden potting bench — kneeling on the ground",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "riding the green streetcar on the oldest continuously operating streetcar line in the world — holds a holographic phone screen projected from her wrist up at arm's length to take a selfie",
+    "the inside of a capsule-hotel pod — plays a chrome saxophone with neon lines along its bell",
+    "a lakeside of flat rocks and still water — standing and leaning her upper body forward toward the camera from the hips",
+    "a retro bowling alley — standing",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "a sunny rooftop wash pad — crouching down low",
+    "catching throws at a Mardi Gras parade — takes a bite from a cloud of glowing pink cotton candy on a stick",
+    "an open-air hot spring among steaming rocks — seated sideways on a stool or bench",
+    "an afternoon in City Park beneath the world's largest collection of mature live oaks — raises a palm-sized camera drone to her eye to take a photo"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "commute_pm",
+   "evkind": "rush",
+   "temper": {
+    "base": "drowsy",
+    "second": "shy"
+   }
+  }
+ ]
+}
