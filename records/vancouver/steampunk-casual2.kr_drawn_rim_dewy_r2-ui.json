@@ -1,0 +1,160 @@
+{
+  "atelier": "city",
+  "card": "vancouver",
+  "slot": "casual2",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "vancouver_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "embroidery",
+      "layer": "sheer_robe",
+      "acc": "bangles",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "diving_bell",
+    "ofam": "lingerie",
+    "item": "garter_set",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "low",
+    "right": "lap",
+    "left": "natural",
+    "use": "",
+    "legs": "cross_legs",
+    "gaze": "camera",
+    "turn": "right",
+    "moment": "steam_puff",
+    "season": "autumn",
+    "view": "foreground",
+    "color": "denim",
+    "expr": "",
+    "preset": "chair_low",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "tidy"
+    },
+    "reaction": {
+      "id": "bold.camera.3+tidy.accent",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "렌즈 정면 · 턱 듦 · 활짝 · 옷 주름 펴기",
+      "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin; her right hand smooths a crease out of her clothes",
+      "expr": "confident"
+    }
+  },
+  "file": "vancouver_steampunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+  "prompt": "Use the attached image as the reference: the same adult Canadian woman — the personification of Vancouver — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Vancouver as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: inside a brass diving bell resting on the sea floor — riveted walls, a small bench and a round porthole onto fish and swaying kelp\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nSmall moment: a clean puff of white steam bursts from a brass pipe beside her.\nOutfit: a lingerie set with decorative garter straps — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with tone-on-tone embroidery, a sheer chiffon robe falling open over it and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera slightly below, looking up at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin; her right hand smooths a crease out of her clothes. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: legs crossed at the knee.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a brass pocket chronometer built like a tiny glass-cased steam clock — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-09",
+  "record": "records/vancouver/steampunk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "vancouver",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 2,
+    "scenes": {
+      "vancouver": {
+        "era": "now",
+        "place": "diving_bell",
+        "ofam": "lingerie",
+        "treeV": 2,
+        "prop": "",
+        "preset": "chair_low",
+        "use": "",
+        "posture": "sit_chair",
+        "support": "back_seat",
+        "frame": "full_body",
+        "body": "front_3q",
+        "head": "with_body",
+        "camera": "low",
+        "right": "lap",
+        "left": "natural",
+        "legs": "cross_legs",
+        "gaze": "camera",
+        "item": "garter_set",
+        "expr": "",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "denim",
+        "ostyle": {
+          "material": "embroidery",
+          "layer": "sheer_robe",
+          "acc": "bangles",
+          "pattern": "plain"
+        },
+        "view": "foreground",
+        "season": "autumn",
+        "turn": "right",
+        "moment": "steam_puff",
+        "temper": {
+          "base": "bold",
+          "second": "tidy"
+        },
+        "reaction": {
+          "id": "bold.camera.3+tidy.accent",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "렌즈 정면 · 턱 듦 · 활짝 · 옷 주름 펴기",
+          "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin; her right hand smooths a crease out of her clothes",
+          "expr": "confident"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "4e7134385f3b544c7d42ced5b4d2aab2a964a268958ead01b99fc7812b173e35",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "c258a90791738a7f851ce7621bba6111d9fb16156a82a52a71fcaac121d34d2f",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    }
+  },
+  "execution": "city-vancouver-steampunk-342eca",
+  "imported": "2026-12-09",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "c258a90791738a7f851ce7621bba6111d9fb16156a82a52a71fcaac121d34d2f",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "Seated crossed legs in brass diving bell; both hands and boots visible."
+    ],
+    "cause": ""
+  },
+  "acceptance": "User approved publication and selected world card 4. No regeneration for exposure."
+}

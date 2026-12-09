@@ -1,0 +1,165 @@
+{
+  "atelier": "city",
+  "card": "vancouver",
+  "slot": "casual8",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "vancouver_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "vinyl",
+      "acc": "newsboy_cap",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "ride_droptower",
+    "ofam": "subculture",
+    "item": "sc_mod",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "bar_both",
+    "left": "bar_both",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "turn": "front",
+    "time": "dawn",
+    "season": "winter",
+    "cityWeather": "city_snow",
+    "spot": "left_third",
+    "depth": "deep",
+    "color": "neutral",
+    "situ": "wind",
+    "expr": "amused",
+    "preset": "ride_bar_seat",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "tidy"
+    },
+    "reaction": {
+      "id": "bold.camera.4",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 살짝 젖히고 거만한 웃음",
+      "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+      "expr": "smug"
+    }
+  },
+  "file": "vancouver_steampunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "prompt": "Use the attached image as the reference: the same adult Canadian woman — the personification of Vancouver — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Vancouver as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the seat of a steam-lift tower ride paused at the very top, brass gears beside her and the fairground far below\nSeason: winter — mild, wet months of rain nearly every day in the city while fresh snow piles up on the mountains just above it.\nWeather: a rare snowfall in the city, soft flakes settling briefly on the trees and rooftops.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a shift mini dress with a bold collar and go-go boots — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; styled with glossy high-shine vinyl and a tweed newsboy cap; right now — a strong gust of wind catches her clothes — the hem and every loose piece of fabric lift and flutter, pressing tight against her body line on the windward side, her hair blown to one side, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands grip the bar in front of her.\nREACTION: she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a brass pocket chronometer built like a tiny glass-cased steam clock — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-09",
+  "record": "records/vancouver/steampunk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "vancouver",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 8,
+    "scenes": {
+      "vancouver": {
+        "era": "now",
+        "place": "ride_droptower",
+        "ofam": "subculture",
+        "treeV": 2,
+        "prop": "",
+        "preset": "ride_bar_seat",
+        "use": "",
+        "posture": "sit_chair",
+        "support": "back_seat",
+        "frame": "waist_up",
+        "body": "front",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "bar_both",
+        "left": "bar_both",
+        "legs": "",
+        "gaze": "camera",
+        "item": "sc_mod",
+        "expr": "amused",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "color": "neutral",
+        "ostyle": {
+          "material": "vinyl",
+          "acc": "newsboy_cap",
+          "pattern": "plain"
+        },
+        "situ": "wind",
+        "time": "dawn",
+        "spot": "left_third",
+        "depth": "deep",
+        "season": "winter",
+        "cityWeather": "city_snow",
+        "turn": "front",
+        "temper": {
+          "base": "bold",
+          "second": "tidy"
+        },
+        "reaction": {
+          "id": "bold.camera.4",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "고개 살짝 젖히고 거만한 웃음",
+          "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+          "expr": "smug"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "4e7134385f3b544c7d42ced5b4d2aab2a964a268958ead01b99fc7812b173e35",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "51ff33ab48c62458c1dc79223ab8cc7f22d31ac7f11805196f4b929b613a26a7",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  "execution": "city-vancouver-steampunk-342eca",
+  "imported": "2026-12-09",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "51ff33ab48c62458c1dc79223ab8cc7f22d31ac7f11805196f4b929b613a26a7",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Both gloved hands grip safety bar; no extra limbs.",
+      "Outfit surface reads as very glossy patent-like material rather than the intended everyday cloth."
+    ],
+    "cause": "Outfit surface reads as very glossy patent-like material rather than the intended everyday cloth."
+  },
+  "acceptance": "User approved publication and selected world card 4. No regeneration for exposure."
+}
