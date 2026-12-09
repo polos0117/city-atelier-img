@@ -1,0 +1,589 @@
+{
+ "card": "vancouver",
+ "world": "steampunk",
+ "seed": 342004,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:vancouver_seaplane_hop · lingerie · swimwear · roleplay · cosplay:bleach/Soi Fon/bodysuit · situ:wind · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "vancouver_seaplane_hop",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chin_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_square_neck",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "block",
+   "shade": "block_red",
+   "ostyle": {
+    "material": "knit",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "event": "c_vancouver_liftoff",
+   "time": "midday",
+   "light": "low_warm",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "diving_bell",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_low",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "cross_legs",
+   "gaze": "camera",
+   "item": "garter_set",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "sheer_robe",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "right",
+   "moment": "steam_puff",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.camera.3+tidy.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 정면 · 턱 듦 · 활짝 · 옷 주름 펴기",
+    "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin; her right hand smooths a crease out of her clothes",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "waterski_bay",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_chest",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_hw_buckle",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "ostyle": {
+    "pattern": "stripe"
+   },
+   "time": "night_out",
+   "hair": "messy_bun",
+   "season": "spring",
+   "cityWeather": "snowcaps_clear",
+   "turn": "left",
+   "moment": "water_trail",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.face.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살 · 입 오므림",
+    "en": "her brows have pinched in at the mess, her lips pursed in neat disapproval",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "bakery_kitchen",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_ringmaster_sculpt",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "black_camel",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "stopped_working.phone",
+   "time": "past_midnight",
+   "light": "top",
+   "depth": "flat",
+   "season": "winter",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_carousel",
+   "ofam": "game_cosplay",
+   "item": "gc_bodysuit__bodysuit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "candy_tear",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "bleach",
+    "character": "Soi Fon",
+    "cut": "bodysuit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_bodysuit__bodysuit",
+     "design": "lingerie.bodysuit",
+     "ko": "보디수트",
+     "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "bodysuit"
+     }
+    }
+   },
+   "time": "commute_pm",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "front",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 움츠리고 수줍음",
+    "en": "for once she shrinks a little, her shoulders drawn in and her chin ducked, suddenly bashful",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "ac_cycling_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "color": "vivid",
+   "denier": "d40",
+   "ostyle": {
+    "fit": "cropped",
+    "pattern": "plain"
+   },
+   "event": "sp_cycle_finish",
+   "time": "commute_am",
+   "hair": "one_side",
+   "light": "side",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "vancouver_creek_ferry",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "pinup_bikini",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "ivory_teal",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "wide_hat",
+    "pattern": "check"
+   },
+   "time": "midday",
+   "hair": "braid",
+   "light": "back",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "ride_droptower",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ride_bar_seat",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "bar_both",
+   "left": "bar_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sc_mod",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "material": "vinyl",
+    "acc": "newsboy_cap",
+    "pattern": "plain"
+   },
+   "situ": "wind",
+   "time": "dawn",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "winter",
+   "cityWeather": "city_snow",
+   "turn": "front",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 살짝 젖히고 거만한 웃음",
+    "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "nail_salon",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "of_cropped_blazer",
+   "expr": "pout_kiss",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "acc": "round_glasses",
+    "pattern": "houndstooth"
+   },
+   "time": "past_midnight",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "front",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a forest trail junction with a wooden marker — holds a long spear at chest height",
+    "a rope slide across a forested gorge — seated in the flight harness high above the ground",
+    "a smooth stone plaza of gentle ramps where enchanted wave-boards hover a hand's width above the flagstones — standing and leaning her upper body forward toward the camera from the hips",
+    "a golf course green on a sunny morning — standing",
+    "riding the driverless automated train along its elevated guideway — standing",
+    "a private karaoke room with spinning coloured lights — standing with her back gently arched and her weight shifted onto one hip",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water",
+    "a clear spring glowing with soft blue light in a mossy grotto — lying on her front",
+    "a window seat in a small seaplane lifting off the harbour water — seated on a chair",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "a sunny bay behind a brass steam speedboat — swimming freestyle at an easy pace",
+    "a small bakery workroom with a floury wooden worktable and warm ovens — standing at a waist-high railing or sill",
+    "an amusement-park carousel at rest — pulls a soft wisp off a cloud of pink spun sugar on a stick",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "riding one of the tiny passenger ferries across the narrow creek to the market island — perched on a ledge or edge",
+    "the seat of a steam-lift tower ride paused at the very top — seated on a chair",
+    "a calm nail salon — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_hw_buckle",
+   "gsitu": "free",
+   "recent": [
+    "a forest trail junction with a wooden marker — holds a long spear at chest height",
+    "a rope slide across a forested gorge — seated in the flight harness high above the ground",
+    "a smooth stone plaza of gentle ramps where enchanted wave-boards hover a hand's width above the flagstones — standing and leaning her upper body forward toward the camera from the hips",
+    "a golf course green on a sunny morning — standing",
+    "riding the driverless automated train along its elevated guideway — standing",
+    "a private karaoke room with spinning coloured lights — standing with her back gently arched and her weight shifted onto one hip",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water",
+    "a clear spring glowing with soft blue light in a mossy grotto — lying on her front",
+    "a window seat in a small seaplane lifting off the harbour water — seated on a chair",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "a sunny bay behind a brass steam speedboat — swimming freestyle at an easy pace",
+    "a small bakery workroom with a floury wooden worktable and warm ovens — standing at a waist-high railing or sill",
+    "an amusement-park carousel at rest — pulls a soft wisp off a cloud of pink spun sugar on a stick",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "riding one of the tiny passenger ferries across the narrow creek to the market island — perched on a ledge or edge",
+    "the seat of a steam-lift tower ride paused at the very top — seated on a chair",
+    "a calm nail salon — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "night_out",
+   "evkind": "stillness",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   }
+  }
+ ]
+}
