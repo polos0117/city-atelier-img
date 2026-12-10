@@ -1,0 +1,595 @@
+{
+ "card": "cusco",
+ "world": "steampunk",
+ "seed": 890382101,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:cusco_stone_lane · lingerie · swimwear · roleplay · cosplay:sword_art_online/Yuuki/idol · situ:knot · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/__city_git_usage__/city-atelier-img,/__city_git_usage__/city-atelier-img-2,/__city_git_usage__/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../../../__city_git_usage__/city-atelier-img/records",
+   "../../../__city_git_usage__/city-atelier-img-2/records",
+   "../../../__city_git_usage__/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "cusco_stone_lane",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_corset_jeans",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "earth",
+   "ostyle": {
+    "layer": "cropped_jacket"
+   },
+   "event": "c_cusco_stone_count",
+   "time": "commute_am",
+   "light": "back",
+   "spot": "left_third",
+   "season": "dry",
+   "cityWeather": "frost_morning",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.face.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 눈 반짝",
+    "en": "her head is cocked sharply to one side, her eyes wide and bright and her brows raised with interest",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "tube_post",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_strap",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "strap_slip",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_jewel_chain",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "charcoal_mustard",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "hair_ribbon",
+    "pattern": "lace"
+   },
+   "time": "night_out",
+   "hair": "tied",
+   "light": "low_warm",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "rainy",
+   "turn": "right",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "kayak_river",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_far",
+   "use": "",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_pareo_set",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "layer": "boyfriend_shirt",
+    "pattern": "animal"
+   },
+   "event": "wear_cover_wind",
+   "time": "past_midnight",
+   "depth": "deep",
+   "season": "rainy",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "bowling_lane",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_rear",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cheer_costume_corset",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ostyle": {
+    "layer": "stockings_garter",
+    "acc": "bangles"
+   },
+   "event": "wear_ball_foot_stop",
+   "time": "commute_pm",
+   "hair": "half_up",
+   "light": "top",
+   "spot": "left_third",
+   "season": "dry",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_idol__dance_crew",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "sword_art_online",
+    "character": "Yuuki",
+    "cut": "idol",
+    "round": 1,
+    "outfit": {
+     "key": "gc_idol__dance_crew",
+     "design": "cosplay.idol.dance_crew",
+     "ko": "댄스 크롭 + 카고 미니",
+     "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+     "features": [
+      "act_stage",
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "dance_crew"
+     }
+    }
+   },
+   "time": "midday",
+   "light": "two_tone",
+   "season": "dry",
+   "turn": "left",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "cheerful.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈에 활짝 · 어깨 으쓱",
+    "en": "she beams straight into the lens with her head tipped to one side and her shoulders scrunched up high",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "cusco_salt_pans",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ranch_vest",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "denier": "d60",
+   "event": "wear_lasso_coil",
+   "time": "commute_pm",
+   "light": "side",
+   "season": "rainy",
+   "cityWeather": "rain_afternoon",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "ski_slope",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "od_softshell",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "ostyle": {
+    "material": "washed_denim",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "hair": "pinned_up",
+   "light": "dappled",
+   "season": "dry",
+   "turn": "left",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.face.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈 가늘게 · 고개 내밂",
+    "en": "she squints at it with her brows knitted in fascination, her head pushed a little forward",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "ballpark_stands",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_overall_shorts",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "event": "wear_overall_strap",
+   "time": "dawn",
+   "hair": "one_side",
+   "light": "back",
+   "season": "rainy",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 바짝 · 목 쭉",
+    "en": "she has dropped her head right down to see what went wrong, her shoulders hunched in and her neck craned",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "dojang",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "yoga_tree_full",
+   "use": "",
+   "posture": "yoga_tree",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "yoga_arms",
+   "left": "yoga_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "ac_climb_set",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "situ": "knot",
+   "time": "midday",
+   "hair": "side_tail",
+   "season": "rainy",
+   "turn": "front",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "cheerful.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 기울여 말 걸기 · 어깨 들썩",
+    "en": "she has turned to chat with someone just out of frame, her whole upper body leaning toward them and her shoulders bouncing",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a city rooftop with a water tank — holds a long hand-braided wool sling patterned in scarlet and cream zigzags at chest height",
+    "a pisco sour at a bar in the old city at night — standing at a waist-high railing or sill",
+    "a maintenance shed with a long workbench — crouching down low",
+    "watching weavers from the mountain villages work backstrap looms and dye wool with cochineal and indigo at the city's traditional textile centre — standing",
+    "a rooftop drying terrace with laundry lines overhead — standing close to a high shelf or line",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — sitting on the ground",
+    "a sewing and alteration room with a cutting table — adjusts a small mechanism on the work surface with a small screwdriver",
+    "soaking in the natural hot baths of Aguas Calientes — perched on a ledge or edge",
+    "walking the narrow Hatun Rumiyoc lane past the famous twelve-angled stone set in a mortarless Inca wall — standing",
+    "a pneumatic-tube post room — standing with her back gently arched and her weight shifted onto one hip",
+    "a calm river between wooded banks — seated low in the small boat",
+    "a retro bowling alley — standing close to a high shelf or line",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "visiting the Maras salt pans — shakes a brass-rimmed tambourine with little cog-shaped jingles high above her head",
+    "a groomed ski slope under a bright winter sky — standing",
+    "the stands of a baseball stadium on a summer evening — standing at a waist-high railing or sill",
+    "an athletic club dojo — standing in tree pose on a yoga mat"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_jewel_chain",
+   "gsitu": "free",
+   "recent": [
+    "a city rooftop with a water tank — holds a long hand-braided wool sling patterned in scarlet and cream zigzags at chest height",
+    "a pisco sour at a bar in the old city at night — standing at a waist-high railing or sill",
+    "a maintenance shed with a long workbench — crouching down low",
+    "watching weavers from the mountain villages work backstrap looms and dye wool with cochineal and indigo at the city's traditional textile centre — standing",
+    "a rooftop drying terrace with laundry lines overhead — standing close to a high shelf or line",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — sitting on the ground",
+    "a sewing and alteration room with a cutting table — adjusts a small mechanism on the work surface with a small screwdriver",
+    "soaking in the natural hot baths of Aguas Calientes — perched on a ledge or edge",
+    "walking the narrow Hatun Rumiyoc lane past the famous twelve-angled stone set in a mortarless Inca wall — standing",
+    "a pneumatic-tube post room — standing with her back gently arched and her weight shifted onto one hip",
+    "a calm river between wooded banks — seated low in the small boat",
+    "a retro bowling alley — standing close to a high shelf or line",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "visiting the Maras salt pans — shakes a brass-rimmed tambourine with little cog-shaped jingles high above her head",
+    "a groomed ski slope under a bright winter sky — standing",
+    "the stands of a baseball stadium on a summer evening — standing at a waist-high railing or sill",
+    "an athletic club dojo — standing in tree pose on a yoga mat"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   }
+  }
+ ]
+}
