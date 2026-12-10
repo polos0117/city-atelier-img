@@ -1,0 +1,585 @@
+{
+ "card": "seoul-haechi",
+ "world": "fantasy",
+ "seed": 610123,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_banpo_fountain · lingerie · swimwear · roleplay · cosplay:war_of_genesis_3/the Iron Mask/latex · situ:undone · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/8277689fb9d2/usage-cache/city-atelier-img,/workspace/scratch/8277689fb9d2/usage-cache/city-atelier-img-2,/workspace/scratch/8277689fb9d2/usage-cache/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../8277689fb9d2/usage-cache/city-atelier-img/records",
+   "../8277689fb9d2/usage-cache/city-atelier-img-2/records",
+   "../8277689fb9d2/usage-cache/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [
+    "../8277689fb9d2",
+    "../f61d71576831"
+   ],
+   "cuts": 1596
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_banpo_fountain",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "tuxedo_cami_trousers",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "denier": "d40",
+   "ostyle": {
+    "pattern": "dot"
+   },
+   "event": "w_fa_glow_petal",
+   "time": "night_out",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.face.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈썹 내리꽂고 턱 꽉",
+    "en": "her brows are slammed down in a fierce scowl, her jaw set and her nostrils flared",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "spa_lounge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "lg_couture_drape",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "light": "low_warm",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "travel_coast",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "top_on",
+   "left": "top_on",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_strappy_cage",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "material": "glossy_swim",
+    "layer": "sheer_shirt",
+    "acc": "straw_hat",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "light": "side",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_stairs",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_majorette_corset",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "wear_stage_inear",
+   "time": "past_midnight",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "summer",
+   "cityWeather": "muggy",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.face.1",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 악물고 눈 고정",
+    "en": "her jaw is clenched and her eyes locked on, her brows set in stubborn lines",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "seoul_hongdae_busking",
+   "ofam": "game_cosplay",
+   "item": "gc_latex__zip_catsuit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "war_of_genesis_3",
+    "character": "the Iron Mask",
+    "cut": "latex",
+    "round": 1,
+    "outfit": {
+     "key": "gc_latex__zip_catsuit",
+     "design": "cosplay.latex.zip_catsuit",
+     "ko": "지퍼 라텍스 캣수트",
+     "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "c_seoul_busking_pull",
+   "time": "commute_pm",
+   "depth": "flat",
+   "season": "monsoon",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "seoul_jjimjilbang",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "uke_hug",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "robe_morning",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "ostyle": {
+    "material": "knit",
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "situ": "undone",
+   "time": "midday",
+   "season": "summer",
+   "turn": "front",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.face.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 이글 · 이 드러냄",
+    "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "seoul_seoul_forest",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "yoga_tree_full",
+   "use": "",
+   "posture": "yoga_tree",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dance_leotard",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "event": "harvest_basket",
+   "time": "midday",
+   "light": "back",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "seoul_stream_walk",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "sc_rockabilly",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "ivory_teal",
+   "denier": "d60",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "season": "monsoon",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "fiery.face.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈썹 내리꽂고 턱 꽉",
+    "en": "her brows are slammed down in a fierce scowl, her jaw set and her nostrils flared",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "car_door",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "sw_tech_skirt",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "material": "vinyl",
+    "wear": "half_tuck",
+    "pattern": "check"
+   },
+   "time": "commute_am",
+   "hair": "twin_tails",
+   "light": "side",
+   "spot": "left_third",
+   "season": "spring"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a forest trail junction with a wooden marker — holds a long hand-braided wool sling patterned in scarlet and cream zigzags at chest height",
+    "an athletic club dojo — standing in tree pose on a yoga mat",
+    "the stands of a baseball stadium on a summer evening — standing at a waist-high railing or sill",
+    "a groomed ski slope under a bright winter sky — standing",
+    "visiting the Maras salt pans — standing",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a retro bowling alley — standing close to a high shelf or line",
+    "a calm river between wooded banks — seated low in the small boat",
+    "the riverside under a bridge fountain show at night — standing",
+    "a quiet spa lounge of robes — kneeling upright on a soft surface",
+    "a rocky coast path with tide pools — perched on a ledge or edge",
+    "the boarding gangway of a winged sky-galleon moored at a cliffside sky-dock — standing",
+    "a street performance in the university nightlife district — kneeling on the ground",
+    "a heated public bathhouse hall with sauna rooms — hugs a small four-stringed wooden lute to her chest",
+    "a walk in a large city forest park — standing in tree pose on a yoga mat",
+    "a stone-walled stream through the city centre with a walking path — standing",
+    "a torchlit palace forecourt at dusk — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_strappy_cage",
+   "gsitu": "free",
+   "recent": [
+    "a forest trail junction with a wooden marker — holds a long hand-braided wool sling patterned in scarlet and cream zigzags at chest height",
+    "an athletic club dojo — standing in tree pose on a yoga mat",
+    "the stands of a baseball stadium on a summer evening — standing at a waist-high railing or sill",
+    "a groomed ski slope under a bright winter sky — standing",
+    "visiting the Maras salt pans — standing",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a retro bowling alley — standing close to a high shelf or line",
+    "a calm river between wooded banks — seated low in the small boat",
+    "the riverside under a bridge fountain show at night — standing",
+    "a quiet spa lounge of robes — kneeling upright on a soft surface",
+    "a rocky coast path with tide pools — perched on a ledge or edge",
+    "the boarding gangway of a winged sky-galleon moored at a cliffside sky-dock — standing",
+    "a street performance in the university nightlife district — kneeling on the ground",
+    "a heated public bathhouse hall with sauna rooms — hugs a small four-stringed wooden lute to her chest",
+    "a walk in a large city forest park — standing in tree pose on a yoga mat",
+    "a stone-walled stream through the city centre with a walking path — standing",
+    "a torchlit palace forecourt at dusk — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "fiery",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
