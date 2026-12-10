@@ -1,0 +1,597 @@
+{
+ "card": "honolulu",
+ "world": "steampunk",
+ "seed": 905274771,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:honolulu_ukulele_lanai · lingerie · swimwear · roleplay · cosplay:dead_or_alive_5/Bayman/crop_set · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/__city_git_usage__/city-atelier-img,/__city_git_usage__/city-atelier-img-2,/__city_git_usage__/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../../../__city_git_usage__/city-atelier-img/records",
+   "../../../__city_git_usage__/city-atelier-img-2/records",
+   "../../../__city_git_usage__/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "honolulu_ukulele_lanai",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_house_kaftan",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "pattern",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "earrings",
+    "pattern": "lace"
+   },
+   "event": "paint_smear",
+   "time": "commute_pm",
+   "hair": "twin_tails",
+   "light": "two_tone",
+   "depth": "flat",
+   "season": "summer",
+   "cityWeather": "hot_sunny",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 볼 가득 우물우물",
+    "en": "even in the middle of it her cheeks are round and full with a mouthful she has not finished, still chewing",
+    "expr": "relieved"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "tube_post",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_couture_drape",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "dusty",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "event": "cork_pop",
+   "time": "dawn",
+   "hair": "half_up",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "aloha_festivals",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "hotspring_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "uke_hug",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_strappy_lattice",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "navy_yellow",
+   "ostyle": {
+    "material": "textured_swim",
+    "pattern": "dot"
+   },
+   "time": "past_midnight",
+   "season": "spring",
+   "cityWeather": "trade_wind_day",
+   "turn": "front",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "cheerful.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bookstall",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_tilt_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "arms_crossed",
+   "left": "arms_crossed",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_santa_party_corset",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "commute_am",
+   "spot": "right_third",
+   "season": "winter",
+   "turn": "left",
+   "moment": "cream_nose",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "cheerful.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈에 활짝 · 어깨 으쓱",
+    "en": "she beams straight into the lens with her head tipped to one side and her shoulders scrunched up high",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "item": "gc_crop_set__pt_sparkle_two",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "dead_or_alive_5",
+    "character": "Bayman",
+    "cut": "crop_set",
+    "round": 1,
+    "outfit": {
+     "key": "gc_crop_set__pt_sparkle_two",
+     "design": "party.pt_sparkle_two",
+     "ko": "반짝이 크롭 투피스",
+     "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+     "features": [
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_sparkle_two"
+     }
+    }
+   },
+   "event": "dance_pull",
+   "time": "midday",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "winter",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "bike_basket",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "saddle_sit",
+   "use": "",
+   "posture": "ride_seat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "handle_both",
+   "left": "handle_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "sw_mesh_layer",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "denier": "d80",
+   "time": "night_out",
+   "hair": "one_side",
+   "depth": "flat",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "음식 냄새 쪽으로 고개",
+    "en": "her nose has lifted toward the smell of food nearby, her head turning to follow it and her eyes bright",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "street_grocery",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hang_line",
+   "use": "box_shelf",
+   "kind": "both",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_mohair",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "mono",
+   "denier": "d60",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "situ": "strap",
+   "time": "midday",
+   "light": "low_warm",
+   "view": "foreground",
+   "season": "aloha_festivals",
+   "turn": "left",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "cheerful.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 기울여 말 걸기 · 어깨 들썩",
+    "en": "she has turned to chat with someone just out of frame, her whole upper body leaning toward them and her shoulders bouncing",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "honolulu_manoa_falls",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_sky_pirate",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "ostyle": {
+    "wear": "collar_open",
+    "pattern": "plain"
+   },
+   "event": "wear_explore_vine",
+   "time": "commute_am",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "honolulu_waikiki_sand",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_short_kaftan",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "ostyle": {
+    "wear": "belted",
+    "acc": "hair_scarf"
+   },
+   "event": "c_honolulu_lei_given",
+   "time": "commute_pm",
+   "light": "dappled",
+   "depth": "deep",
+   "season": "summer",
+   "cityWeather": "light_shower",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev.2",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 먹을 것 쪽으로 고개 · 코",
+    "en": "her head has turned toward the nearest food even in the middle of it, her nose lifted to the smell and her eyes lit up",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a rocky coast path with tide pools — holds a long outrigger-canoe paddle of polished golden koa wood up beside her face",
+    "touring 'Iolani Palace — standing",
+    "climbing the short summit trail of Diamond Head at sunrise and looking out from the crater rim over Waikiki and the sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a festival tent of the realm — seated on a chair",
+    "a great round racing hall with a banked timber track — perched on a ledge or edge",
+    "an amusement-park parade street lined with spectators — kneeling on the ground",
+    "a bus shelter on a quiet street — standing",
+    "surfing Waikiki's long — swimming freestyle at an easy pace",
+    "strumming a koa-wood ukulele on a breezy home lanai in the evening — standing",
+    "a pneumatic-tube post room — standing with her back gently arched and her weight shifted onto one hip",
+    "a hot-spring resort's open-air pool — hugs a small brass-fitted four-string guitar to her chest",
+    "a second-hand book stall under an awning on a quiet street — standing",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a quiet flower-lined lane — seated on the saddle of the parked bike",
+    "a neighbourhood grocery or convenience store with bright aisles — lifts a small storage box onto the shelf above her",
+    "hiking the muddy rainforest trail up Manoa Valley to the tall ribbon of Manoa Falls — standing",
+    "lying on a mat on the sand of Waikiki Beach between swims — swimming freestyle at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "dawn",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_santa_party_corset",
+   "gsitu": "free",
+   "recent": [
+    "a rocky coast path with tide pools — holds a long outrigger-canoe paddle of polished golden koa wood up beside her face",
+    "touring 'Iolani Palace — standing",
+    "climbing the short summit trail of Diamond Head at sunrise and looking out from the crater rim over Waikiki and the sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a festival tent of the realm — seated on a chair",
+    "a great round racing hall with a banked timber track — perched on a ledge or edge",
+    "an amusement-park parade street lined with spectators — kneeling on the ground",
+    "a bus shelter on a quiet street — standing",
+    "surfing Waikiki's long — swimming freestyle at an easy pace",
+    "strumming a koa-wood ukulele on a breezy home lanai in the evening — standing",
+    "a pneumatic-tube post room — standing with her back gently arched and her weight shifted onto one hip",
+    "a hot-spring resort's open-air pool — hugs a small brass-fitted four-string guitar to her chest",
+    "a second-hand book stall under an awning on a quiet street — standing",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a quiet flower-lined lane — seated on the saddle of the parked bike",
+    "a neighbourhood grocery or convenience store with bright aisles — lifts a small storage box onto the shelf above her",
+    "hiking the muddy rainforest trail up Manoa Valley to the tall ribbon of Manoa Falls — standing",
+    "lying on a mat on the sand of Waikiki Beach between swims — swimming freestyle at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   }
+  }
+ ]
+}
