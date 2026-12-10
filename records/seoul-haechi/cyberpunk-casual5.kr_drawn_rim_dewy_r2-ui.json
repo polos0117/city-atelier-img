@@ -1,0 +1,221 @@
+{
+ "atelier": "city",
+ "card": "seoul-haechi",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-haechi_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "boardgame_cafe",
+  "ofam": "game_cosplay",
+  "item": "gc_mini_dress__sequin_mini",
+  "posture": "chair_straddle",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "backrest_both",
+  "left": "backrest_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "dawn",
+  "season": "monsoon",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "deep",
+  "situ": "sheer_light",
+  "cosplay": {
+   "source": "game",
+   "game": "bayonetta",
+   "character": "Bayonetta",
+   "cut": "mini_dress",
+   "round": 1,
+   "outfit": {
+    "key": "gc_mini_dress__sequin_mini",
+    "design": "evening.sequin_mini",
+    "ko": "스팽글 미니",
+    "en": "a sequined bodycon mini dress",
+    "features": [
+     "act_evening",
+     "act_sequin",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "sequin_mini"
+    }
+   }
+  },
+  "expr": "heavy_lidded",
+  "preset": "pin_straddle",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "gentle.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+   "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+   "expr": "gentle"
+  }
+ },
+ "file": "seoul-haechi_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Seoul with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a board-game café — tall shelves stacked with game boxes, a wooden table spread with cards and dice under a warm pendant lamp\nSeason: the jangma rainy season of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Bayonetta from Bayonetta, reinterpreted as a sequined bodycon mini dress; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Bayonetta's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: sitting astride a chair turned backwards, leaning her chest lightly toward its backrest.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both forearms fold over the top of the chair back in front of her, her chin close above them.\nREACTION: she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-10",
+ "record": "records/seoul-haechi/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-haechi",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "seoul-haechi": {
+    "era": "now",
+    "place": "boardgame_cafe",
+    "ofam": "game_cosplay",
+    "item": "gc_mini_dress__sequin_mini",
+    "treeV": 2,
+    "prop": "",
+    "preset": "pin_straddle",
+    "use": "",
+    "posture": "chair_straddle",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "backrest_both",
+    "left": "backrest_both",
+    "legs": "",
+    "gaze": "camera",
+    "expr": "heavy_lidded",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "source": "game",
+     "game": "bayonetta",
+     "character": "Bayonetta",
+     "cut": "mini_dress",
+     "round": 1,
+     "outfit": {
+      "key": "gc_mini_dress__sequin_mini",
+      "design": "evening.sequin_mini",
+      "ko": "스팽글 미니",
+      "en": "a sequined bodycon mini dress",
+      "features": [
+       "act_evening",
+       "act_sequin",
+       "allure",
+       "heels"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "evening",
+       "item": "sequin_mini"
+      }
+     }
+    },
+    "situ": "sheer_light",
+    "time": "dawn",
+    "light": "back",
+    "spot": "right_third",
+    "depth": "deep",
+    "season": "monsoon",
+    "turn": "front",
+    "temper": {
+     "base": "gentle",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "gentle.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+     "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "c56cae3416a6c6ff2cf26d602be7970a3288d4a4921fb34690e6abdf86f0c7d7",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "0f819e9d2a048bebc1e9294ab1c28e93589d67fcdc08aa0c2adcedc8310b1bbc",
+  "webp": {
+   "quality": 90
+  },
+  "retries": [],
+  "cosplay": {
+   "source": "game",
+   "game": "bayonetta",
+   "character": "Bayonetta",
+   "cut": "mini_dress",
+   "round": 1,
+   "outfit": {
+    "key": "gc_mini_dress__sequin_mini",
+    "design": "evening.sequin_mini",
+    "ko": "스팽글 미니",
+    "en": "a sequined bodycon mini dress",
+    "features": [
+     "act_evening",
+     "act_sequin",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "sequin_mini"
+    }
+   }
+  }
+ },
+ "execution": "city-haechi-cyberpunk-b3eda",
+ "imported": "2026-12-10",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "0f819e9d2a048bebc1e9294ab1c28e93589d67fcdc08aa0c2adcedc8310b1bbc",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "보드게임 카페에서 의자 등받이에 두 팔을 올린 코스프레.",
+   "게임 캐릭터의 안경 등 식별 요소가 약하고 재단·액세서리 중심으로 표현됨."
+  ],
+  "cause": "첨부 의상·화풍 지시 또는 장면 행동의 일부 반영 차이"
+ },
+ "acceptance": "user authorized generation and main push; visual deviations recorded without regeneration"
+}
