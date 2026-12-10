@@ -1,0 +1,97 @@
+{
+ "atelier": "city",
+ "card": "honolulu",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "honolulu_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "surf_beach",
+  "ofam": "everyday",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "sig_low",
+  "legs": "walk_stride",
+  "gaze": "camera",
+  "own": "cyberpunk",
+  "placeText": "the long beach of her far-future island city at sunset — gentle rolling waves traced with soft ribbons of light, the restored reef glowing teal beneath the water, racks of slim glowing boards by the surf instructors' stand under the palms and pale garden towers along the shore",
+  "ownProp": "a slim translucent surfboard of glassy fibre, a hibiscus of soft coral light glowing beneath its skin and its fins lit teal",
+  "light": "dappled",
+  "depth": "deep",
+  "expr": "confident",
+  "preset": "stride_prop",
+  "prop": "0",
+  "outfit": "a surf-instructor look fitted to her body — a cropped smart-fabric rash-guard jacket with a drifting aloha print of glowing coral hibiscus worn open over a high-cut bikini, crossing harness straps strung with softly glowing plumeria, prism earrings and tall neoprene-like reef boots",
+  "scene": "she is the surf instructor, walking up out of the shallows after a lesson, carrying her glowing board low at her side, still dripping, with a pleased, smug look after the waves she just rode",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "bravado.familiar.2",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "가슴 펴고 허세",
+   "en": "she puffs up her chest over her own things, chin high, trying to look far more confident than she feels",
+   "expr": "confident"
+  }
+ },
+ "file": "honolulu_cyberpunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult American woman — the personification of Honolulu — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Honolulu as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Honolulu with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the long beach of her far-future island city at sunset — gentle rolling waves traced with soft ribbons of light, the restored reef glowing teal beneath the water, racks of slim glowing boards by the surf instructors' stand under the palms and pale garden towers along the shore\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a surf-instructor look fitted to her body — a cropped smart-fabric rash-guard jacket with a drifting aloha print of glowing coral hibiscus worn open over a high-cut bikini, crossing harness straps strung with softly glowing plumeria, prism earrings and tall neoprene-like reef boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side.\nPROP: with her own right hand she carries a slim translucent surfboard of glassy fibre, a hibiscus of soft coral light glowing beneath its skin and its fins lit teal low at her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nREACTION: she puffs up her chest over her own things, chin high, trying to look far more confident than she feels. Her face shape and features stay exactly as in the attached image.\nScene note: she is the surf instructor, walking up out of the shallows after a lesson, carrying her glowing board low at her side, still dripping, with a pleased, smug look after the waves she just rode\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim translucent surfboard of glassy fibre standing upright at her side — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-10",
+ "record": "records/honolulu/cyberpunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "두 세기 뒤 와이키키의 서핑 강사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "6762672713170df0480ad4460bc9ea104724375768c1f986e8dd6e8762d30b67",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "e68730c70e81fc0c8364a8f62d8e74a87caff7ce5455fc4b107c1abf37694d65",
+  "webp": {
+   "quality": 90,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "Original PNG preserved in checkpoint; repository receives WebP only."
+ },
+ "execution": "city-honolulu-cyberpunk-05c1",
+ "imported": "2026-12-10",
+ "qa": {
+  "reviewer": "GPT session",
+  "image_sha256": "e68730c70e81fc0c8364a8f62d8e74a87caff7ce5455fc4b107c1abf37694d65",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Walking at futuristic surf beach; identity maintained.",
+   "World outfit and boots largely retained; teaching action and hand-held board not depicted."
+  ],
+  "cause": "See recorded observations; retained without stylistic or exposure-based regeneration."
+ },
+ "acceptance": "User selected world sheet 3 and authorized main publication; anatomy-only retries for 1 and 6."
+}

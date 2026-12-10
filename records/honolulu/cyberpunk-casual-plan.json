@@ -1,0 +1,580 @@
+{
+ "card": "honolulu",
+ "world": "cyberpunk",
+ "seed": 906603516,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:honolulu_waikiki_sand · lingerie · swimwear · roleplay · cosplay:world_of_warcraft/Aggra/crop_set · situ:knot · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "honolulu_waikiki_sand",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "aloha_knot",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "event": "first_footprints",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "머리 · 어깨부터 들이밂",
+    "en": "she has thrust her head and shoulders forward toward it, her chest leading, not hanging back for a moment",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "train_sleeper",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_low",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_sheer_tulle_cape",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "denim",
+   "event": "surprise_flowers",
+   "time": "past_midnight",
+   "hair": "one_side",
+   "light": "low_warm",
+   "depth": "layered",
+   "season": "aloha_festivals",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "한가운데서 어깨 크게",
+    "en": "she is right in the middle of it with her head thrown back and her shoulders swinging wide",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "honolulu_canoe_paddle",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_paddle",
+   "use": "",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_sculpt_shell",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "material": "textured_swim",
+    "fit": "high_waist",
+    "layer": "boyfriend_shirt",
+    "pattern": "stripe"
+   },
+   "event": "float_pop",
+   "time": "commute_pm",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "dive_den",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_masquerade_costume_jumpsuit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "metallic",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "hair": "hairband",
+   "season": "summer",
+   "turn": "front",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_festival",
+   "ofam": "game_cosplay",
+   "item": "gc_crop_set__crop_wrap_skirt",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "camera_check",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "world_of_warcraft",
+    "character": "Aggra",
+    "cut": "crop_set",
+    "round": 1,
+    "outfit": {
+     "key": "gc_crop_set__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "time": "commute_am",
+   "spot": "left_third",
+   "season": "winter",
+   "turn": "front",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "honolulu_aloha_friday",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dongtan_turtleneck_pencil",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "cropped",
+    "pattern": "floral"
+   },
+   "event": "c_honolulu_same_shirt",
+   "time": "midday",
+   "hair": "down",
+   "light": "back",
+   "season": "aloha_festivals",
+   "cityWeather": "trade_wind_day",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "car_wash_home",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "cap_puton",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "esports_jersey",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "mono",
+   "denier": "d60",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "situ": "knot",
+   "time": "night_out",
+   "spot": "left_third",
+   "season": "summer",
+   "turn": "right",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "가슴 펴고 턱 · 어깨 움찔",
+    "en": "she puffs out her chest with her chin high, while her shoulders give a nervous little hitch",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "honolulu_plate_lunch",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_lookback",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sundress_cardigan",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mint",
+   "ostyle": {
+    "material": "lace_trim",
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "event": "gust_snatch",
+   "time": "midday",
+   "hair": "hat",
+   "light": "side",
+   "season": "spring",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "다 계획이었다는 듯 가슴 폄",
+    "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "pool_gear_room",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_window",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "window",
+   "item": "knit_dress_longboots",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "jewel",
+   "ostyle": {
+    "acc": "sunglasses_hooked",
+    "pattern": "animal"
+   },
+   "time": "past_midnight",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.stranger.2+bravado.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "구경꾼에게 손 높이 손짓 · 어깨 옆 주먹 불끈",
+    "en": "she turns to the onlookers with her right hand raised high to wave them closer, her shoulders back; her left hand flexes into a fist held up by her shoulder",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a rocky coast path with tide pools — holds a long outrigger-canoe paddle of polished golden koa wood up beside her face",
+    "touring 'Iolani Palace — standing",
+    "climbing the short summit trail of Diamond Head at sunrise and looking out from the crater rim over Waikiki and the sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a festival tent of the realm — seated on a chair",
+    "a great round racing hall with a banked timber track — perched on a ledge or edge",
+    "an amusement-park parade street lined with spectators — kneeling on the ground",
+    "a bus shelter on a quiet street — standing",
+    "surfing Waikiki's long — swimming freestyle at an easy pace",
+    "lying on a mat on the sand of Waikiki Beach between swims — standing",
+    "a night-train sleeper compartment with a narrow berth — reclining on her back",
+    "paddling an outrigger canoe with a crew across the calm water inside the reef off Waikiki — rests a light paddle with a glowing grip across her lap",
+    "a dim neural-dive den — lying on her front",
+    "a festival street of lanterns — checks the photo on the back screen of a palm-sized camera drone at chest height",
+    "Aloha Friday downtown — standing",
+    "a sunny rooftop wash pad — pulls a sleek matte visor cap with a thin glowing seam along the brim snugly onto her head",
+    "eating a plate lunch of two scoops of rice — standing with one foot up on a step",
+    "the equipment room of a swimming club — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night_out",
+   "evkind": "romance",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_masquerade_costume_jumpsuit",
+   "gsitu": "free",
+   "recent": [
+    "a rocky coast path with tide pools — holds a long outrigger-canoe paddle of polished golden koa wood up beside her face",
+    "touring 'Iolani Palace — standing",
+    "climbing the short summit trail of Diamond Head at sunrise and looking out from the crater rim over Waikiki and the sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a festival tent of the realm — seated on a chair",
+    "a great round racing hall with a banked timber track — perched on a ledge or edge",
+    "an amusement-park parade street lined with spectators — kneeling on the ground",
+    "a bus shelter on a quiet street — standing",
+    "surfing Waikiki's long — swimming freestyle at an easy pace",
+    "lying on a mat on the sand of Waikiki Beach between swims — standing",
+    "a night-train sleeper compartment with a narrow berth — reclining on her back",
+    "paddling an outrigger canoe with a crew across the calm water inside the reef off Waikiki — rests a light paddle with a glowing grip across her lap",
+    "a dim neural-dive den — lying on her front",
+    "a festival street of lanterns — checks the photo on the back screen of a palm-sized camera drone at chest height",
+    "Aloha Friday downtown — standing",
+    "a sunny rooftop wash pad — pulls a sleek matte visor cap with a thin glowing seam along the brim snugly onto her head",
+    "eating a plate lunch of two scoops of rice — standing with one foot up on a step",
+    "the equipment room of a swimming club — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_am",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   }
+  }
+ ]
+}
