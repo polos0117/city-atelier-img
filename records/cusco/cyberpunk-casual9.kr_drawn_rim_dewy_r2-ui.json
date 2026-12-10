@@ -1,0 +1,162 @@
+{
+ "atelier": "city",
+ "card": "cusco",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cusco_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_clip",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "cusco_hot_baths",
+  "ofam": "bath",
+  "item": "ba_waffle_robe",
+  "posture": "soak",
+  "support": "water",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "water_trail",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "midday",
+  "season": "rainy",
+  "light": "back",
+  "spot": "left_third",
+  "color": "denim",
+  "expr": "curious",
+  "preset": "soak_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "collector.face.1",
+   "sit": "camera",
+   "lead": "second",
+   "gap": false,
+   "ko": "작고 반짝이는 데 눈 꽂힘",
+   "en": "her eyes have caught on something small and shiny, lit up with a covetous sparkle",
+   "expr": "curious"
+  }
+ },
+ "file": "cusco_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Peruvian woman — the personification of Cusco — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cusco as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cusco with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: open-air hot pools kept two centuries on in a deep forested gorge, warm water steaming and softly lit from beneath and a river rushing below.\nAround her, as her world makes them: a smart bottle with a glowing level line; a tall chilled glass of deep purple corn drink spiced with cinnamon and clove, beaded with cold; a holographic phone screen projected from her wrist.\nSeason: the rainy season — October to March, the high-mountain summer of warm days and abundant rain, the valleys and terraces turning green.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a waffle-weave spa robe belted at the waist — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: chest-deep in the water.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand tucks hair behind her ear — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left fingertips trail across the water surface — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: her eyes have caught on something small and shiny, lit up with a covetous sparkle. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a glowing quipu of fibre-optic cords hanging from a slim bar of polished stone — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-10",
+ "record": "records/cusco/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cusco",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "cusco": {
+    "era": "now",
+    "place": "cusco_hot_baths",
+    "ofam": "bath",
+    "treeV": 2,
+    "prop": "",
+    "preset": "soak_hair",
+    "use": "",
+    "posture": "soak",
+    "support": "water",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "with_body",
+    "camera": "high",
+    "right": "hair_tuck",
+    "left": "water_trail",
+    "legs": "",
+    "gaze": "camera",
+    "item": "ba_waffle_robe",
+    "expr": "curious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "denim",
+    "ostyle": {
+     "acc": "hair_clip",
+     "pattern": "plain"
+    },
+    "time": "midday",
+    "light": "back",
+    "spot": "left_third",
+    "season": "rainy",
+    "turn": "front",
+    "temper": {
+     "base": "aloof",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "collector.face.1",
+     "sit": "camera",
+     "lead": "second",
+     "gap": false,
+     "ko": "작고 반짝이는 데 눈 꽂힘",
+     "en": "her eyes have caught on something small and shiny, lit up with a covetous sparkle",
+     "expr": "curious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "9d39bbcb523dd6b3bd69b5dee665b65313ca08605bd4738b3fe8eb1c912fcfe2",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "5abf0109137e3b1098bd6a789fac6c5acd83e2c4f91c52d2b7659ca13d5f7c47",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ],
+   "sha256": "37ed43477a739344753f612168e00e34e1dc157175e598662fa0e16fda1505f4"
+  },
+  "retries": []
+ },
+ "execution": "city-cusco-cyberpunk-e781",
+ "imported": "2026-12-10",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "5abf0109137e3b1098bd6a789fac6c5acd83e2c4f91c52d2b7659ca13d5f7c47",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "At a steaming hot pool, one hand tucks hair by her ear while the other trails fingertips through the water.",
+   "Water reaches the waist rather than chest; robe is a fitted open-front version. Extra elevated structures appear in the background.",
+   "Surfaces are smoother and more render-like than the requested visible 2D brushwork; facial sheen also stronger than specified. Original retained."
+  ],
+  "cause": "Style rendering differs from the requested brushwork; scene, garment and pose deviations noted above."
+ },
+ "acceptance": "User authorized main upload after QA. Received images retained without exposure-censorship regeneration."
+}

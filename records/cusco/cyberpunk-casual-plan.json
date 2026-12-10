@@ -1,0 +1,589 @@
+{
+ "card": "cusco",
+ "world": "cyberpunk",
+ "seed": 121003,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:cusco_valley_train · lingerie · swimwear · roleplay · cosplay:the_king_of_fighters_2002/Takuma Sakazaki/crop_set · situ:waist_tied · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/__city_git_usage__/city-atelier-img/records,/__city_git_usage__/city-atelier-img-2/records,/__city_git_usage__/city-atelier-img-3/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "steampunk": 11
+  },
+  "usage": [
+   "../../../__city_git_usage__/city-atelier-img/records",
+   "../../../__city_git_usage__/city-atelier-img-2/records",
+   "../../../__city_git_usage__/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "cusco_valley_train",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ac_dance_set",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "tonal",
+   "shade": "tonal_purple",
+   "denier": "d80",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "oversized",
+    "acc": "baseball_cap",
+    "pattern": "plain"
+   },
+   "event": "hide_behind.book",
+   "time": "commute_pm",
+   "light": "side",
+   "depth": "flat",
+   "season": "dry",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "night_powder",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_bodychain",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "metallic",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "dance_pull",
+   "time": "past_midnight",
+   "light": "top",
+   "season": "rainy",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "yacht_helm",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_arch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_widepants",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "ostyle": {
+    "layer": "sheer_robe",
+    "acc": "sun_visor",
+    "pattern": "floral"
+   },
+   "event": "kite_tug",
+   "time": "night_out",
+   "depth": "deep",
+   "season": "rainy",
+   "cityWeather": "rain_afternoon",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.face.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 한 번 · 입 그대로",
+    "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "night_bar",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_santa_party_corset",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "light": "low_warm",
+   "depth": "flat",
+   "season": "dry",
+   "turn": "front",
+   "moment": "glitter_sticker",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.camera.3+collector.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈 · 모은 잡동사니 주머니",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away; her right hand clutches a small pouch of collected trinkets",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "game_cosplay",
+   "item": "gc_crop_set__crop_wrap_skirt",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "backrest_both",
+   "left": "backrest_both",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "the_king_of_fighters_2002",
+    "character": "Takuma Sakazaki",
+    "cut": "crop_set",
+    "round": 1,
+    "outfit": {
+     "key": "gc_crop_set__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "time": "past_midnight",
+   "light": "top",
+   "depth": "deep",
+   "season": "rainy",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sled_hill",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_yoke_sweater",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "navy_yellow",
+   "denier": "d40",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "event": "gust_chase.sun_hat",
+   "time": "midday",
+   "depth": "deep",
+   "season": "dry",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "cusco_valley_market",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "poncho_andes",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "pearls"
+   },
+   "event": "c_cusco_shawl_gift",
+   "time": "commute_am",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "dry",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "cusco_anticucho_cart",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "sc_grunge",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "denier": "d60",
+   "ostyle": {
+    "pattern": "animal"
+   },
+   "situ": "waist_tied",
+   "time": "past_midnight",
+   "depth": "deep",
+   "season": "rainy",
+   "cityWeather": "hail"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "cusco_hot_baths",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ba_waffle_robe",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "light": "back",
+   "spot": "left_third",
+   "season": "rainy",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "작고 반짝이는 데 눈 꽂힘",
+    "en": "her eyes have caught on something small and shiny, lit up with a covetous sparkle",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a forest trail junction with a wooden marker — holds a long hand-braided wool sling patterned in scarlet and cream zigzags at chest height",
+    "an athletic club dojo — standing in tree pose on a yoga mat",
+    "the stands of a baseball stadium on a summer evening — standing at a waist-high railing or sill",
+    "a groomed ski slope under a bright winter sky — standing",
+    "visiting the Maras salt pans — standing",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a retro bowling alley — standing close to a high shelf or line",
+    "a calm river between wooded banks — seated low in the small boat",
+    "boarding the morning tourist train from Cusco down the valley toward Machu Picchu — slides a pair of slim mirrored smart shades she is wearing down her nose with one finger to peek over the top",
+    "a club powder room with a lit mirror and neon on the tiles — standing",
+    "the helm of a sleek hydrofoil yacht skimming a blue sea — standing with her back gently arched and her weight shifted onto one hip",
+    "a neon-lit bar counter with backlit bottles — standing and leaning her upper body forward toward the camera from the hips",
+    "a PC-bang gaming booth — sitting astride a chair turned backwards",
+    "a snowy sledding hill of packed-snow runs — perched on a ledge or edge",
+    "the Sunday market of Pisac in the Urubamba valley north-east of Cusco — standing close to a high shelf or line",
+    "a late snack of anticuchos — standing",
+    "soaking in the natural hot baths of Aguas Calientes — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "dawn",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_santa_party_corset",
+   "gsitu": "free",
+   "recent": [
+    "a forest trail junction with a wooden marker — holds a long hand-braided wool sling patterned in scarlet and cream zigzags at chest height",
+    "an athletic club dojo — standing in tree pose on a yoga mat",
+    "the stands of a baseball stadium on a summer evening — standing at a waist-high railing or sill",
+    "a groomed ski slope under a bright winter sky — standing",
+    "visiting the Maras salt pans — standing",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a retro bowling alley — standing close to a high shelf or line",
+    "a calm river between wooded banks — seated low in the small boat",
+    "boarding the morning tourist train from Cusco down the valley toward Machu Picchu — slides a pair of slim mirrored smart shades she is wearing down her nose with one finger to peek over the top",
+    "a club powder room with a lit mirror and neon on the tiles — standing",
+    "the helm of a sleek hydrofoil yacht skimming a blue sea — standing with her back gently arched and her weight shifted onto one hip",
+    "a neon-lit bar counter with backlit bottles — standing and leaning her upper body forward toward the camera from the hips",
+    "a PC-bang gaming booth — sitting astride a chair turned backwards",
+    "a snowy sledding hill of packed-snow runs — perched on a ledge or edge",
+    "the Sunday market of Pisac in the Urubamba valley north-east of Cusco — standing close to a high shelf or line",
+    "a late snack of anticuchos — standing",
+    "soaking in the natural hot baths of Aguas Calientes — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   }
+  }
+ ]
+}
