@@ -1,0 +1,162 @@
+{
+ "atelier": "city",
+ "card": "seoul-haechi",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-haechi_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "knit",
+   "acc": "choker",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "seoul_stream_walk",
+  "ofam": "dongtan",
+  "item": "dt_square_neck",
+  "posture": "lie_front",
+  "support": "front_floor",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "chin_both",
+  "left": "chin_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "midday",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "hair": "tucked",
+  "depth": "flat",
+  "color": "block",
+  "shade": "block_red",
+  "expr": "curious",
+  "preset": "lie_front_face",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "calm.camera.4",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "조용히 렌즈를 봄",
+   "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+   "expr": "serious"
+  }
+ },
+ "file": "seoul-haechi_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the stone-walled canal through the city centre — iron footbridges with brass lamp-posts, gas lamps along the stone path, little water-wheels and polished steam pipes along the walls and people strolling in the evening.\nAround her, as her world makes them: warm gas lamps in polished brass and etched glass; a black waxed-canvas umbrella on a brass-ribbed frame; a riveted leather satchel with buckled straps; a brass pocket watch on a chain.\nSeason: winter — cold, dry, frosty air, breath showing in the cold.\nWeather: light snow falling through the cold, dry air, frost on every edge.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nOutfit: a fitted square-neck mini dress with long sleeves — colour-blocked in red, navy and white, bold separate panels of each; every colour reads clearly at first glance; styled with a soft fine-knit texture and a thin velvet choker, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: lying on her front.\nSUPPORT: she lies on her front, propped on her forearms.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nBOTH HANDS: both hands cup her chin, her forearms propped beneath her.\nREACTION: she regards the lens with a quiet, level look, her shoulders still and her head unhurried. Her face shape and features stay exactly as in the attached image.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — an ornate brass winding key shaped like a haechi horn — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-10",
+ "record": "records/seoul-haechi/steampunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-haechi",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "seoul-haechi": {
+    "era": "now",
+    "place": "seoul_stream_walk",
+    "ofam": "dongtan",
+    "treeV": 2,
+    "prop": "",
+    "preset": "lie_front_face",
+    "use": "",
+    "posture": "lie_front",
+    "support": "front_floor",
+    "frame": "chest_up",
+    "body": "front",
+    "head": "with_body",
+    "camera": "floor",
+    "right": "chin_both",
+    "left": "chin_both",
+    "legs": "",
+    "gaze": "camera",
+    "item": "dt_square_neck",
+    "expr": "curious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "block",
+    "shade": "block_red",
+    "ostyle": {
+     "material": "knit",
+     "acc": "choker",
+     "pattern": "plain"
+    },
+    "time": "midday",
+    "hair": "tucked",
+    "depth": "flat",
+    "season": "winter",
+    "cityWeather": "snowfall",
+    "turn": "front",
+    "temper": {
+     "base": "calm",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "calm.camera.4",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "조용히 렌즈를 봄",
+     "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "762374c8ff67aa710f33cc850b6cc69d650aba01e1987a9abb99e4645dfffb99",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "5ebe88ff3cb32811a48a5a9856b5fa1b849e6c5f04eb8943a608588a3b6be1e7",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original generated image preserved; no regeneration for exposure."
+ },
+ "execution": "city-haechi-steampunk-a111",
+ "imported": "2026-12-10",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "5ebe88ff3cb32811a48a5a9856b5fa1b849e6c5f04eb8943a608588a3b6be1e7",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Both hands support chin at stone stream edge in snow.",
+   "Long sleeves present, but neckline reads off-shoulder rather than planned square neck."
+  ],
+  "cause": "Plan versus generated framing, outfit or event action; see observations."
+ },
+ "acceptance": "User authorized upload, commit and normal main updates; world candidate 2 selected."
+}

@@ -1,0 +1,163 @@
+{
+ "atelier": "city",
+ "card": "seoul-haechi",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-haechi_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "linen",
+   "acc": "pearls",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "seoul_jjimjilbang",
+  "ofam": "homewear",
+  "item": "sleep_shirt",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "past_midnight",
+  "event": "c_seoul_egg_forehead",
+  "season": "summer",
+  "color": "pattern",
+  "lifeMust": true,
+  "expr": "flustered",
+  "preset": "flower_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "calm.any.2",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": false,
+   "ko": "숨 고르고 어깨 내려앉음",
+   "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+   "expr": "calm"
+  },
+  "poseBy": "event"
+ },
+ "file": "seoul-haechi_steampunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a gaslit public bathhouse hall — a brick kiln-sauna behind a brass-bound door, steam pipes warming the stone floor, bathers lounging on mats under gas lamps and a tea counter with enamel cups.\nAround her, as her world makes them: a painted enamel mug; a heavy brass key ring with a numbered tag; a brass pocket watch on a chain; warm gas lamps in polished brass and etched glass.\nEVENT — the picture is about this instant, caught mid-way: she has just cracked a brown baked egg on her own forehead the way everyone does here — wincing, bits of shell falling into her lap, a towel rolled into little sheep-ear buns on her head.\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a loose off-shoulder sleep shirt — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with airy, slightly crumpled linen and a single strand of small pearls, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she draws one slow breath, her shoulders settling and her back straight, perfectly composed, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a close-up of her face and hair; camera slightly above, looking down at her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — an ornate brass winding key shaped like a haechi horn — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the friends on the mat beside her grin and clap — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-10",
+ "record": "records/seoul-haechi/steampunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-haechi",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "seoul-haechi": {
+    "era": "now",
+    "place": "seoul_jjimjilbang",
+    "ofam": "homewear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "flower_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "sleep_shirt",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "lifeMust": true,
+    "color": "pattern",
+    "ostyle": {
+     "material": "linen",
+     "acc": "pearls",
+     "pattern": "plain"
+    },
+    "event": "c_seoul_egg_forehead",
+    "time": "past_midnight",
+    "season": "summer",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "calm",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "calm.any.2",
+     "sit": "ev.mishap",
+     "lead": "base",
+     "gap": false,
+     "ko": "숨 고르고 어깨 내려앉음",
+     "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+     "expr": "calm"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "762374c8ff67aa710f33cc850b6cc69d650aba01e1987a9abb99e4645dfffb99",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "c4b87d4601a22d61b27d50db6e00dc56f03a88a948224cf42abaf1031939a492",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original generated image preserved; no regeneration for exposure."
+ },
+ "execution": "city-haechi-steampunk-a111",
+ "imported": "2026-12-10",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "c4b87d4601a22d61b27d50db6e00dc56f03a88a948224cf42abaf1031939a492",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Egg cracking at forehead and shell fragments present; towel sheep ears and bathhouse visible.",
+   "Composition is chest-up rather than the requested tight face close-up.",
+   "Numerals visible on key tag and pocket watch; recorded without blocking upload."
+  ],
+  "cause": "Plan versus generated framing, outfit or event action; see observations."
+ },
+ "acceptance": "User authorized upload, commit and normal main updates; world candidate 2 selected."
+}

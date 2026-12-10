@@ -1,0 +1,596 @@
+{
+ "card": "seoul-haechi",
+ "world": "steampunk",
+ "seed": 2026121002,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_jjimjilbang · lingerie · swimwear · roleplay · cosplay:dead_or_alive_5/Ryu Hayabusa/formal · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "usage-cache/city-atelier-img,usage-cache/city-atelier-img-2,usage-cache/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage-cache/city-atelier-img/records",
+   "usage-cache/city-atelier-img-2/records",
+   "usage-cache/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_jjimjilbang",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sleep_shirt",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "pattern",
+   "ostyle": {
+    "material": "linen",
+    "acc": "pearls",
+    "pattern": "plain"
+   },
+   "event": "c_seoul_egg_forehead",
+   "time": "past_midnight",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 고르고 어깨 내려앉음",
+    "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "seoul_rooftop_room",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "lip_touch",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_jewel_chain",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "ostyle": {
+    "material": "embroidery",
+    "wear": "off_shoulder",
+    "acc": "hair_clip",
+    "pattern": "lace"
+   },
+   "time": "night_out",
+   "hair": "pinned_up",
+   "season": "autumn",
+   "turn": "right",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "waterski_bay",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_resort_pareo_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "ivory_teal",
+   "ostyle": {
+    "material": "glossy_swim",
+    "fit": "high_waist",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "light": "back",
+   "spot": "left_third",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "monsoon",
+   "turn": "front",
+   "moment": "water_trail",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 반듯이 · 고요",
+    "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "seoul_comic_world",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cheer_costume_corset",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "wear_ball_foot_stop",
+   "time": "midday",
+   "hair": "messy_bun",
+   "spot": "low_small",
+   "depth": "flat",
+   "season": "winter",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "seoul_hongdae_busking",
+   "ofam": "game_cosplay",
+   "item": "gc_formal__column_gown",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_eye",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "cheek",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "dead_or_alive_5",
+    "character": "Ryu Hayabusa",
+    "cut": "formal",
+    "round": 1,
+    "outfit": {
+     "key": "gc_formal__column_gown",
+     "design": "evening.column_gown",
+     "ko": "칼럼 가운",
+     "en": "a backless column gown",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "column_gown"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "commute_pm",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "dojang",
+   "ofam": "active",
+   "item": "tkd_dobok",
+   "treeV": 2,
+   "prop": "",
+   "preset": "tkd_kick_env",
+   "use": "",
+   "posture": "tkd_kick",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "ostyle": {
+    "fit": "cropped",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "event": "sp_tkd_pad",
+   "time": "dawn",
+   "spot": "left_third",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "seoul_myeongdong_food",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "sc_harajuku",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "ostyle": {
+    "acc": "round_glasses",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "light": "side",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "fencing_piste",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_trouser_suit",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "denier": "d80",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "time": "commute_am",
+   "light": "low_warm",
+   "season": "summer",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.face.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 한 번 · 눈썹 평평",
+    "en": "she lets out one slow breath through her nose, her brows smooth and her head held level",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "seoul_stream_walk",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dt_square_neck",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_red",
+   "ostyle": {
+    "material": "knit",
+    "acc": "choker",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "hair": "tucked",
+   "depth": "flat",
+   "season": "winter",
+   "cityWeather": "snowfall",
+   "turn": "front",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a small shop — holds a long outrigger-canoe paddle of polished golden koa wood in both hands in front of her",
+    "lying on a mat on the sand of Waikiki Beach between swims — swimming freestyle at an easy pace",
+    "hiking the muddy rainforest trail up Manoa Valley to the tall ribbon of Manoa Falls — standing",
+    "a neighbourhood grocery or convenience store with bright aisles — lifts a small storage box onto the shelf above her",
+    "a quiet flower-lined lane — seated on the saddle of the parked bike",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a second-hand book stall under an awning on a quiet street — standing",
+    "a hot-spring resort's open-air pool — hugs a small brass-fitted four-string guitar to her chest",
+    "a heated public bathhouse hall with sauna rooms — standing",
+    "the roof outside her small rooftop room on a warm night — standing",
+    "a sunny bay behind a brass steam speedboat — chest-deep in the water",
+    "an anime and comics fan convention hall — standing",
+    "a street performance in the university nightlife district — crouching down low",
+    "an athletic club dojo — mid-kick in a taekwondo roundhouse",
+    "street food stalls in the shopping district — standing",
+    "a fencing hall — standing close to a high shelf or line",
+    "a stone-walled stream through the city centre with a walking path — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "commute_am",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_jewel_chain",
+   "gsitu": "free",
+   "recent": [
+    "a small shop — holds a long outrigger-canoe paddle of polished golden koa wood in both hands in front of her",
+    "lying on a mat on the sand of Waikiki Beach between swims — swimming freestyle at an easy pace",
+    "hiking the muddy rainforest trail up Manoa Valley to the tall ribbon of Manoa Falls — standing",
+    "a neighbourhood grocery or convenience store with bright aisles — lifts a small storage box onto the shelf above her",
+    "a quiet flower-lined lane — seated on the saddle of the parked bike",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a second-hand book stall under an awning on a quiet street — standing",
+    "a hot-spring resort's open-air pool — hugs a small brass-fitted four-string guitar to her chest",
+    "a heated public bathhouse hall with sauna rooms — standing",
+    "the roof outside her small rooftop room on a warm night — standing",
+    "a sunny bay behind a brass steam speedboat — chest-deep in the water",
+    "an anime and comics fan convention hall — standing",
+    "a street performance in the university nightlife district — crouching down low",
+    "an athletic club dojo — mid-kick in a taekwondo roundhouse",
+    "street food stalls in the shopping district — standing",
+    "a fencing hall — standing close to a high shelf or line",
+    "a stone-walled stream through the city centre with a walking path — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  }
+ ]
+}
