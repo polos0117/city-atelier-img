@@ -1,0 +1,599 @@
+{
+ "card": "honolulu",
+ "world": "fantasy",
+ "seed": 2612103,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:honolulu_hula_show · lingerie · swimwear · roleplay · cosplay:cats_eye/Hitomi Kisugi/slit_gown · situ:sheer_light · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-cache/city-atelier-img,../usage-cache/city-atelier-img-2,../usage-cache/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage-cache/city-atelier-img/records",
+   "usage-cache/city-atelier-img-2/records",
+   "usage-cache/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 36
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "honolulu_hula_show",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "romper_wrap",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "twotone",
+   "shade": "green_ivory",
+   "ostyle": {
+    "material": "sheer_layer",
+    "wear": "wrap_side",
+    "layer": "sheer_shirt",
+    "acc": "wide_hat",
+    "pattern": "paisley"
+   },
+   "event": "w_fa_glow_petal",
+   "time": "night_out",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 휙 비틀어 피함",
+    "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "isle_edge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "top_on",
+   "left": "top_on",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_couture_cupsculpt",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "boyfriend_shirt",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "hair": "down",
+   "light": "side",
+   "season": "winter",
+   "turn": "right",
+   "moment": "petals_rise",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "honolulu_waikiki_surf",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_chest",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_strappy_criss",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "material": "textured_swim",
+    "pattern": "animal"
+   },
+   "event": "c_honolulu_canoe_wave",
+   "time": "commute_am",
+   "hair": "pinned_up",
+   "spot": "left_third",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.face.1",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈이 재빨리 다음으로",
+    "en": "her eyes dart quickly to the side, already tracking the next thing, her brows lifted and alert",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bus_stop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "witch_party",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "dawn",
+   "depth": "deep",
+   "season": "aloha_festivals",
+   "turn": "left",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "item": "gc_slit_gown__gt_slit_maxi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_lookback",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "kneel_sit",
+   "gaze": "camera",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "cats_eye",
+    "character": "Hitomi Kisugi",
+    "cut": "slit_gown",
+    "round": 1,
+    "outfit": {
+     "key": "gc_slit_gown__gt_slit_maxi",
+     "design": "cosplay.slit_gown.gt_slit_maxi",
+     "ko": "홀터 슬릿 맥시",
+     "en": "a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_slit_maxi"
+     }
+    }
+   },
+   "situ": "sheer_light",
+   "time": "midday",
+   "light": "back",
+   "season": "aloha_festivals",
+   "cityWeather": "trade_wind_day",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "natural",
+   "left": "natural",
+   "legs": "dangle_far",
+   "gaze": "horizon",
+   "item": "ballet_practice",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "material": "matte_tech",
+    "layer": "waist_tied",
+    "pattern": "stripe"
+   },
+   "time": "commute_pm",
+   "light": "top",
+   "depth": "deep",
+   "season": "winter",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "동전 튕겨 받기",
+    "en": "she flicks a small coin up from her right hand and catches it again without looking, her shoulders light",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "ride_bumper",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "sw_techwear_shell",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "deep",
+   "ostyle": {
+    "material": "leather",
+    "wear": "sleeves_up",
+    "fit": "cropped",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "hair": "twin_tails",
+   "light": "low_warm",
+   "view": "foreground",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "drowsy.face.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "하품 참기 · 눈 질끈",
+    "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "honolulu_diamondhead_hike",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ad_mountain",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "time": "commute_am",
+   "hair": "tucked",
+   "light": "dappled",
+   "season": "spring",
+   "turn": "front",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "drowsy.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "졸린 반웃음 · 고개 어깨에",
+    "en": "she gives the lens a slow, sleepy half-smile, her head resting against her own shoulder",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "honolulu_iolani_palace",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_wrap_crop",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "ostyle": {
+    "material": "satin",
+    "fit": "tailored",
+    "acc": "choker",
+    "pattern": "floral"
+   },
+   "event": "race_late.phone",
+   "time": "midday",
+   "hair": "one_side",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "drowsy.face.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+    "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a forest trail junction with a wooden marker — holds a long hand-braided wool sling patterned in scarlet and cream zigzags at chest height",
+    "an athletic club dojo — standing in tree pose on a yoga mat",
+    "the stands of a baseball stadium on a summer evening — standing at a waist-high railing or sill",
+    "a groomed ski slope under a bright winter sky — standing",
+    "visiting the Maras salt pans — standing",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a retro bowling alley — standing close to a high shelf or line",
+    "a calm river between wooded banks — seated low in the small boat",
+    "watching an evening hula show at a beachside open-air stage — standing",
+    "the grassy edge of a floating island high in the sky — perched on a ledge or edge",
+    "surfing Waikiki's long — swimming freestyle at an easy pace",
+    "a bus shelter on a quiet street — standing",
+    "an amusement-park parade street lined with spectators — kneeling on the ground",
+    "a great round racing hall with a banked timber track — perched on a ledge or edge",
+    "a festival tent of the realm — seated on a chair",
+    "climbing the short summit trail of Diamond Head at sunrise and looking out from the crater rim over Waikiki and the sea — standing and leaning her upper body forward toward the camera from the hips",
+    "touring 'Iolani Palace — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_strappy_criss",
+   "gsitu": "free",
+   "recent": [
+    "a forest trail junction with a wooden marker — holds a long hand-braided wool sling patterned in scarlet and cream zigzags at chest height",
+    "an athletic club dojo — standing in tree pose on a yoga mat",
+    "the stands of a baseball stadium on a summer evening — standing at a waist-high railing or sill",
+    "a groomed ski slope under a bright winter sky — standing",
+    "visiting the Maras salt pans — standing",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a retro bowling alley — standing close to a high shelf or line",
+    "a calm river between wooded banks — seated low in the small boat",
+    "watching an evening hula show at a beachside open-air stage — standing",
+    "the grassy edge of a floating island high in the sky — perched on a ledge or edge",
+    "surfing Waikiki's long — swimming freestyle at an easy pace",
+    "a bus shelter on a quiet street — standing",
+    "an amusement-park parade street lined with spectators — kneeling on the ground",
+    "a great round racing hall with a banked timber track — perched on a ledge or edge",
+    "a festival tent of the realm — seated on a chair",
+    "climbing the short summit trail of Diamond Head at sunrise and looking out from the crater rim over Waikiki and the sea — standing and leaning her upper body forward toward the camera from the hips",
+    "touring 'Iolani Palace — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "commute_pm",
+   "temper": {
+    "base": "drowsy",
+    "second": "nimble"
+   }
+  }
+ ]
+}
