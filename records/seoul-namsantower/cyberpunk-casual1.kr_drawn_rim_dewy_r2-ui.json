@@ -1,0 +1,161 @@
+{
+ "atelier": "city",
+ "card": "seoul-namsantower",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-namsantower_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "seoul_itaewon_night",
+  "ofam": "halloween",
+  "item": "hw2_pumpkin_jumpsuit",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "past_midnight",
+  "event": "c_seoul_busking_pull",
+  "season": "autumn",
+  "depth": "flat",
+  "lifeMust": true,
+  "expr": "playful",
+  "preset": "vsign_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "cheerful",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "nimble.ev",
+   "sit": "ev.festive",
+   "lead": "second",
+   "gap": false,
+   "ko": "몸 휙 비틀어 피함",
+   "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+   "expr": "focused"
+  },
+  "poseBy": "event",
+  "eventPose": "move"
+ },
+ "file": "seoul-namsantower_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Seoul with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a steep nightlife street of the international quarter — sky-terraces of bars glowing in layered light, holographic signs in many languages, a crowd of travelers and drinks that glow.\nAround her, as her world makes them: a glass of glowing liquor on a lit base; a holographic phone screen projected from her wrist; glowing wireless ear-pieces; a chip ring tapped on a glowing pay pad.\nEVENT — the picture is about this instant, caught mid-way: the street band has just pulled her into the middle of their circle — she is mid-step in a surprised little dance, one hand still on her bag strap, the singer waving her on.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a pumpkin costume cut as a fitted jumpsuit — orange satin, puffed tulle and striped stockings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly below, looking up at her; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a palm-sized glowing lift key — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the ring of onlookers claps along — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-11",
+ "record": "records/seoul-namsantower/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-namsantower",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "seoul-namsantower": {
+    "era": "now",
+    "place": "seoul_itaewon_night",
+    "ofam": "halloween",
+    "treeV": 2,
+    "prop": "",
+    "preset": "vsign_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "hw2_pumpkin_jumpsuit",
+    "expr": "playful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "lifeMust": true,
+    "event": "c_seoul_busking_pull",
+    "time": "past_midnight",
+    "depth": "flat",
+    "season": "autumn",
+    "turn": "",
+    "poseBy": "event",
+    "eventPose": "move",
+    "temper": {
+     "base": "cheerful",
+     "second": "nimble"
+    },
+    "reaction": {
+     "id": "nimble.ev",
+     "sit": "ev.festive",
+     "lead": "second",
+     "gap": false,
+     "ko": "몸 휙 비틀어 피함",
+     "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "execution": "city-namsan-cyberpunk-71570",
+ "imported": "2026-12-11",
+ "generation": {
+  "tool": "image_gen (built-in)",
+  "endpoint": "images/edits",
+  "ref_sha256": "68694afa7d0ad2ca5d349b0d0ef19c639e101d2a52d344c4f69c58bd898c7c17",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "20acc81efc16c4198a343b849fc2e66dc67219875ca404d441f66ee4e30ac6b0",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "retries": []
+ },
+ "acceptance": "사용자 3번 선택 및 이미지·도감 커밋/main 일반 반영 승인",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "20acc81efc16c4198a343b849fc2e66dc67219875ca404d441f66ee4e30ac6b0",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman, dark hair with green tips and violet eyes where visible; natural arm/leg continuity; no obvious extra limbs.",
+   "No watermark, logo or speech bubble. Intimate areas covered.",
+   "Surface rendering and facial highlights are smoother and glossier than requested painterly matte face.",
+   "Dancing mid-step, one hand on bag strap, musicians and clapping bystanders participate; full head and feet inside frame.",
+   "Tower earrings retained from reference rather than fully replaced by tiny lift-key accessory."
+  ],
+  "cause": "Reference image strongly influences face gloss and accessories; outfit/composition/event deviations recorded above."
+ }
+}

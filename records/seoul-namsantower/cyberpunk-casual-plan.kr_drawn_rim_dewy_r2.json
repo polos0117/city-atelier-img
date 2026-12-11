@@ -1,0 +1,580 @@
+{
+ "card": "seoul-namsantower",
+ "world": "cyberpunk",
+ "seed": 951837800,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_itaewon_night · lingerie · swimwear · roleplay · cosplay:fullmetal_alchemist/Riza Hawkeye/idol · situ:sleeves_up · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-slim/city-atelier-img,../usage-slim/city-atelier-img-2,../usage-slim/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 11
+  },
+  "usage": [
+   "usage-slim/city-atelier-img/records",
+   "usage-slim/city-atelier-img-2/records",
+   "usage-slim/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_itaewon_night",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw2_pumpkin_jumpsuit",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "event": "c_seoul_busking_pull",
+   "time": "past_midnight",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 휙 비틀어 피함",
+    "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "seoul_goshiwon",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "lipstick_hold",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_boudoir_knicker",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_red",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "layer": "boyfriend_shirt",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "season": "winter",
+   "turn": "front",
+   "moment": "pillow_crease",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈에 활짝 · 어깨 으쓱",
+    "en": "she beams straight into the lens with her head tipped to one side and her shoulders scrunched up high",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "raft_river",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_far",
+   "use": "",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "boat_legs",
+   "gaze": "camera",
+   "item": "sw_drape_grecian",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neon",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "anklet",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "spring",
+   "cityWeather": "yellow_dust",
+   "turn": "left",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bookstall",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "collar_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cabin_crew_retro_gown",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "gift_wrap.high_heels",
+   "time": "midday",
+   "light": "back",
+   "season": "monsoon",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "game_cosplay",
+   "item": "gc_idol__idol_stage",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "fullmetal_alchemist",
+    "character": "Riza Hawkeye",
+    "cut": "idol",
+    "round": 1,
+    "outfit": {
+     "key": "gc_idol__idol_stage",
+     "design": "cosplay.idol.idol_stage",
+     "ko": "코르셋 크롭 + 핫팬츠",
+     "en": "a sparkling cropped corset top, high-waisted hot pants with a sheer side panel and glossy knee-high boots",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "idol_stage"
+     }
+    }
+   },
+   "event": "wear_stage_final_pose",
+   "time": "commute_am",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 웃음 · 몸 흔들",
+    "en": "she has thrown her head back with a laugh, her shoulders shaking and her whole upper body swaying",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_strike_full",
+   "use": "",
+   "posture": "kendo_strike",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "plain"
+   },
+   "event": "sp_kendo_men_off",
+   "time": "night_out",
+   "hair": "side_tail",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "seoul_seongsu_cafe",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "skater",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "material": "leather",
+    "acc": "hair_ribbon",
+    "pattern": "check"
+   },
+   "event": "craft_mess.lipstick",
+   "time": "commute_pm",
+   "season": "spring",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "pet_dove_square",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_anorak",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "charcoal_mustard",
+   "ostyle": {
+    "material": "washed_denim",
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 조용히 생각에",
+    "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "travel_cablecar",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "camera_carry",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "wk_ski_layer",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "material": "tweed",
+    "wear": "layer_peek",
+    "pattern": "plain"
+   },
+   "situ": "sleeves_up",
+   "time": "dawn",
+   "light": "two_tone",
+   "spot": "left_third",
+   "season": "summer"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a quiet flower-lined lane — standing",
+    "an all-night wholesale fashion market — standing at a waist-high railing or sill",
+    "a Victorian training room — standing and leaning her upper body forward toward the camera from the hips",
+    "a quiet bookstore aisle between tall wooden shelves of books — standing with one foot up on a step",
+    "the plaza at the foot of a roller coaster — perched on a ledge or edge",
+    "strolling an old royal palace in hanbok — sitting astride a chair turned backwards",
+    "an open-air riverside swimming pool in summer — swimming freestyle at an easy pace",
+    "the roof outside her small rooftop room on a warm night — kneeling upright on a soft surface",
+    "a bar on the cosmopolitan nightlife street — standing",
+    "a tiny exam-study lodging room — holds a slim chrome lipstick that glows faintly at its tip",
+    "a hover-raft skimming the white water of a rocky gorge — seated low in the small boat",
+    "a second-hand book stall under an awning on a quiet street — standing",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — kneeling upright on a soft surface",
+    "a neon kendo hall — stepping in for a kendo head strike",
+    "a café in a converted old factory — standing at a waist-high railing or sill",
+    "a sunny stone square with a fountain — standing",
+    "a cable car cabin over a misty valley — carries a palm-sized camera drone by its grip at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_am",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_boudoir_knicker",
+   "gsitu": "free",
+   "recent": [
+    "a quiet flower-lined lane — standing",
+    "an all-night wholesale fashion market — standing at a waist-high railing or sill",
+    "a Victorian training room — standing and leaning her upper body forward toward the camera from the hips",
+    "a quiet bookstore aisle between tall wooden shelves of books — standing with one foot up on a step",
+    "the plaza at the foot of a roller coaster — perched on a ledge or edge",
+    "strolling an old royal palace in hanbok — sitting astride a chair turned backwards",
+    "an open-air riverside swimming pool in summer — swimming freestyle at an easy pace",
+    "the roof outside her small rooftop room on a warm night — kneeling upright on a soft surface",
+    "a bar on the cosmopolitan nightlife street — standing",
+    "a tiny exam-study lodging room — holds a slim chrome lipstick that glows faintly at its tip",
+    "a hover-raft skimming the white water of a rocky gorge — seated low in the small boat",
+    "a second-hand book stall under an awning on a quiet street — standing",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — kneeling upright on a soft surface",
+    "a neon kendo hall — stepping in for a kendo head strike",
+    "a café in a converted old factory — standing at a waist-high railing or sill",
+    "a sunny stone square with a fountain — standing",
+    "a cable car cabin over a misty valley — carries a palm-sized camera drone by its grip at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night_out",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   }
+  }
+ ]
+}
