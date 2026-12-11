@@ -1,0 +1,167 @@
+{
+ "atelier": "city",
+ "card": "seoul-cheonggyecheon",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-cheonggyecheon_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery",
+   "acc": "hair_clip",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "seoul_hanbok_palace",
+  "ofam": "traditional",
+  "item": "hanbok_formal",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "midday",
+  "event": "c_seoul_tiny_bow",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "hair": "braid",
+  "spot": "left_third",
+  "lifeMust": true,
+  "expr": "gentle",
+  "preset": "sip_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "bold.any.1",
+   "sit": "ev.encounter",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 펴고 턱 듦",
+   "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+   "expr": "proud"
+  },
+  "poseBy": "event"
+ },
+ "file": "seoul-cheonggyecheon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Seoul with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the preserved royal palace under a climate dome — visitors in traditional hanbok with glowing trims strolling the old stone courtyards, a holographic guard ceremony at the gate and the towers of the future city beyond the walls.\nCoverage: her outfit stays fully non-revealing here — covered and relaxed, nothing low-cut, cropped, sheer or tight-fitting.\nAround her, as her world makes them: a whirring palm-sized electric fan; a palm-sized camera drone; a holographic phone screen projected from her wrist; a holographic transit pass.\nEVENT — the picture is about this instant, caught mid-way: a little girl in her own tiny hanbok has just tugged at her sleeve and bowed to her like a princess — she is bowing back with her skirt held out.\nSeason: winter — cold, dry, frosty air, breath showing in the cold.\nWeather: light snow falling through the cold, dry air, frost on every edge.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nOutfit: a formal Korean hanbok — short jeogori with goreum bow and white dongjeong collar over a full high-wrapped chima; not hanfu; styled with tone-on-tone embroidery and a small jewelled hair clip, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has squared her shoulders to it with her chin up and her chest out, owning the moment, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a palm-sized lantern drone glowing softly above her hand — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the girl's parents beam from a few steps behind — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-11",
+ "record": "records/seoul-cheonggyecheon/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-cheonggyecheon",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "seoul-cheonggyecheon": {
+    "era": "now",
+    "place": "seoul_hanbok_palace",
+    "ofam": "traditional",
+    "treeV": 2,
+    "prop": "",
+    "preset": "sip_close",
+    "use": "",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "hanbok_formal",
+    "expr": "gentle",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "lifeMust": true,
+    "ostyle": {
+     "material": "embroidery",
+     "acc": "hair_clip",
+     "pattern": "plain"
+    },
+    "event": "c_seoul_tiny_bow",
+    "time": "midday",
+    "hair": "braid",
+    "spot": "left_third",
+    "season": "winter",
+    "cityWeather": "snowfall",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "bold",
+     "second": "bravado"
+    },
+    "reaction": {
+     "id": "bold.any.1",
+     "sit": "ev.encounter",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 펴고 턱 듦",
+     "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+     "expr": "proud"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "2ba656958f253988206e16fbd8dfc9a381f0475f786bc4983a7fca5fc26fb222",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "2f3c1a0fe5a4d7b578e8181ecc568b1f91d7759ffc93c6050ed9f7d70b0a43a3",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": []
+ },
+ "execution": "city-cheonggyecheon-cyberpunk-4f9a",
+ "imported": "2026-12-11",
+ "acceptance": "user selected world 4; casual generation and ordinary main upload preapproved",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "2f3c1a0fe5a4d7b578e8181ecc568b1f91d7759ffc93c6050ed9f7d70b0a43a3",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "아이와 서로 인사하는 사건과 부모 반응, 눈 내린 기후 돔 고궁이 보임",
+   "건물 현판에 글자가 있어 기록함",
+   "기준 얼굴·은백색 머리·체형 유지, 얼굴 광택이 지시문보다 강함; 노출 사유 재생성 없음"
+  ],
+  "cause": ""
+ }
+}
