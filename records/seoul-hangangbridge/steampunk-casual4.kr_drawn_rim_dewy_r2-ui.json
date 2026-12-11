@@ -1,0 +1,165 @@
+{
+ "atelier": "city",
+ "card": "seoul-hangangbridge",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-hangangbridge_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "subway_car",
+  "ofam": "roleplay",
+  "item": "rp_flight_attendant_sculpt",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "lap",
+  "use": "cup_hold",
+  "legs": "cross_legs",
+  "gaze": "at_prop",
+  "turn": "left",
+  "time": "commute_pm",
+  "season": "autumn",
+  "hair": "down",
+  "color": "deep",
+  "expr": "pensive",
+  "preset": "chair_cross_prop",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "cheerful",
+   "second": "clumsy"
+  },
+  "reaction": {
+   "id": "clumsy.stranger.1",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "돌다가 손에서 미끄러짐",
+   "en": "something small is slipping out of her left hand as she turns, her eyes going wide",
+   "expr": "surprised"
+  }
+ },
+ "file": "seoul-hangangbridge_steampunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the inside of a quiet subway car, bench seats along the windows, overhead straps and a grab pole\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; low gold light through the window, long warm stripes across the walls.\nHair: her hair let down loose over her shoulders — same colour and length as the attached image.\nOutfit: a retro flight-attendant costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a neck scarf, a pillbox hat and airline-style piping, no real logos — in deep dark tones such as midnight navy, pine green, oxblood or aubergine; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly below, looking up at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: something small is slipping out of her left hand as she turns, her eyes going wide. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nPROP: with her own right hand she holds a painted enamel mug at chest height; it is all she holds.\nLEGS: legs crossed at the knee.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a brass locomotive whistle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/seoul-hangangbridge/steampunk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-hangangbridge",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "seoul-hangangbridge": {
+    "era": "now",
+    "place": "subway_car",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "chair_cross_prop",
+    "use": "cup_hold",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "prop",
+    "left": "lap",
+    "legs": "cross_legs",
+    "gaze": "at_prop",
+    "item": "rp_flight_attendant_sculpt",
+    "expr": "pensive",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "deep",
+    "ostyle": {
+     "pattern": "plain"
+    },
+    "time": "commute_pm",
+    "hair": "down",
+    "season": "autumn",
+    "turn": "left",
+    "temper": {
+     "base": "cheerful",
+     "second": "clumsy"
+    },
+    "reaction": {
+     "id": "clumsy.stranger.1",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "돌다가 손에서 미끄러짐",
+     "en": "something small is slipping out of her left hand as she turns, her eyes going wide",
+     "expr": "surprised"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "35d4f5f2221d68feda32c1522d5ad0cecf925ca57f31af155158f58f1699dcd2",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "cb1773192c9c304548b368a5a45ff87ef11afb911c08ad5825c061abd86e1147",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "retries": [
+   {
+    "n": 1,
+    "exposure": "bold",
+    "result": "ok"
+   }
+  ]
+ },
+ "execution": "city-hangang-steampunk-611991",
+ "imported": "2026-12-11",
+ "acceptance": "User selected candidate 2 and authorized publication after QA.",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "cb1773192c9c304548b368a5a45ff87ef11afb911c08ad5825c061abd86e1147",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "증기 객차 · 역할극",
+   "Same adult woman and hair colour; two naturally connected arms and visible hands; no extra limbs observed.",
+   "Covered intimate areas; no visible logo or watermark.",
+   "Smoother and glossier rendering than visible brushwork requested.",
+   "Extra falling pocket-watch moment visualizes clumsiness; hand placement differs from prescribed lap position."
+  ],
+  "cause": "Prompt constraints vs generated scene details."
+ }
+}

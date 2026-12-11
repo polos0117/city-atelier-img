@@ -1,0 +1,604 @@
+{
+ "card": "seoul-hangangbridge",
+ "world": "steampunk",
+ "seed": 969344663,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_jjimjilbang · lingerie · swimwear · roleplay · cosplay:dragon_ball/Android 18/sheer_robe · situ:sweat · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_jjimjilbang",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "thumbs_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_hammam_set",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "metallic",
+   "ostyle": {
+    "wear": "wrap_side",
+    "pattern": "plain"
+   },
+   "event": "w_st_watch_stopped",
+   "time": "past_midnight",
+   "hair": "side_tail",
+   "light": "top",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "spa_lounge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_tilt",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "strap",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cotton_set",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "choker",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "hair": "hairband",
+   "light": "low_warm",
+   "season": "monsoon",
+   "turn": "left",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "fitting_room",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_zipfront_sport",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "ostyle": {
+    "material": "glossy_swim",
+    "pattern": "animal"
+   },
+   "event": "wear_ball_tuck",
+   "time": "dawn",
+   "hair": "braid",
+   "spot": "low_small",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "subway_car",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "cup_hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "at_prop",
+   "item": "rp_flight_attendant_sculpt",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "deep",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "hair": "down",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "clumsy.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "돌다가 손에서 미끄러짐",
+    "en": "something small is slipping out of her left hand as she turns, her eyes going wide",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_convention",
+   "ofam": "game_cosplay",
+   "item": "gc_sheer_robe__lg_feather_robe",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_arch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "dragon_ball",
+    "character": "Android 18",
+    "cut": "sheer_robe",
+    "round": 1,
+    "outfit": {
+     "key": "gc_sheer_robe__lg_feather_robe",
+     "design": "cosplay.sheer_robe.lg_feather_robe",
+     "ko": "깃털 트림 숏 로브 + 새틴 세트",
+     "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_feather_robe"
+     }
+    }
+   },
+   "event": "arm_wrestle",
+   "time": "night_out",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.gap.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 조용히 생각에",
+    "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "seoul_hangang_picnic",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sc_grunge",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "denier": "d80",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "heat_wave",
+   "time": "commute_pm",
+   "hair": "tied",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 깔깔 · 어깨 들썩",
+    "en": "she has thrown her head back laughing, her shoulders shaking and her whole upper body rocking with it",
+    "expr": "laughing_open"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "seoul_ballpark",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "raincoat_boots",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "ostyle": {
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "event": "c_seoul_foul_ball",
+   "time": "commute_pm",
+   "hair": "tucked",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "suite_balcony",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "strapless_gloves",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "white_red",
+   "ostyle": {
+    "fit": "tailored",
+    "layer": "shoulders_draped",
+    "acc": "fedora",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "hair": "messy_bun",
+   "season": "winter",
+   "cityWeather": "snowfall",
+   "turn": "front",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "sports_range",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "up",
+   "item": "cycling_kit",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "jewel",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "stripe"
+   },
+   "situ": "sweat",
+   "time": "commute_am",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "autumn",
+   "cityWeather": "shower",
+   "turn": "front",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a tiny all-night noodle stall tucked under a brick alley arch in gaslamp Seoul, steam wreathing a copper stockpot and paper lanterns — enjoys a bowl of hot buckwheat noodles after the late shift, pausing to blow gently across the broth",
+    "a rooftop infinity pool with the city skyline behind it — chest-deep in the water",
+    "a neighbourhood grocery or convenience store with bright aisles — standing close to a high shelf or line",
+    "a city station platform or the inside of a commuter train — holds a slender staff of living wood sprouting leaves at chest height",
+    "a convention photo zone under ring lights — holds a slender staff of living wood sprouting leaves up beside her face",
+    "a private karaoke room — holds a thick pressed-glass tumbler by the stem at chest height",
+    "a domed marble hammam with warm stone slabs and brass bowls — holds one end of a towel hung around her neck",
+    "a penthouse window wall over the city at night — lying on her left side",
+    "a heated public bathhouse hall with sauna rooms — standing",
+    "a quiet spa lounge of robes — standing",
+    "a boutique fitting room — polishes the lenses of a pair of brass-rimmed spectacles with a fine chain with a soft cloth",
+    "the inside of a quiet subway car — holds a painted enamel mug at chest height",
+    "a convention photo zone under ring lights — standing with her back gently arched and her weight shifted onto one hip",
+    "a riverside park lawn at night with a picnic mat and a late supper — brings an ice cream cone to her lips",
+    "the cheering stands of a ballpark at an evening game — standing",
+    "a hotel suite balcony high above the city at night — lying on her front",
+    "an archery range of targets on a green field — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "time": "midday",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_zipfront_sport",
+   "gsitu": "free",
+   "recent": [
+    "a tiny all-night noodle stall tucked under a brick alley arch in gaslamp Seoul, steam wreathing a copper stockpot and paper lanterns — enjoys a bowl of hot buckwheat noodles after the late shift, pausing to blow gently across the broth",
+    "a rooftop infinity pool with the city skyline behind it — chest-deep in the water",
+    "a neighbourhood grocery or convenience store with bright aisles — standing close to a high shelf or line",
+    "a city station platform or the inside of a commuter train — holds a slender staff of living wood sprouting leaves at chest height",
+    "a convention photo zone under ring lights — holds a slender staff of living wood sprouting leaves up beside her face",
+    "a private karaoke room — holds a thick pressed-glass tumbler by the stem at chest height",
+    "a domed marble hammam with warm stone slabs and brass bowls — holds one end of a towel hung around her neck",
+    "a penthouse window wall over the city at night — lying on her left side",
+    "a heated public bathhouse hall with sauna rooms — standing",
+    "a quiet spa lounge of robes — standing",
+    "a boutique fitting room — polishes the lenses of a pair of brass-rimmed spectacles with a fine chain with a soft cloth",
+    "the inside of a quiet subway car — holds a painted enamel mug at chest height",
+    "a convention photo zone under ring lights — standing with her back gently arched and her weight shifted onto one hip",
+    "a riverside park lawn at night with a picnic mat and a late supper — brings an ice cream cone to her lips",
+    "the cheering stands of a ballpark at an evening game — standing",
+    "a hotel suite balcony high above the city at night — lying on her front",
+    "an archery range of targets on a green field — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "time": "night_out",
+   "evkind": "prank",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   }
+  }
+ ]
+}
