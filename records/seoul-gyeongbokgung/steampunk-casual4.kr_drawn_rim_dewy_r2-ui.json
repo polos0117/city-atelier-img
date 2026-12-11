@@ -131,7 +131,7 @@
  "generation": {
   "tool": "image_gen",
   "endpoint": "images/edits",
-  "ref_sha256": "f2f27e9cbefb42f9809d4345c1720d9f7d7cff8a2bc14e345b22941083f51597",
+  "ref_sha256": "d22ea365e63f1ce174c47969eef85c5d05a60eb751986571c550b7a13152b8d9",
   "size": [
    1254,
    1254
@@ -152,7 +152,10 @@
     "result": "ok",
     "png_sha256": "169a90478d5916a4fb633cfd9899312b254c02ea479552ce6b4fbf19984cdb07"
    }
-  ]
+  ],
+  "registered_ref_sha256": "f2f27e9cbefb42f9809d4345c1720d9f7d7cff8a2bc14e345b22941083f51597",
+  "reference_input_format": "png",
+  "reference_input_name": "gyeongbokgung-steampunk-05.png"
  },
  "execution": "city-gyeongbokgung-sp-20261211-13aa",
  "imported": "2026-12-11",
