@@ -1,0 +1,610 @@
+{
+ "card": "seoul-changdeokgung",
+ "world": "steampunk",
+ "seed": 986095005,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_hanok_yard · lingerie · swimwear · roleplay · cosplay:genshin_impact/Arlecchino/bodysuit · situ:waist_tied · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage0,../usage2",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage0/records",
+   "usage2/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_hanok_yard",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "knit_dress_home",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "neutral",
+   "ostyle": {
+    "wear": "belted",
+    "pattern": "plain"
+   },
+   "event": "c_seoul_tiny_bow",
+   "time": "dawn",
+   "light": "back",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "summer",
+   "cityWeather": "muggy",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "travel_lodge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_couture_peplum",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "grey_pink",
+   "ostyle": {
+    "layer": "stockings_garter",
+    "pattern": "plain"
+   },
+   "event": "gift_wrap.ukulele",
+   "time": "commute_am",
+   "light": "two_tone",
+   "spot": "low_small",
+   "season": "winter",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "curious.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 쭉 내밀어 구경",
+    "en": "she leans her upper body far out over the edge for a better look, her neck craned",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_strappy_criss",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "red_cream",
+   "ostyle": {
+    "acc": "straw_hat",
+    "pattern": "floral"
+   },
+   "time": "midday",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "monsoon",
+   "cityWeather": "jangma_rain",
+   "turn": "front",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "curious.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 옆으로 꺾고 렌즈 관찰",
+    "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "football_stands",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_baker_jacket_apron_gown",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "wear_apron_handprints",
+   "time": "commute_pm",
+   "light": "dappled",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "curious.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 바짝 · 목 쭉",
+    "en": "she has dropped her head right down to see what went wrong, her shoulders hunched in and her neck craned",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "item": "gc_bodysuit__lg_min_monochrome_body",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback_full",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "hip",
+   "left": "down",
+   "legs": "pinup_knee",
+   "gaze": "camera",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "genshin_impact",
+    "character": "Arlecchino",
+    "cut": "bodysuit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_bodysuit__lg_min_monochrome_body",
+     "design": "lingerie.lg_min_monochrome_body",
+     "ko": "모노크롬 보디수트",
+     "en": "a minimal monochrome bodysuit with a square neckline and no trim",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_min_monochrome_body"
+     }
+    }
+   },
+   "time": "night_out",
+   "light": "low_warm",
+   "depth": "flat",
+   "season": "spring",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "cycling_skinsuit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_full",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "handle_both",
+   "left": "handle_both",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "color": "vivid",
+   "ostyle": {
+    "material": "ribbed",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "situ": "waist_tied",
+   "time": "past_midnight",
+   "hair": "messy_bun",
+   "light": "top",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반짝이는 것 쪽으로 고개",
+    "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "pet_dove_square",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_hair",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "sw_print_tee",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_blue",
+   "denier": "d80",
+   "ostyle": {
+    "material": "leather",
+    "wear": "half_tuck",
+    "fit": "cropped"
+   },
+   "time": "commute_am",
+   "hair": "twin_tails",
+   "depth": "flat",
+   "season": "spring",
+   "cityWeather": "yellow_dust",
+   "turn": "right",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "curious.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "허리 숙여 목 빼고 봄",
+    "en": "she cranes forward from the waist to see past the people in front of her, her neck stretched out",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "carriage_ride",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "bouquet_smell",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "br_mermaid",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mint",
+   "ostyle": {
+    "material": "embroidery",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "hair": "one_side",
+   "light": "dappled",
+   "season": "monsoon",
+   "cityWeather": "jangma_rain",
+   "turn": "left",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "balloon_basket",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_crochet_cover",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "wear": "belted",
+    "acc": "wide_hat"
+   },
+   "event": "fireworks_first",
+   "time": "commute_pm",
+   "hair": "half_up",
+   "light": "back",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "winter",
+   "cityWeather": "snowfall",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a granite mountain hiking trail above the city — standing and leaning her upper body forward toward the camera from the hips",
+    "a private karaoke room — standing",
+    "a walk in a large city forest park — in warrior two pose on a yoga mat",
+    "a clockwork bump-car hall — holds up a punched cardboard tram ticket beside her face",
+    "a private karaoke room with spinning coloured lights — standing",
+    "the open cockpit of a brass biplane resting on a grass airfield — seated on a chair",
+    "a sunny bay behind a brass steam speedboat — standing balanced on her board",
+    "a cushioned window seat in her flat — lying on her front",
+    "the courtyard of her own old tiled-roof house on a hillside — kneeling on the ground",
+    "a mountain lodge with a front counter and a fireplace — sitting on the ground",
+    "a calm lake behind a little brass steam launch — chest-deep in the water",
+    "the stands of a football stadium — standing and leaning her upper body forward toward the camera from the hips",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing with her back gently arched and her weight shifted onto one hip",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a sunny stone square with a fountain — standing",
+    "the cushioned seat of an open carriage on a park road — brings a small bouquet up to her face to smell the flowers",
+    "the basket of a patchwork balloon with brass fittings drifting at sunrise — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_baker_jacket_apron_gown",
+   "gsitu": "free",
+   "recent": [
+    "a granite mountain hiking trail above the city — standing and leaning her upper body forward toward the camera from the hips",
+    "a private karaoke room — standing",
+    "a walk in a large city forest park — in warrior two pose on a yoga mat",
+    "a clockwork bump-car hall — holds up a punched cardboard tram ticket beside her face",
+    "a private karaoke room with spinning coloured lights — standing",
+    "the open cockpit of a brass biplane resting on a grass airfield — seated on a chair",
+    "a sunny bay behind a brass steam speedboat — standing balanced on her board",
+    "a cushioned window seat in her flat — lying on her front",
+    "the courtyard of her own old tiled-roof house on a hillside — kneeling on the ground",
+    "a mountain lodge with a front counter and a fireplace — sitting on the ground",
+    "a calm lake behind a little brass steam launch — chest-deep in the water",
+    "the stands of a football stadium — standing and leaning her upper body forward toward the camera from the hips",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing with her back gently arched and her weight shifted onto one hip",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a sunny stone square with a fountain — standing",
+    "the cushioned seat of an open carriage on a park road — brings a small bouquet up to her face to smell the flowers",
+    "the basket of a patchwork balloon with brass fittings drifting at sunrise — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "night_out",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   }
+  }
+ ]
+}
