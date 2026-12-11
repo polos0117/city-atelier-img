@@ -1,0 +1,574 @@
+{
+ "card": "seoul-hangangbridge",
+ "world": "cyberpunk",
+ "seed": 121104,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_hanok_yard · lingerie · swimwear · roleplay · cosplay:league_of_legends/Sona/faithful · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/2e59ba6568a6/city-atelier-img,/workspace/scratch/b3bf4f69c0a3/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 11
+  },
+  "usage": [
+   "../2e59ba6568a6/city-atelier-img/records",
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 3852
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_hanok_yard",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hanbok_formal",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "event": "c_seoul_tiny_bow",
+   "time": "midday",
+   "light": "dappled",
+   "season": "summer",
+   "cityWeather": "muggy",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "ryokan_room",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "cards_fan",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_plunge_teddy",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "time": "commute_pm",
+   "view": "glass",
+   "season": "monsoon",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "seoul_river_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "float_front_waist",
+   "use": "",
+   "kind": "hold",
+   "posture": "float_front",
+   "support": "float_raft",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_cape",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "acc": "sunglasses",
+    "pattern": "plain"
+   },
+   "event": "wear_cover_knot",
+   "time": "commute_pm",
+   "hair": "messy_bun",
+   "light": "side",
+   "depth": "deep",
+   "season": "summer",
+   "cityWeather": "shower",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_cockpit",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_low",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_event_staff_leotard",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "event": "yarn_tangle",
+   "time": "dawn",
+   "light": "top",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "item": "gc_faithful",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "league_of_legends",
+    "character": "Sona",
+    "cut": "faithful",
+    "round": 1
+   },
+   "situ": "wet",
+   "time": "night_out",
+   "depth": "flat",
+   "season": "winter"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "weight_room",
+   "ofam": "active",
+   "item": "gym_crop_bikeshorts",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lift_curl_3q",
+   "use": "",
+   "posture": "lift_curl",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "sport": true,
+   "color": "tonal",
+   "shade": "tonal_blue",
+   "ostyle": {
+    "layer": "waist_tied",
+    "pattern": "stripe"
+   },
+   "event": "sp_lift_pr",
+   "time": "commute_am",
+   "light": "low_warm",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 비낀 채 고개만 반쯤",
+    "en": "her body stays turned three-quarters away, shoulders loose, only her head half turned",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "repair_kiosk",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_window",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "window",
+   "item": "hw_bat",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "depth": "layered",
+   "season": "monsoon",
+   "turn": "left",
+   "moment": "paint_streak",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 돌리고 폰은 골반 옆",
+    "en": "her head is turned away from the crowd, her right hand holding her phone low at her hip, her shoulders loose",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "banana_boat",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "astride_ride",
+   "use": "",
+   "posture": "ride_astride",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "handle_both",
+   "left": "handle_both",
+   "legs": "astride_feet",
+   "gaze": "horizon",
+   "item": "kaftan_open",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "ostyle": {
+    "material": "satin",
+    "fit": "high_waist"
+   },
+   "time": "commute_am",
+   "hair": "down",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "right",
+   "moment": "sunscreen_streak",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반듯 · 옷 주름 하나 없이",
+    "en": "she holds herself neat and straight, her shoulders squared and every fold of her clothes in place",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "snowboard_slope",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_ride_far",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "board_knees",
+   "gaze": "horizon",
+   "item": "od_camp_set",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "wear": "collar_open",
+    "layer": "vest",
+    "pattern": "paisley"
+   },
+   "time": "night_out",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.familiar.3",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 기울여 줄 맞나 봄",
+    "en": "her head is tilted critically over her own things, checking that every one sits perfectly straight",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an archery range of targets on a green field — standing at a waist-high railing or sill",
+    "a hotel suite balcony high above the city at night — lying on her front",
+    "the cheering stands of a ballpark at an evening game — standing",
+    "a riverside park lawn at night with a picnic mat and a late supper — seated on a chair",
+    "a convention photo zone under ring lights — standing with her back gently arched and her weight shifted onto one hip",
+    "the inside of a quiet subway car — holds a painted enamel mug at chest height",
+    "a boutique fitting room — standing",
+    "a quiet spa lounge of robes — standing",
+    "the courtyard of her own old tiled-roof house on a hillside — standing",
+    "a ryokan guest room — holds a hand of thin glowing game cards fanned close to her chest",
+    "an open-air riverside swimming pool in summer — folds her forearm on a glowing hover-float skimming the water beneath her chest",
+    "the cockpit of a VTOL craft resting on a rooftop pad — seated on a chair",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing at a waist-high railing or sill",
+    "a neon gym floor — standing at the mirror curling a dumbbell",
+    "a small repair kiosk with a cluttered workbench — standing",
+    "a long glowing inflatable float with grab handles bobbing on a turquoise bay — seated astride",
+    "a sunny snow slope — standing balanced on her board"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_event_staff_leotard",
+   "gsitu": "free",
+   "recent": [
+    "an archery range of targets on a green field — standing at a waist-high railing or sill",
+    "a hotel suite balcony high above the city at night — lying on her front",
+    "the cheering stands of a ballpark at an evening game — standing",
+    "a riverside park lawn at night with a picnic mat and a late supper — seated on a chair",
+    "a convention photo zone under ring lights — standing with her back gently arched and her weight shifted onto one hip",
+    "the inside of a quiet subway car — holds a painted enamel mug at chest height",
+    "a boutique fitting room — standing",
+    "a quiet spa lounge of robes — standing",
+    "the courtyard of her own old tiled-roof house on a hillside — standing",
+    "a ryokan guest room — holds a hand of thin glowing game cards fanned close to her chest",
+    "an open-air riverside swimming pool in summer — folds her forearm on a glowing hover-float skimming the water beneath her chest",
+    "the cockpit of a VTOL craft resting on a rooftop pad — seated on a chair",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing at a waist-high railing or sill",
+    "a neon gym floor — standing at the mirror curling a dumbbell",
+    "a small repair kiosk with a cluttered workbench — standing",
+    "a long glowing inflatable float with grab handles bobbing on a turquoise bay — seated astride",
+    "a sunny snow slope — standing balanced on her board"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "dawn",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  }
+ ]
+}
