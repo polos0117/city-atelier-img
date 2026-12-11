@@ -1,0 +1,166 @@
+{
+ "atelier": "city",
+ "card": "seoul-citywall",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-citywall_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "layer": "sheer_shirt",
+   "pattern": "gradient"
+  },
+  "era": "now",
+  "place": "water_yacht",
+  "ofam": "swimwear",
+  "item": "sw_strappy_lattice",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "stretch_overhead",
+  "left": "stretch_overhead",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_am",
+  "moment": "water_trail",
+  "season": "summer",
+  "cityWeather": "muggy",
+  "light": "dappled",
+  "spot": "left_third",
+  "color": "tonal",
+  "shade": "tonal_pink",
+  "expr": "sensual",
+  "preset": "pin_stretch",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "calm.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈를 반듯이 · 고요",
+   "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+   "expr": "calm"
+  }
+ },
+ "file": "seoul-citywall_steampunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the cushioned foredeck of a moored yacht\nSeason: high summer — hot, humid air and strong sunlight.\nWeather: muggy heat — the air thick and damp, a haze over the distance.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a few water droplets trail slowly down from her collarbone.\nOutfit: a one-piece swimsuit with a lattice of straps across the neckline and a solid lined body — in layered pinks — blush, rose and deep berry with a soft ombré fade into a deeper tone, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with a glossy wet-look swim fabric and a sheer button-up shirt worn open over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: standing with her back gently arched and her weight shifted onto one hip, shoulders eased back.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both arms stretch high above her head, hands loosely clasped, in a long lazy stretch.\nREACTION: she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a large ornate brass gate key — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/seoul-citywall/steampunk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-citywall",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "seoul-citywall": {
+    "era": "now",
+    "place": "water_yacht",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "pin_stretch",
+    "use": "",
+    "posture": "stand_arch",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "stretch_overhead",
+    "left": "stretch_overhead",
+    "legs": "",
+    "gaze": "camera",
+    "item": "sw_strappy_lattice",
+    "expr": "sensual",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "tonal",
+    "shade": "tonal_pink",
+    "ostyle": {
+     "material": "glossy_swim",
+     "layer": "sheer_shirt",
+     "pattern": "gradient"
+    },
+    "time": "commute_am",
+    "light": "dappled",
+    "spot": "left_third",
+    "season": "summer",
+    "cityWeather": "muggy",
+    "turn": "left",
+    "moment": "water_trail",
+    "temper": {
+     "base": "calm",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "calm.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "렌즈를 반듯이 · 고요",
+     "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+     "expr": "calm"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "62db149417914bed1affa7da48df54c5cf7369217ec97e4ab7d1ce997aece3ae",
+  "reference_webp_sha256": "bae8fe8b36c328a7908ef2e43dda3468c4db44c2345045de5d0267ee8f71ca50",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "8b004ef36aba32e0dfa369c5fdb0033ad0c31873c3b6ac72ed4624d55e950fdf",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "8fadf579ee23ba4655b29aa5492dd3c7ace829b42b3953bc099a43290b28dab9"
+  },
+  "note": "선택 세계컷 4번 원본을 참고 이미지로 첨부. 원본 PNG는 올리지 않고 sha256만 기록."
+ },
+ "execution": "city-hanyang-steampunk-dd72",
+ "imported": "2026-12-11",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "8b004ef36aba32e0dfa369c5fdb0033ad0c31873c3b6ac72ed4624d55e950fdf",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "정사각 원본 1254×1254, 등록용 1024×1024로 축소",
+   "요트 갑판의 쿠션, 황동 난간, 격자 끈 원피스와 기지개 동작 확인",
+   "두 팔의 어깨 연결과 머리 위 맞잡은 손이 자연스러움"
+  ]
+ },
+ "acceptance": "user authorized image and catalog commit + ordinary main push; no extra confirmation"
+}

@@ -1,0 +1,167 @@
+{
+ "atelier": "city",
+ "card": "seoul-citywall",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-citywall_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "seoul_market_stall",
+  "ofam": "traditional",
+  "item": "hanbok_daily",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "midday",
+  "event": "c_seoul_pancake_flip",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "light": "back",
+  "view": "foreground",
+  "color": "denim",
+  "lifeMust": true,
+  "expr": "soft_smile",
+  "preset": "worm_stand_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "tidy.ev",
+   "sit": "ev.mishap",
+   "lead": "second",
+   "gap": false,
+   "ko": "어질러진 데 눈살",
+   "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+   "expr": "mildly_annoyed"
+  },
+  "poseBy": "event"
+ },
+ "file": "seoul-citywall_steampunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a glass-roofed market arcade on brass-trimmed girders — food stalls in long rows, mung-bean pancakes sizzling on a hot griddle, gas lamps, enamel signs and white steam curling up into the skylights.\nAround her, as her world makes them: painted enamel bowls and a copper skillet; copper coins and a folded paper banknote; enamelled tin signs and painted shopfront boards, no readable letters; a brown paper parcel tied with string.\nEVENT — the picture is about this instant, caught mid-way: the pancake stall auntie has let her flip one mung-bean pancake herself and it has just landed half off the sizzling griddle — she is frozen with the spatula raised, wincing.\nSeason: winter — cold, dry, frosty air, breath showing in the cold.\nWeather: light snow falling through the cold, dry air, frost on every edge.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a modern daily hanbok — a short cropped jeogori-style top with a goreum tie over a simplified mid-length chima skirt — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her brows pinch at the mess of it, her shoulders drawn up primly, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a large ornate brass gate key — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the auntie smiles and slides it back with her own spatula — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/seoul-citywall/steampunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-citywall",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "seoul-citywall": {
+    "era": "now",
+    "place": "seoul_market_stall",
+    "ofam": "traditional",
+    "treeV": 2,
+    "prop": "",
+    "preset": "worm_stand_env",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "worm",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "hanbok_daily",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "lifeMust": true,
+    "color": "denim",
+    "ostyle": {
+     "pattern": "plain"
+    },
+    "event": "c_seoul_pancake_flip",
+    "time": "midday",
+    "light": "back",
+    "view": "foreground",
+    "season": "winter",
+    "cityWeather": "snowfall",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "calm",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "tidy.ev",
+     "sit": "ev.mishap",
+     "lead": "second",
+     "gap": false,
+     "ko": "어질러진 데 눈살",
+     "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+     "expr": "mildly_annoyed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "62db149417914bed1affa7da48df54c5cf7369217ec97e4ab7d1ce997aece3ae",
+  "reference_webp_sha256": "bae8fe8b36c328a7908ef2e43dda3468c4db44c2345045de5d0267ee8f71ca50",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "2b6dc603bb63331e27a0af180f9a8837efb99629cf82a319547684b713fac9c6",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "f45b9e36681591592facbbfba2a78778e1545969d62ed14191dccdf5ef5d65ea"
+  },
+  "note": "선택 세계컷 4번 원본을 참고 이미지로 첨부. 원본 PNG는 올리지 않고 sha256만 기록."
+ },
+ "execution": "city-hanyang-steampunk-dd72",
+ "imported": "2026-12-11",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "2b6dc603bb63331e27a0af180f9a8837efb99629cf82a319547684b713fac9c6",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "빈대떡이 철판 밖으로 반쯤 걸치고 상인이 도우려는 장면이 보임",
+   "주인공 양팔·양다리 연결과 양손이 자연스러움",
+   "인디고 생활한복, 겨울 유리 지붕 시장, 가스등과 흰 증기 확인",
+   "불일치: 계획의 인물 크기 약 1/3보다 주인공이 크게 표현됨"
+  ]
+ },
+ "acceptance": "user authorized image and catalog commit + ordinary main push; no extra confirmation"
+}
