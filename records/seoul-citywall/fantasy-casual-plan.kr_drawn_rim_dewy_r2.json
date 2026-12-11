@@ -1,0 +1,577 @@
+{
+ "card": "seoul-citywall",
+ "world": "fantasy",
+ "seed": 26121202,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_euljiro_alley · lingerie · swimwear · roleplay · cosplay:naruto_boruto_era/Naruto Uzumaki (Seventh Hokage)/faithful · situ:wet · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "usage0,usage2",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage0/records",
+   "usage2/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_euljiro_alley",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_safety_vest",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "jewel",
+   "ostyle": {
+    "material": "linen",
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "event": "c_seoul_busking_pull",
+   "time": "night_out",
+   "spot": "right_third",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "fitting_room",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_bodychain",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "oat_emerald",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "doorbell_rush",
+   "time": "dawn",
+   "light": "low_warm",
+   "spot": "left_third",
+   "season": "monsoon",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "surf_beach",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_strappy_criss",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "navy_white",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "boyfriend_shirt",
+    "acc": "wide_hat",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "hair": "twin_tails",
+   "light": "back",
+   "season": "autumn",
+   "cityWeather": "shower",
+   "turn": "front",
+   "moment": "lashes_drops",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "earnest.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 바로 · 예의 바른 웃음",
+    "en": "she looks straight into the lens with her chin level and a small polite smile, her shoulders square",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "moon_glade",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "collar_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_race_model_corset",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "dusty",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "event": "jacket_drape",
+   "time": "past_midnight",
+   "hair": "tied",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "item": "gc_faithful",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "naruto_boruto_era",
+    "character": "Naruto Uzumaki (Seventh Hokage)",
+    "cut": "faithful",
+    "round": 1
+   },
+   "time": "midday",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "summer",
+   "cityWeather": "muggy"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_kamae_3q",
+   "use": "",
+   "posture": "kendo_kamae",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "sport": true,
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "oversized",
+    "acc": "hair_scarf",
+    "pattern": "gradient"
+   },
+   "situ": "wet",
+   "time": "commute_am",
+   "hair": "pinned_up",
+   "light": "top",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "canal_gondola",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_low",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "cross_legs",
+   "gaze": "camera",
+   "item": "beaded_mini",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "time": "past_midnight",
+   "hair": "hat",
+   "spot": "left_third",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈 가늘게 · 턱 당김",
+    "en": "her eyes have narrowed and her chin has pulled back a little, her brows knitted in suspicion",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "seoul_wall_trail",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "ad_jungle",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "acc": "straw_hat",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "season": "winter",
+   "turn": "right",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨로 감싸고 경계",
+    "en": "her shoulders are drawn in close around her own things and her chin pulled back, guarded",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "seoul_subway_commute",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "trad_goth",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "ostyle": {
+    "fit": "oversized"
+   },
+   "event": "wear_goth_teacup",
+   "time": "commute_pm",
+   "light": "two_tone",
+   "depth": "layered",
+   "season": "summer",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "earnest.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "곧게 멈춰 고개 숙여 살핌",
+    "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a granite mountain hiking trail above the city — standing and leaning her upper body forward toward the camera from the hips",
+    "a private karaoke room — standing",
+    "a walk in a large city forest park — in warrior two pose on a yoga mat",
+    "a clockwork bump-car hall — holds up a punched cardboard tram ticket beside her face",
+    "a private karaoke room with spinning coloured lights — standing",
+    "the open cockpit of a brass biplane resting on a grass airfield — seated on a chair",
+    "a sunny bay behind a brass steam speedboat — standing balanced on her board",
+    "a cushioned window seat in her flat — lying on her front",
+    "old eateries in an alley of print shops and workshops — standing",
+    "a boutique fitting room — perched on a ledge or edge",
+    "a bright shore of rolling waves — swimming breaststroke",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing",
+    "a university festival lane of booths under bunting and paper lanterns — standing at a waist-high railing or sill",
+    "a sword-practice hall of polished timber — in a kendo middle stance",
+    "a cushioned seat in a lantern-hung boat gliding along a canal of a fairy-tale city — seated on a chair",
+    "a walking trail along an old stone city wall on a ridge — standing",
+    "a crowded subway at rush hour — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "night_out",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_strappy_criss",
+   "gsitu": "free",
+   "recent": [
+    "a granite mountain hiking trail above the city — standing and leaning her upper body forward toward the camera from the hips",
+    "a private karaoke room — standing",
+    "a walk in a large city forest park — in warrior two pose on a yoga mat",
+    "a clockwork bump-car hall — holds up a punched cardboard tram ticket beside her face",
+    "a private karaoke room with spinning coloured lights — standing",
+    "the open cockpit of a brass biplane resting on a grass airfield — seated on a chair",
+    "a sunny bay behind a brass steam speedboat — standing balanced on her board",
+    "a cushioned window seat in her flat — lying on her front",
+    "old eateries in an alley of print shops and workshops — standing",
+    "a boutique fitting room — perched on a ledge or edge",
+    "a bright shore of rolling waves — swimming breaststroke",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing",
+    "a university festival lane of booths under bunting and paper lanterns — standing at a waist-high railing or sill",
+    "a sword-practice hall of polished timber — in a kendo middle stance",
+    "a cushioned seat in a lantern-hung boat gliding along a canal of a fairy-tale city — seated on a chair",
+    "a walking trail along an old stone city wall on a ridge — standing",
+    "a crowded subway at rush hour — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   }
+  }
+ ]
+}
