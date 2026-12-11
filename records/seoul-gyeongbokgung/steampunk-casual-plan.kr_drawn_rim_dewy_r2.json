@@ -1,0 +1,604 @@
+{
+ "card": "seoul-gyeongbokgung",
+ "world": "steampunk",
+ "seed": 1211135,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_ballpark · lingerie · swimwear · roleplay · cosplay:league_of_legends/Diana/sheer_robe · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-slim/city-atelier-img,../usage-slim/city-atelier-img-2,../usage-slim/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage-slim/city-atelier-img/records",
+   "usage-slim/city-atelier-img-2/records",
+   "usage-slim/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_ballpark",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_wrap_crop",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "deep",
+   "ostyle": {
+    "material": "knit",
+    "layer": "cardigan",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "c_seoul_foul_ball",
+   "time": "night_out",
+   "hair": "messy_bun",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "seoul_rooftop_room",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "lg_harness_body",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "green_ivory",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "hair_ribbon",
+    "pattern": "lace"
+   },
+   "time": "dawn",
+   "light": "back",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "spring",
+   "cityWeather": "yellow_dust",
+   "turn": "right",
+   "moment": "bedhead",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "seoul_river_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_chest",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_longsleeve",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "hair_clip",
+    "pattern": "dot"
+   },
+   "time": "midday",
+   "light": "side",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 보조개 · 어깨 으쓱",
+    "en": "she tilts her head right over with a pinched dimple of a smile, her shoulders scrunched up cutely",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "seoul_hanbok_palace",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_lifeguard_event_cape_layer",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "event": "wear_guard_whistle",
+   "time": "commute_pm",
+   "light": "dappled",
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "bold.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "온몸 실어 어깨 폄",
+    "en": "she leans into it with her whole weight, shoulders squared and jaw set",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "item": "gc_sheer_robe__lg_kimono_robe",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "league_of_legends",
+    "character": "Diana",
+    "cut": "sheer_robe",
+    "round": 1,
+    "outfit": {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    }
+   },
+   "event": "snow_fair",
+   "time": "past_midnight",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "",
+   "cityWeather": "snowfall",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "bold.gap.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 움츠리고 수줍음",
+    "en": "for once she shrinks a little, her shoulders drawn in and her chin ducked, suddenly bashful",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "bookstore_aisle",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_lookback",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_tulle_corset",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ostyle": {
+    "acc": "round_glasses"
+   },
+   "time": "commute_am",
+   "light": "low_warm",
+   "spot": "right_third",
+   "depth": "flat",
+   "season": "winter",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 보조개 웃음",
+    "en": "her head is tilted right over with a pinched dimple of a smile, her eyes wide and coaxing",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "weight_room",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dance_leotard",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "material": "matte_tech",
+    "pattern": "stripe"
+   },
+   "situ": "strap",
+   "time": "midday",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "front",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "bold.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 정면 · 턱 듦 · 활짝",
+    "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "seoul_dongdaemun_wholesale",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rock_leather",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "black_cobalt",
+   "denier": "d40",
+   "ostyle": {
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "event": "wear_biker_helmet",
+   "time": "dawn",
+   "spot": "right_third",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "bike_basket",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_print_tee",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "denim",
+   "denier": "d60",
+   "ostyle": {
+    "material": "washed_denim",
+    "fit": "cropped"
+   },
+   "event": "dead_end",
+   "time": "commute_pm",
+   "hair": "hat",
+   "light": "back",
+   "view": "foreground",
+   "season": "winter",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a stone-walled stream through the city centre with a walking path — lying on her front",
+    "a fencing hall — standing close to a high shelf or line",
+    "street food stalls in the shopping district — standing",
+    "an athletic club dojo — mid-kick in a taekwondo roundhouse",
+    "a street performance in the university nightlife district — crouching down low",
+    "an anime and comics fan convention hall — standing",
+    "a sunny bay behind a brass steam speedboat — chest-deep in the water",
+    "the roof outside her small rooftop room on a warm night — standing",
+    "the cheering stands of a ballpark at an evening game — tugs the brim of a tweed flat cap with a short stiff brim on her head down low over her eyes",
+    "the roof outside her small rooftop room on a warm night — kneeling upright on a soft surface",
+    "an open-air riverside swimming pool in summer — swimming freestyle at an easy pace",
+    "strolling an old royal palace in hanbok — sitting astride a chair turned backwards",
+    "the plaza at the foot of a roller coaster — perched on a ledge or edge",
+    "a quiet bookstore aisle between tall wooden shelves of books — standing with one foot up on a step",
+    "a Victorian training room — standing and leaning her upper body forward toward the camera from the hips",
+    "an all-night wholesale fashion market — standing at a waist-high railing or sill",
+    "a quiet flower-lined lane — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_dive_longsleeve",
+   "gsitu": "free",
+   "recent": [
+    "a stone-walled stream through the city centre with a walking path — lying on her front",
+    "a fencing hall — standing close to a high shelf or line",
+    "street food stalls in the shopping district — standing",
+    "an athletic club dojo — mid-kick in a taekwondo roundhouse",
+    "a street performance in the university nightlife district — crouching down low",
+    "an anime and comics fan convention hall — standing",
+    "a sunny bay behind a brass steam speedboat — chest-deep in the water",
+    "the roof outside her small rooftop room on a warm night — standing",
+    "the cheering stands of a ballpark at an evening game — tugs the brim of a tweed flat cap with a short stiff brim on her head down low over her eyes",
+    "the roof outside her small rooftop room on a warm night — kneeling upright on a soft surface",
+    "an open-air riverside swimming pool in summer — swimming freestyle at an easy pace",
+    "strolling an old royal palace in hanbok — sitting astride a chair turned backwards",
+    "the plaza at the foot of a roller coaster — perched on a ledge or edge",
+    "a quiet bookstore aisle between tall wooden shelves of books — standing with one foot up on a step",
+    "a Victorian training room — standing and leaning her upper body forward toward the camera from the hips",
+    "an all-night wholesale fashion market — standing at a waist-high railing or sill",
+    "a quiet flower-lined lane — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   }
+  }
+ ]
+}

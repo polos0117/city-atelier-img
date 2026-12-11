@@ -1,0 +1,167 @@
+{
+ "atelier": "city",
+ "card": "seoul-gyeongbokgung",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-gyeongbokgung_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "textured_swim",
+   "acc": "hair_clip",
+   "pattern": "dot"
+  },
+  "era": "now",
+  "place": "seoul_river_pool",
+  "ofam": "swimwear",
+  "item": "sw_dive_longsleeve",
+  "posture": "swim_crawl",
+  "support": "water",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "swim_arms",
+  "left": "swim_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "left",
+  "time": "midday",
+  "season": "summer",
+  "light": "side",
+  "color": "earth",
+  "expr": "wink",
+  "preset": "swim_crawl_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "charming"
+  },
+  "reaction": {
+   "id": "charming.stranger.2",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "고개 갸웃 · 보조개 · 어깨 으쓱",
+   "en": "she tilts her head right over with a pinched dimple of a smile, her shoulders scrunched up cutely",
+   "expr": "wink"
+  }
+ },
+ "file": "seoul-gyeongbokgung_steampunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a riverside open-air bathing pool in high summer — a brass-railed diving tower, striped canvas awnings, a gleaming steam pump churning fresh water into the basin and the truss railway bridge beyond.\nAround her, as her world makes them: a striped canvas float ring; a painted enamel mug; a pleated paper fan; a black waxed-canvas umbrella on a brass-ribbed frame.\nSeason: high summer — hot, humid air and strong sunlight.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a long-sleeve high-neck dive swimsuit with a large oval cut-out across the back — in warm earth tones such as camel, olive, terracotta, chocolate or burgundy with small scattered polka dots in a lighter tone; the outfit colour reads clearly at first glance; styled with a textured crinkle swim fabric and a small jewelled hair clip, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: swimming freestyle at an easy pace — one arm reaching forward over the water, her face turned to the side above the surface to breathe.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nBOTH HANDS: her arms are placed exactly as the posture describes, moving with the water.\nREACTION: she tilts her head right over with a pinched dimple of a smile, her shoulders scrunched up cutely. Her face shape and features stay exactly as in the attached image.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small brass banquet bell — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/seoul-gyeongbokgung/steampunk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-gyeongbokgung",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "seoul-gyeongbokgung": {
+    "era": "now",
+    "place": "seoul_river_pool",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "swim_crawl_chest",
+    "use": "",
+    "posture": "swim_crawl",
+    "support": "water",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "swim_arms",
+    "left": "swim_arms",
+    "legs": "",
+    "gaze": "",
+    "item": "sw_dive_longsleeve",
+    "expr": "wink",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "earth",
+    "ostyle": {
+     "material": "textured_swim",
+     "acc": "hair_clip",
+     "pattern": "dot"
+    },
+    "time": "midday",
+    "light": "side",
+    "season": "summer",
+    "turn": "left",
+    "temper": {
+     "base": "bold",
+     "second": "charming"
+    },
+    "reaction": {
+     "id": "charming.stranger.2",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "고개 갸웃 · 보조개 · 어깨 으쓱",
+     "en": "she tilts her head right over with a pinched dimple of a smile, her shoulders scrunched up cutely",
+     "expr": "wink"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "f2f27e9cbefb42f9809d4345c1720d9f7d7cff8a2bc14e345b22941083f51597",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "7ca0091146026eb5e5b2e0cc8a0616c31e5f005570210bd4fb4ae8e7ca740849",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "retries": [
+   {
+    "n": 1,
+    "exposure": "bold",
+    "result": "ok",
+    "png_sha256": "7ca0091146026eb5e5b2e0cc8a0616c31e5f005570210bd4fb4ae8e7ca740849"
+   }
+  ]
+ },
+ "execution": "city-gyeongbokgung-sp-20261211-13aa",
+ "imported": "2026-12-11",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "7ca0091146026eb5e5b2e0cc8a0616c31e5f005570210bd4fb4ae8e7ca740849",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "A freestyle swimming action is visible with one arm forward and one recovering.",
+   "The prescribed high-neck long-sleeve dive swimsuit became a cutout halter with separate arm sleeves."
+  ],
+  "cause": "Generator deviated from the scene, pose or outfit instructions."
+ },
+ "acceptance": "user authorized automatic QA and main update; preserve generated image without exposure-based regeneration"
+}
