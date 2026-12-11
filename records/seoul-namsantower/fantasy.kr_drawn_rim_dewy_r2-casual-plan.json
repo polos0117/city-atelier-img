@@ -1,0 +1,599 @@
+{
+  "card": "seoul-namsantower",
+  "world": "fantasy",
+  "seed": 121102,
+  "tree": 2,
+  "style": "kr_drawn_rim_dewy_r2",
+  "size": 11,
+  "required": "life:seoul_market_stall · lingerie · swimwear · roleplay · cosplay:my_hero_academia/Mt. Lady/idol · situ:wet · ofree · gfree:roleplay+free",
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "fresh": false,
+  "cosplayRead": "/workspace/scratch/13aa81f0cf95/usage-slim/city-atelier-img,/workspace/scratch/13aa81f0cf95/usage-slim/city-atelier-img-2,/workspace/scratch/13aa81f0cf95/usage-slim/city-atelier-img-3",
+  "read": {
+    "otherWorlds": {
+      "steampunk": 0,
+      "cyberpunk": 0
+    },
+    "usage": [
+      "../13aa81f0cf95/usage-slim/city-atelier-img/records",
+      "../13aa81f0cf95/usage-slim/city-atelier-img-2/records",
+      "../13aa81f0cf95/usage-slim/city-atelier-img-3/records"
+    ],
+    "pending": {
+      "roots": [],
+      "cuts": 0
+    }
+  },
+  "cuts": [
+    {
+      "n": 1,
+      "era": "now",
+      "place": "seoul_market_stall",
+      "ofam": "workwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "pout_kiss_close",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front",
+      "head": "tilt",
+      "camera": "high",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "ww_safety_vest",
+      "expr": "flustered",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "lifeMust": true,
+      "color": "twotone",
+      "shade": "charcoal_mustard",
+      "ostyle": {
+        "material": "corduroy",
+        "acc": "newsboy_cap",
+        "pattern": "check"
+      },
+      "event": "c_seoul_pancake_flip",
+      "time": "commute_pm",
+      "hair": "twin_tails",
+      "season": "autumn",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 2,
+      "era": "now",
+      "place": "boudoir_set",
+      "ofam": "lingerie",
+      "treeV": 2,
+      "prop": "",
+      "preset": "lie_front_lookback",
+      "use": "",
+      "posture": "lie_front",
+      "support": "front_floor",
+      "frame": "full_body",
+      "body": "rear_3q",
+      "head": "over_shoulder",
+      "camera": "high",
+      "right": "natural",
+      "left": "natural",
+      "legs": "feet_up",
+      "gaze": "camera",
+      "item": "lg_harness_set",
+      "expr": "knowing_smirk",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "color": "earth",
+      "ostyle": {
+        "material": "embroidery",
+        "layer": "stockings_garter",
+        "pattern": "plain"
+      },
+      "time": "midday",
+      "hair": "down",
+      "light": "low_warm",
+      "view": "glass",
+      "season": "monsoon",
+      "moment": "confetti",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      },
+      "reaction": {
+        "id": "mischievous.camera.4",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "비밀 나누듯 비뚜름한 웃음",
+        "en": "she flashes the lens a sly sideways smirk with one eyebrow cocked, as if sharing a secret",
+        "expr": "knowing_smirk"
+      }
+    },
+    {
+      "n": 3,
+      "era": "now",
+      "place": "seoul_river_pool",
+      "ofam": "swimwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "soak_prop",
+      "use": "",
+      "kind": "hold",
+      "posture": "soak",
+      "support": "water",
+      "frame": "waist_up",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "sw_dive_longsleeve",
+      "expr": "determined",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "color": "tonal",
+      "shade": "tonal_purple",
+      "ostyle": {
+        "layer": "boyfriend_shirt",
+        "acc": "straw_hat",
+        "pattern": "plain"
+      },
+      "event": "wear_rash_zip",
+      "time": "midday",
+      "light": "side",
+      "spot": "left_third",
+      "season": "summer",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      },
+      "reaction": {
+        "id": "mischievous.ev.mishap",
+        "sit": "ev.mishap",
+        "lead": "base",
+        "gap": false,
+        "ko": "어깨 으쓱 · 시치미",
+        "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+        "expr": "half_smile"
+      }
+    },
+    {
+      "n": 4,
+      "era": "now",
+      "place": "ride_carousel",
+      "ofam": "roleplay",
+      "treeV": 2,
+      "prop": "",
+      "preset": "astride_pole",
+      "use": "balloon_float",
+      "posture": "ride_astride",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "pole_hold",
+      "left": "prop",
+      "legs": "",
+      "gaze": "camera",
+      "item": "rp_florist_apron_cape_layer",
+      "expr": "serious",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "color": "pastel",
+      "time": "night_out",
+      "light": "side",
+      "depth": "deep",
+      "season": "winter",
+      "cityWeather": "snowfall",
+      "turn": "left",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 5,
+      "era": "now",
+      "place": "stage_convention",
+      "ofam": "game_cosplay",
+      "item": "gc_idol__idol_stage",
+      "treeV": 2,
+      "prop": "",
+      "preset": "worm_stand_env",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "worm",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "expr": "focused",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "cosplay": {
+        "source": "anime",
+        "game": "my_hero_academia",
+        "character": "Mt. Lady",
+        "cut": "idol",
+        "round": 1,
+        "outfit": {
+          "key": "gc_idol__idol_stage",
+          "design": "cosplay.idol.idol_stage",
+          "ko": "코르셋 크롭 + 핫팬츠",
+          "en": "a sparkling cropped corset top, high-waisted hot pants with a sheer side panel and glossy knee-high boots",
+          "features": [
+            "act_stage",
+            "allure",
+            "cleavage"
+          ],
+          "kind": "variation",
+          "ref": {
+            "family": "roleplay",
+            "item": "idol_stage"
+          }
+        }
+      },
+      "event": "wear_stage_heel_back",
+      "time": "dawn",
+      "light": "top",
+      "spot": "low_small",
+      "depth": "flat",
+      "season": "spring",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 6,
+      "era": "now",
+      "place": "baseball_diamond",
+      "ofam": "active",
+      "treeV": 2,
+      "prop": "",
+      "preset": "lean_in_close",
+      "use": "",
+      "posture": "lean_in",
+      "support": "none",
+      "frame": "chest_up",
+      "body": "front",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "natural",
+      "left": "natural",
+      "legs": "",
+      "gaze": "camera",
+      "item": "climbing_set",
+      "expr": "curious",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "color": "jewel",
+      "denier": "d60",
+      "ostyle": {
+        "acc": "hair_scarf",
+        "pattern": "plain"
+      },
+      "time": "commute_am",
+      "hair": "side_tail",
+      "season": "spring",
+      "turn": "front",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      },
+      "reaction": {
+        "id": "fiery.camera.3",
+        "sit": "camera",
+        "lead": "second",
+        "gap": false,
+        "ko": "턱 내밀고 렌즈를 노려봄",
+        "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+        "expr": "determined"
+      }
+    },
+    {
+      "n": 7,
+      "era": "now",
+      "place": "paraglider_sky",
+      "ofam": "outdoor",
+      "treeV": 2,
+      "prop": "",
+      "preset": "harness_vsign",
+      "use": "",
+      "posture": "sit_harness",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "front",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "line_one",
+      "left": "v_sign",
+      "legs": "",
+      "gaze": "camera",
+      "item": "od_rain_poncho",
+      "expr": "",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "color": "pattern",
+      "ostyle": {
+        "acc": "belt",
+        "pattern": "plain"
+      },
+      "situ": "wet",
+      "time": "past_midnight",
+      "spot": "right_third",
+      "season": "monsoon",
+      "cityWeather": "jangma_rain",
+      "turn": "front",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      },
+      "reaction": {
+        "id": "fiery.camera.4",
+        "sit": "camera",
+        "lead": "second",
+        "gap": false,
+        "ko": "얼른 찍으라는 듯 찡그림",
+        "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+        "expr": "mildly_annoyed"
+      }
+    },
+    {
+      "n": 8,
+      "era": "now",
+      "place": "seoul_seongsu_cafe",
+      "ofam": "dongtan",
+      "treeV": 2,
+      "prop": "",
+      "preset": "hair_close",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "face_close",
+      "body": "side",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "hair_tuck",
+      "left": "out",
+      "legs": "",
+      "gaze": "down",
+      "item": "dt_wrap_crop",
+      "expr": "confident",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "color": "metallic",
+      "ostyle": {
+        "material": "ribbed",
+        "fit": "tailored",
+        "layer": "cropped_jacket",
+        "acc": "choker",
+        "pattern": "floral"
+      },
+      "time": "commute_pm",
+      "hair": "messy_bun",
+      "depth": "flat",
+      "season": "winter",
+      "turn": "right",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      },
+      "reaction": {
+        "id": "mischievous.any.1",
+        "sit": "stranger",
+        "lead": "base",
+        "gap": false,
+        "ko": "어깨 으쓱 · 몸 삐딱",
+        "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+        "expr": "knowing_smirk"
+      }
+    },
+    {
+      "n": 9,
+      "era": "now",
+      "place": "bookstore_aisle",
+      "ofam": "winter_knit",
+      "treeV": 2,
+      "prop": "",
+      "preset": "stand_rear_env",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "back",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "wk_cable_knit",
+      "expr": "mischievous",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "color": "pop",
+      "shade": "black_cobalt",
+      "denier": "d40",
+      "ostyle": {
+        "wear": "layer_peek",
+        "pattern": "plain"
+      },
+      "event": "tiptoe_sneak",
+      "time": "past_midnight",
+      "depth": "deep",
+      "season": "autumn",
+      "poseBy": "event",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      },
+      "reaction": {
+        "id": "mischievous.ev.prank",
+        "sit": "ev.prank",
+        "lead": "base",
+        "gap": false,
+        "ko": "어깨 으쓱 · 눈 반짝",
+        "en": "her shoulders are hunched up gleefully and her eyes glint, the very picture of guilty delight",
+        "expr": "mischievous"
+      }
+    },
+    {
+      "n": 10,
+      "treeV": 2,
+      "sfree": true,
+      "ofree": true,
+      "recent": [
+        "a stone-walled stream through the city centre with a walking path — lying on her front",
+        "a fencing hall — standing close to a high shelf or line",
+        "street food stalls in the shopping district — standing",
+        "an athletic club dojo — mid-kick in a taekwondo roundhouse",
+        "a street performance in the university nightlife district — crouching down low",
+        "an anime and comics fan convention hall — standing",
+        "a sunny bay behind a brass steam speedboat — chest-deep in the water",
+        "the roof outside her small rooftop room on a warm night — standing",
+        "a covered market with food stalls frying mung-bean pancakes — standing",
+        "a boudoir photo set — lying on her front",
+        "an open-air riverside swimming pool in summer — holds a small glazed porcelain wine cup by the stem at chest height",
+        "a carved wooden carousel horse on a gilded pole — holds the ribbon of a painted silk balloon on a long ribbon floating above her",
+        "a convention photo zone under ring lights — standing",
+        "a tournament ground of trampled grass with a chalked diamond for a bat-and-ball game — standing and leaning her upper body forward toward the camera from the hips",
+        "high above a green valley under a feather-silk glider canopy — seated in the flight harness high above the ground",
+        "a café in a converted old factory — standing",
+        "a quiet bookstore aisle between tall wooden shelves of books — standing"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "pastry"
+      ],
+      "time": "commute_am",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      }
+    },
+    {
+      "n": 11,
+      "treeV": 2,
+      "sfree": true,
+      "gfree": "roleplay",
+      "gnot": "rp_florist_apron_cape_layer",
+      "gsitu": "free",
+      "recent": [
+        "a stone-walled stream through the city centre with a walking path — lying on her front",
+        "a fencing hall — standing close to a high shelf or line",
+        "street food stalls in the shopping district — standing",
+        "an athletic club dojo — mid-kick in a taekwondo roundhouse",
+        "a street performance in the university nightlife district — crouching down low",
+        "an anime and comics fan convention hall — standing",
+        "a sunny bay behind a brass steam speedboat — chest-deep in the water",
+        "the roof outside her small rooftop room on a warm night — standing",
+        "a covered market with food stalls frying mung-bean pancakes — standing",
+        "a boudoir photo set — lying on her front",
+        "an open-air riverside swimming pool in summer — holds a small glazed porcelain wine cup by the stem at chest height",
+        "a carved wooden carousel horse on a gilded pole — holds the ribbon of a painted silk balloon on a long ribbon floating above her",
+        "a convention photo zone under ring lights — standing",
+        "a tournament ground of trampled grass with a chalked diamond for a bat-and-ball game — standing and leaning her upper body forward toward the camera from the hips",
+        "high above a green valley under a feather-silk glider canopy — seated in the flight harness high above the ground",
+        "a café in a converted old factory — standing",
+        "a quiet bookstore aisle between tall wooden shelves of books — standing"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "pastry"
+      ],
+      "time": "night_out",
+      "evkind": "seasonal",
+      "temper": {
+        "base": "mischievous",
+        "second": "fiery"
+      }
+    }
+  ]
+}
