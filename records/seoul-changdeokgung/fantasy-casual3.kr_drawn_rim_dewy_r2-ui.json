@@ -1,0 +1,182 @@
+{
+ "atelier": "city",
+ "card": "seoul-changdeokgung",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-changdeokgung_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "sheer_robe",
+   "acc": "wide_hat",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "waterpark_slide",
+  "ofam": "swimwear",
+  "item": "sw_drape_knot_bikini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "night_out",
+  "event": "kite_tug",
+  "season": "summer",
+  "light": "side",
+  "color": "pattern",
+  "expr": "playful",
+  "preset": "worm_stand_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "moderate",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "elegant.ev",
+   "sit": "ev.festive",
+   "lead": "second",
+   "gap": false,
+   "ko": "흐트러짐 없는 자세",
+   "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+   "expr": "calm"
+  },
+  "poseBy": "event"
+ },
+ "file": "seoul-changdeokgung_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a moonlit elven city of a Western myth-world: pale carved wood and moonstone, glowing dancheong-like patterns of deep teal-green and indigo with only thin lines of red and gold, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the great tree, the moon or a skyline unless the place below names them.\n\nPlace: the splash pool at the foot of tall twisting water slides, spray hanging in the sun and a shallow ledge to climb out on\nEVENT — the picture is about this instant, caught mid-way: at the kite festival her kite has just caught a strong wind and is tugging her forward — both hands on the line, heels digging in, hair blown back.\nSeason: high summer — hot, humid air and strong sunlight.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a bikini with draped cups knotted at the centre and draped bikini bottoms gathered at the hips — in a clear pattern such as a floral print, bold stripes, gingham or plaid, in two or three cheerful colours; the outfit colour reads clearly at first glance; styled with a sheer chiffon robe falling open over it and a wide-brimmed hat, some exposed shoulders, arms or lower legs, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a long bamboo flute with silk tassels — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — other kites fill the sky above — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/seoul-changdeokgung/fantasy-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-changdeokgung",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "seoul-changdeokgung": {
+    "era": "now",
+    "place": "waterpark_slide",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "worm_stand_env",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "worm",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "sw_drape_knot_bikini",
+    "expr": "playful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "moderate",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "pattern",
+    "ostyle": {
+     "layer": "sheer_robe",
+     "acc": "wide_hat",
+     "pattern": "plain"
+    },
+    "event": "kite_tug",
+    "time": "night_out",
+    "light": "side",
+    "season": "summer",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "drowsy",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "elegant.ev",
+     "sit": "ev.festive",
+     "lead": "second",
+     "gap": false,
+     "ko": "흐트러짐 없는 자세",
+     "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+     "expr": "calm"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "30ad35da2627139daef7ce0b67d8885ecb30fcb38ed4a80443974f26a7444d60",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "768c5d3fde61949b165f178ac27a66ac691ca9a31a930405de9715f6ac52ad0b",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "note": "Reference: user selected fantasy sheet 6. Original retained; no exposure-based regeneration of existing images.",
+  "retries": [
+   {
+    "n": 1,
+    "exposure": "bold",
+    "result": "filtered",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID fb14e3c2-e189-40c2-81b8-4abc47436ceb. safety_violations=[sexual].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"input\\\",\\n      \\\"categories\\\": [\\n        \\\"sexual\\\"\\n      ]\\n    }\\n  }\\n}\")"
+   },
+   {
+    "n": 2,
+    "exposure": "moderate",
+    "result": "ok",
+    "png_sha256": "768c5d3fde61949b165f178ac27a66ac691ca9a31a930405de9715f6ac52ad0b"
+   }
+  ]
+ },
+ "execution": "city-changdeok-fantasy-5ce7",
+ "imported": "2026-12-11",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "768c5d3fde61949b165f178ac27a66ac691ca9a31a930405de9715f6ac52ad0b",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Both hands hold kite line; figure braced by fantasy water-slide pool.",
+   "Figure occupies more than the planned one-third of the frame.",
+   "Initial bold request was blocked before output; generated with moderate setting.",
+   "No obvious extra or disconnected limbs seen; no watermark."
+  ],
+  "cause": "Prompt composition, action or reaction differs from rendered result."
+ },
+ "acceptance": "User authorized completion and main updates. Preserve completed images; record QA deviations."
+}
