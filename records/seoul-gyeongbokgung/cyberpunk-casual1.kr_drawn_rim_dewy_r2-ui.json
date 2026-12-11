@@ -1,0 +1,167 @@
+{
+ "atelier": "city",
+ "card": "seoul-gyeongbokgung",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-gyeongbokgung_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery",
+   "acc": "earrings",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "seoul_market_stall",
+  "ofam": "traditional",
+  "item": "hanbok_formal",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_pm",
+  "event": "c_seoul_pancake_flip",
+  "season": "monsoon",
+  "lifeMust": true,
+  "expr": "flustered",
+  "preset": "vsign_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "collector.ev",
+   "sit": "ev.mishap",
+   "lead": "second",
+   "gap": false,
+   "ko": "이 와중에 챙길 것부터",
+   "en": "her eyes have already found the one small thing worth keeping in all of it",
+   "expr": "curious"
+  },
+  "poseBy": "event"
+ },
+ "file": "seoul-gyeongbokgung_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Seoul with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a crowded night-market arcade on a sky-bridge level between towers — food stalls under stacked holographic signs, mung-bean pancakes frying on a robot-arm griddle, glowing prices floating above the steaming trays.\nAround her, as her world makes them: heat-sealed takeaway trays with glowing lids; a chip ring tapped on a glowing pay pad; neon and holographic shop signs in abstract shapes, no readable letters; a holographic phone screen projected from her wrist.\nEVENT — the picture is about this instant, caught mid-way: the pancake stall auntie has let her flip one mung-bean pancake herself and it has just landed half off the sizzling griddle — she is frozen with the spatula raised, wincing.\nSeason: the jangma rainy season of early summer — heavy, humid air under low grey skies.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nOutfit: a formal Korean hanbok — short jeogori with goreum bow and white dongjeong collar over a full high-wrapped chima; not hanfu; styled with tone-on-tone embroidery and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her eyes have already found the one small thing worth keeping in all of it, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly below, looking up at her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a holographic roof tile showing the palace's past — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the auntie smiles and slides it back with her own spatula — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-11",
+ "record": "records/seoul-gyeongbokgung/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-gyeongbokgung",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "seoul-gyeongbokgung": {
+    "era": "now",
+    "place": "seoul_market_stall",
+    "ofam": "traditional",
+    "treeV": 2,
+    "prop": "",
+    "preset": "vsign_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "hanbok_formal",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "lifeMust": true,
+    "ostyle": {
+     "material": "embroidery",
+     "acc": "earrings",
+     "pattern": "plain"
+    },
+    "event": "c_seoul_pancake_flip",
+    "time": "commute_pm",
+    "season": "monsoon",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "shy",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "collector.ev",
+     "sit": "ev.mishap",
+     "lead": "second",
+     "gap": false,
+     "ko": "이 와중에 챙길 것부터",
+     "en": "her eyes have already found the one small thing worth keeping in all of it",
+     "expr": "curious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "b1a7155f91c29d4f2bd8b7f1ddc75574eb6a016abc87afcb00f73bef029e63a7",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "40af2c3bfa03b75678cf762fcb93e8cb770ddd3a8f844b2cc1eec487e99416b3",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "선택한 세계컷 5번을 직접 참고. 생성된 이미지를 노출을 이유로 재생성하지 않음."
+ },
+ "execution": "city-gyeongbokgung-cyberpunk-02349",
+ "imported": "2026-12-11",
+ "acceptance": "사용자: 5번 선택 및 캐릭터 완료 후 main 일반 반영 승인",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "40af2c3bfa03b75678cf762fcb93e8cb770ddd3a8f844b2cc1eec487e99416b3",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "기준의 성인 여성·자주색 머리·갈색 눈·체형 유지",
+   "보이는 팔다리와 손의 연결에 뚜렷한 추가·분리 없음",
+   "노점 철판 밖으로 미끄러진 빈대떡과 주걱·노점상의 구조 행동 확인",
+   "기준의 처마 머리 장식 일부가 작은 머리핀으로 남음",
+   "얼굴 광택·의상 소재에 기준 이미지의 강한 광택이 남음"
+  ],
+  "cause": "얼굴의 자연 마감 지시 대비 강한 하이라이트"
+ }
+}

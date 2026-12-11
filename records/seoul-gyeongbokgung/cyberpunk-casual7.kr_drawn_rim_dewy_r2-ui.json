@@ -1,0 +1,164 @@
+{
+ "atelier": "city",
+ "card": "seoul-gyeongbokgung",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-gyeongbokgung_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "check"
+  },
+  "era": "now",
+  "place": "seoul_dongdaemun_wholesale",
+  "ofam": "workwear",
+  "item": "ww_canvas_apron",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "sung_puton",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "dawn",
+  "season": "summer",
+  "cityWeather": "muggy",
+  "light": "side",
+  "depth": "flat",
+  "color": "pop",
+  "shade": "oat_emerald",
+  "expr": "wink",
+  "preset": "wrap_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "shy.camera.4",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨로 얼굴 반 가리고 눈만",
+   "en": "she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens",
+   "expr": "soft_smile"
+  }
+ },
+ "file": "seoul-gyeongbokgung_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Seoul with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a round-the-clock fashion wholesale tower by the eastern gate — racks gliding on automated rails, delivery drones loading bundles, glowing price tags and buyers comparing fabrics under bright light.\nAround her, as her world makes them: a glossy shopping bag with a glowing handle; a holographic phone screen projected from her wrist; a reflective sling bag with a glowing zip line; a chip ring tapped on a glowing pay pad.\nSeason: high summer — hot, humid air and strong sunlight.\nWeather: muggy heat — the air thick and damp, a haze over the distance.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a heavy canvas work apron over a rolled-sleeve shirt and work trousers — mostly oatmeal beige with one emerald-green piece or trim and a subtle tonal check; the single accent piece stands out clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she slips on a pair of slim mirrored smart shades, opening them at her temples — her own right hand holds one temple, her own left hand holds the other temple.\nREACTION: she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens. Her face shape and features stay exactly as in the attached image.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a holographic roof tile showing the palace's past — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-11",
+ "record": "records/seoul-gyeongbokgung/cyberpunk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-gyeongbokgung",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 7,
+  "scenes": {
+   "seoul-gyeongbokgung": {
+    "era": "now",
+    "place": "seoul_dongdaemun_wholesale",
+    "ofam": "workwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "wrap_close",
+    "use": "sung_puton",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "prop",
+    "left": "prop",
+    "legs": "",
+    "gaze": "camera",
+    "item": "ww_canvas_apron",
+    "expr": "wink",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "pop",
+    "shade": "oat_emerald",
+    "ostyle": {
+     "pattern": "check"
+    },
+    "time": "dawn",
+    "light": "side",
+    "depth": "flat",
+    "season": "summer",
+    "cityWeather": "muggy",
+    "turn": "front",
+    "temper": {
+     "base": "shy",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "shy.camera.4",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨로 얼굴 반 가리고 눈만",
+     "en": "she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens",
+     "expr": "soft_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "b1a7155f91c29d4f2bd8b7f1ddc75574eb6a016abc87afcb00f73bef029e63a7",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "7221b140cad61bf214186a0eef8cc615654965b0439cd0ba7bc828fab533f14c",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "선택한 세계컷 5번을 직접 참고. 생성된 이미지를 노출을 이유로 재생성하지 않음."
+ },
+ "execution": "city-gyeongbokgung-cyberpunk-02349",
+ "imported": "2026-12-11",
+ "acceptance": "사용자: 5번 선택 및 캐릭터 완료 후 main 일반 반영 승인",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "7221b140cad61bf214186a0eef8cc615654965b0439cd0ba7bc828fab533f14c",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "기준의 성인 여성·자주색 머리·갈색 눈·체형 유지",
+   "보이는 팔다리와 손의 연결에 뚜렷한 추가·분리 없음",
+   "도매시장·작업 앞치마·선글라스 두 손 동작·어깨로 입 가리기 확인",
+   "얼굴 광택·의상 소재에 기준 이미지의 강한 광택이 남음"
+  ],
+  "cause": "얼굴의 자연 마감 지시 대비 강한 하이라이트"
+ }
+}

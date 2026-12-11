@@ -1,0 +1,597 @@
+{
+ "card": "seoul-gyeongbokgung",
+ "world": "cyberpunk",
+ "seed": 231491,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_market_stall · lingerie · swimwear · roleplay · cosplay:metal_gear_solid/Solid Snake/winter · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/13aa81f0cf95/usage-slim/city-atelier-img,/workspace/scratch/13aa81f0cf95/usage-slim/city-atelier-img-2,/workspace/scratch/13aa81f0cf95/usage-slim/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "steampunk": 0
+  },
+  "usage": [
+   "../13aa81f0cf95/usage-slim/city-atelier-img/records",
+   "../13aa81f0cf95/usage-slim/city-atelier-img-2/records",
+   "../13aa81f0cf95/usage-slim/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 27
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_market_stall",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hanbok_formal",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "c_seoul_pancake_flip",
+   "time": "commute_pm",
+   "season": "monsoon",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "cyber_clinic",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "lg_harness_set",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "stockings_garter",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "light": "top",
+   "spot": "right_third",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "shy.familiar.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 숙임",
+    "en": "she curls small over her own things, shoulders hunched and her head bent low over them",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "spa_cedar",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "lip_touch",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_dive_zip_high",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "bakery_kitchen",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_florist_apron_cape_layer",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neon",
+   "event": "wear_apron_handprints",
+   "time": "past_midnight",
+   "light": "low_warm",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_festival",
+   "ofam": "game_cosplay",
+   "item": "gc_winter__fur_coat_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "metal_gear_solid",
+    "character": "Solid Snake",
+    "cut": "winter",
+    "round": 1,
+    "outfit": {
+     "key": "gc_winter__fur_coat_mini",
+     "design": "everyday.fur_coat_mini",
+     "ko": "퍼 코트 + 미니 원피스",
+     "en": "a short faux-fur coat open over a fitted mini dress",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "fur_coat_mini"
+     }
+    }
+   },
+   "event": "goldfish_scoop",
+   "time": "night_out",
+   "spot": "left_third",
+   "view": "foreground",
+   "season": "summer",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "night_taxi",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "side_chair_cross",
+   "use": "glass_hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "camera",
+   "item": "pt_sequin_mini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "situ": "wet",
+   "time": "night_out",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "shy.camera.3+collector.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머로 렌즈를 살짝 · 모은 잡동사니 주머니",
+    "en": "she peeks at the lens over her own raised shoulder, her chin dipped and her cheeks pink; her left hand clutches a small pouch of collected trinkets",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "seoul_dongdaemun_wholesale",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "sung_puton",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ww_canvas_apron",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "oat_emerald",
+   "ostyle": {
+    "pattern": "check"
+   },
+   "time": "dawn",
+   "light": "side",
+   "depth": "flat",
+   "season": "summer",
+   "cityWeather": "muggy",
+   "turn": "front",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "shy.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨로 얼굴 반 가리고 눈만",
+    "en": "she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "seoul_bukhansan_hike",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_mountain",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "metallic",
+   "ostyle": {
+    "wear": "half_tuck",
+    "acc": "baseball_cap",
+    "pattern": "plain"
+   },
+   "event": "wear_camp_summit",
+   "time": "midday",
+   "hair": "side_tail",
+   "light": "dappled",
+   "season": "spring",
+   "cityWeather": "shower",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "soccer_pitch",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jog_env",
+   "use": "",
+   "posture": "jog",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "climbing_set",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_purple",
+   "denier": "d40",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "oversized",
+    "acc": "hair_scarf",
+    "pattern": "stripe"
+   },
+   "event": "wear_climb_chalk",
+   "time": "commute_am",
+   "hair": "down",
+   "light": "back",
+   "season": "winter",
+   "cityWeather": "snowfall",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "shy.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 숙여 눈만 들어 봄",
+    "en": "she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a stone-walled stream through the city centre with a walking path — lying on her front",
+    "a fencing hall — standing close to a high shelf or line",
+    "street food stalls in the shopping district — standing",
+    "an athletic club dojo — mid-kick in a taekwondo roundhouse",
+    "a street performance in the university nightlife district — crouching down low",
+    "an anime and comics fan convention hall — standing",
+    "a sunny bay behind a brass steam speedboat — chest-deep in the water",
+    "the roof outside her small rooftop room on a warm night — standing",
+    "a covered market with food stalls frying mung-bean pancakes — standing",
+    "a cramped cyber-clinic — standing",
+    "a cedar-wood tub by the window of a mountain inn — standing",
+    "a small bakery workroom with a floury wooden worktable and warm ovens — standing at a waist-high railing or sill",
+    "a festival street of lanterns — perched on a ledge or edge",
+    "the back seat of a taxi at night — holds a glass of glowing liquor on a lit base by the stem at chest height",
+    "an all-night wholesale fashion market — slips on a pair of slim mirrored smart shades",
+    "a granite mountain hiking trail above the city — reads a brass compass held level in both hands",
+    "a light-court pitch — jogging at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "commute_am",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_florist_apron_cape_layer",
+   "gsitu": "free",
+   "recent": [
+    "a stone-walled stream through the city centre with a walking path — lying on her front",
+    "a fencing hall — standing close to a high shelf or line",
+    "street food stalls in the shopping district — standing",
+    "an athletic club dojo — mid-kick in a taekwondo roundhouse",
+    "a street performance in the university nightlife district — crouching down low",
+    "an anime and comics fan convention hall — standing",
+    "a sunny bay behind a brass steam speedboat — chest-deep in the water",
+    "the roof outside her small rooftop room on a warm night — standing",
+    "a covered market with food stalls frying mung-bean pancakes — standing",
+    "a cramped cyber-clinic — standing",
+    "a cedar-wood tub by the window of a mountain inn — standing",
+    "a small bakery workroom with a floury wooden worktable and warm ovens — standing at a waist-high railing or sill",
+    "a festival street of lanterns — perched on a ledge or edge",
+    "the back seat of a taxi at night — holds a glass of glowing liquor on a lit base by the stem at chest height",
+    "an all-night wholesale fashion market — slips on a pair of slim mirrored smart shades",
+    "a granite mountain hiking trail above the city — reads a brass compass held level in both hands",
+    "a light-court pitch — jogging at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   }
+  }
+ ]
+}
