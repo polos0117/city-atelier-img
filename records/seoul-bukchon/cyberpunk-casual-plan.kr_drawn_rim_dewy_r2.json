@@ -1,0 +1,601 @@
+{
+ "card": "seoul-bukchon",
+ "world": "cyberpunk",
+ "seed": 871583,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_hangang_picnic · lingerie · swimwear · roleplay · cosplay:chainsaw_man/Aki Hayakawa/crop_set · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/d0c876f168bd/usage-thin,/workspace/scratch/d0c876f168bd/usage-thin-2,/workspace/scratch/d0c876f168bd/usage-thin-3,../city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "../d0c876f168bd/usage-thin/records",
+   "../d0c876f168bd/usage-thin-2/records",
+   "../d0c876f168bd/usage-thin-3/records",
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_hangang_picnic",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "figure_skate_practice",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "jewel",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "light": "side",
+   "season": "spring",
+   "cityWeather": "yellow_dust",
+   "turn": "left",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "seoul_goshiwon",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_chain",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "navy_white",
+   "ostyle": {
+    "material": "embroidery",
+    "pattern": "plain"
+   },
+   "event": "overslept",
+   "time": "night_out",
+   "hair": "half_up",
+   "light": "top",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "vending_alley",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cp_glasses",
+   "use": "glasses_slide",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_dive_mock",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "sheer_robe",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "hair": "down",
+   "light": "side",
+   "season": "autumn",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "seoul_noraebang",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_diner_waitress_cape_layer",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "c_seoul_perfect_score",
+   "time": "night_out",
+   "light": "low_warm",
+   "season": "monsoon",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "game_cosplay",
+   "item": "gc_crop_set__pt_sparkle_two",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_walk",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "chainsaw_man",
+    "character": "Aki Hayakawa",
+    "cut": "crop_set",
+    "round": 1,
+    "outfit": {
+     "key": "gc_crop_set__pt_sparkle_two",
+     "design": "party.pt_sparkle_two",
+     "ko": "반짝이 크롭 투피스",
+     "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+     "features": [
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_sparkle_two"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "past_midnight",
+   "light": "low_warm",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "작고 반짝이는 데 눈 꽂힘",
+    "en": "her eyes have caught on something small and shiny, lit up with a covetous sparkle",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "seoul_market_stall",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "punk_tartan",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d60",
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "event": "snow_fair",
+   "time": "midday",
+   "hair": "hairband",
+   "light": "back",
+   "spot": "left_third",
+   "season": "winter",
+   "cityWeather": "snowfall",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "car_kerb",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vehicle_lean_far",
+   "use": "",
+   "posture": "lean_vehicle",
+   "support": "back_vehicle",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "arms_crossed",
+   "left": "arms_crossed",
+   "legs": "contrapposto",
+   "gaze": "horizon",
+   "item": "sw_utility_vest",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "ostyle": {
+    "fit": "cropped",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "light": "dappled",
+   "spot": "right_third",
+   "season": "summer",
+   "cityWeather": "muggy",
+   "turn": "left",
+   "moment": "balloon_string",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "seoul_daehangno_backstage",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw2_bat_bodysuit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "event": "wear_wing_fix",
+   "time": "commute_pm",
+   "hair": "braid",
+   "light": "top",
+   "depth": "deep",
+   "season": "winter",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "cafe_dog",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_tailcoat",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "oat_emerald",
+   "ostyle": {
+    "material": "velvet",
+    "acc": "round_glasses",
+    "pattern": "plain"
+   },
+   "event": "craft_mess.lipstick",
+   "time": "commute_am",
+   "light": "two_tone",
+   "view": "glass",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a tented street-food stall at night — plays a slender silver flute engraved with leaves",
+    "inside an enchanted cable-tram gliding over the rooftops — holds up a wax-sealed travel token beside her face",
+    "the riverside under a bridge fountain show at night — perched on a ledge or edge",
+    "a great round racing hall with a banked timber track — crouching down low",
+    "her living room with a deep sofa — kneeling upright on a soft surface",
+    "the serving hatch of a painted food wagon at an evening market — standing at a waist-high railing or sill",
+    "an open-air riverside swimming pool in summer — swimming freestyle at an easy pace",
+    "a walk-in closet with open shelves — sitting on the ground",
+    "a riverside park lawn at night with a picnic mat and a late supper — standing",
+    "a tiny exam-study lodging room — lying on her front",
+    "a narrow back alley lined with glowing vending machines — slides slim AR glasses down her nose to look over them",
+    "a private karaoke room — plays a chrome saxophone with neon lines along its bell",
+    "a PC-bang gaming booth — walking",
+    "a covered market with food stalls frying mung-bean pancakes — standing close to a high shelf or line",
+    "a quiet side street between glass towers — standing",
+    "the dressing room behind a small theatre stage — standing at a waist-high railing or sill",
+    "a bright dog café with wooden benches — carries a palm-sized camera drone by its grip at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "time": "midday",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_diner_waitress_cape_layer",
+   "gsitu": "free",
+   "recent": [
+    "a tented street-food stall at night — plays a slender silver flute engraved with leaves",
+    "inside an enchanted cable-tram gliding over the rooftops — holds up a wax-sealed travel token beside her face",
+    "the riverside under a bridge fountain show at night — perched on a ledge or edge",
+    "a great round racing hall with a banked timber track — crouching down low",
+    "her living room with a deep sofa — kneeling upright on a soft surface",
+    "the serving hatch of a painted food wagon at an evening market — standing at a waist-high railing or sill",
+    "an open-air riverside swimming pool in summer — swimming freestyle at an easy pace",
+    "a walk-in closet with open shelves — sitting on the ground",
+    "a riverside park lawn at night with a picnic mat and a late supper — standing",
+    "a tiny exam-study lodging room — lying on her front",
+    "a narrow back alley lined with glowing vending machines — slides slim AR glasses down her nose to look over them",
+    "a private karaoke room — plays a chrome saxophone with neon lines along its bell",
+    "a PC-bang gaming booth — walking",
+    "a covered market with food stalls frying mung-bean pancakes — standing close to a high shelf or line",
+    "a quiet side street between glass towers — standing",
+    "the dressing room behind a small theatre stage — standing at a waist-high railing or sill",
+    "a bright dog café with wooden benches — carries a palm-sized camera drone by its grip at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   }
+  }
+ ]
+}
