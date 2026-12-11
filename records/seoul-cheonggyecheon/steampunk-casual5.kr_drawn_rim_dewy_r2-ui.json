@@ -1,0 +1,182 @@
+{
+  "atelier": "city",
+  "card": "seoul-cheonggyecheon",
+  "slot": "casual5",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "seoul-cheonggyecheon_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "festival_booth",
+    "ofam": "game_cosplay",
+    "item": "gc_crop_set__pt_sparkle_two",
+    "posture": "walk",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "natural",
+    "left": "down",
+    "use": "",
+    "legs": "walk_stride",
+    "gaze": "camera",
+    "turn": "left",
+    "time": "midday",
+    "season": "spring",
+    "light": "dappled",
+    "depth": "flat",
+    "cosplay": {
+      "source": "anime",
+      "game": "sword_art_online",
+      "character": "Asuna",
+      "cut": "crop_set",
+      "round": 1,
+      "outfit": {
+        "key": "gc_crop_set__pt_sparkle_two",
+        "design": "party.pt_sparkle_two",
+        "ko": "반짝이 크롭 투피스",
+        "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+        "features": [
+          "act_sequin",
+          "allure",
+          "heels"
+        ],
+        "kind": "linked",
+        "ref": {
+          "family": "party",
+          "item": "pt_sparkle_two"
+        }
+      }
+    },
+    "expr": "relieved",
+    "preset": "walk_high",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "earnest",
+      "second": "curious"
+    },
+    "reaction": null
+  },
+  "file": "seoul-cheonggyecheon_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+  "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a university festival lane of booths under bunting and paper lanterns, a stall counter with hand-drawn signs without readable text and a small stage beyond\nSeason: spring — cherry blossoms in bloom and petals drifting on the air.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Asuna from Sword Art Online, reinterpreted as a sparkling cropped top and matching high-waisted mini skirt set with block heels; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Asuna's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera slightly above, looking down at her; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left arm hangs relaxed at her side.\nLEGS: mid-stride, one heel lifting.\nGAZE: she looks into the camera.\nEXPRESSION: brows released upward and outward, eyes half closed, breath-out mouth slightly open, whole face loosened.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-11",
+  "record": "records/seoul-cheonggyecheon/steampunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "seoul-cheonggyecheon",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 5,
+    "scenes": {
+      "seoul-cheonggyecheon": {
+        "era": "now",
+        "place": "festival_booth",
+        "ofam": "game_cosplay",
+        "item": "gc_crop_set__pt_sparkle_two",
+        "treeV": 2,
+        "prop": "",
+        "preset": "walk_high",
+        "use": "",
+        "posture": "walk",
+        "support": "none",
+        "frame": "full_body",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "high",
+        "right": "natural",
+        "left": "down",
+        "legs": "walk_stride",
+        "gaze": "camera",
+        "expr": "relieved",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "cosplay": {
+          "source": "anime",
+          "game": "sword_art_online",
+          "character": "Asuna",
+          "cut": "crop_set",
+          "round": 1,
+          "outfit": {
+            "key": "gc_crop_set__pt_sparkle_two",
+            "design": "party.pt_sparkle_two",
+            "ko": "반짝이 크롭 투피스",
+            "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+            "features": [
+              "act_sequin",
+              "allure",
+              "heels"
+            ],
+            "kind": "linked",
+            "ref": {
+              "family": "party",
+              "item": "pt_sparkle_two"
+            }
+          }
+        },
+        "time": "midday",
+        "light": "dappled",
+        "depth": "flat",
+        "season": "spring",
+        "turn": "left",
+        "temper": {
+          "base": "earnest",
+          "second": "curious"
+        },
+        "reaction": null,
+        "reactionWhy": "rate"
+      }
+    }
+  },
+  "execution": "city-cheonggyecheon-steampunk-261a",
+  "imported": "2026-12-11",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "db40f996de5e5abc7aaab62e7fb40b0779bddba78ffa343b1a4454a5ca1864a4",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "e0cd3cc34e6f7ec4e8a2edefbca6fbff22e68b4c7fd3dc5122fbd4c1a25dbc71",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "cosplay": {
+      "source": "anime",
+      "game": "sword_art_online",
+      "character": "Asuna",
+      "cut": "crop_set"
+    }
+  },
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "e0cd3cc34e6f7ec4e8a2edefbca6fbff22e68b4c7fd3dc5122fbd4c1a25dbc71",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Full-body adult cosplay in white-red costume, pink hair retained, two arms at sides, two feet visible mid-stride.",
+      "Planned sparkling cropped two-piece rendered with additional long costume panels and a more armoured top."
+    ],
+    "cause": "Planned sparkling cropped two-piece rendered with additional long costume panels and a more armoured top."
+  },
+  "acceptance": "사용자 4번 선택, QA 후 일반 push 승인; 노출 이유 재생성 없음"
+}
