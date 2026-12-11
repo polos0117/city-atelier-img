@@ -1,0 +1,172 @@
+{
+ "atelier": "city",
+ "card": "seoul-citywall",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-citywall_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "acc": "baseball_cap",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "seoul_stream_walk",
+  "ofam": "active",
+  "item": "wetsuit_half",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "midday",
+  "event": "fam_ac_lace_retie",
+  "season": "winter",
+  "cityWeather": "snowfall",
+  "hair": "pinned_up",
+  "light": "back",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "neutral",
+  "expr": "determined",
+  "preset": "yoga_seated_3q",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "shy.face.2",
+   "sit": "ev.challenge",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 숙여 눈만 들어 봄",
+   "en": "she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in",
+   "expr": "soft_smile"
+  },
+  "poseBy": "event",
+  "eventPose": "stand"
+ },
+ "file": "seoul-citywall_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Seoul with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the stone-walled stream sunk below the megacity's towers — stepping stones lit from beneath, light-art installations shimmering over the water and people strolling with glowing ear-pieces.\nAround her, as her world makes them: pink and cyan neon tubes and light strips; glowing wireless ear-pieces; a reflective sling bag with a glowing zip line; a self-heating tumbler with a glowing band.\nEVENT — the picture is about this instant, caught mid-way: she has stopped mid-workout with one foot up on a low ledge, pulling a lace that came undone tight again, still catching her breath.\nSeason: winter — cold, dry, frosty air, breath showing in the cold.\nWeather: light snow falling through the cold, dry air, frost on every edge.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a wetsuit pulled down to the waist over a bikini top — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric and a soft baseball cap, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a shield-emitter orb — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-11",
+ "record": "records/seoul-citywall/cyberpunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-citywall",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "seoul-citywall": {
+    "era": "now",
+    "place": "seoul_stream_walk",
+    "ofam": "active",
+    "item": "wetsuit_half",
+    "treeV": 2,
+    "prop": "",
+    "preset": "yoga_seated_3q",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "expr": "determined",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "sport": true,
+    "color": "neutral",
+    "ostyle": {
+     "material": "matte_tech",
+     "acc": "baseball_cap",
+     "pattern": "plain"
+    },
+    "event": "fam_ac_lace_retie",
+    "time": "midday",
+    "hair": "pinned_up",
+    "light": "back",
+    "depth": "deep",
+    "view": "foreground",
+    "season": "winter",
+    "cityWeather": "snowfall",
+    "turn": "",
+    "poseBy": "event",
+    "eventPose": "stand",
+    "temper": {
+     "base": "shy",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "shy.face.2",
+     "sit": "ev.challenge",
+     "lead": "base",
+     "gap": false,
+     "ko": "고개 숙여 눈만 들어 봄",
+     "en": "she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in",
+     "expr": "soft_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "6cef248e53f744390639a828365ec6a932b6b680336f229a7ee053a242943c0a",
+  "ref_sha256": "1babb0a8cfad8885f49c4dd8468fe1dce0817cc6f69eb664d16c04f0cf4c64c0",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Selected world image #3 attached; no exposure-based regeneration."
+ },
+ "execution": "city-hanyang-cyberpunk-8c8a",
+ "imported": "2026-12-11",
+ "acceptance": "User authorized publication after selecting world image #3",
+ "qa": {
+  "reviewer": "city-hanyang-cyberpunk-8c8a",
+  "image_sha256": "6cef248e53f744390639a828365ec6a932b6b680336f229a7ee053a242943c0a",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Winter stream promenade, bent stance and both hands tying one boot.",
+   "Both arms and legs connected; requested half-wetsuit reads as open technical outer layer over swim-like base."
+  ]
+ }
+}

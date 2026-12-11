@@ -1,0 +1,224 @@
+{
+ "atelier": "city",
+ "card": "seoul-citywall",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-citywall_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_carousel",
+  "ofam": "game_cosplay",
+  "item": "gc_formal__halter_evening",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_pm",
+  "event": "blossom_branch",
+  "season": "spring",
+  "light": "dappled",
+  "cosplay": {
+   "source": "game",
+   "game": "dead_or_alive_5",
+   "character": "Kokoro",
+   "cut": "formal",
+   "round": 1,
+   "outfit": {
+    "key": "gc_formal__halter_evening",
+    "design": "cosplay.formal.halter_evening",
+    "ko": "플런지 홀터 가운",
+    "en": "a floor-length halter gown with a plunging neckline and a deeply open back",
+    "features": [
+     "act_evening",
+     "allure",
+     "cleavage",
+     "heels",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "evening",
+     "item": "halter_evening"
+    }
+   }
+  },
+  "expr": "gentle",
+  "preset": "stand_rear_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "caring.ev.2",
+   "sit": "ev.festive",
+   "lead": "second",
+   "gap": false,
+   "ko": "사람 없으면 둘레 것부터 챙김",
+   "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+   "expr": "gentle"
+  },
+  "poseBy": "event"
+ },
+ "file": "seoul-citywall_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Seoul with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an amusement-park carousel at rest, painted wooden horses on brass poles under a ring of warm bulb lights\nEVENT — the picture is about this instant, caught mid-way: at a blossom-viewing picnic she is reaching up to draw a low branch of cherry blossom toward her face, petals drifting onto her shoulders.\nSeason: spring — cherry blossoms in bloom and petals drifting on the air.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Kokoro from Dead or Alive 5, reinterpreted as a floor-length halter gown with a plunging neckline and a deeply open back; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Kokoro's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-11",
+ "record": "records/seoul-citywall/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-citywall",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "seoul-citywall": {
+    "era": "now",
+    "place": "amuse_carousel",
+    "ofam": "game_cosplay",
+    "item": "gc_formal__halter_evening",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stand_rear_env",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "back",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "expr": "gentle",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "source": "game",
+     "game": "dead_or_alive_5",
+     "character": "Kokoro",
+     "cut": "formal",
+     "round": 1,
+     "outfit": {
+      "key": "gc_formal__halter_evening",
+      "design": "cosplay.formal.halter_evening",
+      "ko": "플런지 홀터 가운",
+      "en": "a floor-length halter gown with a plunging neckline and a deeply open back",
+      "features": [
+       "act_evening",
+       "allure",
+       "cleavage",
+       "heels",
+       "strap"
+      ],
+      "kind": "variation",
+      "ref": {
+       "family": "evening",
+       "item": "halter_evening"
+      }
+     }
+    },
+    "event": "blossom_branch",
+    "time": "commute_pm",
+    "light": "dappled",
+    "season": "spring",
+    "poseBy": "event",
+    "temper": {
+     "base": "shy",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "caring.ev.2",
+     "sit": "ev.festive",
+     "lead": "second",
+     "gap": false,
+     "ko": "사람 없으면 둘레 것부터 챙김",
+     "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "631d1961b61eea0ab2a53f1951e0596eb4f12117e133b5d0cd88e3b3f0d1e2e1",
+  "ref_sha256": "1babb0a8cfad8885f49c4dd8468fe1dce0817cc6f69eb664d16c04f0cf4c64c0",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Selected world image #3 attached; no exposure-based regeneration.",
+  "cosplay": {
+   "source": "game",
+   "game": "dead_or_alive_5",
+   "character": "Kokoro",
+   "cut": "formal",
+   "round": 1,
+   "outfit": {
+    "key": "gc_formal__halter_evening",
+    "design": "cosplay.formal.halter_evening",
+    "ko": "플런지 홀터 가운",
+    "en": "a floor-length halter gown with a plunging neckline and a deeply open back",
+    "features": [
+     "act_evening",
+     "allure",
+     "cleavage",
+     "heels",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "evening",
+     "item": "halter_evening"
+    }
+   }
+  }
+ },
+ "execution": "city-hanyang-cyberpunk-8c8a",
+ "imported": "2026-12-11",
+ "acceptance": "User authorized publication after selecting world image #3",
+ "qa": {
+  "reviewer": "city-hanyang-cyberpunk-8c8a",
+  "image_sha256": "631d1961b61eea0ab2a53f1951e0596eb4f12117e133b5d0cd88e3b3f0d1e2e1",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Cherry-branch event visible, hands separated, two legs and feet visible.",
+   "Cosplay gown and source colours retained.",
+   "Requested environmental scale is tighter: figure fills most of frame; gaze turns toward viewer."
+  ],
+  "cause": "COMPOSITION one-third environmental scale versus near full-height figure"
+ }
+}
