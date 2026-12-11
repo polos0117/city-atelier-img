@@ -1,0 +1,586 @@
+{
+ "card": "seoul-gyeongbokgung",
+ "world": "fantasy",
+ "seed": 947940698,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_hanok_yard · lingerie · swimwear · roleplay · cosplay:league_of_legends/Irelia/knit · situ:wind · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/2e59ba6568a6/city-atelier-img/records,../city-atelier-img/records",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../2e59ba6568a6/city-atelier-img/records",
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_hanok_yard",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "linen_lounge",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "pop",
+   "shade": "white_red",
+   "ostyle": {
+    "pattern": "paisley"
+   },
+   "event": "w_fa_glow_petal",
+   "time": "commute_am",
+   "hair": "braid",
+   "season": "monsoon",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 풀림",
+    "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+    "expr": "nostalgic"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "seoul_goshiwon",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_sheer_organza",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "cat_leap",
+   "time": "past_midnight",
+   "depth": "deep",
+   "season": "spring",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "magic_library",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_hw_chain",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "ostyle": {
+    "material": "glossy_swim",
+    "pattern": "floral"
+   },
+   "time": "commute_pm",
+   "light": "top",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "front",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "water_dive_pool",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_mechanic_jumpsuit_crop_set",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "spot": "right_third",
+   "season": "autumn",
+   "turn": "front",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "seoul_hongdae_busking",
+   "ofam": "game_cosplay",
+   "item": "gc_knit__knit_dress_home",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "sung_puton",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "league_of_legends",
+    "character": "Irelia",
+    "cut": "knit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_knit__knit_dress_home",
+     "design": "cosplay.knit.knit_dress_home",
+     "ko": "오프숄더 니트 미니",
+     "en": "an off-shoulder body-hugging knit mini dress with bare shoulders and a short hem",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "homewear",
+      "item": "knit_dress_home"
+     }
+    }
+   },
+   "situ": "wind",
+   "time": "night_out",
+   "season": "winter",
+   "cityWeather": "snowfall",
+   "turn": "left",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "lodge_terrace",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_lookback",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "camera",
+   "item": "slip_wedding",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "ostyle": {
+    "material": "satin",
+    "layer": "shawl",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "hair": "hat",
+   "light": "side",
+   "view": "foreground",
+   "season": "monsoon",
+   "moment": "heels_kicked",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.face.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 따뜻한 눈",
+    "en": "her head is tilted with a soft, warm look, her eyes gentle and her shoulders relaxed and rounded",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "seoul_myeongdong_food",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "punk_jacket",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "oversized",
+    "acc": "round_glasses"
+   },
+   "time": "commute_pm",
+   "hair": "twin_tails",
+   "light": "dappled",
+   "depth": "deep",
+   "season": "winter",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "spirit_spring",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "sea_nymph",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "denier": "d40",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "season": "spring",
+   "cityWeather": "yellow_dust",
+   "turn": "right",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "seoul_nodeulseom_sunset",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wiggle_skirt",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "ostyle": {
+    "material": "corduroy",
+    "layer": "cardigan",
+    "pattern": "lace"
+   },
+   "event": "c_seoul_fountain_on",
+   "time": "night_out",
+   "hair": "messy_bun",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a city rooftop with a water tank — holds a slender gold sceptre topped at chest height",
+    "A narrow wrought-iron glass pavilion for storm-watching at the edge of a sandstone headland, with a brass bell rope, clear panes and a low padded window seat — She stops to listen to the wind chime after the heavy weather has cleared, with a small folded paper tide chart resting on her lap",
+    "the harbour fish market on the bay — carries a brown paper parcel tied with string at her side",
+    "a flat white at a neighbourhood café on the way to work — seated on a chair",
+    "a small live house with a low stage — holds a slender gold sceptre topped at chest height",
+    "her living room with a deep sofa — standing",
+    "a convention photo zone under ring lights — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — holds a towel folded against her chest",
+    "the courtyard of her own old tiled-roof house on a hillside — standing",
+    "a tiny exam-study lodging room — sitting on the ground",
+    "a towering magic library where books drift slowly through the air between tall shelves — standing and leaning her upper body forward toward the camera from the hips",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water",
+    "a street performance in the university nightlife district — slips on a pair of smoked-crystal spectacles in thin gold frames",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying on her left side",
+    "street food stalls in the shopping district — standing",
+    "a clear spring glowing with soft blue light in a mossy grotto — standing",
+    "sunset on a river island with a music lawn — plays a curved brass horn with a reed mouthpiece and leaf-engraved bell"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_sheer_organza",
+   "gsitu": "free",
+   "recent": [
+    "a city rooftop with a water tank — holds a slender gold sceptre topped at chest height",
+    "A narrow wrought-iron glass pavilion for storm-watching at the edge of a sandstone headland, with a brass bell rope, clear panes and a low padded window seat — She stops to listen to the wind chime after the heavy weather has cleared, with a small folded paper tide chart resting on her lap",
+    "the harbour fish market on the bay — carries a brown paper parcel tied with string at her side",
+    "a flat white at a neighbourhood café on the way to work — seated on a chair",
+    "a small live house with a low stage — holds a slender gold sceptre topped at chest height",
+    "her living room with a deep sofa — standing",
+    "a convention photo zone under ring lights — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — holds a towel folded against her chest",
+    "the courtyard of her own old tiled-roof house on a hillside — standing",
+    "a tiny exam-study lodging room — sitting on the ground",
+    "a towering magic library where books drift slowly through the air between tall shelves — standing and leaning her upper body forward toward the camera from the hips",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water",
+    "a street performance in the university nightlife district — slips on a pair of smoked-crystal spectacles in thin gold frames",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying on her left side",
+    "street food stalls in the shopping district — standing",
+    "a clear spring glowing with soft blue light in a mossy grotto — standing",
+    "sunset on a river island with a music lawn — plays a curved brass horn with a reed mouthpiece and leaf-engraved bell"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "stillness",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   }
+  }
+ ]
+}
