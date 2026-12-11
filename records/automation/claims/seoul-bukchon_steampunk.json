@@ -27,7 +27,7 @@
   {
    "key": "seoul-bukchon_steampunk",
    "execution": "bukchon-steampunk-b711",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-11T13:00:54.098Z",
    "date_kst": "2026-12-11",
    "date_utc": "2026-12-11",
@@ -44,7 +44,15 @@
     "seoul-bukchon_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
     "seoul-bukchon_steampunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "seoul-bukchon_steampunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
-   ]
+   ],
+   "done_at": "2026-12-11T13:37:58.800Z",
+   "done_by": "bukchon-steampunk-b711",
+   "selected": 5,
+   "design": "gpt1",
+   "result": {
+    "world": 1,
+    "casual": 11
+   }
   }
  ]
 }
