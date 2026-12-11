@@ -1,0 +1,226 @@
+{
+  "atelier": "city",
+  "card": "seoul-bukchon",
+  "slot": "casual5",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "seoul-bukchon_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "home_living",
+    "ofam": "game_cosplay",
+    "item": "gc_bunny__bunny",
+    "posture": "kneel_arch",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "hair_lift_both",
+    "left": "hair_lift_both",
+    "use": "",
+    "legs": "kneel_apart",
+    "gaze": "camera",
+    "turn": "left",
+    "time": "dawn",
+    "season": "monsoon",
+    "light": "low_warm",
+    "depth": "flat",
+    "view": "glass",
+    "cosplay": {
+      "source": "game",
+      "game": "fate_grand_order",
+      "character": "Arcueid Brunestud",
+      "cut": "bunny",
+      "round": 1,
+      "outfit": {
+        "key": "gc_bunny__bunny",
+        "design": "roleplay.bunny",
+        "ko": "바니 코스튬",
+        "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+        "features": [
+          "act_ears",
+          "act_stage",
+          "act_tail",
+          "allure"
+        ],
+        "kind": "linked",
+        "ref": {
+          "family": "roleplay",
+          "item": "bunny"
+        }
+      }
+    },
+    "expr": "wink",
+    "preset": "pin_kneel_hair",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "calm",
+      "second": "elegant"
+    },
+    "reaction": {
+      "id": "calm.camera.3",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "렌즈를 반듯이 · 고요",
+      "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+      "expr": "calm"
+    }
+  },
+  "file": "seoul-bukchon_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+  "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a moonlit elven city of a Western myth-world: pale carved wood and moonstone, glowing dancheong-like patterns of deep teal-green and indigo with only thin lines of red and gold, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the great tree, the moon or a skyline unless the place below names them.\n\nPlace: her living room with a deep sofa, floor cushions and a low table\nSeason: the jangma rainy season of early summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Arcueid Brunestud from Fate/Grand Order, reinterpreted as a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Arcueid Brunestud's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: kneeling upright on a soft surface, knees slightly apart, her back arched and her chest lifted.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; a wall or backdrop of the place close behind her; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands gather her hair up off the back of her neck, elbows raised.\nLEGS: knees set a little apart on the soft surface, lower legs folded beneath her.\nREACTION: she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-11",
+  "record": "records/seoul-bukchon/fantasy-casual5.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "seoul-bukchon",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 5,
+    "scenes": {
+      "seoul-bukchon": {
+        "era": "now",
+        "place": "home_living",
+        "ofam": "game_cosplay",
+        "item": "gc_bunny__bunny",
+        "treeV": 2,
+        "prop": "",
+        "preset": "pin_kneel_hair",
+        "use": "",
+        "posture": "kneel_arch",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "eye",
+        "right": "hair_lift_both",
+        "left": "hair_lift_both",
+        "legs": "kneel_apart",
+        "gaze": "camera",
+        "expr": "wink",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "cosplay": {
+          "source": "game",
+          "game": "fate_grand_order",
+          "character": "Arcueid Brunestud",
+          "cut": "bunny",
+          "round": 1,
+          "outfit": {
+            "key": "gc_bunny__bunny",
+            "design": "roleplay.bunny",
+            "ko": "바니 코스튬",
+            "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+            "features": [
+              "act_ears",
+              "act_stage",
+              "act_tail",
+              "allure"
+            ],
+            "kind": "linked",
+            "ref": {
+              "family": "roleplay",
+              "item": "bunny"
+            }
+          }
+        },
+        "time": "dawn",
+        "light": "low_warm",
+        "depth": "flat",
+        "view": "glass",
+        "season": "monsoon",
+        "turn": "left",
+        "temper": {
+          "base": "calm",
+          "second": "elegant"
+        },
+        "reaction": {
+          "id": "calm.camera.3",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "렌즈를 반듯이 · 고요",
+          "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+          "expr": "calm"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "200c8673ee414fff542592ab4ba6493aeca650a6c356ab26a572c61afdeb9d9d",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "dde2eec03da2bcaa6d8fee32730c9539a6a94cabba84e899ef3ee99bd49997de",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "retries": [],
+    "note": "원본 보존. 노출검열을 이유로 재생성하지 않음.",
+    "cosplay": {
+      "source": "game",
+      "game": "fate_grand_order",
+      "character": "Arcueid Brunestud",
+      "cut": "bunny",
+      "round": 1,
+      "outfit": {
+        "key": "gc_bunny__bunny",
+        "design": "roleplay.bunny",
+        "ko": "바니 코스튬",
+        "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+        "features": [
+          "act_ears",
+          "act_stage",
+          "act_tail",
+          "allure"
+        ],
+        "kind": "linked",
+        "ref": {
+          "family": "roleplay",
+          "item": "bunny"
+        }
+      }
+    }
+  },
+  "execution": "bukchon-fantasy-d01e8ead",
+  "imported": "2026-12-12",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "dde2eec03da2bcaa6d8fee32730c9539a6a94cabba84e899ef3ee99bd49997de",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "참고 인물의 얼굴·적갈색 머리 유지, 한 명의 주인공",
+      "양팔을 올린 무릎 자세, 바니 귀·손목 커프·레오타드 확인",
+      "지정 코스프레의 상징 의상은 참고 인물의 장식에 치우침"
+    ],
+    "cause": "Cosplay identity less distinct; reference ornament carryover"
+  },
+  "acceptance": "사용자 5번 선택 및 완료 후 커밋·원격 main 일반 반영 승인"
+}

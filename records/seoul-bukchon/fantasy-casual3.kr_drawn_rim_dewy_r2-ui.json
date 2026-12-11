@@ -1,0 +1,166 @@
+{
+  "atelier": "city",
+  "card": "seoul-bukchon",
+  "slot": "casual3",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "seoul-bukchon_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "textured_swim",
+      "layer": "sheer_shirt",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "seoul_river_pool",
+    "ofam": "swimwear",
+    "item": "sw_dive_zip_high",
+    "posture": "swim_crawl",
+    "support": "water",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "swim_arms",
+    "left": "swim_arms",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "right",
+    "time": "midday",
+    "season": "summer",
+    "cityWeather": "muggy",
+    "light": "dappled",
+    "color": "tonal",
+    "shade": "tonal_grey",
+    "expr": "pensive",
+    "preset": "swim_crawl_chest",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "calm",
+      "second": "elegant"
+    },
+    "reaction": {
+      "id": "calm.face.2",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "숨 한 번 · 눈썹 평평",
+      "en": "she lets out one slow breath through her nose, her brows smooth and her head held level",
+      "expr": "pensive"
+    }
+  },
+  "file": "seoul-bukchon_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+  "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a moonlit elven city of a Western myth-world: pale carved wood and moonstone, glowing dancheong-like patterns of deep teal-green and indigo with only thin lines of red and gold, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the great tree, the moon or a skyline unless the place below names them.\n\nPlace: a riverside bathing pool beside the wide silver river in high summer — clear water in stone basins, striped silk awnings, bathers on the warm stone edge and the palace hills beyond.\nAround her, as her world makes them: a ring of bundled reeds that floats; a pewter cup; a painted silk folding fan; an oiled-paper umbrella painted with flowers.\nSeason: high summer — hot, humid air and strong sunlight.\nWeather: muggy heat — the air thick and damp, a haze over the distance.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a sleek high-neck sleeveless swimsuit with a front zip and a high-cut leg — in layered greys — dove, slate and charcoal, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with a textured crinkle swim fabric and a sheer button-up shirt worn open over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: swimming freestyle at an easy pace — one arm reaching forward over the water, her face turned to the side above the surface to breathe.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nBOTH HANDS: her arms are placed exactly as the posture describes, moving with the water.\nREACTION: she lets out one slow breath through her nose, her brows smooth and her head held level. Her face shape and features stay exactly as in the attached image.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a folded silk fan painted with curving tiled rooftops — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-11",
+  "record": "records/seoul-bukchon/fantasy-casual3.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "seoul-bukchon",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 3,
+    "scenes": {
+      "seoul-bukchon": {
+        "era": "now",
+        "place": "seoul_river_pool",
+        "ofam": "swimwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "swim_crawl_chest",
+        "use": "",
+        "posture": "swim_crawl",
+        "support": "water",
+        "frame": "chest_up",
+        "body": "front_3q",
+        "head": "turn_side",
+        "camera": "eye",
+        "right": "swim_arms",
+        "left": "swim_arms",
+        "legs": "",
+        "gaze": "",
+        "item": "sw_dive_zip_high",
+        "expr": "pensive",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "tonal",
+        "shade": "tonal_grey",
+        "ostyle": {
+          "material": "textured_swim",
+          "layer": "sheer_shirt",
+          "pattern": "plain"
+        },
+        "time": "midday",
+        "light": "dappled",
+        "season": "summer",
+        "cityWeather": "muggy",
+        "turn": "right",
+        "temper": {
+          "base": "calm",
+          "second": "elegant"
+        },
+        "reaction": {
+          "id": "calm.face.2",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "숨 한 번 · 눈썹 평평",
+          "en": "she lets out one slow breath through her nose, her brows smooth and her head held level",
+          "expr": "pensive"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "200c8673ee414fff542592ab4ba6493aeca650a6c356ab26a572c61afdeb9d9d",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "fbc7cec1f001b620847f6ac67e04fd1a11bfded45926e455fd0640803a980b9f",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "retries": [],
+    "note": "원본 보존. 노출검열을 이유로 재생성하지 않음."
+  },
+  "execution": "bukchon-fantasy-d01e8ead",
+  "imported": "2026-12-12",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "fbc7cec1f001b620847f6ac67e04fd1a11bfded45926e455fd0640803a980b9f",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "참고 인물의 얼굴·적갈색 머리 유지, 한 명의 주인공",
+      "수영 중 두 팔과 물결이 보임",
+      "얼굴 물광과 의상 장식이 지시보다 강함"
+    ],
+    "cause": "Face natural finish ↔ glossy highlights"
+  },
+  "acceptance": "사용자 5번 선택 및 완료 후 커밋·원격 main 일반 반영 승인"
+}

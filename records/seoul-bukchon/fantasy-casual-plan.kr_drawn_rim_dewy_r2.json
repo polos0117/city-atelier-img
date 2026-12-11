@@ -1,0 +1,592 @@
+{
+ "card": "seoul-bukchon",
+ "world": "fantasy",
+ "seed": 121205,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:seoul_hangang_picnic · lingerie · swimwear · roleplay · cosplay:fate_grand_order/Arcueid Brunestud/bunny · situ:undone · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/d01e8ead236b/usage-0,/workspace/scratch/d0c876f168bd/usage-thin-2,/workspace/scratch/d01e8ead236b/usage-3",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage-0/records",
+   "../d0c876f168bd/usage-thin-2/records",
+   "usage-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "seoul_hangang_picnic",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_sixties_shift",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "dusty",
+   "ostyle": {
+    "fit": "tailored",
+    "pattern": "dot"
+   },
+   "event": "blossom_branch",
+   "time": "commute_pm",
+   "hair": "hat",
+   "light": "back",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "home_closet",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "lg_out_bustier_skirt",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "commute_am",
+   "spot": "left_third",
+   "season": "spring"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "seoul_river_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_chest",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_zip_high",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "sheer_shirt",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "light": "dappled",
+   "season": "summer",
+   "cityWeather": "muggy",
+   "turn": "right",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.face.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 한 번 · 눈썹 평평",
+    "en": "she lets out one slow breath through her nose, her brows smooth and her head held level",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "food_truck",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_uniform_inspired_cape_layer",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "winter",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "home_living",
+   "ofam": "game_cosplay",
+   "item": "gc_bunny__bunny",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "fate_grand_order",
+    "character": "Arcueid Brunestud",
+    "cut": "bunny",
+    "round": 1,
+    "outfit": {
+     "key": "gc_bunny__bunny",
+     "design": "roleplay.bunny",
+     "ko": "바니 코스튬",
+     "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_ears",
+      "act_stage",
+      "act_tail",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "roleplay",
+      "item": "bunny"
+     }
+    }
+   },
+   "time": "dawn",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "glass",
+   "season": "monsoon",
+   "turn": "left",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 반듯이 · 고요",
+    "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "ac_cycling_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "color": "deep",
+   "denier": "d40",
+   "ostyle": {
+    "fit": "cropped",
+    "pattern": "gradient"
+   },
+   "event": "sp_cycle_chain",
+   "time": "night_out",
+   "light": "top",
+   "spot": "low_small",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "seoul_banpo_fountain",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_corset_gown",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "ostyle": {
+    "fit": "tailored",
+    "pattern": "animal"
+   },
+   "event": "c_seoul_fountain_on",
+   "time": "night_out",
+   "spot": "right_third",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 고르고 어깨 내려앉음",
+    "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "tram_inside",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "ticket_show",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_techwear_shell",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "ostyle": {
+    "material": "matte_tech",
+    "wear": "layer_peek",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "season": "winter",
+   "turn": "right",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "seoul_pojangmacha",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "flute_play",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lab_coat_crop",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ostyle": {
+    "wear": "collar_open",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "situ": "undone",
+   "time": "night_out",
+   "light": "side",
+   "season": "monsoon",
+   "turn": "right",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "속눈썹 내리고 품위 있는 웃음",
+    "en": "she lowers her lashes with a refined little smile, her chin tipped at a graceful angle",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a granite mountain hiking trail above the city — standing and leaning her upper body forward toward the camera from the hips",
+    "a private karaoke room — standing",
+    "a walk in a large city forest park — in warrior two pose on a yoga mat",
+    "a clockwork bump-car hall — holds up a punched cardboard tram ticket beside her face",
+    "a private karaoke room with spinning coloured lights — standing",
+    "the open cockpit of a brass biplane resting on a grass airfield — seated on a chair",
+    "a sunny bay behind a brass steam speedboat — standing balanced on her board",
+    "a cushioned window seat in her flat — lying on her front",
+    "a riverside park lawn at night with a picnic mat and a late supper — standing",
+    "a walk-in closet with open shelves — sitting on the ground",
+    "an open-air riverside swimming pool in summer — swimming freestyle at an easy pace",
+    "the serving hatch of a painted food wagon at an evening market — standing at a waist-high railing or sill",
+    "her living room with a deep sofa — kneeling upright on a soft surface",
+    "a great round racing hall with a banked timber track — racing a track bike low over the handlebar drops around the banked track",
+    "the riverside under a bridge fountain show at night — plays a curved brass horn with a reed mouthpiece and leaf-engraved bell",
+    "inside an enchanted cable-tram gliding over the rooftops — holds up a wax-sealed travel token beside her face",
+    "a tented street-food stall at night — plays a slender silver flute engraved with leaves"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "commute_am",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_out_bustier_skirt",
+   "gsitu": "free",
+   "recent": [
+    "a granite mountain hiking trail above the city — standing and leaning her upper body forward toward the camera from the hips",
+    "a private karaoke room — standing",
+    "a walk in a large city forest park — in warrior two pose on a yoga mat",
+    "a clockwork bump-car hall — holds up a punched cardboard tram ticket beside her face",
+    "a private karaoke room with spinning coloured lights — standing",
+    "the open cockpit of a brass biplane resting on a grass airfield — seated on a chair",
+    "a sunny bay behind a brass steam speedboat — standing balanced on her board",
+    "a cushioned window seat in her flat — lying on her front",
+    "a riverside park lawn at night with a picnic mat and a late supper — standing",
+    "a walk-in closet with open shelves — sitting on the ground",
+    "an open-air riverside swimming pool in summer — swimming freestyle at an easy pace",
+    "the serving hatch of a painted food wagon at an evening market — standing at a waist-high railing or sill",
+    "her living room with a deep sofa — kneeling upright on a soft surface",
+    "a great round racing hall with a banked timber track — racing a track bike low over the handlebar drops around the banked track",
+    "the riverside under a bridge fountain show at night — plays a curved brass horn with a reed mouthpiece and leaf-engraved bell",
+    "inside an enchanted cable-tram gliding over the rooftops — holds up a wax-sealed travel token beside her face",
+    "a tented street-food stall at night — plays a slender silver flute engraved with leaves"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   }
+  }
+ ]
+}
