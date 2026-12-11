@@ -1,0 +1,161 @@
+{
+ "atelier": "city",
+ "card": "seoul-namsantower",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "seoul-namsantower_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "animal"
+  },
+  "era": "now",
+  "place": "waterski_bay",
+  "ofam": "swimwear",
+  "item": "sw_resort_widepants",
+  "posture": "board_stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "night_out",
+  "event": "kite_tug",
+  "season": "winter",
+  "hair": "tucked",
+  "color": "dusty",
+  "expr": "determined",
+  "preset": "board_tow",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "earnest.ev.festive",
+   "sit": "ev.festive",
+   "lead": "base",
+   "gap": false,
+   "ko": "등 곧게 · 옆 사람 따라 정확히",
+   "en": "she follows the steps exactly with her back straight and her shoulders square, copying the people beside her",
+   "expr": "focused"
+  },
+  "poseBy": "event"
+ },
+ "file": "seoul-namsantower_steampunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Seoul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Seoul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a sunny bay behind a brass steam speedboat, a towline stretched taut ahead, spray rising from her wooden water skis\nEVENT — the picture is about this instant, caught mid-way: at the kite festival her kite has just caught a strong wind and is tugging her forward — both hands on the line, heels digging in, hair blown back.\nSeason: winter — cold, dry, frosty air, breath showing in the cold.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nOutfit: a one-piece swimsuit worn with flowing wide-leg beach trousers in light silk — in soft muted dusty tones such as dusty blue, sage, lilac or clay pink with a tasteful leopard print; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she follows the steps exactly with her back straight and her shoulders square, copying the people beside her, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a brass telegraph key — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — other kites fill the sky above — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-11",
+ "record": "records/seoul-namsantower/steampunk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "seoul-namsantower",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "seoul-namsantower": {
+    "era": "now",
+    "place": "waterski_bay",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "board_tow",
+    "use": "",
+    "posture": "board_stand",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "sw_resort_widepants",
+    "expr": "determined",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "dusty",
+    "ostyle": {
+     "pattern": "animal"
+    },
+    "event": "kite_tug",
+    "time": "night_out",
+    "hair": "tucked",
+    "season": "winter",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "earnest",
+     "second": "tenacious"
+    },
+    "reaction": {
+     "id": "earnest.ev.festive",
+     "sit": "ev.festive",
+     "lead": "base",
+     "gap": false,
+     "ko": "등 곧게 · 옆 사람 따라 정확히",
+     "en": "she follows the steps exactly with her back straight and her shoulders square, copying the people beside her",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "execution": "city-namsan-steampunk-42bb",
+ "imported": "2026-12-11",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "ec6a74e8ddf86f28920304fb50a5b0556f69b3c10e7764859481f9ad733c71f3",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "a30f02c67498202e97f2c6e7fe4bc7b3b6f294f670d2d50bd0e2df052731e497",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "retries": []
+ },
+ "acceptance": "사용자 3번 선택; 이미지·도감 커밋 및 main 일반 반영 승인",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "a30f02c67498202e97f2c6e7fe4bc7b3b6f294f670d2d50bd0e2df052731e497",
+  "anatomy": "ok",
+  "passed": false,
+  "observations": [
+   "연줄을 양손으로 잡고 수상 스키 위에서 균형 잡기. 전신·양발이 프레임 안. 와이드 팬츠가 양옆이 크게 열린 천으로 표현되고 카메라를 향함."
+  ],
+  "cause": "Outfit 와이드 팬츠와 생성 의상 형태 차이; ACTION의 사건 시선보다 카메라 응시"
+ }
+}
