@@ -31,11 +31,12 @@
    "claimed_at": "2026-12-12T13:17:28.315Z",
    "date_kst": "2026-12-12",
    "date_utc": "2026-12-12",
-   "stage": "world-selection",
+   "stage": "awaiting-world-selection",
    "style": "kr_drawn_rim_dewy_r2",
    "blocked_at": "2026-12-12T13:18:40.064Z",
-   "reason": "User requested retry; resume six world candidates using preserved validated prompts.",
-   "resumed_at": "2026-12-12T13:34:54.928Z"
+   "reason": "Six world candidates generated successfully; waiting for user selection 1-6. No image or dex registration before selection.",
+   "resumed_at": "2026-12-12T13:34:54.928Z",
+   "generated_count": 6
   }
  ]
 }
