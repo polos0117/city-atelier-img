@@ -1,0 +1,602 @@
+{
+ "card": "paris-eiffeltower",
+ "world": "cyberpunk",
+ "seed": 331204,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:paris_luxembourg_basin · lingerie · swimwear · roleplay · cosplay:league_of_legends/Katarina/cutout_dress · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-view/city-atelier-img,../usage-view/city-atelier-img-2,../usage-view/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "usage-view/city-atelier-img/records",
+   "usage-view/city-atelier-img-2/records",
+   "usage-view/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [
+    "../62c32b92e5f8",
+    "."
+   ],
+   "cuts": 2082
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "paris_luxembourg_basin",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cinema_date",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "ostyle": {
+    "wear": "layer_peek"
+   },
+   "event": "c_paris_boat_push",
+   "time": "dawn",
+   "light": "back",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "window_seat",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "arms_crossed",
+   "left": "arms_crossed",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_waist_cincher",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "earrings"
+   },
+   "time": "commute_pm",
+   "light": "two_tone",
+   "season": "autumn",
+   "turn": "left",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "banana_boat",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "astride_ride",
+   "use": "",
+   "posture": "ride_astride",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_couture_pearl",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "layer": "sheer_robe",
+    "acc": "straw_hat"
+   },
+   "event": "snowball_ambush",
+   "time": "night_out",
+   "spot": "left_third",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "",
+   "cityWeather": "light_snow",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "대놓고 · 턱 들고 어깨 폄",
+    "en": "she owns it completely, her chin up and her shoulders back, as if daring anyone to object",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "backstage_dressing",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cheer_costume",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "event": "wear_ball_foot_stop",
+   "time": "commute_am",
+   "hair": "one_side",
+   "light": "top",
+   "depth": "flat",
+   "season": "summer",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "item": "gc_cutout_dress__club_cutout",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_chin_high",
+   "use": "lipstick_hold",
+   "kind": "hold",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "chin_table",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "league_of_legends",
+    "character": "Katarina",
+    "cut": "cutout_dress",
+    "round": 1,
+    "outfit": {
+     "key": "gc_cutout_dress__club_cutout",
+     "design": "cosplay.cutout_dress.club_cutout",
+     "ko": "기하학 컷아웃 미니",
+     "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "dongtan",
+      "item": "club_cutout"
+     }
+    }
+   },
+   "time": "past_midnight",
+   "light": "low_warm",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 살짝 젖히고 거만한 웃음",
+    "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_wall",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "golf_skort",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "ostyle": {
+    "material": "matte_tech",
+    "layer": "waist_tied",
+    "pattern": "stripe"
+   },
+   "time": "midday",
+   "hair": "tied",
+   "spot": "low_small",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "winter",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "airship_deck",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cs_star_goddess_crop_set",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "light": "side",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "front",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 정면 · 턱 듦 · 활짝",
+    "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "paris_flower_market",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "utility_vest_shorts",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "knit"
+   },
+   "event": "wear_tool_tape",
+   "time": "midday",
+   "hair": "messy_bun",
+   "light": "dappled",
+   "season": "spring",
+   "cityWeather": "drizzle",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 똑바로",
+    "en": "her chin is up and her eyes are steady and direct, her shoulders squared, not a trace of hesitation",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "ekick_scooter",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_ride_far",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "board_knees",
+   "gaze": "horizon",
+   "item": "sw_print_tee",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "earth",
+   "ostyle": {
+    "material": "vinyl",
+    "wear": "sleeves_up",
+    "fit": "cropped",
+    "acc": "bucket_hat"
+   },
+   "situ": "wet",
+   "time": "dawn",
+   "hair": "braid",
+   "light": "dappled",
+   "spot": "right_third",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a bright all-night convenience store with a late snack — standing close to a high shelf or line",
+    "a summer fireworks night on the riverbank in yukata — perched on a ledge or edge",
+    "a neighbourhood public bathhouse with a big tiled bath and a painted mountain mural — standing and leaning her upper body forward toward the camera from the hips",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "a multi-floor game arcade of rhythm games and claw machines — standing at a work surface",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "inside a great clock tower — standing at a waist-high railing or sill",
+    "a quiet spa lounge of robes — hugs a small brass-fitted four-string guitar to her chest",
+    "sitting on a garden chair beside the octagonal pond of a palace garden — fans her face with a wide-brimmed sun hat of glossy woven fibre-optic straw",
+    "a cushioned window seat in her flat — standing",
+    "a long glowing inflatable float with grab handles bobbing on a turquoise bay — seated astride",
+    "a backstage dressing room with a bulb-lit mirror — standing with her back gently arched and her weight shifted onto one hip",
+    "an escape room dressed as an old study — holds a slim chrome lipstick that glows faintly at its tip",
+    "an indoor climbing wall of coloured holds — standing",
+    "the open deck of a sleek sky yacht drifting above the cloud layer — standing",
+    "the flower market on the river island — holds a transparent umbrella with a light-up rim open over her shoulder",
+    "a smooth glowing skywalk by the river — standing balanced on her board"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "cheer_costume",
+   "gsitu": "free",
+   "recent": [
+    "a bright all-night convenience store with a late snack — standing close to a high shelf or line",
+    "a summer fireworks night on the riverbank in yukata — perched on a ledge or edge",
+    "a neighbourhood public bathhouse with a big tiled bath and a painted mountain mural — standing and leaning her upper body forward toward the camera from the hips",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "a multi-floor game arcade of rhythm games and claw machines — standing at a work surface",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "inside a great clock tower — standing at a waist-high railing or sill",
+    "a quiet spa lounge of robes — hugs a small brass-fitted four-string guitar to her chest",
+    "sitting on a garden chair beside the octagonal pond of a palace garden — fans her face with a wide-brimmed sun hat of glossy woven fibre-optic straw",
+    "a cushioned window seat in her flat — standing",
+    "a long glowing inflatable float with grab handles bobbing on a turquoise bay — seated astride",
+    "a backstage dressing room with a bulb-lit mirror — standing with her back gently arched and her weight shifted onto one hip",
+    "an escape room dressed as an old study — holds a slim chrome lipstick that glows faintly at its tip",
+    "an indoor climbing wall of coloured holds — standing",
+    "the open deck of a sleek sky yacht drifting above the cloud layer — standing",
+    "the flower market on the river island — holds a transparent umbrella with a light-up rim open over her shoulder",
+    "a smooth glowing skywalk by the river — standing balanced on her board"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "night_out",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   }
+  }
+ ]
+}
