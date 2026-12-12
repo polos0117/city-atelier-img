@@ -1,0 +1,594 @@
+{
+ "card": "paris-eiffeltower",
+ "world": "fantasy",
+ "seed": 5121265,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:paris_bouquinistes · lingerie · swimwear · roleplay · cosplay:naruto_boruto_era/Temari (adult)/slit_gown · situ:knot · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/59b0c6ee331e/usage-view,/workspace/scratch/785d898b6b88/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../59b0c6ee331e/usage-view/records",
+   "../785d898b6b88/city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "paris_bouquinistes",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_fifties_swing",
+   "expr": "pout_kiss",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "corduroy",
+    "layer": "vest",
+    "acc": "cloche"
+   },
+   "time": "commute_pm",
+   "light": "dappled",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "front",
+   "moment": "crumb_lip",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "pose_expr"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "paris_garret_room",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_sheer_tulle_cape",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wdet": true,
+   "color": "twotone",
+   "shade": "navy_white",
+   "event": "hide_behind.book",
+   "time": "dawn",
+   "hair": "half_up",
+   "light": "low_warm",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "paris_river_beach",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_strappy_cage",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "material": "textured_swim"
+   },
+   "event": "c_paris_cork_arc",
+   "time": "midday",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.face.1",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "턱 내밀고 마주 노려봄",
+    "en": "her chin juts out and she stares straight back, her brows drawn hard",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "museum_workshop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_lookback",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "kneel_sit",
+   "gaze": "camera",
+   "item": "rp_uniform_inspired_sculpt",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "layer": "stockings_garter",
+    "acc": "bangles"
+   },
+   "time": "past_midnight",
+   "spot": "left_third",
+   "view": "glass",
+   "season": "spring",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "aloof.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "item": "gc_slit_gown__high_slit_gown",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "naruto_boruto_era",
+    "character": "Temari (adult)",
+    "cut": "slit_gown",
+    "round": 1,
+    "outfit": {
+     "key": "gc_slit_gown__high_slit_gown",
+     "design": "evening.high_slit_gown",
+     "ko": "하이슬릿 가운",
+     "en": "a long gown with a high leg slit",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "high_slit_gown"
+     }
+    }
+   },
+   "time": "night_out",
+   "spot": "right_third",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "cycling_kit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_full",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "color": "deep",
+   "denier": "d40",
+   "ostyle": {
+    "fit": "cropped",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "event": "sp_towel_rest",
+   "time": "commute_am",
+   "hair": "side_tail",
+   "light": "top",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "bakery_kitchen",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "wk_knit_dress",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "wear": "layer_peek",
+    "layer": "cardigan",
+    "acc": "hair_ribbon",
+    "pattern": "check"
+   },
+   "time": "dawn",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "aloof.face.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 한 번 · 입 그대로",
+    "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "home_closet",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_both",
+   "use": "flute_play",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_tech_skirt",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mint",
+   "ostyle": {
+    "material": "vinyl",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "situ": "knot",
+   "time": "midday",
+   "light": "side",
+   "season": "winter",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "aloof.familiar.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 빼고 비스듬히 옆눈질",
+    "en": "she leans back away from her own things, her body angled aside, giving them one sideways look",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "potion_lab",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_wrap_dress",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "fit": "midi",
+    "layer": "shoulders_draped",
+    "acc": "round_glasses"
+   },
+   "event": "fam_of_sheet_slide",
+   "time": "commute_pm",
+   "spot": "low_small",
+   "season": "winter",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "aloof.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "안 움직임 · 고개만 돌림",
+    "en": "she has not moved at all except to turn her head away, her body still angled aside",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a boutique fitting room — standing",
+    "inside a brass steam tram rolling through the gaslit city — standing",
+    "buying a skewer of candied hawthorns from a street seller on a cold day — standing close to a high shelf or line",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a themed concept café of pastel booths — standing",
+    "a university festival lane of booths under bunting and paper lanterns — ties the ribbon of a striped silk balloon on a long ribbon around her wrist",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "the inner courtyard of her old courtyard house — standing",
+    "browsing the green box stalls of second-hand booksellers along the river wall — standing",
+    "a tiny garret room under the slanted roof — standing and leaning her upper body forward toward the camera from the hips",
+    "a summer day on the sandy beach laid out along the river bank in the middle of the city — reclining on her back",
+    "a museum hands-on workshop table before opening — kneeling on the ground",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "a great round racing hall with a banked timber track — racing a track bike low over the handlebar drops around the banked track",
+    "a small bakery workroom with a floury wooden worktable and warm ovens — standing",
+    "a walk-in closet with open shelves — plays a slender silver flute engraved with leaves",
+    "an alchemist's potion workshop — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_sheer_tulle_cape",
+   "gsitu": "free",
+   "recent": [
+    "a boutique fitting room — standing",
+    "inside a brass steam tram rolling through the gaslit city — standing",
+    "buying a skewer of candied hawthorns from a street seller on a cold day — standing close to a high shelf or line",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a themed concept café of pastel booths — standing",
+    "a university festival lane of booths under bunting and paper lanterns — ties the ribbon of a striped silk balloon on a long ribbon around her wrist",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "the inner courtyard of her old courtyard house — standing",
+    "browsing the green box stalls of second-hand booksellers along the river wall — standing",
+    "a tiny garret room under the slanted roof — standing and leaning her upper body forward toward the camera from the hips",
+    "a summer day on the sandy beach laid out along the river bank in the middle of the city — reclining on her back",
+    "a museum hands-on workshop table before opening — kneeling on the ground",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "a great round racing hall with a banked timber track — racing a track bike low over the handlebar drops around the banked track",
+    "a small bakery workroom with a floury wooden worktable and warm ovens — standing",
+    "a walk-in closet with open shelves — plays a slender silver flute engraved with leaves",
+    "an alchemist's potion workshop — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   }
+  }
+ ]
+}
