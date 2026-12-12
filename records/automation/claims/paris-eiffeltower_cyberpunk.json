@@ -27,14 +27,15 @@
   {
    "key": "paris-eiffeltower_cyberpunk",
    "execution": "city-eiffeltower-cyberpunk-33cda",
-   "status": "blocked",
+   "status": "working",
    "claimed_at": "2026-12-12T13:17:28.315Z",
    "date_kst": "2026-12-12",
    "date_utc": "2026-12-12",
    "stage": "world-selection",
    "style": "kr_drawn_rim_dewy_r2",
    "blocked_at": "2026-12-12T13:18:40.064Z",
-   "reason": "Built-in image generation returned HTTP 429 usage_limit_reached before any image was generated. Reset reported: 2026-12-12T22:31:13+09:00. Six world candidates remain pending; prompt pack prepared and GPT fills validated."
+   "reason": "User requested retry; resume six world candidates using preserved validated prompts.",
+   "resumed_at": "2026-12-12T13:34:54.928Z"
   }
  ]
 }
