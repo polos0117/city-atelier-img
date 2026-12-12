@@ -27,9 +27,9 @@
     {
       "key": "beijing-greatwall_fantasy",
       "execution": "city-greatwall-fantasy-59b0",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-12T10:43:58.450Z",
-      "date_kst": "2026-12-13",
+      "date_kst": "2026-12-12",
       "date_utc": "2026-12-12",
       "missing": [
         "beijing-greatwall_fantasy_kr_drawn_rim_dewy_r2_f.webp",
@@ -44,7 +44,13 @@
         "beijing-greatwall_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
         "beijing-greatwall_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
         "beijing-greatwall_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp"
-      ]
+      ],
+      "done_at": "2026-12-12T11:36:33.940Z",
+      "done_by": "city-greatwall-fantasy-59b0",
+      "selected_candidate": 3,
+      "world_commit": "3eb8204befca370e8f937bda90243d94e598d4a2",
+      "images_commit": "bf7afd8d44344f96d6d928b57f536d8dcb913bc6",
+      "registry_commit": "b08e1d55e937ec38a06475da0c1e91b90de08649"
     }
   ]
 }
