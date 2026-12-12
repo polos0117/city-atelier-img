@@ -1,0 +1,602 @@
+{
+ "card": "beijing-summerpalace",
+ "world": "steampunk",
+ "seed": 70562855,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:beijing_hutong_pedicab · lingerie · swimwear · roleplay · cosplay:gintama/Toshiro Hijikata/sheer_robe · situ:sleeves_up · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-summary/city-atelier-img,../usage-summary/city-atelier-img-2,../usage-summary/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage-summary/city-atelier-img/records",
+   "usage-summary/city-atelier-img-2/records",
+   "usage-summary/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "beijing_hutong_pedicab",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "qipao_daily",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "shawl",
+    "acc": "hair_ribbon"
+   },
+   "event": "blossom_branch",
+   "time": "commute_pm",
+   "light": "back",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "멋쩍은 보조개 웃음",
+    "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "inventor_lab",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "foot_on_wall",
+   "gaze": "camera",
+   "item": "lg_jewel_crystal",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wdet": true,
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "sheer_robe",
+    "acc": "bangles"
+   },
+   "time": "night_out",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3+charming.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈 · 손끝으로 볼 콕",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side; her right hand pokes one fingertip into her own cheek like a dimple",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "beach_club",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_chest",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_drape_wrap_long",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "earrings"
+   },
+   "time": "commute_am",
+   "season": "winter",
+   "cityWeather": "dry_cold",
+   "turn": "left",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 보조개 · 어깨 으쓱",
+    "en": "she tilts her head right over with a pinched dimple of a smile, her shoulders scrunched up cutely",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "beijing_opera_backstage",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_majorette_leotard",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "denier": "d60",
+   "event": "c_beijing_mask_paint",
+   "time": "night_out",
+   "light": "top",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "drowsy.face.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+    "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_event",
+   "ofam": "game_cosplay",
+   "item": "gc_sheer_robe__lg_kimono_robe",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "gintama",
+    "character": "Toshiro Hijikata",
+    "cut": "sheer_robe",
+    "round": 1,
+    "outfit": {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    }
+   },
+   "event": "race_late.phone",
+   "time": "past_midnight",
+   "light": "low_warm",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "cafe_cat",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "hip",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_slip_cardigan",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "denier": "d80",
+   "time": "dawn",
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "glass",
+   "season": "winter",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "beijing_tanghulu_lane",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_fifties_swing",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "ostyle": {
+    "material": "washed_denim",
+    "fit": "tailored",
+    "acc": "newsboy_cap",
+    "pattern": "stripe"
+   },
+   "event": "chain_off",
+   "time": "midday",
+   "light": "side",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "tailor_room",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "cup_wrap",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_wool_coat",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "situ": "sleeves_up",
+   "time": "commute_am",
+   "season": "spring",
+   "turn": "front",
+   "moment": "paint_streak",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "drowsy.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "졸린 반웃음 · 고개 어깨에",
+    "en": "she gives the lens a slow, sleepy half-smile, her head resting against her own shoulder",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "beijing_subway_commute",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_stand",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "strap_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "ww_tool_belt",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "ivory_teal",
+   "ostyle": {
+    "material": "matte_tech",
+    "wear": "collar_open",
+    "fit": "wide_leg",
+    "layer": "shoulders_draped",
+    "acc": "glasses_chain",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "hair": "twin_tails",
+   "light": "dappled",
+   "view": "foreground",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 턱 밑 손 · 애교",
+    "en": "she tilts her head right over with her left hand curled under her chin, giving the crowd a coaxing smile",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a bright all-night convenience store with a late snack — standing close to a high shelf or line",
+    "a summer fireworks night on the riverbank in yukata — perched on a ledge or edge",
+    "a neighbourhood public bathhouse with a big tiled bath and a painted mountain mural — standing and leaning her upper body forward toward the camera from the hips",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "a multi-floor game arcade of rhythm games and claw machines — standing at a work surface",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "inside a great clock tower — standing at a waist-high railing or sill",
+    "a quiet spa lounge of robes — hugs a small brass-fitted four-string guitar to her chest",
+    "riding a pedicab through the old hutong lanes of courtyard houses — standing",
+    "an inventor's workshop — standing",
+    "a beach club of white daybeds and parasols on the sand — swimming freestyle at an easy pace",
+    "the dressing room behind the stage of a Peking opera theatre before a show — holds a gilt-cased stick of deep-red rouge with a tiny mirror lid",
+    "a themed costume event venue with props and a photo wall — raises a folding wooden bellows camera to her eye to take a photo",
+    "a cosy cat café with floor cushions — standing with her back gently arched and her weight shifted onto one hip",
+    "buying a skewer of candied hawthorns from a street seller on a cold day — standing",
+    "a sewing and alteration room with a cutting table — holds a painted enamel mug in both hands",
+    "a packed subway train at rush hour on one of the world's busiest metro systems — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "midday",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_majorette_leotard",
+   "gsitu": "free",
+   "recent": [
+    "a bright all-night convenience store with a late snack — standing close to a high shelf or line",
+    "a summer fireworks night on the riverbank in yukata — perched on a ledge or edge",
+    "a neighbourhood public bathhouse with a big tiled bath and a painted mountain mural — standing and leaning her upper body forward toward the camera from the hips",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "a multi-floor game arcade of rhythm games and claw machines — standing at a work surface",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "inside a great clock tower — standing at a waist-high railing or sill",
+    "a quiet spa lounge of robes — hugs a small brass-fitted four-string guitar to her chest",
+    "riding a pedicab through the old hutong lanes of courtyard houses — standing",
+    "an inventor's workshop — standing",
+    "a beach club of white daybeds and parasols on the sand — swimming freestyle at an easy pace",
+    "the dressing room behind the stage of a Peking opera theatre before a show — holds a gilt-cased stick of deep-red rouge with a tiny mirror lid",
+    "a themed costume event venue with props and a photo wall — raises a folding wooden bellows camera to her eye to take a photo",
+    "a cosy cat café with floor cushions — standing with her back gently arched and her weight shifted onto one hip",
+    "buying a skewer of candied hawthorns from a street seller on a cold day — standing",
+    "a sewing and alteration room with a cutting table — holds a painted enamel mug in both hands",
+    "a packed subway train at rush hour on one of the world's busiest metro systems — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "drowsy",
+    "second": "charming"
+   }
+  }
+ ]
+}
