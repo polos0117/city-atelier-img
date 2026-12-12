@@ -1,0 +1,587 @@
+{
+ "card": "tokyo-rainbowbridge",
+ "world": "cyberpunk",
+ "seed": 6121202,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:tokyo_nakamise · lingerie · swimwear · roleplay · cosplay:genshin_impact/Zhongli/faithful · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "tokyo_nakamise",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "yukata_daily",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {},
+   "event": "snow_fair",
+   "time": "commute_am",
+   "hair": "twin_tails",
+   "light": "side",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "",
+   "cityWeather": "light_snow",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "orbit_elevator_car",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_boudoir_marabou",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "bangles"
+   },
+   "event": "sneak_bite",
+   "time": "night_out",
+   "hair": "braid",
+   "spot": "left_third",
+   "view": "glass",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "tokyo_summer_waterpark",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_prop",
+   "use": "glass_hold",
+   "kind": "hold",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_couture_pearl",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neutral",
+   "ostyle": {
+    "layer": "sheer_shirt",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "spot": "right_third",
+   "view": "foreground",
+   "season": "summer",
+   "turn": "left",
+   "moment": "sunscreen_streak",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "tokyo_maid_cafe",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_baker_jacket_apron_jumpsuit",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "layer": "stockings_garter"
+   },
+   "event": "wear_apron_strings",
+   "time": "commute_pm",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "tokyo_game_center",
+   "ofam": "game_cosplay",
+   "item": "gc_faithful",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "genshin_impact",
+    "character": "Zhongli",
+    "cut": "faithful",
+    "round": 1
+   },
+   "situ": "wet",
+   "time": "night_out",
+   "light": "low_warm",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "spring",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "구경꾼에게 손 높이 손짓",
+    "en": "she turns to the onlookers with her right hand raised high to wave them closer, her shoulders back",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_tow",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sports_bra_leggings",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "charcoal_mustard",
+   "ostyle": {
+    "material": "ribbed",
+    "acc": "sport_sunglasses",
+    "pattern": "plain"
+   },
+   "event": "fireworks_first",
+   "time": "night_out",
+   "season": "tsuyu",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.gap.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 움츠리고 수줍음",
+    "en": "for once she shrinks a little, her shoulders drawn in and her chin ducked, suddenly bashful",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "camper_van",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_windbreaker",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "vinyl",
+    "acc": "baseball_cap"
+   },
+   "time": "past_midnight",
+   "hair": "pinned_up",
+   "light": "side",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.face.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "걱정스러운 눈썹 · 고개 기울임",
+    "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "pad_play",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "of_pinafore",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "denier": "d80",
+   "ostyle": {
+    "material": "tweed",
+    "wear": "sleeves_up",
+    "acc": "silk_scarf",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "hair": "tucked",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "tokyo_golden_gai",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "emo",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "cropped",
+    "layer": "waist_tied",
+    "acc": "round_glasses"
+   },
+   "event": "c_tokyo_last_stool",
+   "time": "past_midnight",
+   "hair": "messy_bun",
+   "spot": "low_small",
+   "depth": "flat",
+   "season": "summer",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 자신만만한 웃음",
+    "en": "she has tossed her head with a wide, cocky grin, her eyebrows raised in a challenge",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a multi-floor game arcade of rhythm games and claw machines — standing",
+    "a themed café where the staff play maids serving their masters — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "a torchlit palace forecourt at dusk — standing",
+    "a running track with lane lines and a grandstand — holds a leather waterskin at chest height",
+    "an amusement-park carousel at rest — standing at a waist-high railing or sill",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — lying on her front",
+    "a rocky coast path with tide pools — standing",
+    "a small sleeping capsule of a capsule hotel at night — standing",
+    "a long temple approach lined with little souvenir and snack shops — standing",
+    "a passenger car climbing the city's orbital elevator — standing",
+    "a big water park with a wave pool and slides — holds a glass of glowing liquor on a lit base by the stem at chest height",
+    "a themed café where the staff play maids serving their masters — holds a slim chrome lipstick that glows faintly at its tip",
+    "a multi-floor game arcade of rhythm games and claw machines — standing at a waist-high railing or sill",
+    "a calm lake behind a sleek tow drone — standing balanced on her board",
+    "the open hatch of a camper pod parked by a lake at night — standing",
+    "a PC-bang gaming booth — plays with a light holo-controller linked to a wall-sized game projection in both hands",
+    "a tiny bar of a few seats in a maze of narrow drinking alleys at night — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_baker_jacket_apron_jumpsuit",
+   "gsitu": "free",
+   "recent": [
+    "a multi-floor game arcade of rhythm games and claw machines — standing",
+    "a themed café where the staff play maids serving their masters — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "a torchlit palace forecourt at dusk — standing",
+    "a running track with lane lines and a grandstand — holds a leather waterskin at chest height",
+    "an amusement-park carousel at rest — standing at a waist-high railing or sill",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — lying on her front",
+    "a rocky coast path with tide pools — standing",
+    "a small sleeping capsule of a capsule hotel at night — standing",
+    "a long temple approach lined with little souvenir and snack shops — standing",
+    "a passenger car climbing the city's orbital elevator — standing",
+    "a big water park with a wave pool and slides — holds a glass of glowing liquor on a lit base by the stem at chest height",
+    "a themed café where the staff play maids serving their masters — holds a slim chrome lipstick that glows faintly at its tip",
+    "a multi-floor game arcade of rhythm games and claw machines — standing at a waist-high railing or sill",
+    "a calm lake behind a sleek tow drone — standing balanced on her board",
+    "the open hatch of a camper pod parked by a lake at night — standing",
+    "a PC-bang gaming booth — plays with a light holo-controller linked to a wall-sized game projection in both hands",
+    "a tiny bar of a few seats in a maze of narrow drinking alleys at night — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "missed"
+   ],
+   "time": "midday",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   }
+  }
+ ]
+}
