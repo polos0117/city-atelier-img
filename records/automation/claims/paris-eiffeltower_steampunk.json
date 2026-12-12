@@ -27,11 +27,13 @@
   {
    "key": "paris-eiffeltower_steampunk",
    "execution": "city-eiffel-steampunk-62c32b",
-   "status": "working",
+   "status": "blocked",
    "claimed_at": "2026-12-12T13:15:26.502453+00:00",
    "date_kst": "2026-12-12",
    "date_utc": "2026-12-12",
-   "selection": 2
+   "selection": 2,
+   "reason": "image_gen usage_limit_reached; no casual image returned. Reset reported at 2026-12-12 22:31:13 KST.",
+   "blocked_at": "2026-12-12T13:19:13.122959+00:00"
   }
  ]
 }
