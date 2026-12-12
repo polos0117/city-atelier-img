@@ -1,0 +1,205 @@
+{
+  "atelier": "city",
+  "card": "tokyo-uenopark",
+  "slot": "casual5",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "tokyo-uenopark_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "tokyo_game_center",
+    "ofam": "game_cosplay",
+    "item": "gc_idol__sailor_stage",
+    "posture": "lean_counter",
+    "support": "none",
+    "frame": "full_body",
+    "body": "rear_3q",
+    "head": "turn_side",
+    "camera": "worm",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "time": "commute_pm",
+    "event": "c_tokyo_crane_win",
+    "season": "autumn",
+    "cosplay": {
+      "source": "game",
+      "game": "genshin_impact",
+      "character": "Jahoda",
+      "cut": "idol",
+      "round": 1,
+      "outfit": {
+        "key": "gc_idol__sailor_stage",
+        "design": "cosplay.idol.sailor_stage",
+        "ko": "크롭 재킷 + 플리츠 미니",
+        "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+        "features": [
+          "act_stage",
+          "allure",
+          "cleavage",
+          "collar",
+          "strap"
+        ],
+        "kind": "variation",
+        "ref": {
+          "family": "roleplay",
+          "item": "sailor_stage"
+        }
+      }
+    },
+    "expr": "determined",
+    "preset": "counter_rear",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "curious",
+      "second": "collector"
+    },
+    "reaction": {
+      "id": "curious.ev.festive",
+      "sit": "ev.festive",
+      "lead": "base",
+      "gap": false,
+      "ko": "상체 쭉 내밀어 구경",
+      "en": "she leans her upper body far out over the edge for a better look, her neck craned",
+      "expr": "surprised"
+    },
+    "poseBy": "event"
+  },
+  "file": "tokyo-uenopark_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+  "prompt": "Use the attached image as the reference: the same adult Japanese woman — the personification of Tokyo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Tokyo as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a gaslit hall of clockwork amusements — brass claw cabinets of plush toys, coin-fed rhythm drums with spinning gears, fortune-telling automatons and penny games.\nAround her, as her world makes them: copper coins and a folded paper banknote; a punched cardboard tram ticket; a hand-cranked phonograph with a brass horn; a brass pocket watch on a chain.\nEVENT — the picture is about this instant, caught mid-way: the claw has just lifted the plush toy and is wobbling toward the chute — she is pressed against the glass with both hands clasped, holding her breath.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street.\nOutfit: a daring adult cosplay of Jahoda from Genshin Impact, reinterpreted as a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Jahoda's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she leans her upper body far out over the edge for a better look, her neck craned, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — friends crowd in behind her — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-12",
+  "record": "records/tokyo-uenopark/steampunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "tokyo-uenopark",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 5,
+    "scenes": {
+      "tokyo-uenopark": {
+        "era": "now",
+        "place": "tokyo_game_center",
+        "ofam": "game_cosplay",
+        "item": "gc_idol__sailor_stage",
+        "treeV": 2,
+        "prop": "",
+        "preset": "counter_rear",
+        "use": "",
+        "posture": "lean_counter",
+        "support": "none",
+        "frame": "full_body",
+        "body": "rear_3q",
+        "head": "turn_side",
+        "camera": "worm",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "expr": "determined",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "cosplay": {
+          "source": "game",
+          "game": "genshin_impact",
+          "character": "Jahoda",
+          "cut": "idol",
+          "round": 1,
+          "outfit": {
+            "key": "gc_idol__sailor_stage",
+            "design": "cosplay.idol.sailor_stage",
+            "ko": "크롭 재킷 + 플리츠 미니",
+            "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+            "features": [
+              "act_stage",
+              "allure",
+              "cleavage",
+              "collar",
+              "strap"
+            ],
+            "kind": "variation",
+            "ref": {
+              "family": "roleplay",
+              "item": "sailor_stage"
+            }
+          }
+        },
+        "event": "c_tokyo_crane_win",
+        "time": "commute_pm",
+        "season": "autumn",
+        "poseBy": "event",
+        "temper": {
+          "base": "curious",
+          "second": "collector"
+        },
+        "reaction": {
+          "id": "curious.ev.festive",
+          "sit": "ev.festive",
+          "lead": "base",
+          "gap": false,
+          "ko": "상체 쭉 내밀어 구경",
+          "en": "she leans her upper body far out over the edge for a better look, her neck craned",
+          "expr": "surprised"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "84c486742842775f34f776617e74c267a602bbb9740136aff722af5777c47964",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "be7aaaeacb7579d97b5488b0e9c1dab77455a5263c5e0da0721df8f308fab243",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "note": "Original preserved in checkpoint; no exposure-driven regeneration.",
+    "cosplay": {
+      "source": "game",
+      "game": "genshin_impact",
+      "character": "Jahoda",
+      "cut": "idol"
+    }
+  },
+  "execution": "city-uenopark-steampunk-1838",
+  "imported": "2026-12-12",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "be7aaaeacb7579d97b5488b0e9c1dab77455a5263c5e0da0721df8f308fab243",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Claw machine carries a plush cat; woman leaning forward with hands together, background adults watching.",
+      "Cosplay is strongly restyled toward the world outfit; scene has more characters in focus than intended.",
+      "Reference identity broadly retained; some hairstyles are lengthened from the reference bun.",
+      "No obvious additional, detached or discontinuous limbs observed; occluded fingers cannot all be counted.",
+      "Detailed glossy rendering with less visible 2D brushwork and more face highlights than requested."
+    ],
+    "cause": "Rendering is glossier and less painterly than specified; scene and outfit differences are recorded individually."
+  },
+  "acceptance": "User selected world 1 and authorized completion and non-force main updates without further confirmation."
+}

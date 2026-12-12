@@ -1,0 +1,588 @@
+{
+ "card": "tokyo-uenopark",
+ "world": "steampunk",
+ "seed": 46297873,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:tokyo_yamanote_rush · lingerie · swimwear · roleplay · cosplay:genshin_impact/Jahoda/idol · situ:sweat · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/099e72505b40/city-atelier-img,/workspace/scratch/a7dd5a62bcde/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../099e72505b40/city-atelier-img/records",
+   "../a7dd5a62bcde/city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 33
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "tokyo_yamanote_rush",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "romantic_goth",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "wdet": true,
+   "event": "stopped_working.camera",
+   "time": "commute_pm",
+   "hair": "one_side",
+   "depth": "deep",
+   "season": "tsuyu",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "spa_lounge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lounger_drink",
+   "use": "uke_hug",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "legs_extended",
+   "gaze": "camera",
+   "item": "lg_couture_drape",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "layer": "stockings_garter"
+   },
+   "time": "past_midnight",
+   "hair": "braid",
+   "light": "top",
+   "spot": "right_third",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "clock_gears",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "window_chin",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "chin_rail",
+   "left": "rail",
+   "legs": "",
+   "gaze": "window",
+   "item": "highleg_onepiece",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {},
+   "time": "midday",
+   "light": "two_tone",
+   "depth": "flat",
+   "view": "glass",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "curious.familiar.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "코가 닿을 듯 숙임",
+    "en": "she leans so far over her own things that her nose nearly touches them, her head tilted",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "steam_balloon",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sp_goggles",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "adult_maid",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wdet": true,
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "wear_apron_handprints",
+   "time": "night_out",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "tokyo_game_center",
+   "ofam": "game_cosplay",
+   "item": "gc_idol__sailor_stage",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_rear",
+   "use": "",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "genshin_impact",
+    "character": "Jahoda",
+    "cut": "idol",
+    "round": 1,
+    "outfit": {
+     "key": "gc_idol__sailor_stage",
+     "design": "cosplay.idol.sailor_stage",
+     "ko": "크롭 재킷 + 플리츠 미니",
+     "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "collar",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "sailor_stage"
+     }
+    }
+   },
+   "event": "c_tokyo_crane_win",
+   "time": "commute_pm",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "curious.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 쭉 내밀어 구경",
+    "en": "she leans her upper body far out over the edge for a better look, her neck craned",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_gym",
+   "ofam": "active",
+   "item": "boxing_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "box_jab_3q",
+   "use": "",
+   "posture": "box_jab",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "sport": true,
+   "wcol": true,
+   "ostyle": {
+    "material": "ribbed",
+    "acc": "hair_ribbon"
+   },
+   "event": "sp_box_bag",
+   "time": "dawn",
+   "light": "side",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "curious.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 가늘게 · 고개 내밂",
+    "en": "she squints at it with her brows knitted in fascination, her head pushed a little forward",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "tokyo_sento",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "bath_yukata",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "color": "pattern",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "situ": "sweat",
+   "time": "past_midnight",
+   "hair": "down",
+   "light": "low_warm",
+   "depth": "deep",
+   "season": "tsuyu",
+   "turn": "front",
+   "moment": "mirror_palm",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "curious.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 옆으로 꺾고 렌즈 관찰",
+    "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "tokyo_sumida_fireworks",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_brace",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "knees_together",
+   "gaze": "camera",
+   "item": "silk_robe_slip",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "fit": "midi",
+    "acc": "cloche"
+   },
+   "time": "night_out",
+   "light": "side",
+   "season": "summer",
+   "cityWeather": "muggy",
+   "turn": "front",
+   "moment": "heels_kicked",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "tokyo_konbini_night",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "reach_shelf",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "tiptoe",
+   "gaze": "",
+   "item": "festival_chain",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ostyle": {
+    "layer": "cardigan"
+   },
+   "time": "past_midnight",
+   "hair": "messy_bun",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "curious.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "멈칫 · 고개 내밀고 손가락질",
+    "en": "she has frozen to stare at something new, her head pushed forward and her left hand pointing straight at it",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a tiny bar of a few seats in a maze of narrow drinking alleys at night — walking",
+    "a nightclub with a dance floor under moving coloured lights and a velvet-rope queue at its door — standing",
+    "an amusement-park carousel at rest — standing",
+    "a bright all-night convenience store with a late snack — carries a woven willow basket at her side",
+    "her bedroom — standing",
+    "a themed café where the staff play maids serving their masters — standing at a waist-high railing or sill",
+    "a big water park with a wave pool and slides — lying on her front",
+    "a small sleeping capsule of a capsule hotel at night — standing",
+    "a packed loop-line commuter train at rush hour — brings a painted enamel mug to her lips",
+    "a quiet spa lounge of robes — hugs a small brass-fitted four-string guitar to her chest",
+    "inside a great clock tower — standing at a waist-high railing or sill",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "a multi-floor game arcade of rhythm games and claw machines — standing at a work surface",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "a neighbourhood public bathhouse with a big tiled bath and a painted mountain mural — standing and leaning her upper body forward toward the camera from the hips",
+    "a summer fireworks night on the riverbank in yukata — perched on a ledge or edge",
+    "a bright all-night convenience store with a late snack — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_couture_drape",
+   "gsitu": "free",
+   "recent": [
+    "a tiny bar of a few seats in a maze of narrow drinking alleys at night — walking",
+    "a nightclub with a dance floor under moving coloured lights and a velvet-rope queue at its door — standing",
+    "an amusement-park carousel at rest — standing",
+    "a bright all-night convenience store with a late snack — carries a woven willow basket at her side",
+    "her bedroom — standing",
+    "a themed café where the staff play maids serving their masters — standing at a waist-high railing or sill",
+    "a big water park with a wave pool and slides — lying on her front",
+    "a small sleeping capsule of a capsule hotel at night — standing",
+    "a packed loop-line commuter train at rush hour — brings a painted enamel mug to her lips",
+    "a quiet spa lounge of robes — hugs a small brass-fitted four-string guitar to her chest",
+    "inside a great clock tower — standing at a waist-high railing or sill",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing",
+    "a multi-floor game arcade of rhythm games and claw machines — standing at a work surface",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "a neighbourhood public bathhouse with a big tiled bath and a painted mountain mural — standing and leaning her upper body forward toward the camera from the hips",
+    "a summer fireworks night on the riverbank in yukata — perched on a ledge or edge",
+    "a bright all-night convenience store with a late snack — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "commute_am",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "curious",
+    "second": "collector"
+   }
+  }
+ ]
+}
