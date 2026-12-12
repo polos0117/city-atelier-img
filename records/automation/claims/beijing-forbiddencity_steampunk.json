@@ -1,51 +1,53 @@
 {
-  "key": "beijing-forbiddencity_steampunk",
-  "runs": [
-    {
-      "key": "beijing-forbiddencity_steampunk",
-      "execution": "city-forbidden-steampunk-379974",
-      "status": "complete",
-      "claimed_at": "2026-11-25T15:26:24.352Z",
-      "date_kst": "2026-11-26",
-      "date_utc": "2026-11-26",
-      "missing": [
-        "world",
-        "casual1",
-        "casual2",
-        "casual3",
-        "casual4",
-        "casual5",
-        "casual6",
-        "casual7",
-        "casual8",
-        "casual9",
-        "casual10"
-      ],
-      "done_at": "2026-11-25T15:40:38.508Z",
-      "done_by": "city-forbidden-steampunk-379974"
-    },
-    {
-      "key": "beijing-forbiddencity_steampunk",
-      "execution": "city-forbiddencity-steampunk-3fc380",
-      "status": "working",
-      "claimed_at": "2026-12-12T08:28:48.521Z",
-      "date_kst": "2026-12-13",
-      "date_utc": "2026-12-12",
-      "style": "kr_drawn_rim_dewy_r2",
-      "missing": [
-        "world",
-        "casual1",
-        "casual2",
-        "casual3",
-        "casual4",
-        "casual5",
-        "casual6",
-        "casual7",
-        "casual8",
-        "casual9",
-        "casual10",
-        "casual11"
-      ]
-    }
-  ]
+ "key": "beijing-forbiddencity_steampunk",
+ "runs": [
+  {
+   "key": "beijing-forbiddencity_steampunk",
+   "execution": "city-forbidden-steampunk-379974",
+   "status": "complete",
+   "claimed_at": "2026-11-25T15:26:24.352Z",
+   "date_kst": "2026-11-26",
+   "date_utc": "2026-11-26",
+   "missing": [
+    "world",
+    "casual1",
+    "casual2",
+    "casual3",
+    "casual4",
+    "casual5",
+    "casual6",
+    "casual7",
+    "casual8",
+    "casual9",
+    "casual10"
+   ],
+   "done_at": "2026-11-25T15:40:38.508Z",
+   "done_by": "city-forbidden-steampunk-379974"
+  },
+  {
+   "key": "beijing-forbiddencity_steampunk",
+   "execution": "city-forbiddencity-steampunk-3fc380",
+   "status": "complete",
+   "claimed_at": "2026-12-12T08:28:48.521Z",
+   "date_kst": "2026-12-12",
+   "date_utc": "2026-12-12",
+   "style": "kr_drawn_rim_dewy_r2",
+   "missing": [
+    "world",
+    "casual1",
+    "casual2",
+    "casual3",
+    "casual4",
+    "casual5",
+    "casual6",
+    "casual7",
+    "casual8",
+    "casual9",
+    "casual10",
+    "casual11"
+   ],
+   "done_at": "2026-12-12T09:08:00.456Z",
+   "done_by": "city-forbiddencity-steampunk-3fc380"
+  }
+ ]
 }
