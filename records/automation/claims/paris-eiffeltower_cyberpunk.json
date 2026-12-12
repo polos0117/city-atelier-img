@@ -27,20 +27,26 @@
   {
    "key": "paris-eiffeltower_cyberpunk",
    "execution": "city-eiffeltower-cyberpunk-33cda",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-12T13:17:28.315Z",
    "date_kst": "2026-12-12",
    "date_utc": "2026-12-12",
-   "stage": "casual-generation",
+   "stage": "complete",
    "style": "kr_drawn_rim_dewy_r2",
    "blocked_at": "2026-12-12T13:18:40.064Z",
-   "reason": "Six world candidates generated successfully; waiting for user selection 1-6. No image or dex registration before selection.",
+   "reason": "Selected world 4 and eleven casual cuts registered successfully; thumbnails and registration workflows succeeded.",
    "resumed_at": "2026-12-12T13:34:54.928Z",
    "generated_count": 6,
    "selection": 4,
    "design": "ours2",
    "world_registered": true,
-   "world_commit": "73c699b5d317143ae73edd809a8d5619f7e48c9a"
+   "world_commit": "73c699b5d317143ae73edd809a8d5619f7e48c9a",
+   "done_at": "2026-12-12T14:06:44.521Z",
+   "done_by": "city-eiffeltower-cyberpunk-33cda",
+   "casual_count": 11,
+   "record_commit": "c1ed72691e36cc2d832a2fe10564930a808b4150",
+   "image_commit": "158b49fa294f9b19749906b37d2c9427051075e3",
+   "registration_commit": "c9a90876a23a22afcd1c7c203ed47f6dde398d05"
   }
  ]
 }
