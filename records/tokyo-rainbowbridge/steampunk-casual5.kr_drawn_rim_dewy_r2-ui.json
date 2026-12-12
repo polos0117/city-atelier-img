@@ -1,0 +1,213 @@
+{
+  "atelier": "city",
+  "card": "tokyo-rainbowbridge",
+  "slot": "casual5",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "tokyo-rainbowbridge_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "tokyo_game_center",
+    "ofam": "game_cosplay",
+    "item": "gc_sheer_robe__lg_feather_robe",
+    "posture": "lean_wall",
+    "support": "back_wall",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "night_out",
+    "event": "c_tokyo_crane_win",
+    "season": "spring",
+    "light": "low_warm",
+    "spot": "left_third",
+    "depth": "deep",
+    "cosplay": {
+      "source": "game",
+      "game": "dead_or_alive_5",
+      "character": "Kokoro",
+      "cut": "sheer_robe",
+      "round": 1,
+      "outfit": {
+        "key": "gc_sheer_robe__lg_feather_robe",
+        "design": "cosplay.sheer_robe.lg_feather_robe",
+        "ko": "깃털 트림 숏 로브 + 새틴 세트",
+        "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+        "features": [
+          "act_robe",
+          "allure",
+          "cleavage",
+          "strap",
+          "undies"
+        ],
+        "kind": "variation",
+        "ref": {
+          "family": "lingerie",
+          "item": "lg_feather_robe"
+        }
+      }
+    },
+    "expr": "soft_smile",
+    "preset": "wall_hair",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+    },
+    "reaction": {
+      "id": "cheerful.face.1",
+      "sit": "ev.festive",
+      "lead": "base",
+      "gap": false,
+      "ko": "환한 웃음 · 눈이 반달",
+      "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+      "expr": "soft_smile"
+    },
+    "poseBy": "event"
+  },
+  "file": "tokyo-rainbowbridge_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+  "prompt": "Use the attached image as the reference: the same adult Japanese woman — the personification of Tokyo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Tokyo as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a gaslit hall of clockwork amusements — brass claw cabinets of plush toys, coin-fed rhythm drums with spinning gears, fortune-telling automatons and penny games.\nAround her, as her world makes them: copper coins and a folded paper banknote; a punched cardboard tram ticket; a hand-cranked phonograph with a brass horn; a brass pocket watch on a chain.\nEVENT — the picture is about this instant, caught mid-way: the claw has just lifted the plush toy and is wobbling toward the chute — she is pressed against the glass with both hands clasped, holding her breath.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Kokoro from Dead or Alive 5, reinterpreted as an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Kokoro's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — friends crowd in behind her — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "date": "2026-12-12",
+  "record": "records/tokyo-rainbowbridge/steampunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "tokyo-rainbowbridge",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 5,
+    "scenes": {
+      "tokyo-rainbowbridge": {
+        "era": "now",
+        "place": "tokyo_game_center",
+        "ofam": "game_cosplay",
+        "item": "gc_sheer_robe__lg_feather_robe",
+        "treeV": 2,
+        "prop": "",
+        "preset": "wall_hair",
+        "use": "",
+        "posture": "lean_wall",
+        "support": "back_wall",
+        "frame": "waist_up",
+        "body": "front_3q",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "expr": "soft_smile",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "cosplay": {
+          "source": "game",
+          "game": "dead_or_alive_5",
+          "character": "Kokoro",
+          "cut": "sheer_robe",
+          "round": 1,
+          "outfit": {
+            "key": "gc_sheer_robe__lg_feather_robe",
+            "design": "cosplay.sheer_robe.lg_feather_robe",
+            "ko": "깃털 트림 숏 로브 + 새틴 세트",
+            "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+            "features": [
+              "act_robe",
+              "allure",
+              "cleavage",
+              "strap",
+              "undies"
+            ],
+            "kind": "variation",
+            "ref": {
+              "family": "lingerie",
+              "item": "lg_feather_robe"
+            }
+          }
+        },
+        "event": "c_tokyo_crane_win",
+        "time": "night_out",
+        "light": "low_warm",
+        "spot": "left_third",
+        "depth": "deep",
+        "season": "spring",
+        "turn": "",
+        "poseBy": "event",
+        "temper": {
+          "base": "cheerful",
+          "second": "nimble"
+        },
+        "reaction": {
+          "id": "cheerful.face.1",
+          "sit": "ev.festive",
+          "lead": "base",
+          "gap": false,
+          "ko": "환한 웃음 · 눈이 반달",
+          "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+          "expr": "soft_smile"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "4ff3b2305d9fffa27bf3007e7d7fc97bf17607aaadb9dbafba0483dfff27e757",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "fab83c31d96c39443f9ad65345919dfa2f3d9a95007496e3655bba06ebd12c96",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "reference_file": "exec-0b4e26ff-33b5-4c40-824d-ccc1ba2c2c78.png",
+    "retries": [],
+    "cosplay": {
+      "source": "game",
+      "game": "dead_or_alive_5",
+      "character": "Kokoro",
+      "cut": "sheer_robe"
+    }
+  },
+  "execution": "city-rainbowbridge-steampunk-20261212-a7dd5a62",
+  "imported": "2026-12-12",
+  "acceptance": "User selected world candidate 2; casual set and normal main push authorized.",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "fab83c31d96c39443f9ad65345919dfa2f3d9a95007496e3655bba06ebd12c96",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Claw cabinet lifts a plush toy while she clasps both hands. Adult cosplay variation recorded as planned.",
+      "Smile is broad and open; source costume identification is subdued by the lingerie variation.",
+      "No visible extra or detached arms or legs. Private areas covered.",
+      "Original preserved without exposure-based regeneration."
+    ],
+    "cause": "Generated styling, framing or gaze differs from the stated prompt; observations retained."
+  }
+}
