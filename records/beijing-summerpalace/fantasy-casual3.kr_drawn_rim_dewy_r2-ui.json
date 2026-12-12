@@ -1,0 +1,156 @@
+{
+ "atelier": "city",
+ "card": "beijing-summerpalace",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "beijing-summerpalace_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "beach_club",
+  "ofam": "swimwear",
+  "item": "sw_resort_shirtdress",
+  "posture": "kneel_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "hair_lift_both",
+  "left": "hair_lift_both",
+  "use": "",
+  "legs": "kneel_apart",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "dawn",
+  "season": "spring",
+  "hair": "pinned_up",
+  "expr": "heavy_lidded",
+  "preset": "pin_kneel_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "gentle"
+  },
+  "reaction": {
+   "id": "drowsy.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "반쯤 감긴 눈으로 렌즈",
+   "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+   "expr": "heavy_lidded"
+  },
+  "wcol": "gpt"
+ },
+ "file": "beijing-summerpalace_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Chinese woman — the personification of Beijing — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Beijing as her world knows it — a city of an imperial Chinese myth-world: vermilion-lacquered wood and carved white stone, roofs of glazed tile, latticed paper windows, glowing painted beams, silk, lantern-light and drifting cloud-shaped lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the palace roofs, the temple hall or a skyline unless the place below names them.\n\nPlace: a beach club of white daybeds and parasols on the sand, a cocktail bar under a thatched roof and the sea beyond\nSeason: spring — dry, quickly warming days, fresh green leaves on the willows and now and then a dusty wind from the far deserts.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nOutfit: a bikini under a long sheer button-up shirt dress worn open and loose to the calves; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: kneeling upright on a soft surface, knees slightly apart, her back arched and her chest lifted.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands gather her hair up off the back of her neck, elbows raised.\nLEGS: knees set a little apart on the soft surface, lower legs folded beneath her.\nREACTION: she blinks at the lens with heavy, half-closed eyes, her head drooping to one side. Her face shape and features stay exactly as in the attached image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a pear-shaped lute of carved rosewood with silk strings — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-12",
+ "record": "records/beijing-summerpalace/fantasy-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "beijing-summerpalace",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "beijing-summerpalace": {
+    "era": "now",
+    "place": "beach_club",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "pin_kneel_hair",
+    "use": "",
+    "posture": "kneel_arch",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "hair_lift_both",
+    "left": "hair_lift_both",
+    "legs": "kneel_apart",
+    "gaze": "camera",
+    "item": "sw_resort_shirtdress",
+    "expr": "heavy_lidded",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "wcol": "gpt",
+    "ostyle": {
+     "acc": "hair_ribbon"
+    },
+    "time": "dawn",
+    "hair": "pinned_up",
+    "season": "spring",
+    "turn": "right",
+    "temper": {
+     "base": "drowsy",
+     "second": "gentle"
+    },
+    "reaction": {
+     "id": "drowsy.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "반쯤 감긴 눈으로 렌즈",
+     "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+     "expr": "heavy_lidded"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "6c7e8efedd23b8b28ffbce3c1090464ddaf1adf29eab8d30e776416b984013ed",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "e1aab07ab7d92f7a69dd6f4cdcd6e1024c8d24c53bd58787c7ba5342207b71e5",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "원본 유지; 노출검열 재생성 없음"
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "e1aab07ab7d92f7a69dd6f4cdcd6e1024c8d24c53bd58787c7ba5342207b71e5",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "비치 클럽 · 비키니와 얇은 셔츠 · 무릎 꿇고 양팔을 들어 머리를 모음",
+   "정사각 원본 1254 픽셀, 표준 크기로 축소"
+  ],
+  "cause": ""
+ },
+ "execution": "32fb6e72-summerpalace-fantasy",
+ "imported": "2026-12-12",
+ "acceptance": "user authorized registration and ordinary main push; no regeneration for exposure review"
+}
