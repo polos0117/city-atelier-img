@@ -27,7 +27,7 @@
   {
    "key": "paris-eiffeltower_fantasy",
    "execution": "city-eiffeltower-fantasy-6cf5",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-12T13:03:03.984Z",
    "date_kst": "2026-12-12",
    "date_utc": "2026-12-12",
@@ -44,7 +44,22 @@
     "paris-eiffeltower_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
     "paris-eiffeltower_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "paris-eiffeltower_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp"
-   ]
+   ],
+   "done_at": "2026-12-12T13:23:23.025664+00:00",
+   "done_by": "city-eiffeltower-fantasy-6cf5",
+   "selected_world": 5,
+   "generation_design": "gpt1",
+   "casual_count": 11,
+   "images_commit": "931e5a6245176a215a1eeef9ef868d9a241c099c",
+   "registration_commit": "fbcc18290fe806fcb2c190f23aa2d127be4bc0ed",
+   "thumbnail_workflow": {
+    "run_id": 48979085833,
+    "conclusion": "success"
+   },
+   "registration_workflow": {
+    "run_id": 48979149658,
+    "conclusion": "success"
+   }
   }
  ]
 }
