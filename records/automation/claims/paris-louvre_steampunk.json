@@ -15,14 +15,25 @@
     {
       "key": "paris-louvre_steampunk",
       "execution": "city-louvre-steampunk-cf4ced",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-13T13:12:34.837Z",
       "date_kst": "2026-12-13",
-      "stage": "awaiting_world_selection",
+      "stage": "complete",
       "style": "kr_drawn_rim_dewy_r2",
       "sheet": "louvre-steampunk-world-sheet.png",
       "checkpoint_library_file_id": "libfile_fde3_f-c7af9154963481918241379ef274dde2_98b1a6e2ce088191ba8bb0642c227ef6",
-      "world_candidates": 6
+      "world_candidates": 6,
+      "selected": 3,
+      "design": "ours2",
+      "done_at": "2026-12-13T13:50:14.232Z",
+      "done_by": "city-louvre-steampunk-cf4ced",
+      "completed_files": 12,
+      "missing": [],
+      "image_commit": "0a97736fc4b48c4d935296b9c81822253ca3bf66",
+      "records_commit": "47dd2474aabf1fc497d7e8efd181546227c514d5",
+      "registry_commit": "0b9300f2e46d69682443867de502deb0f6f864c0",
+      "image_workflow_run": 49117429214,
+      "registry_workflow_run": 49117490428
     }
   ]
 }
