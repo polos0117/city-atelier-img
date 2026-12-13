@@ -1,32 +1,55 @@
 {
- "key": "paris-louvre_cyberpunk",
- "runs": [
-  {
-   "key": "paris-louvre_cyberpunk",
-   "execution": "city-louvre-cyberpunk-ffd88",
-   "status": "complete",
-   "claimed_at": "2026-11-26T23:08:17.523Z",
-   "date_kst": "2026-11-27",
-   "date_utc": "2026-11-26",
-   "missing": [
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f.webp",
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual1.webp",
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual2.webp",
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual3.webp",
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual4.webp",
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual5.webp",
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual6.webp",
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual7.webp",
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual8.webp",
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual9.webp",
-    "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual10.webp"
-   ],
-   "done_at": "2026-11-26T23:35:18.764990+00:00",
-   "done_by": "city-louvre-cyberpunk-ffd88",
-   "completed_files": 11,
-   "image_commit": "4f3f436db39d112eaa41d9e99d7ce41ddd8345e4",
-   "registry_commit": "762235b590424f726f5e9bb79451066b039cf2af",
-   "validation_issues": 3
-  }
- ]
+  "key": "paris-louvre_cyberpunk",
+  "runs": [
+    {
+      "key": "paris-louvre_cyberpunk",
+      "execution": "city-louvre-cyberpunk-ffd88",
+      "status": "complete",
+      "claimed_at": "2026-11-26T23:08:17.523Z",
+      "date_kst": "2026-11-27",
+      "date_utc": "2026-11-26",
+      "missing": [
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual1.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual2.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual3.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual4.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual5.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual6.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual7.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual8.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual9.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_f_casual10.webp"
+      ],
+      "done_at": "2026-11-26T23:35:18.764990+00:00",
+      "done_by": "city-louvre-cyberpunk-ffd88",
+      "completed_files": 11,
+      "image_commit": "4f3f436db39d112eaa41d9e99d7ce41ddd8345e4",
+      "registry_commit": "762235b590424f726f5e9bb79451066b039cf2af",
+      "validation_issues": 3
+    },
+    {
+      "key": "paris-louvre_cyberpunk",
+      "execution": "city-louvre-cyberpunk-20261213-e56fa1",
+      "status": "working",
+      "claimed_at": "2026-12-13T13:43:55.995Z",
+      "date_kst": "2026-12-13",
+      "date_utc": "2026-12-13",
+      "style": "kr_drawn_rim_dewy_r2",
+      "missing": [
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
+        "paris-louvre_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
+      ]
+    }
+  ]
 }
