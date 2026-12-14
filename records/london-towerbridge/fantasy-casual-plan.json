@@ -1,0 +1,600 @@
+{
+ "card": "london-towerbridge",
+ "world": "fantasy",
+ "seed": 6121403,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:london_afternoon_tea · lingerie · swimwear · roleplay · cosplay:wuthering_waves/Baizhi/lingerie · situ:undone · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage/city-atelier-img,../usage/city-atelier-img-2,../usage/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage/city-atelier-img/records",
+   "usage/city-atelier-img-2/records",
+   "usage/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "london_afternoon_tea",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_one_shoulder",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "color": "vivid",
+   "shade": "cherry",
+   "ostyle": {
+    "fit": "tailored",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "event": "paint_smear",
+   "time": "commute_pm",
+   "hair": "hairband",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "반듯이 버티고 끝까지 따라봄",
+    "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_bralette_bloomers",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "wear": "off_shoulder",
+    "layer": "stockings_garter"
+   },
+   "time": "commute_am",
+   "hair": "down",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sea_cave_skylight",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lounger_drink",
+   "use": "uke_hug",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "legs_extended",
+   "gaze": "camera",
+   "item": "sw_puff_balconette",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "sheer_shirt",
+    "acc": "wide_hat"
+   },
+   "time": "night_out",
+   "light": "side",
+   "depth": "flat",
+   "season": "winter",
+   "cityWeather": "overcast",
+   "turn": "right",
+   "moment": "grass_skirt",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 바로 · 예의 바른 웃음",
+    "en": "she looks straight into the lens with her chin level and a small polite smile, her shoulders square",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "greenhouse",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_lookback",
+   "use": "",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_majorette_corset",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "midday",
+   "hair": "one_side",
+   "depth": "layered",
+   "view": "glass",
+   "season": "autumn",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.face.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈썹 모으고 집중",
+    "en": "her brows are drawn together in total concentration, her eyes fixed and her lips pressed firmly together",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_lingerie__velvet_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "wuthering_waves",
+    "character": "Baizhi",
+    "cut": "lingerie",
+    "round": 1,
+    "outfit": {
+     "key": "gc_lingerie__velvet_set",
+     "design": "lingerie.velvet_set",
+     "ko": "벨벳 세트",
+     "en": "a deep-coloured velvet bralette and high-waisted bottoms",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "velvet_set"
+     }
+    }
+   },
+   "time": "dawn",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.face.2+tenacious.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "작게 끄덕 · 진지한 눈 · 쥔 것을 하얗게 움켜쥠",
+    "en": "she gives one small determined nod, her head lifted and her eyes steady and serious; her left hand keeps a white-knuckled grip on what she was holding",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_gym",
+   "ofam": "active",
+   "item": "boxing_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "box_jab_3q",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "sport": true,
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "oversized",
+    "acc": "hair_scarf",
+    "pattern": "gradient"
+   },
+   "event": "sp_towel_rest",
+   "time": "past_midnight",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "harbour_jetty",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "gun_aim",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_fisherman_knit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "denier": "d60",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "check"
+   },
+   "time": "commute_pm",
+   "season": "summer",
+   "cityWeather": "hot_spell",
+   "turn": "front",
+   "moment": "lashes_drops",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "london_canal_boat",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_eighties",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "w_handspun",
+    "wear": "collar_open"
+   },
+   "event": "c_london_lock_beam",
+   "time": "dawn",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "london_borough_market",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "ww_safety_vest",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "taupe",
+   "ostyle": {
+    "material": "w_stitched_suede",
+    "wear": "cuffed",
+    "fit": "wide_leg",
+    "acc": "fedora",
+    "pattern": "plain"
+   },
+   "situ": "undone",
+   "time": "midday",
+   "hair": "tucked",
+   "light": "back",
+   "season": "spring"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inventor's workshop — standing and leaning her upper body forward toward the camera from the hips",
+    "a swan-shaped brass pedal boat on a calm park lake — hugs a small brass-fitted four-string guitar to her chest",
+    "strolling a glass-roofed covered shopping passage lined with little shops — trims the stems of a few loose flower stems on the worktable",
+    "a rooftop drying terrace with laundry lines overhead — in warrior two pose on a yoga mat",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — seated on a chair",
+    "the boarding steps of a biplane on a sunny grass airfield — standing",
+    "the splash pool at the foot of tall twisting water slides — standing",
+    "a bath-house changing room of wooden lockers — holds one end of a towel hung around her neck",
+    "afternoon tea in a hotel lounge — standing",
+    "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — standing",
+    "a high-fantasy sea cave with a round opening in its rock ceiling — hugs a small four-stringed wooden lute to her chest",
+    "a glass greenhouse full of plants with a wooden potting bench — kneeling on one knee",
+    "a board-game café — standing two rungs up a short step ladder set against the high shelves",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "a long timber jetty in a small harbour — aims a carved wooden water squirter playfully toward the camera",
+    "the deck of a long — standing",
+    "the old food market hall under the railway viaducts by the river — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "commute_am",
+   "evkind": "rush",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_majorette_corset",
+   "gsitu": "free",
+   "recent": [
+    "an inventor's workshop — standing and leaning her upper body forward toward the camera from the hips",
+    "a swan-shaped brass pedal boat on a calm park lake — hugs a small brass-fitted four-string guitar to her chest",
+    "strolling a glass-roofed covered shopping passage lined with little shops — trims the stems of a few loose flower stems on the worktable",
+    "a rooftop drying terrace with laundry lines overhead — in warrior two pose on a yoga mat",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — seated on a chair",
+    "the boarding steps of a biplane on a sunny grass airfield — standing",
+    "the splash pool at the foot of tall twisting water slides — standing",
+    "a bath-house changing room of wooden lockers — holds one end of a towel hung around her neck",
+    "afternoon tea in a hotel lounge — standing",
+    "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — standing",
+    "a high-fantasy sea cave with a round opening in its rock ceiling — hugs a small four-stringed wooden lute to her chest",
+    "a glass greenhouse full of plants with a wooden potting bench — kneeling on one knee",
+    "a board-game café — standing two rungs up a short step ladder set against the high shelves",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "a long timber jetty in a small harbour — aims a carved wooden water squirter playfully toward the camera",
+    "the deck of a long — standing",
+    "the old food market hall under the railway viaducts by the river — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
