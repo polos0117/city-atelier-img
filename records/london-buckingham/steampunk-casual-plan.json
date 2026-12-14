@@ -1,0 +1,600 @@
+{
+ "card": "london-buckingham",
+ "world": "steampunk",
+ "seed": 2870315,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:london_terrace_step · lingerie · swimwear · roleplay · cosplay:resident_evil_2_cast/Annette Birkin/swim · situ:slit · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../city-atelier-img,../city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "london_terrace_step",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sleep_shirt",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "knit",
+    "fit": "oversized",
+    "acc": "pearls"
+   },
+   "event": "c_london_sparkler_name",
+   "time": "night_out",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 높이",
+    "en": "she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "backstage_dressing",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "lg_harness_set",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {},
+   "time": "commute_pm",
+   "light": "low_warm",
+   "spot": "right_third",
+   "depth": "flat",
+   "season": "spring"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "steam_balloon",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_high",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "oring_bikini",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "polka",
+   "ostyle": {
+    "material": "textured_swim",
+    "pattern": "animal"
+   },
+   "time": "commute_am",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "autumn",
+   "cityWeather": "shower",
+   "turn": "left",
+   "moment": "airship_shadow",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "tube_post",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sp_watch",
+   "use": "",
+   "kind": "hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_expo_model_jumpsuit",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "event": "cork_pop",
+   "time": "past_midnight",
+   "light": "top",
+   "depth": "flat",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "한가운데서 어깨 크게",
+    "en": "she is right in the middle of it with her head thrown back and her shoulders swinging wide",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "water_pool",
+   "ofam": "game_cosplay",
+   "item": "gc_swim__plunge_onepiece",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "resident_evil_2_cast",
+    "character": "Annette Birkin",
+    "cut": "swim",
+    "round": 1,
+    "outfit": {
+     "key": "gc_swim__plunge_onepiece",
+     "design": "swimwear.plunge_onepiece",
+     "ko": "딥 플런지 원피스",
+     "en": "a one-piece swimsuit with a deep plunging V and a secure wide waistband",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "plunge_onepiece"
+     },
+     "group": "onepiece"
+    }
+   },
+   "event": "w_st_clockwork_bird",
+   "time": "midday",
+   "season": "autumn",
+   "cityWeather": "shower",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "dojang",
+   "ofam": "active",
+   "item": "wrestling_singlet",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrestle_stance_full",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "color": "neutral",
+   "shade": "white",
+   "ostyle": {
+    "fit": "cropped"
+   },
+   "event": "sp_wrestle_sprawl",
+   "time": "dawn",
+   "hair": "braid",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "lie",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "london_pub_evening",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dongtan_turtleneck_pencil",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "mint",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "hair_ribbon",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "situ": "slit",
+   "time": "commute_pm",
+   "hair": "pinned_up",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "spring",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.face.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 똑바로",
+    "en": "her chin is up and her eyes are steady and direct, her shoulders squared, not a trace of hesitation",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "evening_opera",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "down",
+   "item": "pt_vinyl_skirt",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "denier": "d60",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "bold.stranger.1+tidy.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지 · 옷 주름 펴기",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her; her left hand smooths a crease out of her clothes",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "london_bookshop",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "coverall_tied",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "tweed",
+    "acc": "silk_scarf"
+   },
+   "time": "midday",
+   "depth": "flat",
+   "season": "spring",
+   "turn": "front",
+   "moment": "crumb_lip",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a walk along the riverside promenade on the south bank — standing",
+    "the deck of a long — standing",
+    "a crowded canal-side market by an old lock — standing and leaning her upper body forward toward the camera from the hips",
+    "an acrobats' hall — balanced on the balance beam in an arabesque",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — lying on her front",
+    "an alchemist's potion workshop — reads a glowing spellbook with drifting rune light held open in both hands",
+    "the grassy edge of a floating island high in the sky — perched on a ledge or edge",
+    "a bath-house changing room of wooden lockers — standing",
+    "sitting on the front steps of a long row of uniform terraced houses — standing",
+    "a backstage dressing room with a bulb-lit mirror — standing at a waist-high railing or sill",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — walking",
+    "a pneumatic-tube post room — flips open a brass pocket watch on a chain to check the time",
+    "an outdoor pool with lounge chairs and clear blue water — sitting on the ground",
+    "an athletic club dojo — in a low wrestling stance on the mat",
+    "a neighbourhood pub after work — seated sideways on a stool or bench",
+    "the grand lobby and staircase of an opera house — standing",
+    "browsing the crammed shelves of a second-hand bookshop on a street of bookshops — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "time": "commute_am",
+   "evkind": "festival",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "oring_bikini",
+   "gsitu": "free",
+   "recent": [
+    "a walk along the riverside promenade on the south bank — standing",
+    "the deck of a long — standing",
+    "a crowded canal-side market by an old lock — standing and leaning her upper body forward toward the camera from the hips",
+    "an acrobats' hall — balanced on the balance beam in an arabesque",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — lying on her front",
+    "an alchemist's potion workshop — reads a glowing spellbook with drifting rune light held open in both hands",
+    "the grassy edge of a floating island high in the sky — perched on a ledge or edge",
+    "a bath-house changing room of wooden lockers — standing",
+    "sitting on the front steps of a long row of uniform terraced houses — standing",
+    "a backstage dressing room with a bulb-lit mirror — standing at a waist-high railing or sill",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — walking",
+    "a pneumatic-tube post room — flips open a brass pocket watch on a chain to check the time",
+    "an outdoor pool with lounge chairs and clear blue water — sitting on the ground",
+    "an athletic club dojo — in a low wrestling stance on the mat",
+    "a neighbourhood pub after work — seated sideways on a stool or bench",
+    "the grand lobby and staircase of an opera house — standing",
+    "browsing the crammed shelves of a second-hand bookshop on a street of bookshops — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "bold",
+    "second": "tidy"
+   }
+  }
+ ]
+}
