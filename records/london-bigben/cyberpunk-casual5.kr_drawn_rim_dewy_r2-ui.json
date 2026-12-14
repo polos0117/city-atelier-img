@@ -1,0 +1,210 @@
+{
+  "atelier": "city",
+  "card": "london-bigben",
+  "slot": "casual5",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "london-bigben_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "cinema_lobby",
+    "ofam": "game_cosplay",
+    "item": "gc_formal__column_gown",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "dawn",
+    "event": "sneak_taste.popcorn_tub",
+    "season": "spring",
+    "cosplay": {
+      "source": "anime",
+      "game": "dc_justice_league",
+      "character": "Green Lantern (Jessica Cruz)",
+      "cut": "formal",
+      "round": 1,
+      "outfit": {
+        "key": "gc_formal__column_gown",
+        "design": "evening.column_gown",
+        "ko": "칼럼 가운",
+        "en": "a backless column gown",
+        "features": [
+          "act_evening",
+          "act_train",
+          "allure",
+          "heels"
+        ],
+        "kind": "linked",
+        "ref": {
+          "family": "evening",
+          "item": "column_gown"
+        }
+      }
+    },
+    "expr": "mischievous",
+    "preset": "kneel_work",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "drowsy",
+      "second": "collector"
+    },
+    "reaction": null,
+    "poseBy": "event"
+  },
+  "file": "london-bigben_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+  "prompt": "Use the attached image as the reference: the same adult British woman — the personification of London — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in London as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's London with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a cinema lobby with a popcorn counter, a carpeted floor, velvet rope posts and film posters without readable text under warm lights\nEVENT — the picture is about this instant, caught mid-way: she is sneaking a taste of her glowing ring-handled tub of flavoured popcorn when no one is looking — caught mid-bite, eyes darting sideways.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet.\nOutfit: a daring adult cosplay of Green Lantern (Jessica Cruz) from DC Comics, reinterpreted as a backless column gown; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Green Lantern (Jessica Cruz)'s single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: narrowed sparkling eyes, one brow up, closed-lip grin pushed to one side. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-14",
+  "record": "records/london-bigben/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "london-bigben",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 5,
+    "scenes": {
+      "london-bigben": {
+        "era": "now",
+        "place": "cinema_lobby",
+        "ofam": "game_cosplay",
+        "item": "gc_formal__column_gown",
+        "treeV": 2,
+        "prop": "",
+        "preset": "kneel_work",
+        "use": "",
+        "posture": "kneel",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "side",
+        "head": "with_body",
+        "camera": "high",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "expr": "mischievous",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "cosplay": {
+          "source": "anime",
+          "game": "dc_justice_league",
+          "character": "Green Lantern (Jessica Cruz)",
+          "cut": "formal",
+          "round": 1,
+          "outfit": {
+            "key": "gc_formal__column_gown",
+            "design": "evening.column_gown",
+            "ko": "칼럼 가운",
+            "en": "a backless column gown",
+            "features": [
+              "act_evening",
+              "act_train",
+              "allure",
+              "heels"
+            ],
+            "kind": "linked",
+            "ref": {
+              "family": "evening",
+              "item": "column_gown"
+            }
+          }
+        },
+        "event": "sneak_taste.popcorn_tub",
+        "time": "dawn",
+        "season": "spring",
+        "turn": "",
+        "poseBy": "event",
+        "temper": {
+          "base": "drowsy",
+          "second": "collector"
+        },
+        "reaction": null,
+        "reactionWhy": "rate"
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "9f5c511ada2c4b02d50ee2e2968fbee9824edbb31c41c23be3a423c397e317a0",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "ce865e816165f4d065600d69f58a7b36e3b1e1965cc1d17971bdb335294b8006",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "retries": [],
+    "note": "Generated once from selected world 3; no exposure-based regeneration.",
+    "cosplay": {
+      "source": "anime",
+      "game": "dc_justice_league",
+      "character": "Green Lantern (Jessica Cruz)",
+      "cut": "formal",
+      "round": 1,
+      "outfit": {
+        "key": "gc_formal__column_gown",
+        "design": "evening.column_gown",
+        "ko": "칼럼 가운",
+        "en": "a backless column gown",
+        "features": [
+          "act_evening",
+          "act_train",
+          "allure",
+          "heels"
+        ],
+        "kind": "linked",
+        "ref": {
+          "family": "evening",
+          "item": "column_gown"
+        }
+      }
+    }
+  },
+  "execution": "bigben-cyberpunk-9490",
+  "imported": "2026-12-14",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "ce865e816165f4d065600d69f58a7b36e3b1e1965cc1d17971bdb335294b8006",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Green Lantern formal cosplay, ring and popcorn action readable.",
+      "Kneeling side pose and planned flexible flyer are not visible; portrait fills more of frame."
+    ],
+    "cause": "Generation drift in costume, pose or face finish; recorded and preserved under project workflow."
+  },
+  "acceptance": "User authorized selected world registration, casual set and normal main updates."
+}

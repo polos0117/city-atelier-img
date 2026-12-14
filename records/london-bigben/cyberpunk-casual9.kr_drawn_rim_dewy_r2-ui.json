@@ -1,0 +1,163 @@
+{
+  "atelier": "city",
+  "card": "london-bigben",
+  "slot": "casual9",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "london-bigben_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "hair_ribbon"
+    },
+    "era": "now",
+    "place": "nail_salon",
+    "ofam": "winter_knit",
+    "item": "wk_yoke_sweater",
+    "posture": "reach_up",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "over_shoulder",
+    "camera": "high",
+    "right": "reach_high",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "time": "midday",
+    "season": "autumn",
+    "hair": "tucked",
+    "light": "two_tone",
+    "spot": "left_third",
+    "color": "earth",
+    "shade": "camel",
+    "expr": "relieved",
+    "preset": "shelf_high_look",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "drowsy",
+      "second": "collector"
+    },
+    "reaction": {
+      "id": "drowsy.face.2",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "하품 참기 · 눈 질끈",
+      "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+      "expr": "sleepy"
+    },
+    "wdet": true
+  },
+  "file": "london-bigben_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+  "prompt": "Use the attached image as the reference: the same adult British woman — the personification of London — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in London as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's London with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a calm nail salon — a small manicure table under a bright lamp, rows of polish bottles on the wall shelf and a padded armchair\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a patterned Nordic-yoke sweater with leggings and fur-lined boots — in warm camel; the outfit colour reads clearly at first glance; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing close to a high shelf or line, reaching up to it.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, facing the right of the frame, so her own right side is toward the camera; head turned back over her shoulder; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right arm reaches up, the hand on the shelf or line above her head — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her far arm, on the side away from the camera.\nREACTION: she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling. Her face shape and features stay exactly as in the attached image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a single piece of opalescent dial glass held between her fingertips — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-14",
+  "record": "records/london-bigben/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "london-bigben",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 9,
+    "scenes": {
+      "london-bigben": {
+        "era": "now",
+        "place": "nail_salon",
+        "ofam": "winter_knit",
+        "treeV": 2,
+        "prop": "",
+        "preset": "shelf_high_look",
+        "use": "",
+        "posture": "reach_up",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "side",
+        "head": "over_shoulder",
+        "camera": "high",
+        "right": "reach_high",
+        "left": "natural",
+        "legs": "",
+        "gaze": "camera",
+        "item": "wk_yoke_sweater",
+        "expr": "relieved",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "wdet": true,
+        "color": "earth",
+        "shade": "camel",
+        "ostyle": {
+          "acc": "hair_ribbon"
+        },
+        "time": "midday",
+        "hair": "tucked",
+        "light": "two_tone",
+        "spot": "left_third",
+        "season": "autumn",
+        "temper": {
+          "base": "drowsy",
+          "second": "collector"
+        },
+        "reaction": {
+          "id": "drowsy.face.2",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "하품 참기 · 눈 질끈",
+          "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+          "expr": "sleepy"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "9f5c511ada2c4b02d50ee2e2968fbee9824edbb31c41c23be3a423c397e317a0",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "e258520210cf3c761e846e66d04be524d119d453faf1ce11c5855b70431968fc",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "retries": [],
+    "note": "Generated once from selected world 3; no exposure-based regeneration."
+  },
+  "execution": "bigben-cyberpunk-9490",
+  "imported": "2026-12-14",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "e258520210cf3c761e846e66d04be524d119d453faf1ce11c5855b70431968fc",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Two connected arms: one reaches shelf, other hangs naturally.",
+      "Large open-mouth yawn replaces requested restrained yawn; knit becomes a cutout mini-dress."
+    ],
+    "cause": "Generation drift in costume, pose or face finish; recorded and preserved under project workflow."
+  },
+  "acceptance": "User authorized selected world registration, casual set and normal main updates."
+}

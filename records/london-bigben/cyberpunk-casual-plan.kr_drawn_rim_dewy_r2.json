@@ -1,0 +1,588 @@
+{
+  "card": "london-bigben",
+  "world": "cyberpunk",
+  "seed": 2026121503,
+  "tree": 2,
+  "style": "kr_drawn_rim_dewy_r2",
+  "size": 11,
+  "required": "life:london_afternoon_tea · lingerie · swimwear · roleplay · cosplay:dc_justice_league/Green Lantern (Jessica Cruz)/formal · situ:knot · ofree · gfree:swimwear+free",
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "fresh": false,
+  "cosplayRead": "/workspace/scratch/4d7e4ccca63b/usage/city-atelier-img,/workspace/scratch/4d7e4ccca63b/usage/city-atelier-img-2,/workspace/scratch/4d7e4ccca63b/usage/city-atelier-img-3",
+  "read": {
+    "otherWorlds": {
+      "fantasy": 11,
+      "steampunk": 0
+    },
+    "usage": [
+      "../4d7e4ccca63b/usage/city-atelier-img/records",
+      "../4d7e4ccca63b/usage/city-atelier-img-2/records",
+      "../4d7e4ccca63b/usage/city-atelier-img-3/records"
+    ],
+    "pending": {
+      "roots": [
+        ".."
+      ],
+      "cuts": 243
+    }
+  },
+  "cuts": [
+    {
+      "n": 1,
+      "era": "now",
+      "place": "london_afternoon_tea",
+      "ofam": "evening",
+      "treeV": 2,
+      "prop": "",
+      "preset": "vsign_close",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front",
+      "head": "tilt",
+      "camera": "low",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "ev_bell_bolero_longline",
+      "expr": "flustered",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "lifeMust": true,
+      "wcol": true,
+      "wdet": true,
+      "ostyle": {
+        "acc": "wide_hat"
+      },
+      "event": "c_london_cake_stand",
+      "time": "commute_pm",
+      "season": "spring",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      },
+      "reaction": {
+        "id": "collector.ev",
+        "sit": "ev.mishap",
+        "lead": "second",
+        "gap": false,
+        "ko": "이 와중에 챙길 것부터",
+        "en": "her eyes have already found the one small thing worth keeping in all of it",
+        "expr": "curious"
+      }
+    },
+    {
+      "n": 2,
+      "era": "now",
+      "place": "sky_dome",
+      "ofam": "lingerie",
+      "treeV": 2,
+      "prop": "",
+      "preset": "lie_front_side",
+      "use": "",
+      "posture": "lie_front",
+      "support": "front_floor",
+      "frame": "environmental",
+      "body": "side",
+      "head": "with_body",
+      "camera": "floor",
+      "right": "chin_both",
+      "left": "chin_both",
+      "legs": "feet_up",
+      "gaze": "screen_left",
+      "item": "lg_leopard_satin_set",
+      "expr": "nostalgic",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "wdet": true,
+      "ostyle": {
+        "placement": "accent_repeat"
+      },
+      "time": "past_midnight",
+      "spot": "left_third",
+      "season": "autumn",
+      "turn": "right",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      },
+      "reaction": {
+        "id": "collector.familiar.2",
+        "sit": "familiar",
+        "lead": "second",
+        "gap": false,
+        "ko": "줄지은 보물 흐뭇하게",
+        "en": "she gazes proudly over her treasures laid out in rows, her head tilted",
+        "expr": "proud"
+      }
+    },
+    {
+      "n": 3,
+      "era": "now",
+      "place": "sea_cave_skylight",
+      "ofam": "swimwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "pin_lip",
+      "use": "",
+      "posture": "lean_wall",
+      "support": "back_wall",
+      "frame": "chest_up",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "lip_touch",
+      "left": "out",
+      "legs": "",
+      "gaze": "camera",
+      "item": "sw_flare_tankini",
+      "expr": "heavy_lidded",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "wcol": true,
+      "ostyle": {
+        "material": "glossy_swim",
+        "acc": "hair_clip"
+      },
+      "time": "commute_am",
+      "hair": "twin_tails",
+      "season": "summer",
+      "turn": "left",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      },
+      "reaction": {
+        "id": "drowsy.camera.3",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "반쯤 감긴 눈으로 렌즈",
+        "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+        "expr": "heavy_lidded"
+      }
+    },
+    {
+      "n": 4,
+      "era": "now",
+      "place": "street_bus_stop",
+      "ofam": "roleplay",
+      "treeV": 2,
+      "prop": "",
+      "preset": "pin_straddle",
+      "use": "",
+      "posture": "chair_straddle",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "front",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "rp_lifeguard_event_cape_layer",
+      "expr": "serious",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "ostyle": {
+        "pattern": "plain"
+      },
+      "event": "wear_guard_whistle",
+      "time": "midday",
+      "hair": "hairband",
+      "depth": "flat",
+      "season": "winter",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 5,
+      "era": "now",
+      "place": "cinema_lobby",
+      "ofam": "game_cosplay",
+      "item": "gc_formal__column_gown",
+      "treeV": 2,
+      "prop": "",
+      "preset": "kneel_work",
+      "use": "",
+      "posture": "kneel",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "side",
+      "head": "with_body",
+      "camera": "high",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "expr": "mischievous",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "cosplay": {
+        "source": "anime",
+        "game": "dc_justice_league",
+        "character": "Green Lantern (Jessica Cruz)",
+        "cut": "formal",
+        "round": 1,
+        "outfit": {
+          "key": "gc_formal__column_gown",
+          "design": "evening.column_gown",
+          "ko": "칼럼 가운",
+          "en": "a backless column gown",
+          "features": [
+            "act_evening",
+            "act_train",
+            "allure",
+            "heels"
+          ],
+          "kind": "linked",
+          "ref": {
+            "family": "evening",
+            "item": "column_gown"
+          }
+        }
+      },
+      "event": "sneak_taste.popcorn_tub",
+      "time": "dawn",
+      "season": "spring",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 6,
+      "era": "now",
+      "place": "weight_room",
+      "ofam": "active",
+      "item": "gym_stringer",
+      "treeV": 2,
+      "prop": "",
+      "preset": "lift_squat_full",
+      "use": "",
+      "posture": "lift_squat",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "move_arms",
+      "left": "move_arms",
+      "legs": "",
+      "gaze": "horizon",
+      "expr": "",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "sport": true,
+      "color": "block",
+      "shade": "block_mustard",
+      "ostyle": {
+        "pattern": "plain",
+        "placement": "bottom_only"
+      },
+      "situ": "knot",
+      "time": "night_out",
+      "light": "low_warm",
+      "spot": "right_third",
+      "season": "winter",
+      "turn": "right",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      },
+      "reaction": {
+        "id": "drowsy.stranger.1",
+        "sit": "stranger",
+        "lead": "base",
+        "gap": false,
+        "ko": "고개 젖히고 크게 하품",
+        "en": "she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her",
+        "expr": "exhausted"
+      }
+    },
+    {
+      "n": 7,
+      "era": "now",
+      "place": "blossom_lane",
+      "ofam": "office",
+      "treeV": 2,
+      "prop": "",
+      "preset": "stair_down_full",
+      "use": "",
+      "posture": "stair_down",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front",
+      "head": "with_body",
+      "camera": "low",
+      "right": "rail",
+      "left": "natural",
+      "legs": "",
+      "gaze": "camera",
+      "item": "of_wrap_dress",
+      "expr": "",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "wcol": true,
+      "ostyle": {
+        "fit": "bodycon"
+      },
+      "time": "night_out",
+      "hair": "messy_bun",
+      "season": "autumn",
+      "turn": "front",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      },
+      "reaction": {
+        "id": "drowsy.camera.4+collector.accent",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "졸린 반웃음 · 고개 어깨에 · 모은 잡동사니 주머니",
+        "en": "she gives the lens a slow, sleepy half-smile, her head resting against her own shoulder; her left hand clutches a small pouch of collected trinkets",
+        "expr": "sleepy"
+      }
+    },
+    {
+      "n": 8,
+      "era": "now",
+      "place": "lighthouse_cliff",
+      "ofam": "outdoor",
+      "treeV": 2,
+      "prop": "",
+      "preset": "sip_close",
+      "use": "sunhat_fan",
+      "posture": "sit_chair",
+      "support": "back_seat",
+      "frame": "face_close",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "out",
+      "legs": "",
+      "gaze": "camera",
+      "item": "od_anorak_skirt",
+      "expr": "proud",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "wcol": true,
+      "denier": "d80",
+      "ostyle": {
+        "material": "linen",
+        "acc": "earrings"
+      },
+      "time": "commute_am",
+      "hair": "side_tail",
+      "light": "back",
+      "depth": "flat",
+      "season": "summer",
+      "cityWeather": "hot_spell",
+      "turn": "left",
+      "moment": "bubbles_float",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 9,
+      "era": "now",
+      "place": "nail_salon",
+      "ofam": "winter_knit",
+      "treeV": 2,
+      "prop": "",
+      "preset": "shelf_high_look",
+      "use": "",
+      "posture": "reach_up",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "side",
+      "head": "over_shoulder",
+      "camera": "high",
+      "right": "reach_high",
+      "left": "natural",
+      "legs": "",
+      "gaze": "camera",
+      "item": "wk_yoke_sweater",
+      "expr": "relieved",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "wdet": true,
+      "color": "earth",
+      "shade": "camel",
+      "ostyle": {
+        "acc": "hair_ribbon"
+      },
+      "time": "midday",
+      "hair": "tucked",
+      "light": "two_tone",
+      "spot": "left_third",
+      "season": "autumn",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      },
+      "reaction": {
+        "id": "drowsy.face.2",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "하품 참기 · 눈 질끈",
+        "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+        "expr": "sleepy"
+      }
+    },
+    {
+      "n": 10,
+      "treeV": 2,
+      "sfree": true,
+      "ofree": true,
+      "recent": [
+        "an inventor's workshop — standing and leaning her upper body forward toward the camera from the hips",
+        "a swan-shaped brass pedal boat on a calm park lake — hugs a small brass-fitted four-string guitar to her chest",
+        "strolling a glass-roofed covered shopping passage lined with little shops — trims the stems of a few loose flower stems on the worktable",
+        "a rooftop drying terrace with laundry lines overhead — in warrior two pose on a yoga mat",
+        "an arcade hall of upright cabinets whose screens show only coloured glow — seated on a chair",
+        "the boarding steps of a biplane on a sunny grass airfield — standing",
+        "the splash pool at the foot of tall twisting water slides — standing",
+        "a bath-house changing room of wooden lockers — holds one end of a towel hung around her neck",
+        "afternoon tea in a hotel lounge — standing",
+        "a park under a giant dome whose ceiling shows a projected blue sky — lying on her front",
+        "a sea cave under a coastal megastructure — standing",
+        "a bus shelter on a quiet street — sitting astride a chair turned backwards",
+        "a cinema lobby with a popcorn counter — unfolds a folded flexible flyer with moving doodles",
+        "a neon gym floor — at the bottom of a barbell back squat in the rack",
+        "a long elevated canal walk under arching cherry blossom trees — walking down the stairs one step at a time",
+        "a windswept sea-wall platform beside a sleek white beacon spire above the sea — fans her face with a wide-brimmed sun hat of glossy woven fibre-optic straw",
+        "a calm nail salon — standing close to a high shelf or line"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "pastry"
+      ],
+      "time": "dawn",
+      "evkind": "breakdown",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      }
+    },
+    {
+      "n": 11,
+      "treeV": 2,
+      "sfree": true,
+      "gfree": "swimwear",
+      "gnot": "sw_flare_tankini",
+      "gsitu": "free",
+      "recent": [
+        "an inventor's workshop — standing and leaning her upper body forward toward the camera from the hips",
+        "a swan-shaped brass pedal boat on a calm park lake — hugs a small brass-fitted four-string guitar to her chest",
+        "strolling a glass-roofed covered shopping passage lined with little shops — trims the stems of a few loose flower stems on the worktable",
+        "a rooftop drying terrace with laundry lines overhead — in warrior two pose on a yoga mat",
+        "an arcade hall of upright cabinets whose screens show only coloured glow — seated on a chair",
+        "the boarding steps of a biplane on a sunny grass airfield — standing",
+        "the splash pool at the foot of tall twisting water slides — standing",
+        "a bath-house changing room of wooden lockers — holds one end of a towel hung around her neck",
+        "afternoon tea in a hotel lounge — standing",
+        "a park under a giant dome whose ceiling shows a projected blue sky — lying on her front",
+        "a sea cave under a coastal megastructure — standing",
+        "a bus shelter on a quiet street — sitting astride a chair turned backwards",
+        "a cinema lobby with a popcorn counter — unfolds a folded flexible flyer with moving doodles",
+        "a neon gym floor — at the bottom of a barbell back squat in the rack",
+        "a long elevated canal walk under arching cherry blossom trees — walking down the stairs one step at a time",
+        "a windswept sea-wall platform beside a sleek white beacon spire above the sea — fans her face with a wide-brimmed sun hat of glossy woven fibre-optic straw",
+        "a calm nail salon — standing close to a high shelf or line"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "pastry"
+      ],
+      "time": "past_midnight",
+      "temper": {
+        "base": "drowsy",
+        "second": "collector"
+      }
+    }
+  ]
+}
