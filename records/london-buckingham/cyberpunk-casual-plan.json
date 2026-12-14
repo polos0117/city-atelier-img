@@ -1,0 +1,586 @@
+{
+ "card": "london-buckingham",
+ "world": "cyberpunk",
+ "seed": 290557947,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:london_pub_evening · lingerie · swimwear · roleplay · cosplay:marvel_endgame/Valkyrie/sporty · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "steampunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "london_pub_evening",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_beaded_cocktail",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": "gpt",
+   "ostyle": {
+    "layer": "shawl",
+    "acc": "cloche"
+   },
+   "event": "qt_whisper",
+   "time": "night_out",
+   "hair": "hairband",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "orbit_cupola",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_hair_tuck",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_min_seamless",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "hair": "half_up",
+   "light": "top",
+   "season": "summer",
+   "turn": "left",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "걱정스러운 눈썹 · 고개 기울임",
+    "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "pool_party",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_tilt_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "arms_crossed",
+   "left": "arms_crossed",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_hw_chain",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "earrings"
+   },
+   "time": "dawn",
+   "hair": "wet",
+   "light": "side",
+   "spot": "right_third",
+   "season": "autumn",
+   "cityWeather": "shower",
+   "turn": "right",
+   "moment": "water_trail",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "dive_den",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cp_dive",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_dance_crew_bodysuit",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wdet": true,
+   "color": "pop",
+   "shade": "ivory_teal",
+   "denier": "d40",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "event": "wear_stage_inear",
+   "time": "commute_pm",
+   "light": "low_warm",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "item": "gc_sporty__running_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_side_low",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "marvel_endgame",
+    "character": "Valkyrie",
+    "cut": "sporty",
+    "round": 1,
+    "outfit": {
+     "key": "gc_sporty__running_set",
+     "design": "cosplay.sporty.running_set",
+     "ko": "스포츠 브라 + 러닝 쇼츠",
+     "en": "a sports bra and tiny split running shorts with an open cropped track jacket",
+     "features": [
+      "act_run",
+      "allure",
+      "cleavage",
+      "collar",
+      "sportswear",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "active",
+      "item": "running_set"
+     }
+    }
+   },
+   "event": "lantern_release",
+   "time": "night_out",
+   "depth": "flat",
+   "season": "autumn",
+   "cityWeather": "shower",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "active",
+   "item": "ac_kneeskin_race",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "wdet": true,
+   "color": "vivid",
+   "shade": "tangerine",
+   "ostyle": {
+    "material": "ribbed",
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "situ": "strap",
+   "time": "past_midnight",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "spring",
+   "cityWeather": "shower",
+   "turn": "left",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "london_canal_boat",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_knit_bodycon",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "cobalt_lemon",
+   "denier": "d60",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "tailored",
+    "layer": "cardigan",
+    "pattern": "plain"
+   },
+   "event": "c_london_lock_beam",
+   "time": "midday",
+   "light": "back",
+   "season": "summer",
+   "cityWeather": "hot_spell",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "london_fish_chips",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dy_winter_puffer",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "indigo",
+   "denier": "d80",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "wear_pad_zip_nose",
+   "time": "commute_pm",
+   "light": "two_tone",
+   "spot": "right_third",
+   "season": "winter",
+   "cityWeather": "light_snow",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "home_kitchen",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "cup_wrap",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "glamping_knit",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "time": "night_out",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "front",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a neighbourhood pub after work — standing",
+    "a domed observation cupola at the top of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "a rooftop pool party at golden hour — standing",
+    "a dim neural-dive den — reclining on her back",
+    "a university festival lane of booths under bunting and paper lanterns — holds a pair of slim mirrored smart shades",
+    "a calm lake behind a sleek tow drone — swimming freestyle at an easy pace",
+    "the deck of a long — standing",
+    "hot fish and chips from a corner chip shop — standing",
+    "her home kitchen with a counter — holds a self-heating tumbler with a glowing band in both hands"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_am",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_dance_crew_bodysuit",
+   "gsitu": "free",
+   "recent": [
+    "a neighbourhood pub after work — standing",
+    "a domed observation cupola at the top of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "a rooftop pool party at golden hour — standing",
+    "a dim neural-dive den — reclining on her back",
+    "a university festival lane of booths under bunting and paper lanterns — holds a pair of slim mirrored smart shades",
+    "a calm lake behind a sleek tow drone — swimming freestyle at an easy pace",
+    "the deck of a long — standing",
+    "hot fish and chips from a corner chip shop — standing",
+    "her home kitchen with a counter — holds a self-heating tumbler with a glowing band in both hands"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "past_midnight",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  }
+ ]
+}

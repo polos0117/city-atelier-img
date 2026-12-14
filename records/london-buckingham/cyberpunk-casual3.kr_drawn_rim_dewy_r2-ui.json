@@ -1,0 +1,168 @@
+{
+ "atelier": "city",
+ "card": "london-buckingham",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "london-buckingham_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "textured_swim",
+   "acc": "earrings"
+  },
+  "era": "now",
+  "place": "pool_party",
+  "ofam": "swimwear",
+  "item": "sw_hw_chain",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "arms_crossed",
+  "left": "arms_crossed",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "dawn",
+  "moment": "water_trail",
+  "season": "autumn",
+  "cityWeather": "shower",
+  "hair": "wet",
+  "light": "side",
+  "spot": "right_third",
+  "expr": "gentle",
+  "preset": "crossed_tilt_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "gentle.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+   "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+   "expr": "gentle"
+  },
+  "wcol": "gpt",
+  "wdet": true
+ },
+ "file": "london-buckingham_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult British woman — the personification of London — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in London as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's London with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a rooftop pool party at golden hour — floats drifting on turquoise water, a DJ table under string lights and loungers along the deck\nSeason: autumn — cooler, changeable days and the park trees turning gold.\nWeather: a passing rain shower — the pavements shining wet and umbrellas going up.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nHair: her hair wet and slicked back or dripping — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a few water droplets trail slowly down from her collarbone.\nOutfit: a one-piece swimsuit with fine metal chain shoulder straps and a chain detail at the hips; styled with a textured crinkle swim fabric and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: her arms are folded loosely across her chest.\nREACTION: she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a glass orb holding a tiny living oak sapling that glows softly green — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-14",
+ "record": "records/london-buckingham/cyberpunk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "london-buckingham",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "london-buckingham": {
+    "era": "now",
+    "place": "pool_party",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "crossed_tilt_waist",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "low",
+    "right": "arms_crossed",
+    "left": "arms_crossed",
+    "legs": "",
+    "gaze": "camera",
+    "item": "sw_hw_chain",
+    "expr": "gentle",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "wcol": "gpt",
+    "wdet": true,
+    "ostyle": {
+     "material": "textured_swim",
+     "acc": "earrings"
+    },
+    "time": "dawn",
+    "hair": "wet",
+    "light": "side",
+    "spot": "right_third",
+    "season": "autumn",
+    "cityWeather": "shower",
+    "turn": "right",
+    "moment": "water_trail",
+    "temper": {
+     "base": "gentle",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "gentle.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+     "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "78569b2b1bedfa5a7bd474d407892dc42b9c693490692dd74cc353360955e424",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "bb4e1aa8786e2e65214650f94472f9c421f61497ee5f2b2702193570c33ef79e",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "retries": []
+ },
+ "execution": "city-buckingham-cyberpunk-fece4b",
+ "imported": "2026-12-15",
+ "acceptance": "사용자 세계컷 5번 선택; 추가 확인 없이 이미지 및 도감 변경 main 일반 반영 승인",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "bb4e1aa8786e2e65214650f94472f9c421f61497ee5f2b2702193570c33ef79e",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "정사각형 허리 위 구도, 팔짱과 체인 어깨끈 수영복",
+   "세계컷의 장미 선과 작은 묘목 장식이 반영됨"
+  ],
+  "cause": ""
+ }
+}
