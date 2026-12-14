@@ -1,0 +1,591 @@
+{
+ "card": "paris-opera",
+ "world": "fantasy",
+ "seed": 6282514,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:paris_seine_cruise · lingerie · swimwear · roleplay · cosplay:genshin_impact/Varka/backless · situ:knot · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage/city-atelier-img,../usage/city-atelier-img-2,../usage/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage/city-atelier-img/records",
+   "usage/city-atelier-img-2/records",
+   "usage/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "paris_seine_cruise",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_square_neck",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {},
+   "event": "qt_breath_cloud",
+   "time": "night_out",
+   "season": "winter",
+   "turn": "",
+   "cityWeather": "light_snow",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "window_seat",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "top_on",
+   "left": "top_on",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_highneck_bodysuit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "layer": "boyfriend_shirt"
+   },
+   "time": "commute_am",
+   "light": "low_warm",
+   "spot": "left_third",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "paris_river_beach",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_chest",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_flare_tankini",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "sheer_robe",
+    "acc": "straw_hat"
+   },
+   "event": "c_paris_cork_arc",
+   "time": "commute_pm",
+   "hair": "side_tail",
+   "light": "back",
+   "spot": "low_small",
+   "depth": "deep",
+   "season": "summer",
+   "cityWeather": "drizzle",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "potion_lab",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "hip",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_lab_roleplay_gown",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "hair": "braid",
+   "season": "spring",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_carousel",
+   "ofam": "game_cosplay",
+   "item": "gc_backless__satin_bodycon",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "genshin_impact",
+    "character": "Varka",
+    "cut": "backless",
+    "round": 1,
+    "outfit": {
+     "key": "gc_backless__satin_bodycon",
+     "design": "cosplay.backless.satin_bodycon",
+     "ko": "등 파인 새틴 홀터 미니",
+     "en": "a fitted satin halter mini dress open at the back down to the waist",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "harvest_basket",
+   "time": "midday",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆에서 턱 들고 어깨 돌림",
+    "en": "she watches from the side with her chin raised and her shoulders turned away from it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "balloon_basket",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_walk",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "linen_shirt_shorts",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_red",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "light": "side",
+   "season": "winter",
+   "cityWeather": "light_snow",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "weight_room",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "gym_crop_bikeshorts",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "mushroom",
+   "ostyle": {
+    "material": "ribbed",
+    "acc": "hair_clip",
+    "pattern": "stripe"
+   },
+   "time": "commute_am",
+   "light": "top",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "paris_garret_room",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_house_kaftan",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "oversized",
+    "acc": "square_glasses"
+   },
+   "event": "tiptoe_sneak",
+   "time": "night_out",
+   "hair": "tied",
+   "depth": "layered",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 우쭐한 웃음",
+    "en": "she wears a superior little smirk with her chin raised, as if the joke were beneath her",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "car_trunk",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vehicle_lean_far",
+   "use": "",
+   "posture": "lean_vehicle",
+   "support": "back_vehicle",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "arms_crossed",
+   "left": "arms_crossed",
+   "legs": "contrapposto",
+   "gaze": "horizon",
+   "item": "sw_overall_shorts",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "ostyle": {
+    "material": "w_stitched_suede",
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "situ": "knot",
+   "time": "commute_pm",
+   "hair": "hairband",
+   "season": "winter",
+   "cityWeather": "light_snow",
+   "turn": "left",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a sunny riverside path — holds a tweed flat cap with a short stiff brim by the brim at her side",
+    "a dim aquarium hall before a floor-to-ceiling tank — sketches in a sketchbook and pencil",
+    "a sunny garden lawn with a low picket fence and a bench — standing and leaning her upper body forward toward the camera from the hips",
+    "a gymnastics club — standing in tree pose on a yoga mat",
+    "a board-game café — standing",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "a bright shore of rolling waves — standing balanced on her board",
+    "a quiet spa lounge of robes — sitting on the ground",
+    "the open upper deck of a glass-roofed excursion boat on the river at dusk — standing",
+    "a cushioned window seat in her flat — perched on a ledge or edge",
+    "a summer day on the sandy beach laid out along the river bank in the middle of the city — swimming freestyle at an easy pace",
+    "an alchemist's potion workshop — standing with her back gently arched and her weight shifted onto one hip",
+    "an amusement-park carousel at rest — standing",
+    "the woven basket of a lantern balloon drifting at sunrise — walking",
+    "a strength-training yard of stone weights — standing",
+    "a tiny garret room under the slanted roof — reclining on her back",
+    "an inn yard at dawn — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_highneck_bodysuit",
+   "gsitu": "free",
+   "recent": [
+    "a sunny riverside path — holds a tweed flat cap with a short stiff brim by the brim at her side",
+    "a dim aquarium hall before a floor-to-ceiling tank — sketches in a sketchbook and pencil",
+    "a sunny garden lawn with a low picket fence and a bench — standing and leaning her upper body forward toward the camera from the hips",
+    "a gymnastics club — standing in tree pose on a yoga mat",
+    "a board-game café — standing",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "a bright shore of rolling waves — standing balanced on her board",
+    "a quiet spa lounge of robes — sitting on the ground",
+    "the open upper deck of a glass-roofed excursion boat on the river at dusk — standing",
+    "a cushioned window seat in her flat — perched on a ledge or edge",
+    "a summer day on the sandy beach laid out along the river bank in the middle of the city — swimming freestyle at an easy pace",
+    "an alchemist's potion workshop — standing with her back gently arched and her weight shifted onto one hip",
+    "an amusement-park carousel at rest — standing",
+    "the woven basket of a lantern balloon drifting at sunrise — walking",
+    "a strength-training yard of stone weights — standing",
+    "a tiny garret room under the slanted roof — reclining on her back",
+    "an inn yard at dawn — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "midday",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   }
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "atelier": "city",
+ "card": "paris-opera",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "paris-opera_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {},
+  "era": "now",
+  "place": "paris_seine_cruise",
+  "ofam": "dongtan",
+  "item": "dt_square_neck",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "night_out",
+  "event": "qt_breath_cloud",
+  "season": "winter",
+  "cityWeather": "light_snow",
+  "lifeMust": true,
+  "expr": "soft_smile",
+  "preset": "pout_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "haughty.any.1",
+   "sit": "ev.wonder",
+   "lead": "base",
+   "gap": false,
+   "ko": "턱 더 들고 어깨 돌림",
+   "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+   "expr": "cold_smile"
+  },
+  "poseBy": "event",
+  "wcol": "gpt",
+  "wdet": true
+ },
+ "file": "paris-opera_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult French woman — the personification of Paris — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Paris as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: the open upper deck of a long river barge with silver sails gliding through the capital at dusk — stone bridges passing overhead, the island cathedral's rose window glowing and lantern-orbs lighting up along the quays.\nAround her, as her world makes them: a wax-sealed travel token; a small glazed porcelain wine cup; a brass-bound memory glass that keeps a captured image; an embroidered silk pouch on a braided cord.\nEVENT — the picture is about this instant, caught mid-way: her breath has made a small white cloud in the cold air — she is watching it drift away, chin tucked into her collar.\nSeason: winter — cold, grey days just above freezing, bare trees and a light frost in the morning.\nWeather: a light snowfall — soft flakes drifting down and melting on the pavements before they settle.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: a fitted square-neck mini dress with long sleeves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she lifts her chin even higher and turns one shoulder aside, her back held very straight, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a close-up of her face and hair; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small golden lyre strung with threads of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-14",
+ "record": "records/paris-opera/fantasy-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "paris-opera",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "paris-opera": {
+    "era": "now",
+    "place": "paris_seine_cruise",
+    "ofam": "dongtan",
+    "treeV": 2,
+    "prop": "",
+    "preset": "pout_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "dt_square_neck",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "lifeMust": true,
+    "wcol": "gpt",
+    "wdet": true,
+    "ostyle": {},
+    "event": "qt_breath_cloud",
+    "time": "night_out",
+    "season": "winter",
+    "turn": "",
+    "cityWeather": "light_snow",
+    "poseBy": "event",
+    "temper": {
+     "base": "haughty",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "haughty.any.1",
+     "sit": "ev.wonder",
+     "lead": "base",
+     "gap": false,
+     "ko": "턱 더 들고 어깨 돌림",
+     "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+     "expr": "cold_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "77919582b19511036912bc6f2130d9445c93e13bdc7027b436feefc816accf17",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "93a0fbf49584327f1e20012201339f1a27d84a497e6b843e45d06ef012776f41",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "retries": [],
+  "prompt_sha256": "0107aaa2fea3b0903dfd1e433be659e61fef85d6d14f78297de61fbafa9f86c5"
+ },
+ "execution": "city-opera-fantasy-62825d80164a",
+ "imported": "2026-12-14",
+ "acceptance": "User selected world candidate 5 and authorized images, data commits and non-force main push.",
+ "qa": {
+  "reviewer": "city-opera-fantasy-62825d80164a",
+  "image_sha256": "93a0fbf49584327f1e20012201339f1a27d84a497e6b843e45d06ef012776f41",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Visible white breath cloud on a wintry river deck; face close-up and hands outside the frame as allowed.",
+   "Chin raised rather than tucked into collar: event and reaction instructions conflict.",
+   "Identity broadly matches selected reference: adult woman with light silver hair and green eyes.",
+   "One foreground woman; intimate areas covered; no legible text, watermark or logo observed.",
+   "Highly polished skin and face shading, with less visible 2D brushwork than requested."
+  ],
+  "cause": "Reference wardrobe/style influence; specific scene differences retained and recorded, no exposure-based regeneration."
+ }
+}
