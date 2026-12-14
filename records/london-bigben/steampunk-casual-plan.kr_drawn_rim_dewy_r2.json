@@ -1,0 +1,587 @@
+{
+ "card": "london-bigben",
+ "world": "steampunk",
+ "seed": 252911239,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:london_canal_boat · lingerie · swimwear · roleplay · cosplay:soulcalibur_6/Nightmare/latex · situ:sweat · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "london_canal_boat",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_sixties_shift",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "w_taffeta",
+    "fit": "tailored",
+    "layer": "vest",
+    "acc": "fedora"
+   },
+   "event": "qt_breath_cloud",
+   "time": "dawn",
+   "hair": "down",
+   "season": "winter",
+   "turn": "",
+   "cityWeather": "light_snow",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "water_indoor_pool",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "lip_touch",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_leopard_satin_set",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wdet": true,
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "time": "commute_am",
+   "hair": "messy_bun",
+   "season": "winter",
+   "turn": "left",
+   "moment": "lashes_drops",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "clock_gears",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_side_low",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "highleg_onepiece",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "anklet"
+   },
+   "event": "w_st_watch_stopped",
+   "time": "dawn",
+   "hair": "tied",
+   "light": "back",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "반듯이 버티고 끝까지 따라봄",
+    "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "diving_bell",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_flight_attendant_bodysuit",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "denier": "d80",
+   "event": "blackout_candle",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "game_cosplay",
+   "item": "gc_latex__side_cutout",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "skirt_spread",
+   "left": "skirt_spread",
+   "legs": "",
+   "gaze": "down",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "soulcalibur_6",
+    "character": "Nightmare",
+    "cut": "latex",
+    "round": 1,
+    "outfit": {
+     "key": "gc_latex__side_cutout",
+     "design": "cosplay.latex.side_cutout",
+     "ko": "옆선 컷아웃 라텍스 캣수트",
+     "en": "a glossy latex catsuit with waist cut-outs and a sweetheart neckline",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "time": "commute_pm",
+   "light": "top",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "반듯이 작게 인사",
+    "en": "she keeps her back straight and gives a small polite bow to someone just out of frame",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "ac_cycling_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "handle_both",
+   "left": "handle_both",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "color": "block",
+   "shade": "block_mint",
+   "denier": "d40",
+   "ostyle": {
+    "fit": "cropped",
+    "pattern": "gradient"
+   },
+   "situ": "sweat",
+   "time": "night_out",
+   "light": "low_warm",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "conductor_podium",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_side_high",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "squat_heels",
+   "gaze": "down",
+   "item": "blazer_skirt",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "denim_white",
+   "denier": "d60",
+   "ostyle": {
+    "material": "w_heathered_tweed",
+    "wear": "half_tuck",
+    "fit": "oversized",
+    "acc": "beret",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "time": "past_midnight",
+   "light": "side",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "목록 들고 한 줄씩",
+    "en": "she checks a written list held in her right hand, her shoulders squared and her head bent to it line by line",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "travel_trail",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "camera_shoot",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "ranch_vest",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "denier": "d60",
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "belt"
+   },
+   "time": "commute_pm",
+   "light": "dappled",
+   "season": "autumn",
+   "turn": "front",
+   "moment": "grass_skirt",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "london_bus_top_deck",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtain_open_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "painter_dungaree",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "ostyle": {
+    "material": "w_waxed_cotton",
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "event": "c_london_front_seat",
+   "time": "midday",
+   "light": "two_tone",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a vaulted tournament hall with a polished wooden floor — walking",
+    "the old food market hall under the railway viaducts by the river — standing",
+    "her sunlit living room with a soft sofa and a rug — lying on her left side",
+    "a leafy park path with benches — seated on a chair",
+    "an amusement-park snack street of striped stalls selling cotton candy — standing two rungs up a short step ladder set against the high shelves",
+    "a glass greenhouse full of plants with a wooden potting bench — standing",
+    "a glamping deck beside a lake — swimming freestyle at an easy pace",
+    "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — kneeling upright on a soft surface",
+    "the deck of a long — brings a painted enamel mug to her lips",
+    "an indoor lap pool with lane ropes — standing",
+    "inside a great clock tower — flips open a brass pocket watch on a chain to check the time",
+    "inside a brass diving bell resting on the sea floor — winds a small clockwork device with a brass wind-up key",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — dropping into a curtain-call curtsy",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a Victorian opera hall seen from the conductor's podium — crouching down low",
+    "a forest trail junction with a wooden marker — raises a folding wooden bellows camera to her eye to take a photo",
+    "the front seat on the top deck of a red double-decker bus — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night_out",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_leopard_satin_set",
+   "gsitu": "free",
+   "recent": [
+    "a vaulted tournament hall with a polished wooden floor — walking",
+    "the old food market hall under the railway viaducts by the river — standing",
+    "her sunlit living room with a soft sofa and a rug — lying on her left side",
+    "a leafy park path with benches — seated on a chair",
+    "an amusement-park snack street of striped stalls selling cotton candy — standing two rungs up a short step ladder set against the high shelves",
+    "a glass greenhouse full of plants with a wooden potting bench — standing",
+    "a glamping deck beside a lake — swimming freestyle at an easy pace",
+    "a cosy high-fantasy tower attic bedroom under a sloped timber ceiling — kneeling upright on a soft surface",
+    "the deck of a long — brings a painted enamel mug to her lips",
+    "an indoor lap pool with lane ropes — standing",
+    "inside a great clock tower — flips open a brass pocket watch on a chain to check the time",
+    "inside a brass diving bell resting on the sea floor — winds a small clockwork device with a brass wind-up key",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — dropping into a curtain-call curtsy",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a Victorian opera hall seen from the conductor's podium — crouching down low",
+    "a forest trail junction with a wooden marker — raises a folding wooden bellows camera to her eye to take a photo",
+    "the front seat on the top deck of a red double-decker bus — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_am",
+   "evkind": "prank",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   }
+  }
+ ]
+}
