@@ -3,14 +3,20 @@
   "runs": [
     {
       "execution": "city-towerbridge-steampunk-34abd7",
-      "status": "working",
+      "status": "complete",
       "date_kst": "2026-12-14",
       "date_utc": "2026-12-14",
       "key": "london-towerbridge_steampunk",
       "claimed_at": "2026-12-14T13:08:41.695Z",
-      "stage": "casual_generation",
+      "stage": "complete",
       "selected": 5,
-      "design": "gpt1"
+      "design": "gpt1",
+      "done_at": "2026-12-14T13:46:32.409Z",
+      "done_by": "city-towerbridge-steampunk-34abd7",
+      "registered_world": 1,
+      "registered_casuals": 11,
+      "registration_run": 49300249158,
+      "registration_conclusion": "success"
     }
   ]
 }
