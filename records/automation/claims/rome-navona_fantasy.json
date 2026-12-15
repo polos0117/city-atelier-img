@@ -1,8 +1,42 @@
 {
+  "key": "rome-navona_fantasy",
   "card": "rome-navona",
   "world": "fantasy",
-  "status": "working",
+  "status": "complete",
   "execution": "navona-fantasy-686f",
   "created": "2026-12-16",
-  "note": "세계컷 여섯 장 생성 후 사용자 선택 대기"
+  "note": "선택 6번; 세계컷 1장 + 일상컷 11장; 썸네일과 도감 자동 등록 검증 완료",
+  "runs": [
+    {
+      "key": "rome-navona_fantasy",
+      "execution": "navona-fantasy-686f",
+      "status": "complete",
+      "claimed_at": "2026-12-16T06:25:00Z",
+      "date_kst": "2026-12-16",
+      "missing": [
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
+        "rome-navona_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp"
+      ],
+      "done_at": "2026-12-15T23:22:47.966Z",
+      "done_by": "navona-fantasy-686f"
+    }
+  ],
+  "verification": {
+    "world": 1,
+    "casual": 11,
+    "thumbnails": 12,
+    "code_commit": "a1c05f97f265a8ccccd9441df5957876c7eaf545",
+    "image_commit": "8ba84840dcfa579baa143c8c26938266b48048e7",
+    "records_commit": "b503d35578101a535e72034dd5db5f007ab2bb79"
+  }
 }
