@@ -21,13 +21,24 @@
   {
    "key": "rome-colosseum_steampunk",
    "execution": "colosseum-steampunk-632937",
-   "status": "working",
+   "status": "done",
    "claimed_at": "2026-12-15T10:39:30.268Z",
    "date_kst": "2026-12-15",
    "date_utc": "2026-12-15",
-   "stage": "casual_planning",
+   "stage": "complete",
    "selected_number": 1,
-   "design": "ours1"
+   "design": "ours1",
+   "done_at": "2026-12-15T11:20:35.986Z",
+   "done_by": "colosseum-steampunk-632937",
+   "images_commit": "c1c758ccec17a60cf2dc75cb34af33800b7d9cb5",
+   "records_commit": "b242227a4d97190d709359441d1c0265a36e4ba1",
+   "registry_commit": "fd04203e6a0d8632035dec33a59fe2f50298ac3b",
+   "registered": {
+    "world": 1,
+    "casual": 11
+   },
+   "thumbnail_workflow": 49527640243,
+   "registry_workflow": 49527775401
   }
  ]
 }
