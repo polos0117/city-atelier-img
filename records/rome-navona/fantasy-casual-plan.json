@@ -1,0 +1,591 @@
+{
+ "card": "rome-navona",
+ "world": "fantasy",
+ "seed": 26121606,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:rome_trevi_coin · lingerie · swimwear · roleplay · cosplay:genshin_impact/Mualani/sheer_robe · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "rome_trevi_coin",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "visual_kei",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wdet": true,
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "round_glasses"
+   },
+   "event": "hide_behind.book",
+   "time": "commute_pm",
+   "light": "back",
+   "season": "spring",
+   "cityWeather": "shower",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "spirit_spring",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_spring",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "lg_highneck_bodysuit",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "time": "midday",
+   "light": "side",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.face.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "큰소리 웃음 · 눈썹 떨림",
+    "en": "she puts on a big confident grin while one eyebrow twitches nervously",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "spa_lounge",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "behind_head",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "camera",
+   "item": "oring_bikini",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "shell_necklace"
+   },
+   "time": "past_midnight",
+   "hair": "tied",
+   "light": "low_warm",
+   "season": "summer",
+   "turn": "front",
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "night_karaoke",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_rear",
+   "use": "",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "natural",
+   "left": "down",
+   "legs": "stand_relaxed",
+   "gaze": "down",
+   "item": "rp_race_model_corset",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {},
+   "time": "night_out",
+   "hair": "braid",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "winter",
+   "moment": "confetti",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "home_living",
+   "ofam": "game_cosplay",
+   "item": "gc_sheer_robe__lg_feather_robe",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_work",
+   "use": "cup_wrap",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "genshin_impact",
+    "character": "Mualani",
+    "cut": "sheer_robe",
+    "round": 1,
+    "outfit": {
+     "key": "gc_sheer_robe__lg_feather_robe",
+     "design": "cosplay.sheer_robe.lg_feather_robe",
+     "ko": "깃털 트림 숏 로브 + 새틴 세트",
+     "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_feather_robe"
+     }
+    }
+   },
+   "time": "dawn",
+   "light": "two_tone",
+   "depth": "layered",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_gym",
+   "ofam": "active",
+   "item": "boxing_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "box_jab_3q",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "sport": true,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "oversized_cropped",
+    "layer": "waist_tied",
+    "acc": "hair_ribbon"
+   },
+   "event": "fam_ac_towel_rest",
+   "time": "commute_am",
+   "hair": "messy_bun",
+   "light": "top",
+   "spot": "right_third",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "mischievous.gap.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 들킨 얼굴",
+    "en": "for once she is the one caught out: her shoulders hunched, her eyes wide and guilty",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "rome_espresso_bar",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "y2k_lowrise",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wdet": true,
+   "color": "vivid",
+   "shade": "kelly",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "layer": "vest",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "event": "c_rome_standing_espresso",
+   "time": "dawn",
+   "depth": "deep",
+   "season": "winter",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "다 계획이었다는 듯 가슴 폄",
+    "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "evening_gala",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback_full",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "hip",
+   "left": "down",
+   "legs": "pinup_knee",
+   "gaze": "camera",
+   "item": "greek_chiton",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "white_red",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "season": "autumn",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "travel_lookout",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "up",
+   "item": "sw_techwear_shell",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "stripe"
+   },
+   "situ": "strap",
+   "time": "commute_pm",
+   "hair": "one_side",
+   "light": "dappled",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "summer",
+   "cityWeather": "dry_heat",
+   "turn": "front",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an art or pottery studio of easels — standing",
+    "a nightclub with a dance floor under moving coloured lights and a velvet-rope queue at its door — holds a gold scallop-shell chalice brimming in both hands in front of her",
+    "a small balcony with potted plants — holds a gold scallop-shell chalice brimming at chest height",
+    "a themed costume event venue with props and a photo wall — standing",
+    "a modern glass-walled office at dusk — sketches in a sketchbook and pencil",
+    "a domed marble hammam with warm stone slabs and brass bowls — standing",
+    "her bedroom — holds a folded cleaning cloth at chest height",
+    "a gelato shop counter of heaped tubs on a warm evening — standing",
+    "tossing a coin over her shoulder into a great baroque fountain — standing",
+    "a clear spring glowing with soft blue light in a mossy grotto — perched on a ledge or edge",
+    "a quiet spa lounge of robes — reclining on her back",
+    "a private karaoke room with spinning coloured lights — standing at a work surface",
+    "her living room with a deep sofa — holds a pewter cup in both hands",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "standing at the counter of a neighbourhood coffee bar for a quick morning espresso — standing",
+    "a candlelit gala dinner hall — standing with her back gently arched and her weight shifted onto one hip",
+    "a hilltop lookout over a wide valley — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "midday",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "oring_bikini",
+   "gsitu": "free",
+   "recent": [
+    "an art or pottery studio of easels — standing",
+    "a nightclub with a dance floor under moving coloured lights and a velvet-rope queue at its door — holds a gold scallop-shell chalice brimming in both hands in front of her",
+    "a small balcony with potted plants — holds a gold scallop-shell chalice brimming at chest height",
+    "a themed costume event venue with props and a photo wall — standing",
+    "a modern glass-walled office at dusk — sketches in a sketchbook and pencil",
+    "a domed marble hammam with warm stone slabs and brass bowls — standing",
+    "her bedroom — holds a folded cleaning cloth at chest height",
+    "a gelato shop counter of heaped tubs on a warm evening — standing",
+    "tossing a coin over her shoulder into a great baroque fountain — standing",
+    "a clear spring glowing with soft blue light in a mossy grotto — perched on a ledge or edge",
+    "a quiet spa lounge of robes — reclining on her back",
+    "a private karaoke room with spinning coloured lights — standing at a work surface",
+    "her living room with a deep sofa — holds a pewter cup in both hands",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "standing at the counter of a neighbourhood coffee bar for a quick morning espresso — standing",
+    "a candlelit gala dinner hall — standing with her back gently arched and her weight shifted onto one hip",
+    "a hilltop lookout over a wide valley — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_am",
+   "evkind": "rush",
+   "temper": {
+    "base": "mischievous",
+    "second": "bravado"
+   }
+  }
+ ]
+}
