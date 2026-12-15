@@ -1,0 +1,585 @@
+{
+ "card": "rome-navona",
+ "world": "cyberpunk",
+ "seed": 377620576,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:rome_borghese_park · lingerie · swimwear · roleplay · cosplay:demon_slayer/Daki/bunny · situ:waist_tied · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "usage/records"
+  ],
+  "pending": {
+   "roots": [
+    "../c494dddf6ddb/navona-steampunk-casual-pack"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "rome_borghese_park",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_leopard_bodycon",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "vinyl",
+    "fit": "tailored"
+   },
+   "event": "c_rome_fountain_jet",
+   "time": "midday",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "fiery.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "확 쏠림 · 어깨 내지름",
+    "en": "she has jolted forward toward it, her shoulders thrust ahead and her neck craned",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "dive_den",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "screen_left",
+   "item": "lg_bralette_bloomers",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": "gpt",
+   "time": "night_out",
+   "hair": "one_side",
+   "light": "low_warm",
+   "spot": "low_small",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "fiery.gap.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 수줍게 볼 붉음",
+    "en": "for once she is soft and shy, her shoulders dropped and her cheeks pink",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sup_cove",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "float_back_full",
+   "use": "",
+   "posture": "float_back",
+   "support": "water",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_drape_grecian",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "sheer_robe",
+    "acc": "straw_hat"
+   },
+   "time": "commute_am",
+   "light": "dappled",
+   "season": "summer",
+   "cityWeather": "dry_heat",
+   "turn": "front",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "orbit_elevator_car",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cabin_crew_retro_jumpsuit",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {},
+   "event": "yarn_tangle",
+   "time": "past_midnight",
+   "hair": "tucked",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "game_cosplay",
+   "item": "gc_bunny__backless_bunny",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "hip",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "demon_slayer",
+    "character": "Daki",
+    "cut": "bunny",
+    "round": 1,
+    "outfit": {
+     "key": "gc_bunny__backless_bunny",
+     "design": "cosplay.bunny.backless_bunny",
+     "ko": "오픈백 바니",
+     "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "legwear",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "time": "night_out",
+   "light": "top",
+   "season": "autumn",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "rome_gelato_stroll",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hang_line",
+   "use": "box_shelf",
+   "kind": "both",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "skater",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "jet",
+   "ostyle": {
+    "material": "leather",
+    "wear": "layer_peek",
+    "fit": "oversized",
+    "acc": "newsboy_cap",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "situ": "waist_tied",
+   "time": "commute_pm",
+   "light": "two_tone",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "zipline",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_vsign",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_down_jacket",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "denier": "d80",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "bucket_hat",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "event": "wear_pad_zip_nose",
+   "time": "dawn",
+   "light": "side",
+   "season": "spring",
+   "cityWeather": "shower",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "fiery.any.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 쳐들고 어깨 딱 · 이",
+    "en": "she has jerked her chin up and squared her shoulders hard, her whole upper body rigid and her teeth bared",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "skate_park",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_track_jacket",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "navy_white",
+   "ostyle": {
+    "wear": "half_tuck",
+    "acc": "baseball_cap",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "time": "midday",
+   "light": "back",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "sports_track",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ac_dance_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": "gpt",
+   "wdet": true,
+   "denier": "d60",
+   "ostyle": {
+    "material": "matte_tech",
+    "layer": "waist_tied",
+    "acc": "hair_ribbon"
+   },
+   "time": "past_midnight",
+   "season": "winter",
+   "turn": "right",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "fiery.camera.4+nimble.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림 · 손등 위로 동전 굴림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over; her right hand spins a small coin across her knuckles",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an amusement-park parade street lined with spectators — standing",
+    "a run or a bike ride down the Hauptallee — lying on her front",
+    "a summer evening at an open-air beach bar on the bank of the Danube Canal — sitting on the ground",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — brings a thick pressed-glass tumbler to her lips",
+    "a pneumatic-tube post room — flips open a brass pocket watch on a chain to check the time",
+    "a backstage dressing room with a bulb-lit mirror — standing",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing and leaning her upper body forward toward the camera from the hips",
+    "a walk through the gardens of Schönbrunn Palace — standing",
+    "a stroll by the little lake of a great park of stone pines — tips up the front brim of a wide-brimmed sun hat of glossy woven fibre-optic straw",
+    "a dim neural-dive den — lying on her front",
+    "a glassy turquoise cove in the morning — floating on her back in calm water",
+    "a passenger car climbing the city's orbital elevator — standing",
+    "a PC-bang gaming booth — standing with her back gently arched and her weight shifted onto one hip",
+    "a gelato shop counter of heaped tubs on a warm evening — lifts a small storage box onto the shelf above her",
+    "a glowing cable line across a gorge between towers — seated in the flight harness high above the ground",
+    "a skate plaza of glowing ramps between glass towers where anti-gravity boards hover above the deck — hopping over a rain puddle mid-stride",
+    "a running track with lane lines and a grandstand — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_pm",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_cabin_crew_retro_jumpsuit",
+   "gsitu": "free",
+   "recent": [
+    "an amusement-park parade street lined with spectators — standing",
+    "a run or a bike ride down the Hauptallee — lying on her front",
+    "a summer evening at an open-air beach bar on the bank of the Danube Canal — sitting on the ground",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — brings a thick pressed-glass tumbler to her lips",
+    "a pneumatic-tube post room — flips open a brass pocket watch on a chain to check the time",
+    "a backstage dressing room with a bulb-lit mirror — standing",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — standing and leaning her upper body forward toward the camera from the hips",
+    "a walk through the gardens of Schönbrunn Palace — standing",
+    "a stroll by the little lake of a great park of stone pines — tips up the front brim of a wide-brimmed sun hat of glossy woven fibre-optic straw",
+    "a dim neural-dive den — lying on her front",
+    "a glassy turquoise cove in the morning — floating on her back in calm water",
+    "a passenger car climbing the city's orbital elevator — standing",
+    "a PC-bang gaming booth — standing with her back gently arched and her weight shifted onto one hip",
+    "a gelato shop counter of heaped tubs on a warm evening — lifts a small storage box onto the shelf above her",
+    "a glowing cable line across a gorge between towers — seated in the flight harness high above the ground",
+    "a skate plaza of glowing ramps between glass towers where anti-gravity boards hover above the deck — hopping over a rain puddle mid-stride",
+    "a running track with lane lines and a grandstand — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "fiery",
+    "second": "nimble"
+   }
+  }
+ ]
+}
