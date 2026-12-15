@@ -1,0 +1,218 @@
+{
+ "atelier": "city",
+ "card": "rome-colosseum",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "rome-colosseum_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "esports_arena",
+  "ofam": "game_cosplay",
+  "item": "gc_corset__front_lace_corset",
+  "posture": "stair_down",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "summer",
+  "cosplay": {
+   "source": "game",
+   "game": "wuthering_waves",
+   "character": "Zhezhi",
+   "cut": "corset",
+   "round": 1,
+   "outfit": {
+    "key": "gc_corset__front_lace_corset",
+    "design": "cosplay.corset.front_lace_corset",
+    "ko": "앞 끈 코르셋 + 플레어 미니",
+    "en": "a front-lacing corset bustier with a sweetheart neckline and a short flared skirt",
+    "features": [
+     "allure",
+     "cleavage",
+     "heels"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "front_lace_corset"
+    }
+   }
+  },
+  "expr": "wistful",
+  "preset": "stair_down_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "calm.stranger.2+tidy.accent",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개만 돌려 소란을 봄 · 옷 주름 펴기",
+   "en": "she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried; her left hand smooths a crease out of her clothes",
+   "expr": "pensive"
+  }
+ },
+ "file": "rome-colosseum_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Italian woman — the personification of Rome — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Rome as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Rome with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an esports arena — a stage of gaming booths under a giant LED screen, neon stage lights sweeping over the packed seats\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Zhezhi from Wuthering Waves, reinterpreted as a front-lacing corset bustier with a sweetheart neckline and a short flared skirt; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Zhezhi's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking down the stairs one step at a time, her front foot reaching for the next step.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried; her left hand smooths a crease out of her clothes. Each arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-15",
+ "record": "records/rome-colosseum/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "rome-colosseum",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "rome-colosseum": {
+    "era": "now",
+    "place": "esports_arena",
+    "ofam": "game_cosplay",
+    "item": "gc_corset__front_lace_corset",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stair_down_env",
+    "use": "",
+    "posture": "stair_down",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "legs": "",
+    "gaze": "down",
+    "expr": "wistful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "source": "game",
+     "game": "wuthering_waves",
+     "character": "Zhezhi",
+     "cut": "corset",
+     "round": 1,
+     "outfit": {
+      "key": "gc_corset__front_lace_corset",
+      "design": "cosplay.corset.front_lace_corset",
+      "ko": "앞 끈 코르셋 + 플레어 미니",
+      "en": "a front-lacing corset bustier with a sweetheart neckline and a short flared skirt",
+      "features": [
+       "allure",
+       "cleavage",
+       "heels"
+      ],
+      "kind": "variation",
+      "ref": {
+       "family": "lingerie",
+       "item": "front_lace_corset"
+      }
+     }
+    },
+    "time": "past_midnight",
+    "season": "summer",
+    "turn": "right",
+    "temper": {
+     "base": "calm",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "calm.stranger.2+tidy.accent",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "고개만 돌려 소란을 봄 · 옷 주름 펴기",
+     "en": "she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried; her left hand smooths a crease out of her clothes",
+     "expr": "pensive"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "f9ea26d6849ed30da4682c7f930142a7366adf9ca75d6395826b6372b1f04026",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "30030e7763e6d058a8f383b37ad9673a7a99bc5f825214769f2ba59223a4be48",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "submitted_prompt": "Use the attached image as the reference: the same adult Italian woman — the personification of Rome — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Rome as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Rome with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an esports arena — a stage of gaming booths under a giant LED screen, neon stage lights sweeping over the packed seats\nSeason: high summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Zhezhi from Wuthering Waves, reinterpreted as a front-lacing corset bustier with a sweetheart neckline and a short flared skirt; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Zhezhi's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking down the stairs one step at a time, her front foot reaching for the next step.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried; her left hand smooths a crease out of her clothes. Each arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "note": "Original PNG kept in Library checkpoint; repository stores WebP only.",
+  "cosplay": {
+   "source": "game",
+   "game": "wuthering_waves",
+   "character": "Zhezhi",
+   "cut": "corset",
+   "round": 1,
+   "outfit": {
+    "key": "gc_corset__front_lace_corset",
+    "design": "cosplay.corset.front_lace_corset",
+    "ko": "앞 끈 코르셋 + 플레어 미니",
+    "en": "a front-lacing corset bustier with a sweetheart neckline and a short flared skirt",
+    "features": [
+     "allure",
+     "cleavage",
+     "heels"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "front_lace_corset"
+    }
+   }
+  }
+ },
+ "execution": "city-colosseum-cyberpunk-e674",
+ "imported": "2026-12-15",
+ "acceptance": "User authorized publish after selection 4.",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "30030e7763e6d058a8f383b37ad9673a7a99bc5f825214769f2ba59223a4be48",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Cosplay corset and flared skirt on arena stairs; hands and both feet visible.",
+   "Main face and hair retained, no crown or world weapon.",
+   "Expected aspect ratio; single adult woman in focus, no visible logo or watermark.",
+   "Polished render-like skin finish rather than strong 2D brushwork."
+  ],
+  "cause": ""
+ }
+}

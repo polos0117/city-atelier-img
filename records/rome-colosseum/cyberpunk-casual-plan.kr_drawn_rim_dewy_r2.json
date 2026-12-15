@@ -1,0 +1,588 @@
+{
+ "card": "rome-colosseum",
+ "world": "cyberpunk",
+ "seed": 6741215,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:rome_scooter_lane · lingerie · swimwear · roleplay · cosplay:wuthering_waves/Zhezhi/corset · situ:sheer_light · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/2e59ba6568a6/city-atelier-img,/workspace/scratch/e67432f1b439/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "../2e59ba6568a6/city-atelier-img/records",
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "rome_scooter_lane",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_square_neck",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "w_iridescent",
+    "layer": "cardigan",
+    "acc": "clear_glasses"
+   },
+   "event": "c_rome_sheet_gust",
+   "time": "commute_pm",
+   "light": "dappled",
+   "season": "winter",
+   "cityWeather": "rare_snow",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "calm.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 어깨 수평",
+    "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "cyber_clinic",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_sheer_organza",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "event": "qt_whisper",
+   "time": "dawn",
+   "depth": "flat",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "orbit_berth",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_sleep_wide",
+   "use": "",
+   "posture": "zg_sleep",
+   "support": "zero_g",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_hw_chain",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "layer": "sheer_robe"
+   },
+   "hair": "one_side",
+   "light": "low_warm",
+   "season": "summer",
+   "turn": "front",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "sky_dome",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "rp_mechanic_jumpsuit_crop_set",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "hot_pink",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "commute_am",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "spring",
+   "moment": "drone_light"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "item": "gc_corset__front_lace_corset",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "wuthering_waves",
+    "character": "Zhezhi",
+    "cut": "corset",
+    "round": 1,
+    "outfit": {
+     "key": "gc_corset__front_lace_corset",
+     "design": "cosplay.corset.front_lace_corset",
+     "ko": "앞 끈 코르셋 + 플레어 미니",
+     "en": "a front-lacing corset bustier with a sweetheart neckline and a short flared skirt",
+     "features": [
+      "allure",
+      "cleavage",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "front_lace_corset"
+     }
+    }
+   },
+   "time": "past_midnight",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "calm.stranger.2+tidy.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개만 돌려 소란을 봄 · 옷 주름 펴기",
+    "en": "she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried; her left hand smooths a crease out of her clothes",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "weight_room",
+   "ofam": "active",
+   "item": "sports_bra_leggings",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lift_curl_3q",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "sport": true,
+   "color": "tonal",
+   "shade": "tonal_purple",
+   "ostyle": {
+    "layer": "waist_tied",
+    "pattern": "plain"
+   },
+   "event": "sp_lift_stuck",
+   "time": "midday",
+   "hair": "down",
+   "light": "top",
+   "spot": "left_third",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "orbit_lounge",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_window",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wall_palm",
+   "left": "natural",
+   "legs": "float_drift",
+   "gaze": "window",
+   "item": "peplos_mini",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "two_tone",
+   "season": "winter",
+   "turn": "left",
+   "moment": "zg_hair",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "calm.face.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 한 번 · 눈썹 평평",
+    "en": "she lets out one slow breath through her nose, her brows smooth and her head held level",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "car_seat",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "cs_jazz_leotard_cape_layer",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "placement": "piping"
+   },
+   "situ": "sheer_light",
+   "time": "dawn",
+   "depth": "layered",
+   "view": "glass",
+   "season": "spring",
+   "light": "back",
+   "turn": "right",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "home_veranda",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_low_squat",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "low_shelf",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "item": "slit_wedding",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "pine",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "commute_am",
+   "hair": "hairband",
+   "light": "dappled",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an evening meal at the outdoor tables of a family trattoria in a narrow cobbled lane — standing",
+    "the grand lobby and staircase of an opera house — standing",
+    "a stroll by the little lake of a great park of stone pines — standing",
+    "an alchemist's potion workshop — standing",
+    "a themed costume event venue with props and a photo wall — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "a maintenance shed with a long workbench — standing",
+    "a summer day on the city's own sandy beach by the sea — lying on her left side",
+    "a bright bathroom with a mirror — perched on a ledge or edge",
+    "a narrow cobbled lane — standing",
+    "a cramped cyber-clinic — standing and leaning her upper body forward toward the camera from the hips",
+    "a narrow capsule berth at the orbital elevator's top station — asleep upright inside a sleeping bag strapped to the padded wall",
+    "a park under a giant dome whose ceiling shows a projected blue sky — sitting on the ground",
+    "an esports arena — walking down the stairs one step at a time",
+    "a neon gym floor — standing at the mirror curling a dumbbell",
+    "a weightless lounge at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "a sunny enclosed veranda with drying racks overhead — crouching down low"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "night_out",
+   "evkind": "festival",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_sheer_organza",
+   "gsitu": "free",
+   "recent": [
+    "an evening meal at the outdoor tables of a family trattoria in a narrow cobbled lane — standing",
+    "the grand lobby and staircase of an opera house — standing",
+    "a stroll by the little lake of a great park of stone pines — standing",
+    "an alchemist's potion workshop — standing",
+    "a themed costume event venue with props and a photo wall — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "a maintenance shed with a long workbench — standing",
+    "a summer day on the city's own sandy beach by the sea — lying on her left side",
+    "a bright bathroom with a mirror — perched on a ledge or edge",
+    "a narrow cobbled lane — standing",
+    "a cramped cyber-clinic — standing and leaning her upper body forward toward the camera from the hips",
+    "a narrow capsule berth at the orbital elevator's top station — asleep upright inside a sleeping bag strapped to the padded wall",
+    "a park under a giant dome whose ceiling shows a projected blue sky — sitting on the ground",
+    "an esports arena — walking down the stairs one step at a time",
+    "a neon gym floor — standing at the mirror curling a dumbbell",
+    "a weightless lounge at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "a sunny enclosed veranda with drying racks overhead — crouching down low"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   }
+  }
+ ]
+}
