@@ -1,0 +1,589 @@
+{
+ "card": "rome-spanishsteps",
+ "world": "fantasy",
+ "seed": 337749785,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:rome_espresso_bar · lingerie · swimwear · roleplay · cosplay:genshin_impact/Timaeus/cutout_dress · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/19393c69bd36/usage",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "rome_espresso_bar",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_square_neck",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "knit",
+    "acc": "hair_clip"
+   },
+   "event": "sneak_bite",
+   "time": "commute_am",
+   "light": "dappled",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "shy.ev.prank",
+    "sit": "ev.prank",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 숙이고 시치미 · 들킬까 조마조마",
+    "en": "she has ducked her head with her shoulders drawn up, clearly in on it and trying hard not to give herself away",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "magic_library",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "backrest_both",
+   "left": "backrest_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_out_blazer",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "dawn",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "glass",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "cheerful.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "water_indoor_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_low",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "edge_brace",
+   "left": "natural",
+   "legs": "dangle",
+   "gaze": "camera",
+   "item": "sw_couture_crystal",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "fit": "high_waist"
+   },
+   "time": "commute_pm",
+   "light": "two_tone",
+   "spot": "left_third",
+   "season": "autumn",
+   "turn": "left",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "shy.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨로 얼굴 반 가리고 눈만",
+    "en": "she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_noodle_stall",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_lifeguard_event_cape_layer",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "wear_guard_whistle",
+   "time": "past_midnight",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "cinema_lobby",
+   "ofam": "game_cosplay",
+   "item": "gc_cutout_dress__cutout_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "genshin_impact",
+    "character": "Timaeus",
+    "cut": "cutout_dress",
+    "round": 1,
+    "outfit": {
+     "key": "gc_cutout_dress__cutout_mini",
+     "design": "evening.cutout_mini",
+     "ko": "컷아웃 미니",
+     "en": "a cut-out mini dress",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cutout_mini"
+     }
+    }
+   },
+   "event": "stopped_working.phone",
+   "time": "midday",
+   "light": "top",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "rome_trastevere_laundry",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "bralette_cardigan",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "navy_yellow",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "oversized",
+    "acc": "hair_ribbon",
+    "placement": "tonal_layers"
+   },
+   "event": "c_rome_sheet_gust",
+   "time": "midday",
+   "spot": "right_third",
+   "season": "summer",
+   "cityWeather": "dry_heat",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "drying_terrace",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_rear",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "down",
+   "item": "pt_snake_leather_mini",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d80",
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "shoulders_draped",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "season": "spring",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "rome_ostia_beach",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "item": "sundress_backless",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "material": "w_handspun",
+    "layer": "shawl",
+    "acc": "hat_on_back"
+   },
+   "time": "commute_pm",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "right",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "lodge_terrace",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "cs_star_goddess_leotard",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "ostyle": {
+    "placement": "contrast_trim"
+   },
+   "situ": "strap",
+   "time": "commute_am",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "winter",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a rocky coast path with tide pools — strums a small brass-fitted four-string guitar held against her chest",
+    "hanging washing on a line strung above a narrow cobbled lane of old ochre houses — standing at a waist-high railing or sill",
+    "a cedar-wood tub by the window of a mountain inn — chest-deep in the water",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing at a work surface",
+    "a self-service car wash bay — standing",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — caught at the top of a joyful jump",
+    "inside a brass diving bell resting on the sea floor — holds a painted enamel mug at chest height",
+    "standing at the counter of a neighbourhood coffee bar for a quick morning espresso — standing",
+    "a towering magic library where books drift slowly through the air between tall shelves — sitting astride a chair turned backwards",
+    "an indoor lap pool with lane ropes — perched on a ledge or edge",
+    "a street food stall at night under a tarp — caught at the top of a joyful jump",
+    "a cinema lobby with a popcorn counter — unfolds a folded hand-painted festival leaflet",
+    "hanging washing on a line strung above a narrow cobbled lane of old ochre houses — standing two rungs up a short step ladder set against the high shelves",
+    "a rooftop drying terrace with laundry lines overhead — standing close to a high shelf or line",
+    "a summer day on the city's own sandy beach by the sea — swimming freestyle at an easy pace",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_lifeguard_event_cape_layer",
+   "gsitu": "free",
+   "recent": [
+    "a rocky coast path with tide pools — strums a small brass-fitted four-string guitar held against her chest",
+    "hanging washing on a line strung above a narrow cobbled lane of old ochre houses — standing at a waist-high railing or sill",
+    "a cedar-wood tub by the window of a mountain inn — chest-deep in the water",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing at a work surface",
+    "a self-service car wash bay — standing",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — caught at the top of a joyful jump",
+    "inside a brass diving bell resting on the sea floor — holds a painted enamel mug at chest height",
+    "standing at the counter of a neighbourhood coffee bar for a quick morning espresso — standing",
+    "a towering magic library where books drift slowly through the air between tall shelves — sitting astride a chair turned backwards",
+    "an indoor lap pool with lane ropes — perched on a ledge or edge",
+    "a street food stall at night under a tarp — caught at the top of a joyful jump",
+    "a cinema lobby with a popcorn counter — unfolds a folded hand-painted festival leaflet",
+    "hanging washing on a line strung above a narrow cobbled lane of old ochre houses — standing two rungs up a short step ladder set against the high shelves",
+    "a rooftop drying terrace with laundry lines overhead — standing close to a high shelf or line",
+    "a summer day on the city's own sandy beach by the sea — swimming freestyle at an easy pace",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "night_out",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "cheerful",
+    "second": "shy"
+   }
+  }
+ ]
+}
