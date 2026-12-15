@@ -1,0 +1,589 @@
+{
+ "card": "rome-spanishsteps",
+ "world": "steampunk",
+ "seed": 338645557,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:rome_espresso_bar · lingerie · swimwear · roleplay · cosplay:final_fantasy_7/Tifa Lockhart/mini_dress · situ:sweat · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/e67432f1b439/city-atelier-img,/workspace/scratch/19393c69bd36/city-atelier-img-3,city-atelier-img,city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../e67432f1b439/city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "rome_espresso_bar",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_fix",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "apron_knit_dress",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": "gpt",
+   "wdet": true,
+   "denier": "d80",
+   "ostyle": {},
+   "event": "race_late.water_gun",
+   "time": "commute_am",
+   "hair": "down",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "clock_gears",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_harness_garter",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "bangles"
+   },
+   "time": "past_midnight",
+   "hair": "messy_bun",
+   "season": "winter",
+   "turn": "right",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.camera.3+caring.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음 · 손수건 내밂",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed; her left hand holds out a spare handkerchief, offering it",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "spa_onsen",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_resort_shirtdress",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "time": "midday",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "autumn",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "inventor_lab",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "watch_open",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "rp_cabaret_dancer_leotard",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wdet": true,
+   "color": "earth",
+   "shade": "burgundy",
+   "denier": "d40",
+   "time": "dawn",
+   "light": "two_tone",
+   "depth": "layered",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_dance",
+   "ofam": "game_cosplay",
+   "item": "gc_mini_dress__cocktail_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stride_prop",
+   "use": "camera_carry",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "final_fantasy_7",
+    "character": "Tifa Lockhart",
+    "cut": "mini_dress",
+    "round": 1,
+    "outfit": {
+     "key": "gc_mini_dress__cocktail_mini",
+     "design": "evening.cocktail_mini",
+     "ko": "칵테일 미니",
+     "en": "a structured cocktail mini dress with heels",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cocktail_mini"
+     }
+    }
+   },
+   "situ": "sweat",
+   "time": "night_out",
+   "light": "top",
+   "spot": "right_third",
+   "depth": "flat",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "evening_hotel",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "book_hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "pt_tuxedo_mini",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "choc_pink",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "hair_clip"
+   },
+   "time": "commute_pm",
+   "light": "dappled",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.familiar.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 둥글게 숙여 감쌈",
+    "en": "she bends tenderly over her own things, her shoulders rounded and her head tilted close to them",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "rome_trattoria_night",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cocktail_mini",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "wear": "belted",
+    "fit": "tailored",
+    "acc": "wide_hat"
+   },
+   "event": "c_rome_second_helping",
+   "time": "commute_pm",
+   "hair": "hat",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "saddle_sit",
+   "use": "",
+   "posture": "ride_seat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "handle_both",
+   "left": "handle_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "one_shoulder_goddess",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "sunflower",
+   "denier": "d60",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "past_midnight",
+   "spot": "left_third",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "rome_tiber_walk",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "swing_dress",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wdet": true,
+   "color": "pattern",
+   "shade": "polka",
+   "ostyle": {
+    "material": "tweed",
+    "wear": "off_shoulder",
+    "pattern": "stripe"
+   },
+   "event": "blossom_branch",
+   "time": "midday",
+   "light": "back",
+   "depth": "flat",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.face.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "다정한 작은 웃음",
+    "en": "a tender little smile softens her whole face, her brows lifted kindly and her head inclined",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a rocky coast path with tide pools — strums a small brass-fitted four-string guitar held against her chest",
+    "hanging washing on a line strung above a narrow cobbled lane of old ochre houses — standing at a waist-high railing or sill",
+    "a cedar-wood tub by the window of a mountain inn — chest-deep in the water",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing at a work surface",
+    "a self-service car wash bay — standing",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — caught at the top of a joyful jump",
+    "inside a brass diving bell resting on the sea floor — holds a painted enamel mug at chest height",
+    "standing at the counter of a neighbourhood coffee bar for a quick morning espresso — pours tea from a small teapot into a cup on the table",
+    "inside a great clock tower — standing at a waist-high railing or sill",
+    "an open-air hot spring among steaming rocks — seated sideways on a stool or bench",
+    "an inventor's workshop — flips open a brass pocket watch on a chain to check the time",
+    "a lit dance stage or milonga floor — carries a folding wooden bellows camera by its grip at her side",
+    "a hotel suite with a city view and an open suitcase — holds a cloth-bound book with brass corner guards closed against her chest",
+    "an evening meal at the outdoor tables of a family trattoria in a narrow cobbled lane — caught at the top of a joyful jump",
+    "a riverside cycle path with a parked bicycle — seated on the saddle of the parked bike",
+    "a walk along the low riverside path below high stone embankment walls — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_am",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_resort_shirtdress",
+   "gsitu": "free",
+   "recent": [
+    "a rocky coast path with tide pools — strums a small brass-fitted four-string guitar held against her chest",
+    "hanging washing on a line strung above a narrow cobbled lane of old ochre houses — standing at a waist-high railing or sill",
+    "a cedar-wood tub by the window of a mountain inn — chest-deep in the water",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing at a work surface",
+    "a self-service car wash bay — standing",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — caught at the top of a joyful jump",
+    "inside a brass diving bell resting on the sea floor — holds a painted enamel mug at chest height",
+    "standing at the counter of a neighbourhood coffee bar for a quick morning espresso — pours tea from a small teapot into a cup on the table",
+    "inside a great clock tower — standing at a waist-high railing or sill",
+    "an open-air hot spring among steaming rocks — seated sideways on a stool or bench",
+    "an inventor's workshop — flips open a brass pocket watch on a chain to check the time",
+    "a lit dance stage or milonga floor — carries a folding wooden bellows camera by its grip at her side",
+    "a hotel suite with a city view and an open suitcase — holds a cloth-bound book with brass corner guards closed against her chest",
+    "an evening meal at the outdoor tables of a family trattoria in a narrow cobbled lane — caught at the top of a joyful jump",
+    "a riverside cycle path with a parked bicycle — seated on the saddle of the parked bike",
+    "a walk along the low riverside path below high stone embankment walls — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night_out",
+   "evkind": "discovery",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  }
+ ]
+}
