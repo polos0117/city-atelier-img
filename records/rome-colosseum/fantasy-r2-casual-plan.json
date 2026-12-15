@@ -1,0 +1,595 @@
+{
+ "card": "rome-colosseum",
+ "world": "fantasy",
+ "seed": 330291455,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:rome_spanish_steps · lingerie · swimwear · roleplay · cosplay:dc_justice_league/Zatanna Zatara/bodysuit · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "rome_spanish_steps",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_lookback",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "biker",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wdet": true,
+   "color": "pop",
+   "shade": "ivory_teal",
+   "denier": "d60",
+   "ostyle": {
+    "wear": "collar_open",
+    "pattern": "check"
+   },
+   "event": "c_rome_gelato_slide",
+   "time": "midday",
+   "light": "back",
+   "spot": "left_third",
+   "season": "winter",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "다 계획이었다는 듯 가슴 폄",
+    "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "home_bath",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "velvet_set",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "layer": "sheer_robe"
+   },
+   "time": "commute_pm",
+   "light": "top",
+   "season": "summer",
+   "turn": "right",
+   "moment": "robe_pool",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "rome_ostia_beach",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_eye",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "floor_front",
+   "left": "head_rest",
+   "legs": "legs_bent_side",
+   "gaze": "camera",
+   "item": "sw_racer_crop_bikini",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "fit": "high_waist"
+   },
+   "time": "midday",
+   "hair": "one_side",
+   "light": "dappled",
+   "season": "summer",
+   "cityWeather": "dry_heat",
+   "turn": "front",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "maintenance_shed",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_idol_stage_cape_layer",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "event": "wear_stage_final_pose",
+   "time": "commute_am",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.face.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 똑바로",
+    "en": "her chin is up and her eyes are steady and direct, her shoulders squared, not a trace of hesitation",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_event",
+   "ofam": "game_cosplay",
+   "item": "gc_bodysuit__bodysuit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "camera_shoot",
+   "kind": "both",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "dc_justice_league",
+    "character": "Zatanna Zatara",
+    "cut": "bodysuit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_bodysuit__bodysuit",
+     "design": "lingerie.bodysuit",
+     "ko": "보디수트",
+     "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "bodysuit"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "past_midnight",
+   "light": "low_warm",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "potion_lab",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_hair",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "cs_flamenco_leotard",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "night_out",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.gap.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 움츠리고 수줍음",
+    "en": "for once she shrinks a little, her shoulders drawn in and her chin ducked, suddenly bashful",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "rome_borghese_park",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_high_prop",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "disco_halter",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "graphite",
+   "ostyle": {
+    "fit": "tailored",
+    "pattern": "paisley"
+   },
+   "event": "map_fork",
+   "time": "dawn",
+   "light": "back",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "evening_opera",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_fringe_dress",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "amethyst",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "acc": "choker"
+   },
+   "event": "qt_cold_cup_cheek",
+   "time": "commute_pm",
+   "hair": "hairband",
+   "light": "side",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "rome_trattoria_night",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lace_stool",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dongtan_turtleneck_pencil",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "stripe",
+   "denier": "d80",
+   "ostyle": {
+    "acc": "square_glasses",
+    "pattern": "plain",
+    "placement": "top_only"
+   },
+   "event": "spot_wave",
+   "time": "commute_pm",
+   "light": "dappled",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.face.1",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "큰소리 웃음 · 눈썹 떨림",
+    "en": "she puts on a big confident grin while one eyebrow twitches nervously",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a festival street of lanterns — holds a gold scallop-shell chalice brimming up beside her face",
+    "a riverside cycle path with a parked bicycle — standing",
+    "a glass greenhouse full of plants with a wooden potting bench — standing close to a high shelf or line",
+    "high above a green valley under a feather-silk glider canopy — seated in the flight harness high above the ground",
+    "a museum hands-on workshop table before opening — seated on a chair",
+    "a cinema lobby with a popcorn counter — pops a piece from a paper cone of honey-glazed popped corn into her mouth",
+    "a clear spring glowing with soft blue light in a mossy grotto — sitting on the ground",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — levitating cross-legged in calm meditation a little above the ground",
+    "sitting on a wide flight of old stone steps rising from a piazza to a twin-towered church — standing with one foot up on a step",
+    "a bright bathroom with a mirror — perched on a ledge or edge",
+    "a summer day on the city's own sandy beach by the sea — lying on her left side",
+    "a maintenance shed with a long workbench — standing",
+    "a themed costume event venue with props and a photo wall — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "an alchemist's potion workshop — standing",
+    "a stroll by the little lake of a great park of stone pines — holds a leather-bound book with gilt edges closed against her chest",
+    "the grand lobby and staircase of an opera house — holds a pewter cup in both hands",
+    "an evening meal at the outdoor tables of a family trattoria in a narrow cobbled lane — seated sideways on a stool or bench"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "past_midnight",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_idol_stage_cape_layer",
+   "gsitu": "free",
+   "recent": [
+    "a festival street of lanterns — holds a gold scallop-shell chalice brimming up beside her face",
+    "a riverside cycle path with a parked bicycle — standing",
+    "a glass greenhouse full of plants with a wooden potting bench — standing close to a high shelf or line",
+    "high above a green valley under a feather-silk glider canopy — seated in the flight harness high above the ground",
+    "a museum hands-on workshop table before opening — seated on a chair",
+    "a cinema lobby with a popcorn counter — pops a piece from a paper cone of honey-glazed popped corn into her mouth",
+    "a clear spring glowing with soft blue light in a mossy grotto — sitting on the ground",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — levitating cross-legged in calm meditation a little above the ground",
+    "sitting on a wide flight of old stone steps rising from a piazza to a twin-towered church — standing with one foot up on a step",
+    "a bright bathroom with a mirror — perched on a ledge or edge",
+    "a summer day on the city's own sandy beach by the sea — lying on her left side",
+    "a maintenance shed with a long workbench — standing",
+    "a themed costume event venue with props and a photo wall — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "an alchemist's potion workshop — standing",
+    "a stroll by the little lake of a great park of stone pines — holds a leather-bound book with gilt edges closed against her chest",
+    "the grand lobby and staircase of an opera house — holds a pewter cup in both hands",
+    "an evening meal at the outdoor tables of a family trattoria in a narrow cobbled lane — seated sideways on a stool or bench"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   }
+  }
+ ]
+}
