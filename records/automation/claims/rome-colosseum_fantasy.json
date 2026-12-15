@@ -27,19 +27,26 @@
   {
    "key": "rome-colosseum_fantasy",
    "execution": "colosseum-fantasy-563702",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-15T07:55:33.059Z",
    "date_kst": "2026-12-15",
    "date_utc": "2026-12-15",
    "style": "kr_drawn_rim_dewy_r2",
-   "phase": "world_registered",
+   "phase": "complete",
    "candidates": 6,
    "sheet_library_file_id": "libfile_fde3_f-2efc39b9c444819198bfd0b5f90eff00_98b1a6e2ce088191ba8bb0642c227ef6",
    "checkpoint_library_file_id": "libfile_fde3_f-945afc225bb081918884668800434888_98b1a6e2ce088191ba8bb0642c227ef6",
    "selected_candidate": 3,
    "design": "ours2",
    "world_image_repository": "city-atelier-img-3",
-   "world_commit": "a65a7483a27a0d3159125e24768066de68009daf"
+   "world_commit": "a65a7483a27a0d3159125e24768066de68009daf",
+   "done_at": "2026-12-15T10:55:45.563Z",
+   "done_by": "colosseum-fantasy-563702",
+   "casual_count": 11,
+   "casual_commit": "0474e4cebcf846e570ad264ccb1cd8ce200b4739",
+   "records_commit": "44320c71b6d427b8a34d4904b71c924e0fadef0f",
+   "registration_commit": "36e011230a173391a3bab8cb14c1282405937702",
+   "registration_run": 49523399346
   }
  ]
 }
