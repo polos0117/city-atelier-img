@@ -1,0 +1,596 @@
+{
+ "card": "rome-colosseum",
+ "world": "steampunk",
+ "seed": 632937,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:rome_rooftop_aperitivo · lingerie · swimwear · roleplay · cosplay:league_of_legends/Qiyana/leotard · situ:knot · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/563702032d80/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../563702032d80/city-atelier-img/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "rome_rooftop_aperitivo",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "nineties_slip",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "denier": "d80",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "tailored"
+   },
+   "event": "c_rome_gold_hush",
+   "time": "night_out",
+   "hair": "tucked",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "다 계획이었다는 듯 가슴 폄",
+    "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "diving_bell",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "cup_hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "at_prop",
+   "item": "lg_out_bustier_skirt",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "stockings_garter",
+    "acc": "hair_ribbon"
+   },
+   "light": "back",
+   "season": "summer",
+   "turn": "left",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "가슴 펴고 허세",
+    "en": "she puffs up her chest over her own things, chin high, trying to look far more confident than she feels",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "steam_balloon",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_squareneck_onepiece",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "straw_hat"
+   },
+   "time": "midday",
+   "depth": "deep",
+   "season": "spring",
+   "cityWeather": "shower",
+   "turn": "front",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "큰소리 웃음 · 눈썹 떨림",
+    "en": "she puts on a big confident grin while one eyebrow twitches nervously",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "car_wash",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_flight_attendant_sculpt",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wdet": true,
+   "color": "twotone",
+   "shade": "green_ivory",
+   "ostyle": {
+    "layer": "stockings_garter",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "event": "wear_uni_pen_ear",
+   "time": "dawn",
+   "spot": "right_third",
+   "season": "winter",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "item": "gc_leotard__dance_leotard",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_rear",
+   "use": "",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "natural",
+   "left": "down",
+   "legs": "stand_relaxed",
+   "gaze": "down",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "league_of_legends",
+    "character": "Qiyana",
+    "cut": "leotard",
+    "round": 1,
+    "outfit": {
+     "key": "gc_leotard__dance_leotard",
+     "design": "active.dance_leotard",
+     "ko": "레오타드 + 랩 스커트",
+     "en": "a leotard with a wrap skirt",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "dance_leotard"
+     }
+    }
+   },
+   "time": "commute_am",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "spring",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_gym",
+   "ofam": "active",
+   "item": "boxing_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "box_jab_3q",
+   "use": "",
+   "posture": "box_jab",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "sport": true,
+   "color": "neutral",
+   "shade": "soft_grey",
+   "ostyle": {
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "situ": "knot",
+   "time": "past_midnight",
+   "hair": "down",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "spa_cedar",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "towel_wrap",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "chocolate",
+   "ostyle": {
+    "wear": "wrap_side",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "time": "commute_pm",
+   "hair": "wet",
+   "spot": "left_third",
+   "season": "winter",
+   "turn": "front",
+   "moment": "mirror_palm",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "haughty.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "rome_trastevere_laundry",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "oversized_tee",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "color": "block",
+   "shade": "block_tangerine",
+   "denier": "d40",
+   "ostyle": {
+    "material": "lace_trim",
+    "wear": "off_shoulder",
+    "pattern": "plain"
+   },
+   "event": "hide_behind.book",
+   "time": "commute_am",
+   "hair": "hairband",
+   "light": "dappled",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "haughty.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼿꼿이 턱 들고 모른 척",
+    "en": "she has drawn herself up perfectly straight with her chin high and her body turned aside, as if nothing happened",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "travel_coast",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_both",
+   "use": "uke_strum",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "club_metallic",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "bangles"
+   },
+   "time": "past_midnight",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "left",
+   "moment": "wet_fringe",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an evening meal at the outdoor tables of a family trattoria in a narrow cobbled lane — standing",
+    "the grand lobby and staircase of an opera house — standing",
+    "a stroll by the little lake of a great park of stone pines — standing",
+    "an alchemist's potion workshop — standing",
+    "a themed costume event venue with props and a photo wall — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "a maintenance shed with a long workbench — standing",
+    "a summer day on the city's own sandy beach by the sea — lying on her left side",
+    "a bright bathroom with a mirror — perched on a ledge or edge",
+    "an early-evening aperitivo on a rooftop terrace of potted lemon trees — standing",
+    "inside a brass diving bell resting on the sea floor — holds a painted enamel mug at chest height",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — caught at the top of a joyful jump",
+    "a self-service car wash bay — standing",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing at a work surface",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "a cedar-wood tub by the window of a mountain inn — chest-deep in the water",
+    "hanging washing on a line strung above a narrow cobbled lane of old ochre houses — standing at a waist-high railing or sill",
+    "a rocky coast path with tide pools — strums a small brass-fitted four-string guitar held against her chest"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night_out",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_squareneck_onepiece",
+   "gsitu": "free",
+   "recent": [
+    "an evening meal at the outdoor tables of a family trattoria in a narrow cobbled lane — standing",
+    "the grand lobby and staircase of an opera house — standing",
+    "a stroll by the little lake of a great park of stone pines — standing",
+    "an alchemist's potion workshop — standing",
+    "a themed costume event venue with props and a photo wall — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "a maintenance shed with a long workbench — standing",
+    "a summer day on the city's own sandy beach by the sea — lying on her left side",
+    "a bright bathroom with a mirror — perched on a ledge or edge",
+    "an early-evening aperitivo on a rooftop terrace of potted lemon trees — standing",
+    "inside a brass diving bell resting on the sea floor — holds a painted enamel mug at chest height",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — caught at the top of a joyful jump",
+    "a self-service car wash bay — standing",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing at a work surface",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag",
+    "a cedar-wood tub by the window of a mountain inn — chest-deep in the water",
+    "hanging washing on a line strung above a narrow cobbled lane of old ochre houses — standing at a waist-high railing or sill",
+    "a rocky coast path with tide pools — strums a small brass-fitted four-string guitar held against her chest"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "midday",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   }
+  }
+ ]
+}
