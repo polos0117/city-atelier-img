@@ -80,16 +80,25 @@
   "scenes": {}
  },
  "generation": {
-  "endpoint": "image_gen",
+  "endpoint": "images/generations",
   "model": "built-in image_gen",
   "design": "ours2",
   "selected_candidate": 3,
   "execution": "colosseum-fantasy-563702",
-  "size": "1024x1536",
+  "size": [
+   1024,
+   1536
+  ],
   "quality": "high",
   "raw_sha256": "9c211f3b970cf7d2138b981cba19ad3542b3f02bf32dbb8bfcb42d24b8582b5b",
   "sha256": "58ed07864ab413e4890005cd561a67b345802afef828e573eb1da908266b58ab",
-  "retries": []
+  "retries": [],
+  "tool": "image_gen",
+  "png_sha256": "9c211f3b970cf7d2138b981cba19ad3542b3f02bf32dbb8bfcb42d24b8582b5b",
+  "webp": {
+   "quality": 94
+  },
+  "note": "Original selected candidate 3 preserved without regeneration."
  },
  "qa": {
   "passed": true,
@@ -98,6 +107,12 @@
    "Fantasy amphitheatre, gilded arcaded pauldrons, crimson awning and short sword match the scene.",
    "Original selected candidate retained without regeneration.",
    "Pose is slightly turned with face toward viewer."
-  ]
- }
+  ],
+  "reviewer": "gpt",
+  "image_sha256": "9c211f3b970cf7d2138b981cba19ad3542b3f02bf32dbb8bfcb42d24b8582b5b",
+  "anatomy": "ok"
+ },
+ "execution": "colosseum-fantasy-563702",
+ "imported": "2026-12-15",
+ "acceptance": "User selected candidate 3 and approved normal main updates."
 }
