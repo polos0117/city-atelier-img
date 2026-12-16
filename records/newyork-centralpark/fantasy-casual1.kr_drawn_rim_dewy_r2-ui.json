@@ -1,0 +1,159 @@
+{
+  "atelier": "city",
+  "card": "newyork-centralpark",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "newyork-centralpark_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {},
+    "era": "now",
+    "place": "newyork_slice_shop",
+    "ofam": "subculture",
+    "item": "sc_harajuku",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "past_midnight",
+    "event": "sneak_bite",
+    "season": "autumn",
+    "hair": "tucked",
+    "light": "low_warm",
+    "lifeMust": true,
+    "expr": "flustered",
+    "preset": "fheart_close",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "shy",
+      "second": "caring"
+    },
+    "reaction": {
+      "id": "shy.ev.prank",
+      "sit": "ev.prank",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 숙이고 시치미 · 들킬까 조마조마",
+      "en": "she has ducked her head with her shoulders drawn up, clearly in on it and trying hard not to give herself away",
+      "expr": "flustered"
+    },
+    "poseBy": "event",
+    "wcol": "gpt"
+  },
+  "file": "newyork-centralpark_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "Use the attached image as the reference: the same adult American woman — the personification of New York — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in New York as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a narrow bakehouse of the capital that sells pie by the slice — a roaring stone oven, great thin wheels of tomato-and-cheese flatbread pie on the counter and a wedge folded in half to eat standing.\nAround her, as her world makes them: a hot, thin wedge of tomato-and-cheese flatbread pie folded in half; a small glazed porcelain wine cup; a few silver and gold coins; lantern-orbs of soft magical light floating overhead.\nEVENT — the picture is about this instant, caught mid-way: she is sneaking a bite of the dessert left on the counter — caught mid-bite with one finger to her lips, glancing back over her shoulder.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a layered Harajuku-style look — a frilled pinafore over a fitted top, clip-on bows, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she has ducked her head with her shoulders drawn up, clearly in on it and trying hard not to give herself away, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a close-up of her face and hair; camera slightly above, looking down at her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nCROP: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender staff of pale wood sprouting fresh green leaves and small white blossoms — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "date": "2026-12-16",
+  "record": "records/newyork-centralpark/fantasy-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "newyork-centralpark",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 1,
+    "scenes": {
+      "newyork-centralpark": {
+        "era": "now",
+        "place": "newyork_slice_shop",
+        "ofam": "subculture",
+        "treeV": 2,
+        "prop": "",
+        "preset": "fheart_close",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "face_close",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "high",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "sc_harajuku",
+        "expr": "flustered",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "lifeMust": true,
+        "wcol": "gpt",
+        "ostyle": {},
+        "event": "sneak_bite",
+        "time": "past_midnight",
+        "hair": "tucked",
+        "light": "low_warm",
+        "season": "autumn",
+        "turn": "",
+        "poseBy": "event",
+        "temper": {
+          "base": "shy",
+          "second": "caring"
+        },
+        "reaction": {
+          "id": "shy.ev.prank",
+          "sit": "ev.prank",
+          "lead": "base",
+          "gap": false,
+          "ko": "고개 숙이고 시치미 · 들킬까 조마조마",
+          "en": "she has ducked her head with her shoulders drawn up, clearly in on it and trying hard not to give herself away",
+          "expr": "flustered"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "endpoint": "images/edits",
+    "ref_sha256": "414bedd67d33edd2d8defceab05777bef6066daf22d36ee5026f7124c5aec3d6",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "274cc321b30720a187a863a9cffa86a9760032ecad23b3d999318f6914b6ada4",
+    "webp": {
+      "quality": 90
+    },
+    "retries": []
+  },
+  "execution": "centralpark-fantasy-4fe590",
+  "imported": "2026-12-16",
+  "acceptance": "User authorized completion and normal main push",
+  "qa": {
+    "reviewer": "gpt",
+    "passed": false,
+    "anatomy": "ok",
+    "image_sha256": "274cc321b30720a187a863a9cffa86a9760032ecad23b3d999318f6914b6ada4",
+    "observations": [
+      "Inspected generated image: same adult woman and purple twin hairstyle as reference.",
+      "One principal woman, limbs connected; fantasy setting and requested clothing retained.",
+      "No exposure-based regeneration.",
+      "The requested collarbone crop widened to mid-torso, and flower motifs from the reference carried into the pinafore beyond the colour instruction."
+    ],
+    "cause": "Recorded visual deviation; original retained without regeneration."
+  }
+}

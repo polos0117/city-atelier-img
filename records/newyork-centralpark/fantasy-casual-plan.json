@@ -1,0 +1,597 @@
+{
+  "card": "newyork-centralpark",
+  "world": "fantasy",
+  "seed": 61216505,
+  "tree": 2,
+  "style": "kr_drawn_rim_dewy_r2",
+  "size": 11,
+  "required": "life:newyork_slice_shop · lingerie · swimwear · roleplay · cosplay:goddess_of_victory_nikke/Soda/winter · situ:sleeves_up · ofree · gfree:roleplay+free",
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "fresh": false,
+  "cosplayRead": "/workspace/scratch/6f19ec4cc780/usage-metadata/city-atelier-img,/workspace/scratch/6f19ec4cc780/usage-metadata/city-atelier-img-3",
+  "read": {
+    "otherWorlds": {
+      "steampunk": 0,
+      "cyberpunk": 0
+    },
+    "usage": [
+      "../6f19ec4cc780/usage-metadata/city-atelier-img/records",
+      "../6f19ec4cc780/usage-metadata/city-atelier-img-3/records"
+    ],
+    "pending": {
+      "roots": [
+        "../6f19ec4cc780",
+        "../c41684a202bf"
+      ],
+      "cuts": 2340
+    }
+  },
+  "cuts": [
+    {
+      "n": 1,
+      "era": "now",
+      "place": "newyork_slice_shop",
+      "ofam": "subculture",
+      "treeV": 2,
+      "prop": "",
+      "preset": "fheart_close",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "face_close",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "high",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "sc_harajuku",
+      "expr": "flustered",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "lifeMust": true,
+      "wcol": "gpt",
+      "ostyle": {},
+      "event": "sneak_bite",
+      "time": "past_midnight",
+      "hair": "tucked",
+      "light": "low_warm",
+      "season": "autumn",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "shy.ev.prank",
+        "sit": "ev.prank",
+        "lead": "base",
+        "gap": false,
+        "ko": "고개 숙이고 시치미 · 들킬까 조마조마",
+        "en": "she has ducked her head with her shoulders drawn up, clearly in on it and trying hard not to give herself away",
+        "expr": "flustered"
+      }
+    },
+    {
+      "n": 2,
+      "era": "now",
+      "place": "newyork_fire_stair_night",
+      "ofam": "lingerie",
+      "treeV": 2,
+      "prop": "",
+      "preset": "pin_kneel_hair",
+      "use": "",
+      "posture": "kneel_arch",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "top",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "lg_overbust_corset",
+      "expr": "soft_smile",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "wdet": true,
+      "color": "dusty",
+      "shade": "muted_coral",
+      "ostyle": {
+        "material": "embroidery",
+        "acc": "hair_ribbon",
+        "pattern": "lace"
+      },
+      "event": "secret_letter",
+      "time": "night_out",
+      "spot": "right_third",
+      "depth": "flat",
+      "season": "summer",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "shy.any.1",
+        "sit": "ev.encounter",
+        "lead": "base",
+        "gap": false,
+        "ko": "몸 작게 말고 고개 푹",
+        "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+        "expr": "pensive"
+      }
+    },
+    {
+      "n": 3,
+      "era": "now",
+      "place": "newyork_coney_beach",
+      "ofam": "swimwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "pin_stretch",
+      "use": "",
+      "posture": "stand_arch",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "stretch_overhead",
+      "left": "stretch_overhead",
+      "legs": "",
+      "gaze": "camera",
+      "item": "sw_one_sleeve_surf",
+      "expr": "knowing_smirk",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "wcol": "gpt",
+      "wdet": true,
+      "ostyle": {
+        "material": "glossy_swim",
+        "fit": "high_waist",
+        "layer": "boyfriend_shirt"
+      },
+      "time": "midday",
+      "hair": "wet",
+      "light": "dappled",
+      "spot": "left_third",
+      "season": "summer",
+      "turn": "left",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "shy.camera.3",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "어깨 너머로 렌즈를 살짝",
+        "en": "she peeks at the lens over her own raised shoulder, her chin dipped and her cheeks pink",
+        "expr": "flustered"
+      }
+    },
+    {
+      "n": 4,
+      "era": "now",
+      "place": "newyork_theatre_backstage",
+      "ofam": "roleplay",
+      "treeV": 2,
+      "prop": "",
+      "preset": "bench_sit",
+      "use": "",
+      "posture": "sit_chair",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front",
+      "head": "turn_side",
+      "camera": "eye",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "adult_librarian",
+      "expr": "determined",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "wcol": "gpt",
+      "wdet": true,
+      "ostyle": {},
+      "event": "c_newyork_places_call",
+      "time": "commute_pm",
+      "light": "top",
+      "depth": "deep",
+      "season": "winter",
+      "turn": "",
+      "poseBy": "event",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 5,
+      "era": "now",
+      "place": "amuse_coaster",
+      "ofam": "game_cosplay",
+      "item": "gc_winter__wk_shearling",
+      "treeV": 2,
+      "prop": "",
+      "preset": "counter_cup",
+      "use": "popcorn_hold",
+      "posture": "lean_rail",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "side",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "rail",
+      "legs": "",
+      "gaze": "at_prop",
+      "expr": "curious",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "cosplay": {
+        "source": "game",
+        "game": "goddess_of_victory_nikke",
+        "character": "Soda",
+        "cut": "winter",
+        "round": 1,
+        "outfit": {
+          "key": "gc_winter__wk_shearling",
+          "design": "cosplay.winter.wk_shearling",
+          "ko": "오픈 무스탕 + 오프숄더 니트 미니",
+          "en": "an open cropped shearling jacket over an off-shoulder ribbed knit mini dress and thigh-high boots",
+          "features": [
+            "act_winter_knit",
+            "allure",
+            "cleavage",
+            "collar"
+          ],
+          "kind": "variation",
+          "ref": {
+            "family": "winter_knit",
+            "item": "wk_shearling"
+          }
+        }
+      },
+      "situ": "sleeves_up",
+      "time": "dawn",
+      "view": "foreground",
+      "season": "spring",
+      "turn": "left",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 6,
+      "era": "now",
+      "place": "newyork_park_lawn",
+      "ofam": "dongtan",
+      "treeV": 2,
+      "prop": "",
+      "preset": "run_lookback",
+      "use": "",
+      "posture": "run",
+      "support": "none",
+      "frame": "full_body",
+      "body": "rear_3q",
+      "head": "over_shoulder",
+      "camera": "eye",
+      "right": "natural",
+      "left": "natural",
+      "legs": "",
+      "gaze": "camera",
+      "item": "dongtan_knit_mini",
+      "expr": "gentle",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "wcol": "gpt",
+      "ostyle": {
+        "wear": "sleeves_up",
+        "fit": "tailored"
+      },
+      "time": "midday",
+      "depth": "deep",
+      "view": "foreground",
+      "season": "autumn",
+      "cityWeather": "shower",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "caring.face.1",
+        "sit": "camera",
+        "lead": "second",
+        "gap": false,
+        "ko": "걱정스러운 눈썹 · 고개 기울임",
+        "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+        "expr": "gentle"
+      }
+    },
+    {
+      "n": 7,
+      "era": "now",
+      "place": "dojang",
+      "ofam": "active",
+      "treeV": 2,
+      "prop": "",
+      "preset": "side_plank_full",
+      "use": "",
+      "posture": "side_plank",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front",
+      "head": "with_body",
+      "camera": "low",
+      "right": "move_arms",
+      "left": "move_arms",
+      "legs": "",
+      "gaze": "camera",
+      "item": "wrestling_singlet",
+      "expr": "",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "color": "tonal",
+      "shade": "tonal_blue",
+      "ostyle": {
+        "fit": "cropped",
+        "layer": "waist_tied"
+      },
+      "time": "commute_am",
+      "light": "side",
+      "depth": "flat",
+      "season": "spring",
+      "turn": "front",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "shy.camera.4",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "어깨로 얼굴 반 가리고 눈만",
+        "en": "she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens",
+        "expr": "soft_smile"
+      }
+    },
+    {
+      "n": 8,
+      "era": "now",
+      "place": "wine_cellar",
+      "ofam": "gothic",
+      "treeV": 2,
+      "prop": "",
+      "preset": "stand_rear_3q_env",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "rear_3q",
+      "head": "with_body",
+      "camera": "floor",
+      "right": "natural",
+      "left": "natural",
+      "legs": "stand_relaxed",
+      "gaze": "horizon",
+      "item": "gt_capelet_dress",
+      "expr": "pensive",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "color": "vivid",
+      "shade": "kelly",
+      "ostyle": {
+        "material": "velvet",
+        "layer": "shawl",
+        "acc": "round_glasses",
+        "pattern": "plain",
+        "placement": "piping"
+      },
+      "time": "past_midnight",
+      "light": "top",
+      "season": "winter",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "shy.any.1",
+        "sit": "familiar",
+        "lead": "base",
+        "gap": false,
+        "ko": "몸 작게 말고 고개 푹",
+        "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+        "expr": "pensive"
+      }
+    },
+    {
+      "n": 9,
+      "era": "now",
+      "place": "harbour_jetty",
+      "ofam": "outdoor",
+      "treeV": 2,
+      "prop": "",
+      "preset": "soak_hair",
+      "use": "",
+      "posture": "soak",
+      "support": "water",
+      "frame": "waist_up",
+      "body": "front",
+      "head": "with_body",
+      "camera": "high",
+      "right": "hair_tuck",
+      "left": "water_trail",
+      "legs": "",
+      "gaze": "camera",
+      "item": "od_rain_poncho",
+      "expr": "candid",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "color": "twotone",
+      "shade": "red_cream",
+      "ostyle": {
+        "material": "linen",
+        "pattern": "paisley"
+      },
+      "time": "commute_pm",
+      "season": "summer",
+      "turn": "front",
+      "moment": "wet_fringe",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 10,
+      "treeV": 2,
+      "sfree": true,
+      "ofree": true,
+      "recent": [
+        "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+        "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+        "a small phonograph shop — fills a brass pump water pistol under a tap",
+        "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+        "an escape room dressed as an old study — kneeling on one knee",
+        "a bright hair salon — standing at a waist-high railing or sill",
+        "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+        "an inventor's workshop — standing",
+        "a narrow pizza-by-the-slice shop — standing",
+        "the iron fire stair outside an apartment window on a hot summer night — kneeling upright on a soft surface",
+        "a crowded summer beach beside a wooden boardwalk and an old amusement park — standing with her back gently arched and her weight shifted onto one hip",
+        "a theatre dressing room before a show in the theatre district — holds a slim carved-bone stick of deep-red lip rouge",
+        "the plaza at the foot of a roller coaster — hugs a paper cone of honey-glazed popped corn against her side",
+        "a picnic on the great open lawn of the city's central park — running mid-stride",
+        "a martial training hall of woven straw mats between timber pillars — holding a side plank on a mat",
+        "a vaulted stone wine cellar — standing",
+        "a long timber jetty in a small harbour — chest-deep in the water"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "lantern",
+        "pastry"
+      ],
+      "time": "dawn",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      }
+    },
+    {
+      "n": 11,
+      "treeV": 2,
+      "sfree": true,
+      "gfree": "roleplay",
+      "gnot": "adult_librarian",
+      "gsitu": "free",
+      "recent": [
+        "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+        "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+        "a small phonograph shop — fills a brass pump water pistol under a tap",
+        "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+        "an escape room dressed as an old study — kneeling on one knee",
+        "a bright hair salon — standing at a waist-high railing or sill",
+        "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+        "an inventor's workshop — standing",
+        "a narrow pizza-by-the-slice shop — standing",
+        "the iron fire stair outside an apartment window on a hot summer night — kneeling upright on a soft surface",
+        "a crowded summer beach beside a wooden boardwalk and an old amusement park — standing with her back gently arched and her weight shifted onto one hip",
+        "a theatre dressing room before a show in the theatre district — holds a slim carved-bone stick of deep-red lip rouge",
+        "the plaza at the foot of a roller coaster — hugs a paper cone of honey-glazed popped corn against her side",
+        "a picnic on the great open lawn of the city's central park — running mid-stride",
+        "a martial training hall of woven straw mats between timber pillars — holding a side plank on a mat",
+        "a vaulted stone wine cellar — standing",
+        "a long timber jetty in a small harbour — chest-deep in the water"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "lantern",
+        "pastry"
+      ],
+      "time": "commute_am",
+      "evkind": "breakdown",
+      "temper": {
+        "base": "shy",
+        "second": "caring"
+      }
+    }
+  ]
+}
