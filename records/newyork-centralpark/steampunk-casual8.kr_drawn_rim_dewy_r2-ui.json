@@ -1,0 +1,166 @@
+{
+  "atelier": "city",
+  "card": "newyork-centralpark",
+  "slot": "casual8",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "newyork-centralpark_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "wear": "sleeves_up",
+      "layer": "cropped_jacket"
+    },
+    "era": "now",
+    "place": "newyork_laundromat",
+    "ofam": "dongtan",
+    "item": "dt_corset_jeans",
+    "posture": "reach_up",
+    "support": "none",
+    "frame": "full_body",
+    "body": "rear_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "time": "past_midnight",
+    "event": "gift_given.phone",
+    "season": "autumn",
+    "hair": "twin_tails",
+    "light": "low_warm",
+    "expr": "soft_smile",
+    "preset": "shelf_rear",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+    },
+    "reaction": {
+      "id": "cheerful.face.2",
+      "sit": "ev.encounter",
+      "lead": "base",
+      "gap": false,
+      "ko": "입이 귀에 걸림 · 어깨 으쓱",
+      "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+      "expr": "playful"
+    },
+    "poseBy": "event",
+    "wcol": true
+  },
+  "file": "newyork-centralpark_steampunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "prompt": "Use the attached image as the reference: the same adult American woman — the personification of New York — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in New York as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a neighbourhood steam laundry — rows of brass-bound washing drums turning in soft white steam, a long folding table, linen on drying racks and a bench to wait on under a gas lamp.\nAround her, as her world makes them: a wicker laundry basket of pressed linen tied with a ribbon; a cloth-bound book with brass corner guards; a brass pocket watch on a chain; a painted enamel mug.\nEVENT — the picture is about this instant, caught mid-way: someone just outside the frame is handing her a brass pocket telegraph with a folded telegram slip as a present — only their hands reach in — and she is taking it with both hands.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nHair: her hair in two low, loose twin tails — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a lace-up corset top with skinny high-waisted jeans; styled with sleeves pushed up to the elbows and a short cropped jacket worn open over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — deep evergreen, polished brass and snow white, with a touch of brownstone red. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small brass hand-warmer lantern glowing amber — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "date": "2026-12-16",
+  "record": "records/newyork-centralpark/steampunk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "newyork-centralpark",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 8,
+    "scenes": {
+      "newyork-centralpark": {
+        "era": "now",
+        "place": "newyork_laundromat",
+        "ofam": "dongtan",
+        "treeV": 2,
+        "prop": "",
+        "preset": "shelf_rear",
+        "use": "",
+        "posture": "reach_up",
+        "support": "none",
+        "frame": "full_body",
+        "body": "rear_3q",
+        "head": "turn_side",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "dt_corset_jeans",
+        "expr": "soft_smile",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "wcol": true,
+        "ostyle": {
+          "wear": "sleeves_up",
+          "layer": "cropped_jacket"
+        },
+        "event": "gift_given.phone",
+        "time": "past_midnight",
+        "hair": "twin_tails",
+        "light": "low_warm",
+        "season": "autumn",
+        "poseBy": "event",
+        "temper": {
+          "base": "cheerful",
+          "second": "nimble"
+        },
+        "reaction": {
+          "id": "cheerful.face.2",
+          "sit": "ev.encounter",
+          "lead": "base",
+          "gap": false,
+          "ko": "입이 귀에 걸림 · 어깨 으쓱",
+          "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+          "expr": "playful"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT session)",
+    "endpoint": "images/edits",
+    "ref_sha256": "dcfbe4f9f3d36adea1a755721748e47b6b382b5e41209178634cbd44f760ef87",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "770b9ca39bc5f4b719791e231bc526fe7417322d3ef5bf74a617a3fb08b6f9f1",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "submitted_prompt": "Use the attached image as the reference: the same adult American woman — the personification of New York — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in New York as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a neighbourhood steam laundry — rows of brass-bound washing drums turning in soft white steam, a long folding table, linen on drying racks and a bench to wait on under a gas lamp.\nAround her, as her world makes them: a wicker laundry basket of pressed linen tied with a ribbon; a cloth-bound book with brass corner guards; a brass pocket watch on a chain; a painted enamel mug.\nEVENT — the picture is about this instant, caught mid-way: someone just outside the frame is handing her a brass pocket telegraph with a folded telegram slip as a present — only their hands reach in — and she is taking it with both hands.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; lamps lit inside, the window dark with night.\nHair: her hair in two low, loose twin tails — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a lace-up corset top with skinny high-waisted jeans; styled with sleeves pushed up to the elbows and a short cropped jacket worn open over it, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — deep evergreen, polished brass and snow white, with a touch of brownstone red. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small brass hand-warmer lantern glowing amber — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+    "note": "Original PNG retained in checkpoint; no exposure-based regeneration."
+  },
+  "execution": "city-centralpark-steampunk-bed1166",
+  "imported": "2026-12-16",
+  "qa": {
+    "reviewer": "GPT",
+    "image_sha256": "770b9ca39bc5f4b719791e231bc526fe7417322d3ef5bf74a617a3fb08b6f9f1",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "Same adult woman, dark brown hair and blue eyes visually consistent with selected world reference.",
+      "Two arms and two legs; visible hands reviewed; no obvious extra limbs observed.",
+      "Gift exchange in brass laundromat; handheld device is a brass mechanical object rather than a modern phone."
+    ],
+    "cause": ""
+  },
+  "acceptance": "User authorized commit and normal main update; preserve generated originals."
+}

@@ -1,0 +1,594 @@
+{
+ "card": "newyork-centralpark",
+ "world": "steampunk",
+ "seed": 161202,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:newyork_new_year_ball · lingerie · swimwear · roleplay · cosplay:city_hunter/Kaori Makimura/sheer_robe · situ:sweat · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/bed1166dfe39/usage-records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage-records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "newyork_new_year_ball",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "trad_goth",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "wdet": true,
+   "event": "c_newyork_ball_drop",
+   "time": "past_midnight",
+   "light": "side",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "diving_bell",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "backrest_both",
+   "left": "backrest_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_sheer_tulle_cape",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "earrings"
+   },
+   "hair": "hairband",
+   "light": "low_warm",
+   "spot": "right_third",
+   "season": "summer",
+   "turn": "right",
+   "moment": "steam_puff",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "steam_balloon",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_couture_fringe",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "wide_hat"
+   },
+   "event": "fireworks_first",
+   "time": "commute_pm",
+   "hair": "braid",
+   "season": "spring",
+   "cityWeather": "shower",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 휙 비틀어 피함",
+    "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "museum_workshop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_florist_apron_cape_layer",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "event": "wear_apron_strings",
+   "time": "midday",
+   "light": "dappled",
+   "depth": "layered",
+   "view": "glass",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_sheer_robe__night_robe",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "city_hunter",
+    "character": "Kaori Makimura",
+    "cut": "sheer_robe",
+    "round": 1,
+    "outfit": {
+     "key": "gc_sheer_robe__night_robe",
+     "design": "cosplay.sheer_robe.night_robe",
+     "ko": "시폰 숏 로브 + 레이스 세트",
+     "en": "an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "night_robe"
+     }
+    }
+   },
+   "time": "commute_pm",
+   "light": "two_tone",
+   "depth": "deep",
+   "season": "summer",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈이 재빨리 다음으로",
+    "en": "her eyes dart quickly to the side, already tracking the next thing, her brows lifted and alert",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "cycling_kit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_full",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "handle_both",
+   "left": "handle_both",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "color": "jewel",
+   "shade": "amethyst",
+   "ostyle": {
+    "layer": "waist_tied",
+    "acc": "hair_scarf",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "situ": "sweat",
+   "time": "night_out",
+   "light": "top",
+   "season": "winter",
+   "turn": "left",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 기울여 말 걸기 · 어깨 들썩",
+    "en": "she has turned to chat with someone just out of frame, her whole upper body leaning toward them and her shoulders bouncing",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "bakery_kitchen",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_bow_blouse",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "color": "pop",
+   "shade": "grey_pink",
+   "denier": "d40",
+   "ostyle": {
+    "material": "knit",
+    "fit": "high_waist",
+    "pattern": "plain"
+   },
+   "event": "fam_of_pen_teeth",
+   "time": "dawn",
+   "light": "top",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "spring",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "newyork_laundromat",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_rear",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_corset_jeans",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "cropped_jacket"
+   },
+   "event": "gift_given.phone",
+   "time": "past_midnight",
+   "hair": "twin_tails",
+   "light": "low_warm",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "backstage_dressing",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_high",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "egyptian_linen",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "baby_blue",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "commute_pm",
+   "hair": "down",
+   "light": "side",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.camera.4+nimble.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔 · 손등 위로 동전 굴림",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking; her right hand spins a small coin across her knuckles",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+    "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+    "a small phonograph shop — fills a brass pump water pistol under a tap",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an escape room dressed as an old study — kneeling on one knee",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+    "an inventor's workshop — standing",
+    "the New Year's Eve crowd in the great square counting down as a glittering ball descends — perched on a ledge or edge",
+    "inside a brass diving bell resting on the sea floor — sitting astride a chair turned backwards",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — caught at the top of a joyful jump",
+    "a museum hands-on workshop table before opening — adjusts a small mechanism on the work surface with a small screwdriver",
+    "a board-game café — standing close to a high shelf or line",
+    "a small bakery workroom with a floury wooden worktable and warm ovens — standing at a waist-high railing or sill",
+    "a neighbourhood laundromat with rows of washers — standing close to a high shelf or line",
+    "a backstage dressing room with a bulb-lit mirror — walking"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_couture_fringe",
+   "gsitu": "free",
+   "recent": [
+    "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+    "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+    "a small phonograph shop — fills a brass pump water pistol under a tap",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an escape room dressed as an old study — kneeling on one knee",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+    "an inventor's workshop — standing",
+    "the New Year's Eve crowd in the great square counting down as a glittering ball descends — perched on a ledge or edge",
+    "inside a brass diving bell resting on the sea floor — sitting astride a chair turned backwards",
+    "the wicker basket of a hot-air balloon drifting high above the clouds — caught at the top of a joyful jump",
+    "a museum hands-on workshop table before opening — adjusts a small mechanism on the work surface with a small screwdriver",
+    "a board-game café — standing close to a high shelf or line",
+    "a small bakery workroom with a floury wooden worktable and warm ovens — standing at a waist-high railing or sill",
+    "a neighbourhood laundromat with rows of washers — standing close to a high shelf or line",
+    "a backstage dressing room with a bulb-lit mirror — walking"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "night_out",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   }
+  }
+ ]
+}
