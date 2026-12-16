@@ -1,0 +1,603 @@
+{
+ "card": "istanbul-grandbazaar",
+ "world": "fantasy",
+ "seed": 464266233,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:istanbul_ferry_crossing · lingerie · swimwear · roleplay · cosplay:naruto_boruto_era/Tsunade/knit · situ:sheer_light · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-cache/city-atelier-img,../usage-cache/city-atelier-img-2,../usage-cache/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage-cache/city-atelier-img/records",
+   "usage-cache/city-atelier-img-2/records",
+   "usage-cache/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "istanbul_ferry_crossing",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vside_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gardener_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "ostyle": {
+    "wear": "collar_open",
+    "fit": "cropped"
+   },
+   "event": "qt_snowflake_lashes",
+   "time": "commute_am",
+   "light": "back",
+   "depth": "deep",
+   "season": "winter",
+   "turn": "",
+   "cityWeather": "snowfall",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "fitting_room",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_bralette_bloomers",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "layer": "stockings_garter",
+    "acc": "bangles"
+   },
+   "event": "doorbell_rush",
+   "time": "dawn",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "kayak_river",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_trail",
+   "use": "",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "water_trail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_flare_tankini",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "color": "vivid",
+   "shade": "cherry",
+   "ostyle": {
+    "material": "textured_swim",
+    "pattern": "dot"
+   },
+   "time": "past_midnight",
+   "light": "side",
+   "season": "autumn",
+   "cityWeather": "windy",
+   "turn": "right",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "주운 것을 들어 봄",
+    "en": "she holds a small find up in her left hand to look at it, paying the people around her no mind",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "ride_carousel",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "astride_pole",
+   "use": "",
+   "posture": "ride_astride",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_majorette_corset",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "event": "wear_stage_final_pose",
+   "time": "night_out",
+   "view": "foreground",
+   "season": "spring",
+   "cityWeather": "windy",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "item": "gc_knit__knit_dress_longboots",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "uke_strum",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "naruto_boruto_era",
+    "character": "Tsunade",
+    "cut": "knit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_knit__knit_dress_longboots",
+     "design": "cosplay.knit.knit_dress_longboots",
+     "ko": "등 파인 니트 미니 + 롱부츠",
+     "en": "a backless halter knit mini dress with knee-high suede boots",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "everyday",
+      "item": "knit_dress_longboots"
+     }
+    }
+   },
+   "situ": "sheer_light",
+   "time": "midday",
+   "light": "back",
+   "spot": "left_third",
+   "view": "foreground",
+   "season": "autumn",
+   "turn": "front",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "cheerful.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 들고 몸 통통",
+    "en": "her shoulders are lifted high and her whole upper body bounces along with the moment",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "istanbul_tulip_festival",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_lie_full",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "caftan_evening",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "ostyle": {
+    "material": "embroidery",
+    "placement": "accent_repeat"
+   },
+   "event": "chain_off",
+   "time": "commute_pm",
+   "light": "dappled",
+   "spot": "right_third",
+   "season": "spring",
+   "cityWeather": "windy",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "flower_market",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "wk_knit_dress",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "denier": "d40",
+   "ostyle": {
+    "wear": "layer_peek",
+    "layer": "cardigan"
+   },
+   "time": "commute_pm",
+   "hair": "messy_bun",
+   "light": "side",
+   "depth": "flat",
+   "season": "winter",
+   "cityWeather": "winter_rain",
+   "turn": "right",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반짝이는 것 쪽으로 고개",
+    "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "pottery_studio",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "sw_techwear_shell",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "lavender",
+   "ostyle": {
+    "material": "w_handspun",
+    "fit": "cropped",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "spot": "low_small",
+   "depth": "layered",
+   "season": "summer"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "istanbul_spice_bazaar",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_leopard_swing_coat",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "tailored",
+    "acc": "belt",
+    "placement": "tonal_layers"
+   },
+   "event": "c_istanbul_lokum_dust",
+   "time": "commute_pm",
+   "hair": "braid",
+   "light": "low_warm",
+   "spot": "low_small",
+   "season": "summer",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+    "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+    "a small phonograph shop — fills a brass pump water pistol under a tap",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an escape room dressed as an old study — kneeling on one knee",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+    "an inventor's workshop — standing",
+    "the open deck of a commuter ferry crossing the strait between Europe and Asia — seated on a chair",
+    "a boutique fitting room — spinning on the spot mid-turn",
+    "a calm river between ancient wooded banks — seated low in the small boat",
+    "a carved wooden carousel horse on a gilded pole — holds an ice cream cone at chest height",
+    "the plaza at the foot of a roller coaster — strums a small four-stringed wooden lute held against her chest",
+    "the April tulip festival in a walled hillside park above the strait — lying on her back along an outdoor bench",
+    "an open-air flower market — standing",
+    "a bright pottery studio of pale wood and stone — standing",
+    "the old covered spice market — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "dawn",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_majorette_corset",
+   "gsitu": "free",
+   "recent": [
+    "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+    "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+    "a small phonograph shop — fills a brass pump water pistol under a tap",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an escape room dressed as an old study — kneeling on one knee",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+    "an inventor's workshop — standing",
+    "the open deck of a commuter ferry crossing the strait between Europe and Asia — seated on a chair",
+    "a boutique fitting room — spinning on the spot mid-turn",
+    "a calm river between ancient wooded banks — seated low in the small boat",
+    "a carved wooden carousel horse on a gilded pole — holds an ice cream cone at chest height",
+    "the plaza at the foot of a roller coaster — strums a small four-stringed wooden lute held against her chest",
+    "the April tulip festival in a walled hillside park above the strait — lying on her back along an outdoor bench",
+    "an open-air flower market — standing",
+    "a bright pottery studio of pale wood and stone — standing",
+    "the old covered spice market — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   }
+  }
+ ]
+}
