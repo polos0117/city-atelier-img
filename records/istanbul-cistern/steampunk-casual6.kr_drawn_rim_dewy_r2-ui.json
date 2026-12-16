@@ -1,0 +1,167 @@
+{
+ "atelier": "city",
+ "card": "istanbul-cistern",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "istanbul-cistern_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "linen",
+   "wear": "collar_open",
+   "acc": "silk_scarf"
+  },
+  "era": "now",
+  "place": "nail_salon",
+  "ofam": "office",
+  "item": "of_sheath_dress",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "kind": "both",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "dawn",
+  "event": "craft_mess.nail_polish",
+  "season": "autumn",
+  "light": "top",
+  "spot": "left_third",
+  "expr": "",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "earnest.any.2",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 펴고 고개 듦 · 등 곧게",
+   "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+   "expr": "focused"
+  },
+  "poseBy": "event",
+  "wcol": "gpt"
+ },
+ "file": "istanbul-cistern_steampunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Turkish woman — the personification of Istanbul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Istanbul as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a calm nail salon — a small manicure table under a bright lamp, rows of polish bottles on the wall shelf and a padded armchair\nEVENT — the picture is about this instant, caught mid-way: her attempt with her tiny cut-glass bottle of nail lacquer has gone comically wrong — a mess is spreading across the table in front of her while she holds it up.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a knee-length sheath dress with a neat jacket over the shoulders; styled with airy, slightly crumpled linen, the collar turned up and left open and a small silk scarf knotted at the neck, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she draws her shoulders back and lifts her head, her back perfectly straight and her chin level, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a long polished brass valve key with a turquoise-enamelled grip — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-16",
+ "record": "records/istanbul-cistern/steampunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "istanbul-cistern",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "istanbul-cistern": {
+    "era": "now",
+    "place": "nail_salon",
+    "ofam": "office",
+    "treeV": 2,
+    "prop": "",
+    "preset": "table_lean_use",
+    "use": "",
+    "kind": "both",
+    "posture": "sit_lean",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "of_sheath_dress",
+    "expr": "",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "wcol": "gpt",
+    "ostyle": {
+     "material": "linen",
+     "wear": "collar_open",
+     "acc": "silk_scarf"
+    },
+    "event": "craft_mess.nail_polish",
+    "time": "dawn",
+    "light": "top",
+    "spot": "left_third",
+    "season": "autumn",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "earnest",
+     "second": "tenacious"
+    },
+    "reaction": {
+     "id": "earnest.any.2",
+     "sit": "ev.mishap",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 펴고 고개 듦 · 등 곧게",
+     "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "e2ff36c6358317047af9da8b90489705f03678d53818a05a5d2fd626d3e217b9",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "e3ad757a3db4588a2c33ff8f4525e715edf1f4d737a8d5856efc2401660d9f21",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 보존. 노출을 이유로 재생성하지 않음."
+ },
+ "execution": "city-cistern-steampunk-4983",
+ "imported": "2026-12-16",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "e3ad757a3db4588a2c33ff8f4525e715edf1f4d737a8d5856efc2401660d9f21",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "선택 5번과 얼굴·남청색 머리·체형이 유지됨.",
+   "그린 붓결보다 매끈한 입체 표현이 강함.",
+   "매니큐어가 쏟아지는 사건은 보임. 무릎 길이 원피스 대신 짧고 화려한 의상으로 표현됨."
+  ],
+  "cause": "계획의 의상·동작·화풍 일부 차이"
+ },
+ "acceptance": "사용자 세계컷 5 선택 및 일상컷·이미지·기록·자동 도감 등록·일반 main 반영 승인"
+}
