@@ -1,0 +1,596 @@
+{
+ "card": "newyork-liberty",
+ "world": "cyberpunk",
+ "seed": 383889751,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:newyork_brownstone_stoop · lingerie · swimwear · roleplay · cosplay:honkai_impact_3rd/Kallen Kaslana/knit · situ:undone · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-metadata/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 11
+  },
+  "usage": [
+   "usage-metadata/city-atelier-img/records",
+   "usage-metadata/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "newyork_brownstone_stoop",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hoodie_shorts",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "lace_trim",
+    "acc": "clear_glasses"
+   },
+   "event": "c_newyork_hydrant_spray",
+   "time": "commute_pm",
+   "light": "dappled",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "orbit_elevator_top",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_window_close",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_leopard_satin_set",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wdet": true,
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "earrings",
+    "placement": "piping"
+   },
+   "event": "pl_orbit_droplet",
+   "time": "night_out",
+   "hair": "tucked",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sea_cave_skylight",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "screen_left",
+   "item": "sw_one_sleeve_surf",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "material": "textured_swim",
+    "fit": "high_waist",
+    "acc": "anklet"
+   },
+   "time": "commute_am",
+   "light": "side",
+   "spot": "left_third",
+   "season": "spring",
+   "cityWeather": "shower",
+   "turn": "right",
+   "moment": "grass_skirt",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.face.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살 · 입 오므림",
+    "en": "her brows have pinched in at the mess, her lips pursed in neat disapproval",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bus_stop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_clasp",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "knees_together",
+   "gaze": "camera",
+   "item": "rp_lab_roleplay_gown",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "time": "past_midnight",
+   "hair": "side_tail",
+   "spot": "right_third",
+   "season": "winter",
+   "cityWeather": "noreaster",
+   "turn": "front",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_event",
+   "ofam": "game_cosplay",
+   "item": "gc_knit__dongtan_knit_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "honkai_impact_3rd",
+    "character": "Kallen Kaslana",
+    "cut": "knit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_knit__dongtan_knit_mini",
+     "design": "dongtan.dongtan_knit_mini",
+     "ko": "몸에 붙는 니트 미니 원피스",
+     "en": "a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "dongtan",
+      "item": "dongtan_knit_mini"
+     }
+    }
+   },
+   "event": "qt_cup_slide",
+   "time": "midday",
+   "light": "top",
+   "spot": "low_small",
+   "season": "summer",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "pet_dove_square",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_varsity",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d40",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "situ": "undone",
+   "time": "commute_pm",
+   "light": "back",
+   "season": "winter",
+   "cityWeather": "snowfall",
+   "turn": "left",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "earnest.face.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈썹 모으고 집중",
+    "en": "her brows are drawn together in total concentration, her eyes fixed and her lips pressed firmly together",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "playground",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "slide_full",
+   "use": "",
+   "posture": "slide_sit",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "slide_edges",
+   "left": "slide_edges",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dance_leotard",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "ribbed",
+    "acc": "sport_sunglasses"
+   },
+   "time": "midday",
+   "spot": "right_third",
+   "season": "autumn",
+   "cityWeather": "shower",
+   "turn": "front",
+   "moment": "balloon_string",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "earnest.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 바로 · 예의 바른 웃음",
+    "en": "she looks straight into the lens with her chin level and a small polite smile, her shoulders square",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "conductor_podium",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "conduct_beat_waist",
+   "use": "",
+   "posture": "conduct",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "baton_beat",
+   "left": "baton_beat",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "of_cardigan_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "dawn",
+   "hair": "down",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "earnest.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "반듯이 작게 인사",
+    "en": "she keeps her back straight and gives a small polite bow to someone just out of frame",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "paraglider_sky",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_fly",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "lines_both",
+   "left": "lines_both",
+   "legs": "harness_dangle",
+   "gaze": "horizon",
+   "item": "od_sun_hoodie",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "black_camel",
+   "ostyle": {
+    "material": "matte_tech",
+    "wear": "cuffed",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+    "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+    "a small phonograph shop — fills a brass pump water pistol under a tap",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an escape room dressed as an old study — kneeling on one knee",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+    "an inventor's workshop — standing",
+    "sitting on the front stoop of a brownstone row house on a warm evening — kneeling on the ground",
+    "the glass-walled passenger car of a space elevator near the top of its tether — floating weightless in mid-air with nothing beneath her",
+    "a sea cave under a coastal megastructure — lying on her front",
+    "a bus shelter on a quiet street — kneeling on the ground",
+    "a themed costume event venue with props and a photo wall — standing",
+    "a sunny stone square with a fountain — standing and leaning her upper body forward toward the camera from the hips",
+    "a rooftop playground — sitting at the top of a playground slide",
+    "a sleek concert hall seen from the conductor's podium — standing on the low podium facing the orchestra",
+    "high above a valley of towers under a light-wing glider canopy — seated in the flight harness high above the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "breakdown",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_leopard_satin_set",
+   "gsitu": "free",
+   "recent": [
+    "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+    "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+    "a small phonograph shop — fills a brass pump water pistol under a tap",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an escape room dressed as an old study — kneeling on one knee",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+    "an inventor's workshop — standing",
+    "sitting on the front stoop of a brownstone row house on a warm evening — kneeling on the ground",
+    "the glass-walled passenger car of a space elevator near the top of its tether — floating weightless in mid-air with nothing beneath her",
+    "a sea cave under a coastal megastructure — lying on her front",
+    "a bus shelter on a quiet street — kneeling on the ground",
+    "a themed costume event venue with props and a photo wall — standing",
+    "a sunny stone square with a fountain — standing and leaning her upper body forward toward the camera from the hips",
+    "a rooftop playground — sitting at the top of a playground slide",
+    "a sleek concert hall seen from the conductor's podium — standing on the low podium facing the orchestra",
+    "high above a valley of towers under a light-wing glider canopy — seated in the flight harness high above the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "earnest",
+    "second": "tidy"
+   }
+  }
+ ]
+}

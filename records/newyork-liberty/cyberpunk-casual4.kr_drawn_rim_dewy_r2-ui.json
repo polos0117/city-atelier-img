@@ -1,0 +1,161 @@
+{
+ "atelier": "city",
+ "card": "newyork-liberty",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "newyork-liberty_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "hair_ribbon",
+   "pattern": "plain",
+   "placement": "tonal_layers"
+  },
+  "era": "now",
+  "place": "street_bus_stop",
+  "ofam": "roleplay",
+  "item": "rp_lab_roleplay_gown",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "lap",
+  "left": "natural",
+  "use": "",
+  "legs": "knees_together",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "season": "winter",
+  "cityWeather": "noreaster",
+  "hair": "side_tail",
+  "spot": "right_third",
+  "expr": "nostalgic",
+  "preset": "kneel_clasp",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "earnest.camera.4",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "꼼짝 않고 렌즈를",
+   "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+   "expr": "focused"
+  }
+ },
+ "file": "newyork-liberty_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference: the same adult American woman — the personification of New York — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in New York as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's New York with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a bus shelter on a quiet street, a narrow bench, a glass side panel and the road beyond\nSeason: winter — cold air, bare trees and old snow along the curbs.\nWeather: a nor'easter — a cold wind off the sea driving heavy snow and sleet sideways.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: her hair gathered into a loose low ponytail over one shoulder — same colour and length as the attached image.\nOutfit: a laboratory-themed costume cut as a floor-length gown with a high side slit — crisp white lab-coat lapels and a clipped badge without text; styled with a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: knees together, feet slightly apart.\nREACTION: she holds very still for the lens with her shoulders squared and her eyes serious and steady. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim conservator's wand casting a soft fan of pale green scanning light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-16",
+ "record": "records/newyork-liberty/cyberpunk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "newyork-liberty",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "newyork-liberty": {
+    "era": "now",
+    "place": "street_bus_stop",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "kneel_clasp",
+    "use": "",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "with_body",
+    "camera": "high",
+    "right": "lap",
+    "left": "natural",
+    "legs": "knees_together",
+    "gaze": "camera",
+    "item": "rp_lab_roleplay_gown",
+    "expr": "nostalgic",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "ostyle": {
+     "acc": "hair_ribbon",
+     "pattern": "plain",
+     "placement": "tonal_layers"
+    },
+    "time": "past_midnight",
+    "hair": "side_tail",
+    "spot": "right_third",
+    "season": "winter",
+    "cityWeather": "noreaster",
+    "turn": "front",
+    "temper": {
+     "base": "earnest",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "earnest.camera.4",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "꼼짝 않고 렌즈를",
+     "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "built-in image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "89ce957d95cad1c9fa4640f8bf0ca9dade9c50a4ef8ee6f318783451e6704ddc",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "e236918822bcd6e7a0b8f546be1ea47aefc88d3fecfaf8edf19d9c1cff38507c",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  }
+ },
+ "execution": "city-liberty-cyberpunk-c416",
+ "imported": "2026-12-16",
+ "qa": {
+  "reviewer": "gpt",
+  "anatomy": "ok",
+  "passed": false,
+  "observations": [
+   "미래 정류장 앞에서 무릎 꿇고 두 손을 무릎에 둔 구도",
+   "금빛 머리가 일상용 한쪽 묶음으로 바뀜",
+   "얼굴·피부 표현이 매끈한 광택에 치우침"
+  ],
+  "cause": "계획과 화풍의 관찰 차이를 기록하고 생성 원본을 보존"
+ },
+ "acceptance": "user selected world sheet 4 and authorized normal main updates"
+}
