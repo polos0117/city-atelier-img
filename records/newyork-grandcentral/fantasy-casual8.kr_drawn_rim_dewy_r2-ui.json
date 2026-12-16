@@ -1,0 +1,164 @@
+{
+  "atelier": "city",
+  "card": "newyork-grandcentral",
+  "slot": "casual8",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "newyork-grandcentral_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "newyork_harbour_ferry",
+    "ofam": "retro",
+    "item": "rt_pannier_corset",
+    "posture": "sit_edge",
+    "support": "hip_edge",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "commute_am",
+    "event": "snowball_ambush",
+    "season": "winter",
+    "cityWeather": "snowfall",
+    "light": "dappled",
+    "depth": "deep",
+    "view": "foreground",
+    "expr": "mischievous",
+    "preset": "edge_both",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "aloof",
+      "second": "collector"
+    },
+    "reaction": {
+      "id": "aloof.ev.prank",
+      "sit": "ev.prank",
+      "lead": "base",
+      "gap": false,
+      "ko": "모른 척 · 눈 돌림",
+      "en": "she plays it cool, her face blank and her eyes sliding away, as if she had nothing to do with it",
+      "expr": "bored"
+    },
+    "poseBy": "event",
+    "wcol": "gpt"
+  },
+  "file": "newyork-grandcentral_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "prompt": "Use the attached image as the reference: the same adult American woman — the personification of New York — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in New York as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: the open deck of a great harbour barge crossing to the island capital — salt wind in the sails, passengers at the rails and the colossal verdigris guardian with her torch of living flame passing close by.\nAround her, as her world makes them: a wax-sealed travel token; an embroidered silk pouch on a braided cord; a pewter cup; a brass-bound memory glass that keeps a captured image.\nEVENT — the picture is about this instant, caught mid-way: she has just packed a snowball and is half hidden behind a snowbank, arm cocked back, eyes fixed on a target just out of frame.\nSeason: winter — cold air, bare trees and old snow along the curbs.\nWeather: snow falling softly through the cold air and settling on every ledge.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a laced boned corset bodice over a short skirt puffed wide at the hips by side panniers, lace-edged stockings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she plays it cool, her face blank and her eyes sliding away, as if she had nothing to do with it, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small gold armillary sphere of star rings turning slowly in her palm — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "date": "2026-12-16",
+  "record": "records/newyork-grandcentral/fantasy-casual8.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "newyork-grandcentral",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 8,
+    "scenes": {
+      "newyork-grandcentral": {
+        "era": "now",
+        "place": "newyork_harbour_ferry",
+        "ofam": "retro",
+        "treeV": 2,
+        "prop": "",
+        "preset": "edge_both",
+        "use": "",
+        "posture": "sit_edge",
+        "support": "hip_edge",
+        "frame": "three_quarter",
+        "body": "front",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "rt_pannier_corset",
+        "expr": "mischievous",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "wcol": "gpt",
+        "event": "snowball_ambush",
+        "time": "commute_am",
+        "light": "dappled",
+        "depth": "deep",
+        "view": "foreground",
+        "season": "winter",
+        "turn": "",
+        "cityWeather": "snowfall",
+        "poseBy": "event",
+        "temper": {
+          "base": "aloof",
+          "second": "collector"
+        },
+        "reaction": {
+          "id": "aloof.ev.prank",
+          "sit": "ev.prank",
+          "lead": "base",
+          "gap": false,
+          "ko": "모른 척 · 눈 돌림",
+          "en": "she plays it cool, her face blank and her eyes sliding away, as if she had nothing to do with it",
+          "expr": "bored"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "endpoint": "images/edits",
+    "ref_sha256": "12e0ce70a90c6e9b22a92c6866c4db69c719315d3130a24bd209eabd1fa50cfd",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "25600228e1e2be107f807b8eb9ba4aea97150171f898e9194eda1e95d17ac225",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "note": "원본 PNG는 올리지 않고 해시만 기록함."
+  },
+  "execution": "city-grandcentral-fantasy-9c5c",
+  "imported": "2026-12-16",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "25600228e1e2be107f807b8eb9ba4aea97150171f898e9194eda1e95d17ac225",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "선택한 세계컷 6번의 금발·얼굴을 참고함.",
+      "팔·다리의 뚜렷한 추가·단절은 관찰되지 않음.",
+      "붓결보다 매끄러운 렌더링과 얼굴 광택이 강함.",
+      "눈덩이를 들어 장난을 준비하는 모습. 계획의 연락선보다 눈 쌓인 거리로 배경이 바뀜."
+    ],
+    "cause": "화풍·일부 의상과 장면 차이를 기록하고 받은 원본을 유지함."
+  },
+  "acceptance": "사용자 세계컷 6번 선택 및 커밋·일반 main 반영 승인"
+}

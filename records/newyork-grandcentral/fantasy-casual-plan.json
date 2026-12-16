@@ -1,0 +1,586 @@
+{
+ "card": "newyork-grandcentral",
+ "world": "fantasy",
+ "seed": 202612166,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:newyork_slice_shop · lingerie · swimwear · roleplay · cosplay:fate_grand_order/Huyan Zhuo/knit · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/9c5c9220d3d2/usage-metadata/city-atelier-img,/workspace/scratch/9c5c9220d3d2/usage-metadata/city-atelier-img-2,/workspace/scratch/9c5c9220d3d2/usage-metadata/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "usage-metadata/city-atelier-img/records",
+   "usage-metadata/city-atelier-img-2/records",
+   "usage-metadata/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "newyork_slice_shop",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gothic_lolita",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "wdet": true,
+   "denier": "d40",
+   "ostyle": {
+    "layer": "waist_tied",
+    "acc": "round_glasses"
+   },
+   "event": "c_newyork_slice_fold",
+   "time": "night_out",
+   "hair": "half_up",
+   "light": "top",
+   "spot": "left_third",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "travel_lodge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "veye_chest",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_crystal",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": "gpt",
+   "wdet": true,
+   "event": "cake_lean",
+   "time": "commute_am",
+   "hair": "hairband",
+   "season": "autumn",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "rock_pools",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stepping_stones_full",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_one_sleeve_surf",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {},
+   "event": "chain_off",
+   "time": "commute_pm",
+   "hair": "wet",
+   "light": "side",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_cockpit",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "rp_expo_model_jumpsuit",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": "gpt",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "time": "midday",
+   "light": "two_tone",
+   "depth": "deep",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반짝이는 것 쪽으로 고개",
+    "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "item": "gc_knit__knit_dress_longboots",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_strap",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "strap_slip",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "fate_grand_order",
+    "character": "Huyan Zhuo",
+    "cut": "knit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_knit__knit_dress_longboots",
+     "design": "cosplay.knit.knit_dress_longboots",
+     "ko": "등 파인 니트 미니 + 롱부츠",
+     "en": "a backless halter knit mini dress with knee-high suede boots",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "everyday",
+      "item": "knit_dress_longboots"
+     }
+    }
+   },
+   "time": "past_midnight",
+   "light": "low_warm",
+   "season": "spring",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "newyork_subway_rush",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtain_open_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "curtain_open",
+   "left": "curtain_open",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ww_balloon_suspenders",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "powder_pink",
+   "denier": "d60",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "situ": "strap",
+   "time": "commute_pm",
+   "light": "back",
+   "season": "winter",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "newyork_brownstone_stoop",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hammock_lie_full",
+   "use": "",
+   "posture": "hammock_lie",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "soft_tank_shorts",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "leaf",
+   "denier": "d80",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "depth": "flat",
+   "season": "autumn",
+   "cityWeather": "shower",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "작고 반짝이는 데 눈 꽂힘",
+    "en": "her eyes have caught on something small and shiny, lit up with a covetous sparkle",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "newyork_harbour_ferry",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_pannier_corset",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": "gpt",
+   "event": "snowball_ambush",
+   "time": "commute_am",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "",
+   "cityWeather": "snowfall",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "모른 척 · 눈 돌림",
+    "en": "she plays it cool, her face blank and her eyes sliding away, as if she had nothing to do with it",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "wine_cellar",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "gt_batwing",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wdet": true,
+   "color": "tonal",
+   "shade": "tonal_blue",
+   "ostyle": {
+    "material": "lace_trim",
+    "layer": "shawl",
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "time": "dawn",
+   "light": "low_warm",
+   "depth": "flat",
+   "season": "autumn"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+    "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+    "a small phonograph shop — fills a brass pump water pistol under a tap",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an escape room dressed as an old study — kneeling on one knee",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+    "an inventor's workshop — standing",
+    "a narrow pizza-by-the-slice shop — holds a folded cleaning cloth at chest height",
+    "a mountain lodge with a front counter and a fireplace — seated on a chair",
+    "a rocky enchanted shoreline at low tide — stepping across a line of flat stepping stones over the shallow water",
+    "the helm deck of a winged sky-galleon moored at a sky-dock — seated on a chair",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing with her back gently arched and her weight shifted onto one hip",
+    "a packed subway car at rush hour under the city — standing",
+    "sitting on the front stoop of a brownstone row house on a warm evening — lying back in a woven hammock slung between two posts",
+    "the open deck of the harbour commuter ferry passing the great statue — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "a vaulted stone wine cellar — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "midday",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_jewel_crystal",
+   "gsitu": "free",
+   "recent": [
+    "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+    "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+    "a small phonograph shop — fills a brass pump water pistol under a tap",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an escape room dressed as an old study — kneeling on one knee",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+    "an inventor's workshop — standing",
+    "a narrow pizza-by-the-slice shop — holds a folded cleaning cloth at chest height",
+    "a mountain lodge with a front counter and a fireplace — seated on a chair",
+    "a rocky enchanted shoreline at low tide — stepping across a line of flat stepping stones over the shallow water",
+    "the helm deck of a winged sky-galleon moored at a sky-dock — seated on a chair",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing with her back gently arched and her weight shifted onto one hip",
+    "a packed subway car at rush hour under the city — standing",
+    "sitting on the front stoop of a brownstone row house on a warm evening — lying back in a woven hammock slung between two posts",
+    "the open deck of the harbour commuter ferry passing the great statue — raises a brass-bound memory glass that keeps a captured image to her eye to take a photo",
+    "a vaulted stone wine cellar — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   }
+  }
+ ]
+}
