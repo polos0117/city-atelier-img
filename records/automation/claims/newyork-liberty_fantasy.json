@@ -27,7 +27,7 @@
   {
    "key": "newyork-liberty_fantasy",
    "execution": "city-liberty-fantasy-61b778",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-16T00:14:51.149Z",
    "date_kst": "2026-12-16",
    "date_utc": "2026-12-16",
@@ -44,7 +44,14 @@
     "newyork-liberty_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
     "newyork-liberty_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
     "newyork-liberty_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp"
-   ]
+   ],
+   "done_at": "2026-12-16T00:44:41.135Z",
+   "done_by": "city-liberty-fantasy-61b778",
+   "completion": {
+    "world": 1,
+    "casual": 11,
+    "registration_commit": "1a7e42595093470971bab711d3089e3d6f3c5126"
+   }
   }
  ]
 }
