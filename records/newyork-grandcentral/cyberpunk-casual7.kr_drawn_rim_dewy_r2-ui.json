@@ -1,0 +1,93 @@
+{
+ "atelier": "city",
+ "card": "newyork-grandcentral",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "newyork-grandcentral_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "corduroy",
+   "placement": "contrast_trim"
+  },
+  "era": "now",
+  "place": "lighthouse_cliff",
+  "ofam": "outdoor",
+  "item": "od_shacket",
+  "posture": "run",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "dawn",
+  "season": "winter",
+  "cityWeather": "noreaster",
+  "depth": "layered",
+  "color": "neutral",
+  "shade": "oatmeal",
+  "expr": "soft_smile",
+  "preset": "run_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "cheerful",
+   "second": "charming"
+  },
+  "reaction": {
+   "id": "cheerful.face.1",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "환한 웃음 · 눈이 반달",
+   "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+   "expr": "soft_smile"
+  }
+ },
+ "file": "newyork-grandcentral_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "Use the attached image as the reference: the same adult American woman — the personification of New York — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in New York as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's New York with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a windswept sea-wall platform beside a sleek white beacon spire above the sea — a low glowing-edged wall at the edge, a curved bench facing the water and steps up to the spire hatch\nSeason: winter — cold air, bare trees and old snow along the curbs.\nWeather: a nor'easter — a cold wind off the sea driving heavy snow and sleet sideways.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nOutfit: a quilted flannel shacket over a fitted crop top and high-waisted hiking leggings — in soft oatmeal with a contrasting trim at the neckline and hems; the outfit colour reads clearly at first glance; styled with soft fine-wale corduroy, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: running mid-stride, her front foot striking the ground and her back heel kicked up high behind her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters away from the camera; looking back over her own left shoulder — the shoulder on the image's left side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera at her eye level; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nREACTION: her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim boarding wand with a glowing turquoise tip — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-16",
+ "record": "records/newyork-grandcentral/cyberpunk-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "70bb7e8977f037d4f4ad9cae29a9a02bf929eed2deb2661e1bbac4ef7dd765d4",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "e8753e54c9afae18242d26c5ca415275f6a23a195622647810c459b7618a24c4",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original output preserved; no exposure-based regeneration."
+ },
+ "execution": "city-grandcentral-cyberpunk-20261216",
+ "imported": "2026-12-16",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "e8753e54c9afae18242d26c5ca415275f6a23a195622647810c459b7618a24c4",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Face, pale hair, freckles and eye colour remain recognisable. Polished rendering is more dimensional than the requested brushwork.",
+   "Running over shoulder visible; planned hiking leggings rendered as short bottoms."
+  ],
+  "cause": "Generated image deviates from one or more outfit, action, framing or style lines."
+ },
+ "acceptance": "User selected world sheet 2 and authorized images, records, dex data and ordinary main updates."
+}

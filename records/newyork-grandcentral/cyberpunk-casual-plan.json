@@ -1,0 +1,584 @@
+{
+ "card": "newyork-grandcentral",
+ "world": "cyberpunk",
+ "seed": 202612162,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:newyork_laundromat · lingerie · swimwear · roleplay · cosplay:marvel_endgame/Hawkeye (Clint Barton)/winter · situ:undone · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage/city-atelier-img,../usage/city-atelier-img-2,../usage/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 11
+  },
+  "usage": [
+   "usage/city-atelier-img/records",
+   "usage/city-atelier-img-2/records",
+   "usage/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "newyork_laundromat",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sc_rockabilly",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "ostyle": {
+    "layer": "cropped_jacket"
+   },
+   "event": "surprise_party",
+   "time": "night_out",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "dive_den",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cp_noodle",
+   "use": "",
+   "kind": "both",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_leopard_satin_set",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "event": "w_cy_mirror_hat",
+   "time": "commute_pm",
+   "hair": "down",
+   "light": "low_warm",
+   "spot": "left_third",
+   "view": "foreground",
+   "season": "spring",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "멋쩍은 보조개 웃음",
+    "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "beach_club",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_resort_shirtdress",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "sheer_shirt",
+    "acc": "shell_necklace"
+   },
+   "time": "commute_am",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "autumn",
+   "turn": "right",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "newyork_theatre_backstage",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cabin_crew_retro_jumpsuit",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {},
+   "event": "c_newyork_places_call",
+   "time": "commute_pm",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.face.1",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 보조개 웃음",
+    "en": "her head is tilted right over with a pinched dimple of a smile, her eyes wide and coaxing",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_event",
+   "ofam": "game_cosplay",
+   "item": "gc_winter__wk_shearling",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "anime",
+    "game": "marvel_endgame",
+    "character": "Hawkeye (Clint Barton)",
+    "cut": "winter",
+    "round": 1,
+    "outfit": {
+     "key": "gc_winter__wk_shearling",
+     "design": "cosplay.winter.wk_shearling",
+     "ko": "오픈 무스탕 + 오프숄더 니트 미니",
+     "en": "an open cropped shearling jacket over an off-shoulder ribbed knit mini dress and thigh-high boots",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "cleavage",
+      "collar"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "winter_knit",
+      "item": "wk_shearling"
+     }
+    }
+   },
+   "time": "past_midnight",
+   "light": "side",
+   "season": "autumn",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "newyork_subway_rush",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_stand",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "strap_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "rt_leopard_swing_coat",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "undone",
+   "time": "commute_am",
+   "light": "two_tone",
+   "view": "glass",
+   "season": "spring",
+   "turn": "left",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 턱 밑 손 · 애교",
+    "en": "she tilts her head right over with her left hand curled under her chin, giving the crowd a coaxing smile",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "lighthouse_cliff",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_shacket",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "oatmeal",
+   "ostyle": {
+    "material": "corduroy",
+    "placement": "contrast_trim"
+   },
+   "time": "dawn",
+   "depth": "layered",
+   "season": "winter",
+   "cityWeather": "noreaster",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "fencing_piste",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_utility_vest",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wdet": true,
+   "color": "block",
+   "shade": "block_red",
+   "ostyle": {
+    "material": "washed_denim",
+    "pattern": "quilted"
+   },
+   "time": "midday",
+   "light": "low_warm",
+   "depth": "flat",
+   "season": "summer",
+   "turn": "front",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "cheerful.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈에 활짝 · 어깨 으쓱",
+    "en": "she beams straight into the lens with her head tipped to one side and her shoulders scrunched up high",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "car_trunk",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "linen_shirt_shorts",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {},
+   "time": "midday",
+   "light": "back",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "right",
+   "moment": "balloon_string",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 보조개 · 어깨 으쓱",
+    "en": "she tilts her head right over with a pinched dimple of a smile, her shoulders scrunched up cutely",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+    "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+    "a small phonograph shop — fills a brass pump water pistol under a tap",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an escape room dressed as an old study — kneeling on one knee",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+    "an inventor's workshop — standing",
+    "a neighbourhood laundromat with rows of washers — perched on a ledge or edge",
+    "a dim neural-dive den — eats from a steaming cup of instant noodles with chopsticks with chopsticks",
+    "a beach club of white daybeds and parasols on the sand — standing with her back gently arched and her weight shifted onto one hip",
+    "a theatre dressing room before a show in the theatre district — dropping into a curtain-call curtsy",
+    "a themed costume event venue with props and a photo wall — standing",
+    "a packed subway car at rush hour under the city — standing",
+    "a windswept sea-wall platform beside a sleek white beacon spire above the sea — running mid-stride",
+    "a fencing hall — standing and leaning her upper body forward toward the camera from the hips",
+    "a skyport drop-off lane — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_cabin_crew_retro_jumpsuit",
+   "gsitu": "free",
+   "recent": [
+    "a dim jazz bar with a grand piano — holds a brass-fitted violin and its bow",
+    "a sunny café terrace on a gaslit street — sitting astride a chair turned backwards",
+    "a small phonograph shop — fills a brass pump water pistol under a tap",
+    "a Victorian velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an escape room dressed as an old study — kneeling on one knee",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "a pneumatic-tube post room — standing and leaning her upper body forward toward the camera from the hips",
+    "an inventor's workshop — standing",
+    "a neighbourhood laundromat with rows of washers — perched on a ledge or edge",
+    "a dim neural-dive den — eats from a steaming cup of instant noodles with chopsticks with chopsticks",
+    "a beach club of white daybeds and parasols on the sand — standing with her back gently arched and her weight shifted onto one hip",
+    "a theatre dressing room before a show in the theatre district — dropping into a curtain-call curtsy",
+    "a themed costume event venue with props and a photo wall — standing",
+    "a packed subway car at rush hour under the city — standing",
+    "a windswept sea-wall platform beside a sleek white beacon spire above the sea — running mid-stride",
+    "a fencing hall — standing and leaning her upper body forward toward the camera from the hips",
+    "a skyport drop-off lane — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   }
+  }
+ ]
+}
