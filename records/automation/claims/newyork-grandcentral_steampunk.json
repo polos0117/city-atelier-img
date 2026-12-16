@@ -3,11 +3,13 @@
   "runs": [
     {
       "execution": "city-grandcentral-steampunk-51e28",
-      "status": "working",
+      "status": "done",
       "date_kst": "2026-12-16",
       "date_utc": "2026-12-16",
       "started": "2026-12-16T06:56:05.127Z",
-      "note": "세계컷 6장 생성 후 사용자 선택 대기"
+      "finished": "2026-12-16T07:43:48.845Z",
+      "note": "사용자 선택 6번(gpt2) 세계컷과 일상컷 1~11 등록 완료; 썸네일·도감 등록 워크플로 성공",
+      "registration_commit": "0ccd50271f5141a9a6993ef1de1b78a3e42d681f"
     }
   ]
 }
