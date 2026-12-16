@@ -1,0 +1,159 @@
+{
+ "atelier": "city",
+ "card": "istanbul-cistern",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "istanbul-cistern_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "tailored",
+   "acc": "choker",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "night_powder",
+  "ofam": "gothic",
+  "item": "gt_batwing",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "flower_chin",
+  "left": "flower_chin",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "past_midnight",
+  "season": "winter",
+  "color": "jewel",
+  "shade": "emerald",
+  "expr": "wink",
+  "preset": "flower_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "calm.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈를 반듯이 · 고요",
+   "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+   "expr": "calm"
+  }
+ },
+ "file": "istanbul-cistern_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Turkish woman — the personification of Istanbul — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Istanbul as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Istanbul with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a club powder room with a lit mirror and neon on the tiles\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nOutfit: a draped batwing-sleeve top with a long slit skirt and a studded belt — in deep emerald green; the outfit colour reads clearly at first glance; styled with a close, neatly tailored fit and a thin velvet choker, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing.\nCOMPOSITION: a close-up of her face and hair; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nBOTH HANDS: both hands open flat beneath her chin like the petals around a flower, her face resting in the middle.\nREACTION: she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed. Her face shape and features stay exactly as in the attached image.\n\nCROP: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a palm-sized sphere of clear water floating above her hand — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-16",
+ "record": "records/istanbul-cistern/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "istanbul-cistern",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "istanbul-cistern": {
+    "era": "now",
+    "place": "night_powder",
+    "ofam": "gothic",
+    "treeV": 2,
+    "prop": "",
+    "preset": "flower_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "flower_chin",
+    "left": "flower_chin",
+    "legs": "",
+    "gaze": "camera",
+    "item": "gt_batwing",
+    "expr": "wink",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "jewel",
+    "shade": "emerald",
+    "ostyle": {
+     "fit": "tailored",
+     "acc": "choker",
+     "pattern": "plain"
+    },
+    "time": "past_midnight",
+    "season": "winter",
+    "turn": "front",
+    "temper": {
+     "base": "calm",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "calm.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "렌즈를 반듯이 · 고요",
+     "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+     "expr": "calm"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "209fe08250af3325bbc24f52989c024443b0bc755044dba78716f558db5d8f40",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "d890762a44102079009e840de9b2ab23a83ee3c660b33f75b82b8b0d23e84076",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 보존. 노출을 이유로 재생성하지 않음.",
+  "retries": []
+ },
+ "execution": "city-cistern-cyberpunk-6d1b",
+ "imported": "2026-12-16",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "d890762a44102079009e840de9b2ab23a83ee3c660b33f75b82b8b0d23e84076",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "선택 1번의 얼굴·청색 머리·체형이 유지됨.",
+   "뚜렷한 추가 팔·다리나 끊어진 연결은 보이지 않음.",
+   "회화 붓결보다 매끈한 입체 표면과 얼굴 광택이 강함.",
+   "양손 꽃받침과 정면 얼굴 클로즈업 확인."
+  ],
+  "cause": "화풍·얼굴 광택 및 일부 의상·동작·구도 차이"
+ },
+ "acceptance": "사용자 세계컷 1번 선택 및 일상컷·이미지·기록·자동 도감 등록·일반 main 반영 승인"
+}
