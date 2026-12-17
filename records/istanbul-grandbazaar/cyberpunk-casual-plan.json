@@ -1,0 +1,589 @@
+{
+ "card": "istanbul-grandbazaar",
+ "world": "cyberpunk",
+ "seed": 465963052,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 11,
+ "required": "life:istanbul_ferry_crossing · lingerie · swimwear · roleplay · cosplay:league_of_legends/Gwen/bunny · situ:tie_loose · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/3706426fb474/city-atelier-img,/workspace/scratch/3706426fb474/city-atelier-img-2,/workspace/scratch/3706426fb474/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 11
+  },
+  "usage": [
+   "../3706426fb474/city-atelier-img/records",
+   "../3706426fb474/city-atelier-img-2/records",
+   "../3706426fb474/city-atelier-img-3/records"
+  ],
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "istanbul_ferry_crossing",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_eighties",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "tweed",
+    "acc": "cloche"
+   },
+   "event": "qt_breath_cloud",
+   "time": "commute_am",
+   "season": "winter",
+   "turn": "",
+   "cityWeather": "snowfall",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "dive_den",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cp_wrist",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "wrist_holo",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "lg_leopard_satin_set",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "choker"
+   },
+   "time": "commute_pm",
+   "spot": "left_third",
+   "depth": "flat",
+   "season": "spring",
+   "turn": "left",
+   "moment": "ar_window",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "rock_pools",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stepping_stones_full",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_one_sleeve_surf",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "fit": "high_waist",
+    "layer": "boyfriend_shirt",
+    "acc": "anklet"
+   },
+   "event": "bucket_ambush",
+   "time": "commute_am",
+   "light": "dappled",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "drowsy.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 졸며 끼어듦",
+    "en": "she has joined in half-asleep, her eyelids drooping and her head lolling lazily to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "football_stands",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "hip",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_santa_party_corset",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "wdet": true,
+   "ostyle": {
+    "layer": "stockings_garter",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "view": "foreground",
+   "season": "autumn",
+   "cityWeather": "windy",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "night_karaoke",
+   "ofam": "game_cosplay",
+   "item": "gc_bunny__sweetheart_bunny",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_full",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "source": "game",
+    "game": "league_of_legends",
+    "character": "Gwen",
+    "cut": "bunny",
+    "round": 1,
+    "outfit": {
+     "key": "gc_bunny__sweetheart_bunny",
+     "design": "cosplay.bunny.sweetheart_bunny",
+     "ko": "스위트하트 바니",
+     "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "legwear"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "wear_stage_heel_back",
+   "time": "past_midnight",
+   "light": "low_warm",
+   "depth": "deep",
+   "season": "summer",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "planetarium",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "cup_wrap",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "of_blazer_dress",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "wear": "collar_open"
+   },
+   "situ": "tie_loose",
+   "time": "night_out",
+   "hair": "tucked",
+   "depth": "deep",
+   "view": "foreground",
+   "season": "winter",
+   "turn": "front",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "istanbul_kahvalti",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_leopard_bodycon",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "ostyle": {
+    "material": "leather",
+    "fit": "tailored"
+   },
+   "event": "gift_wrap.camera",
+   "time": "commute_am",
+   "depth": "layered",
+   "season": "spring",
+   "cityWeather": "windy",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "drowsy.face.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+    "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "istanbul_turkish_coffee",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "kaftan_daily",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "wcol": true,
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "event": "c_istanbul_cup_reading",
+   "time": "commute_pm",
+   "season": "autumn",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.face.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "작고 반짝이는 데 눈 꽂힘",
+    "en": "her eyes have caught on something small and shiny, lit up with a covetous sparkle",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "ride_teacup",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "sw_hoodie_cargo",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "gingham",
+   "ostyle": {
+    "wear": "layer_peek",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "spot": "right_third",
+   "depth": "deep",
+   "season": "spring",
+   "cityWeather": "windy",
+   "turn": "left",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반짝이는 것 쪽으로 고개",
+    "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a ride on the little old-fashioned heritage tram rolling down a long — standing",
+    "inside a tall Victorian lighthouse — walking down the stairs one step at a time",
+    "the quay at the foot of the long bridge over the inlet at sunset — hopping over a rain puddle mid-stride",
+    "a bright pottery studio — standing two rungs up a short step ladder set against the high shelves",
+    "an amusement-park carousel at rest — caught at the top of a joyful jump",
+    "a sewing and alteration room with a cutting table — standing close to a high shelf or line",
+    "a canvas-and-brass river boat riding the white water of a rocky gorge — seated low in the small boat",
+    "a cosy Victorian attic bedroom under a sloped ceiling — kneeling on the ground",
+    "the open deck of a commuter ferry crossing the strait between Europe and Asia — holds a holographic phone screen projected from her wrist up at arm's length to take a selfie",
+    "a dim neural-dive den — seated on a chair",
+    "a rocky shoreline at low tide below the megacity sea wall — stepping across a line of flat stepping stones over the shallow water",
+    "the stands of a football stadium — standing with her back gently arched and her weight shifted onto one hip",
+    "a private karaoke room with spinning coloured lights — dropping into a curtain-call curtsy",
+    "a sleek planetarium dome with a starry sky projected across the ceiling — holds a self-heating tumbler with a glowing band in both hands",
+    "a long — plays on a slim holo-console projecting a little glowing game field above her hands",
+    "an old coffee house — carries a palm-sized camera drone by its grip at her side",
+    "a hologram teacup ride of glowing cups — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "midday",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_leopard_satin_set",
+   "gsitu": "free",
+   "recent": [
+    "a ride on the little old-fashioned heritage tram rolling down a long — standing",
+    "inside a tall Victorian lighthouse — walking down the stairs one step at a time",
+    "the quay at the foot of the long bridge over the inlet at sunset — hopping over a rain puddle mid-stride",
+    "a bright pottery studio — standing two rungs up a short step ladder set against the high shelves",
+    "an amusement-park carousel at rest — caught at the top of a joyful jump",
+    "a sewing and alteration room with a cutting table — standing close to a high shelf or line",
+    "a canvas-and-brass river boat riding the white water of a rocky gorge — seated low in the small boat",
+    "a cosy Victorian attic bedroom under a sloped ceiling — kneeling on the ground",
+    "the open deck of a commuter ferry crossing the strait between Europe and Asia — holds a holographic phone screen projected from her wrist up at arm's length to take a selfie",
+    "a dim neural-dive den — seated on a chair",
+    "a rocky shoreline at low tide below the megacity sea wall — stepping across a line of flat stepping stones over the shallow water",
+    "the stands of a football stadium — standing with her back gently arched and her weight shifted onto one hip",
+    "a private karaoke room with spinning coloured lights — dropping into a curtain-call curtsy",
+    "a sleek planetarium dome with a starry sky projected across the ceiling — holds a self-heating tumbler with a glowing band in both hands",
+    "a long — plays on a slim holo-console projecting a little glowing game field above her hands",
+    "an old coffee house — carries a palm-sized camera drone by its grip at her side",
+    "a hologram teacup ride of glowing cups — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "midday",
+   "temper": {
+    "base": "drowsy",
+    "second": "collector"
+   }
+  }
+ ]
+}
