@@ -1,0 +1,186 @@
+{
+ "atelier": "city",
+ "card": "cairo-sphinx",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-sphinx_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "water_dive_pool",
+  "ofam": "costume",
+  "item": "cs_ballet_tutu_cape_layer",
+  "posture": "soak",
+  "support": "water",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "water_trail",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "right",
+  "time": "midday",
+  "season": "summer",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "glass_water",
+  "color": "pop",
+  "shade": "grey_pink",
+  "expr": "pensive",
+  "preset": "soak_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "gentle.stranger.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+   "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+   "expr": "soft_smile"
+  },
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a deep indoor diving pool of clear blue water",
+   "layout": "beside the observation glass",
+   "details": [
+    "rippling light on the tiles",
+    "a springboard"
+   ]
+  }
+ },
+ "file": "cairo-sphinx_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cairo with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a deep indoor diving pool of clear blue water, beside the observation glass — rippling light on the tiles and a springboard\nSeason: summer — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a ballet stage costume cut as a short fitted dress under a dramatic cape — a stiff tulle layer — mostly dove grey with one hot-pink piece or trim; the single accent piece stands out clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: chest-deep in the water.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; seen from outside the water: the camera looks in through a thick clear observation window set into the pool wall — its rounded frame edge shows at one side of the image, faint reflections lie on the glass, and she floats in the water beyond it, light rippling around her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand tucks hair behind her ear; the fingertips of her other hand trail across the water surface.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she has turned her shoulders aside to make room for others, her head tilted in welcome. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim brush of light whose tip leaves glowing colour in the air — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-20",
+ "record": "records/cairo-sphinx/cyberpunk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-sphinx",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "cairo-sphinx": {
+    "era": "now",
+    "place": "water_dive_pool",
+    "ofam": "costume",
+    "treeV": 2,
+    "prop": "",
+    "preset": "soak_hair",
+    "use": "",
+    "posture": "soak",
+    "support": "water",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "high",
+    "right": "hair_tuck",
+    "left": "water_trail",
+    "legs": "",
+    "gaze": "down",
+    "item": "cs_ballet_tutu_cape_layer",
+    "expr": "pensive",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "color": "pop",
+    "shade": "grey_pink",
+    "ostyle": {
+     "pattern": "plain"
+    },
+    "time": "midday",
+    "season": "summer",
+    "staging": "free",
+    "turn": "right",
+    "light": "top",
+    "depth": "deep",
+    "view": "glass_water",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "a deep indoor diving pool of clear blue water",
+     "layout": "beside the observation glass",
+     "details": [
+      "rippling light on the tiles",
+      "a springboard"
+     ]
+    },
+    "temper": {
+     "base": "gentle",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "gentle.stranger.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+     "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+     "expr": "soft_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "cab2e06cbabd1f71a7a18384b5a85e26bcbac11d1ae3984a7c260e3b2d6e4257",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "Original PNG retained in checkpoint; repository contains WebP only.",
+  "ref_sha256": "6ebbe42045101490e9ccb837e74fc2ac4b2f8d402963e92b3e48521b356b9cd9"
+ },
+ "execution": "city-sphinx-cyberpunk-79e6056e",
+ "imported": "2026-12-20",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "cab2e06cbabd1f71a7a18384b5a85e26bcbac11d1ae3984a7c260e3b2d6e4257",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult Egyptian reference identity retained; intimate areas covered.",
+   "Visible limbs join naturally; no extra limbs observed; no logo or watermark observed.",
+   "Painterly style reads with a strong rendered sheen.",
+   "Pool and hair gesture visible; diving pool is seen directly instead of through an observation window."
+  ],
+  "cause": "Generated pose, framing or secondary detail differs from supplied prompt; retained under image automation rule."
+ },
+ "acceptance": "User selected world candidate 1; user authorized creation, registration, commits and ordinary main updates on 2026-12-20."
+}

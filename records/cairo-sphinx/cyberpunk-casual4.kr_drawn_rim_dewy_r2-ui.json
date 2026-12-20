@@ -1,0 +1,176 @@
+{
+ "atelier": "city",
+ "card": "cairo-sphinx",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-sphinx_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "stockings_garter",
+   "acc": "bangles",
+   "pattern": "plain",
+   "placement": "contrast_trim"
+  },
+  "era": "now",
+  "place": "street_bus_stop",
+  "ofam": "roleplay",
+  "item": "rp_casino_dealer_crop_set",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "dawn",
+  "event": "wear_dealer_coin",
+  "season": "autumn",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "flat",
+  "expr": "calm",
+  "preset": "kneel_work",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "gentle.ev.challenge",
+   "sit": "ev.challenge",
+   "lead": "base",
+   "gap": false,
+   "ko": "상대에게 작게 끄덕",
+   "en": "she gives the other side a small encouraging nod, her shoulders easy and her head tilted",
+   "expr": "calm"
+  },
+  "poseBy": "event",
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "cairo-sphinx_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cairo with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a bus shelter on a quiet street, a narrow bench, a glass side panel and the road beyond\nEVENT — the picture is about this instant, caught mid-way: she is walking a coin across the backs of her knuckles, not even looking at it, her eyes on someone just out of frame.\nSeason: autumn — still-warm, sunny days slowly turning milder, the evenings by the river growing pleasant.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a casino dealer costume cut as a cropped top with a short skirt or hot pants — a bow tie, white cuffs and card-suit trim; styled with sheer thigh-high stockings held by a lace garter belt and a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she gives the other side a small encouraging nod, her shoulders easy and her head tilted, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim brush of light whose tip leaves glowing colour in the air — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-20",
+ "record": "records/cairo-sphinx/cyberpunk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-sphinx",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "cairo-sphinx": {
+    "era": "now",
+    "place": "street_bus_stop",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "kneel_work",
+    "use": "",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "floor",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "rp_casino_dealer_crop_set",
+    "expr": "calm",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wdet": true,
+    "ostyle": {
+     "layer": "stockings_garter",
+     "acc": "bangles",
+     "pattern": "plain",
+     "placement": "contrast_trim"
+    },
+    "event": "wear_dealer_coin",
+    "time": "dawn",
+    "season": "autumn",
+    "turn": "",
+    "light": "dappled",
+    "depth": "flat",
+    "spot": "right_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "gentle",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "gentle.ev.challenge",
+     "sit": "ev.challenge",
+     "lead": "base",
+     "gap": false,
+     "ko": "상대에게 작게 끄덕",
+     "en": "she gives the other side a small encouraging nod, her shoulders easy and her head tilted",
+     "expr": "calm"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "4fb6525343bc4169ccf53cee298702589ff23ca953c16c2b6b586139c9cc72e4",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "Original PNG retained in checkpoint; repository contains WebP only.",
+  "ref_sha256": "6ebbe42045101490e9ccb837e74fc2ac4b2f8d402963e92b3e48521b356b9cd9"
+ },
+ "execution": "city-sphinx-cyberpunk-79e6056e",
+ "imported": "2026-12-20",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "4fb6525343bc4169ccf53cee298702589ff23ca953c16c2b6b586139c9cc72e4",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult Egyptian reference identity retained; intimate areas covered.",
+   "Visible limbs join naturally; no extra limbs observed; no logo or watermark observed.",
+   "Painterly style reads with a strong rendered sheen.",
+   "Standing rather than kneeling; coin action is visible."
+  ],
+  "cause": "Generated pose, framing or secondary detail differs from supplied prompt; retained under image automation rule."
+ },
+ "acceptance": "User selected world candidate 1; user authorized creation, registration, commits and ordinary main updates on 2026-12-20."
+}

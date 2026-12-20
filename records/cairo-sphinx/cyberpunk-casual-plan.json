@@ -1,0 +1,660 @@
+{
+ "card": "cairo-sphinx",
+ "world": "cyberpunk",
+ "seed": 2026122001,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:cairo_corniche_walk · lingerie · swimwear · roleplay · cosplay:league_of_legends/Sona/crop_set · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/2e59ba6568a6/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "../2e59ba6568a6/city-atelier-img/records"
+  ],
+  "usageCuts": 730,
+  "cosplay": {
+   "rows": 69
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "cairo_corniche_walk",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_leopard_bodycon",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "ostyle": {
+    "material": "leather",
+    "layer": "cardigan",
+    "acc": "baseball_cap"
+   },
+   "event": "qt_whisper",
+   "time": "commute_pm",
+   "hair": "twin_tails",
+   "season": "spring",
+   "turn": "",
+   "light": "back",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "capsule_hotel",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "lg_sheer_organza",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {},
+   "hair": "half_up",
+   "season": "summer",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "moment": "robe_pool",
+   "placeParts": {
+    "core": "the inside of a capsule-hotel pod",
+    "layout": "propped at the pillow end",
+    "details": [
+     "a glowing control panel",
+     "a small screen in the low ceiling"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sky_dome",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_low",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "contrapposto",
+   "gaze": "up",
+   "item": "sw_hw_chain",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "sunglasses"
+   },
+   "time": "commute_am",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "clear_mild",
+   "light": "side",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "moment": "drone_light",
+   "placeParts": {
+    "core": "a park under a giant dome whose ceiling shows a projected blue sky",
+    "details": [
+     "benches",
+     "a curved glass wall far off"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "gentle.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 둥글게",
+    "en": "she tilts her head with her shoulders rounded and soft, her whole body gentle and unhurried",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bus_stop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_casino_dealer_crop_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "layer": "stockings_garter",
+    "acc": "bangles",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "event": "wear_dealer_coin",
+   "time": "dawn",
+   "season": "autumn",
+   "turn": "",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "gentle.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "상대에게 작게 끄덕",
+    "en": "she gives the other side a small encouraging nod, her shoulders easy and her head tilted",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_crop_set__pt_sparkle_two",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "balloon_tie",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "league_of_legends",
+    "character": "Sona",
+    "cut": "crop_set",
+    "round": 1,
+    "outfit": {
+     "key": "gc_crop_set__pt_sparkle_two",
+     "design": "party.pt_sparkle_two",
+     "ko": "반짝이 크롭 투피스",
+     "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+     "features": [
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_sparkle_two"
+     }
+    }
+   },
+   "time": "past_midnight",
+   "season": "spring",
+   "turn": "left",
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a themed concept café of pastel booths",
+    "layout": "by the window",
+    "details": [
+     "a small photo corner of paper flowers",
+     "little round tables"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "orbit_berth",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_sleep_wide",
+   "use": "",
+   "posture": "zg_sleep",
+   "support": "zero_g",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "egyptian_linen",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "situ": "wet",
+   "season": "autumn",
+   "staging": "free",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a narrow capsule berth at the orbital elevator's top station",
+    "layout": "beside the storage nets",
+    "details": [
+     "a sleeping bag strapped to the padded wall",
+     "drifting earbuds on a cord"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "cairo_fanous_lane",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_rear",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "kaftan_daily",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pastel",
+   "shade": "mint",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "bangles",
+    "placement": "piping"
+   },
+   "event": "c_cairo_lanterns_lit",
+   "time": "night_out",
+   "hair": "tucked",
+   "season": "winter",
+   "cityWeather": "winter_shower",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "water_dive_pool",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "down",
+   "item": "cs_ballet_tutu_cape_layer",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "grey_pink",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "season": "summer",
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "deep",
+   "view": "glass_water",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a deep indoor diving pool of clear blue water",
+    "layout": "beside the observation glass",
+    "details": [
+     "rippling light on the tiles",
+     "a springboard"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "orbit_elevator_car",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "reception_backless",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "lace_trim"
+   },
+   "time": "commute_pm",
+   "hair": "pinned_up",
+   "season": "spring",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "low_small",
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a city rooftop with a water tank — holds a slender gold sceptre topped at chest height",
+    "A narrow wrought-iron glass pavilion for storm-watching at the edge of a sandstone headland, with a brass bell rope, clear panes and a low padded window seat — She stops to listen to the wind chime after the heavy weather has cleared, with a small folded paper tide chart resting on her lap",
+    "the harbour fish market on the bay — carries a brown paper parcel tied with string at her side",
+    "a flat white at a neighbourhood café on the way to work — seated on a chair",
+    "a small live house with a low stage — holds a slender gold sceptre topped at chest height",
+    "her living room with a deep sofa — standing",
+    "a convention photo zone under ring lights — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — holds a towel folded against her chest",
+    "an evening stroll along the Nile Corniche — standing and leaning her upper body forward toward the camera from the hips",
+    "the inside of a capsule-hotel pod — sitting on the ground",
+    "a park under a giant dome whose ceiling shows a projected blue sky — standing and leaning her upper body forward toward the camera from the hips",
+    "a bus shelter on a quiet street — slips on a pair of slim mirrored smart shades",
+    "a themed concept café of pastel booths — ties the ribbon of a softly glowing balloon on a long ribbon around her wrist",
+    "a narrow capsule berth at the orbital elevator's top station — asleep upright inside a sleeping bag strapped to the padded wall",
+    "an old-city lane strung overhead with traditional lanterns of metal and coloured glass for the festive month — standing close to a high shelf or line",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water",
+    "a passenger car climbing the city's orbital elevator — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "midday",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_casino_dealer_crop_set",
+   "gsitu": "free",
+   "recent": [
+    "a city rooftop with a water tank — holds a slender gold sceptre topped at chest height",
+    "A narrow wrought-iron glass pavilion for storm-watching at the edge of a sandstone headland, with a brass bell rope, clear panes and a low padded window seat — She stops to listen to the wind chime after the heavy weather has cleared, with a small folded paper tide chart resting on her lap",
+    "the harbour fish market on the bay — carries a brown paper parcel tied with string at her side",
+    "a flat white at a neighbourhood café on the way to work — seated on a chair",
+    "a small live house with a low stage — holds a slender gold sceptre topped at chest height",
+    "her living room with a deep sofa — standing",
+    "a convention photo zone under ring lights — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — holds a towel folded against her chest",
+    "an evening stroll along the Nile Corniche — standing and leaning her upper body forward toward the camera from the hips",
+    "the inside of a capsule-hotel pod — sitting on the ground",
+    "a park under a giant dome whose ceiling shows a projected blue sky — standing and leaning her upper body forward toward the camera from the hips",
+    "a bus shelter on a quiet street — slips on a pair of slim mirrored smart shades",
+    "a themed concept café of pastel booths — ties the ribbon of a softly glowing balloon on a long ribbon around her wrist",
+    "a narrow capsule berth at the orbital elevator's top station — asleep upright inside a sleeping bag strapped to the padded wall",
+    "an old-city lane strung overhead with traditional lanterns of metal and coloured glass for the festive month — standing close to a high shelf or line",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water",
+    "a passenger car climbing the city's orbital elevator — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "gentle",
+    "second": "tidy"
+   }
+  }
+ ]
+}
