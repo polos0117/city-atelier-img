@@ -1,0 +1,252 @@
+{
+ "atelier": "city",
+ "card": "cairo-pyramids",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-pyramids_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "photo_studio",
+  "ofam": "game_cosplay",
+  "item": "gc_crop_set__crop_wrap_skirt",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "lap",
+  "left": "floor_brace",
+  "use": "",
+  "legs": "cross_legged",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "night_out",
+  "season": "winter",
+  "light": "side",
+  "spot": "low_small",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Viola",
+   "cut": "crop_set",
+   "round": 1,
+   "outfit": {
+    "key": "gc_crop_set__crop_wrap_skirt",
+    "design": "everyday.crop_wrap_skirt",
+    "ko": "크롭탑 + 슬릿 랩스커트",
+    "en": "a cropped top and a wrap skirt with a high slit",
+    "features": [
+     "allure"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "everyday",
+     "item": "crop_wrap_skirt"
+    }
+   }
+  },
+  "expr": "serious",
+  "preset": "floor_horizon",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "earnest.face.2+wary.accent",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "작게 끄덕 · 진지한 눈 · 가방끈 옆구리에 꽉",
+   "en": "she gives one small determined nod, her head lifted and her eyes steady and serious; her right hand clamps her bag strap tight to her side",
+   "expr": "serious"
+  },
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a photo studio with a seamless paper backdrop sweeping onto the floor",
+   "layout": "beside the light stands",
+   "details": [
+    "a camera on a tripod",
+    "a low wooden crate"
+   ]
+  }
+ },
+ "file": "cairo-pyramids_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a city of a myth-world on a great river at the edge of the desert: sun-warmed sandstone and white limestone, carved lotus and papyrus columns, walls painted in lapis blue, turquoise and gold, carved wooden lattice screens, pierced lanterns and drifting spirit lights, palm fronds and lotus blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the pyramids, the minarets or a skyline unless the place below names them.\n\nPlace: a photo studio with a seamless paper backdrop sweeping onto the floor, beside the light stands — a camera on a tripod and a low wooden crate\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Viola from One Piece (post-timeskip looks), reinterpreted as a cropped top and a wrap skirt with a high slit; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Viola's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: sitting on the ground.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she gives one small determined nod, her head lifted and her eyes steady and serious; her other hand clamps her bag strap tight to her side. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-20",
+ "record": "records/cairo-pyramids/fantasy-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-pyramids",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "cairo-pyramids": {
+    "era": "now",
+    "place": "photo_studio",
+    "ofam": "game_cosplay",
+    "item": "gc_crop_set__crop_wrap_skirt",
+    "treeV": 2,
+    "prop": "",
+    "preset": "floor_horizon",
+    "use": "",
+    "posture": "sit_floor",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "tilt",
+    "camera": "floor",
+    "right": "lap",
+    "left": "floor_brace",
+    "legs": "cross_legged",
+    "gaze": "camera",
+    "expr": "serious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "anime",
+     "game": "one_piece",
+     "character": "Viola",
+     "cut": "crop_set",
+     "round": 1,
+     "outfit": {
+      "key": "gc_crop_set__crop_wrap_skirt",
+      "design": "everyday.crop_wrap_skirt",
+      "ko": "크롭탑 + 슬릿 랩스커트",
+      "en": "a cropped top and a wrap skirt with a high slit",
+      "features": [
+       "allure"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "everyday",
+       "item": "crop_wrap_skirt"
+      }
+     }
+    },
+    "time": "night_out",
+    "season": "winter",
+    "staging": "free",
+    "turn": "right",
+    "light": "side",
+    "depth": "deep",
+    "spot": "low_small",
+    "placeParts": {
+     "core": "a photo studio with a seamless paper backdrop sweeping onto the floor",
+     "layout": "beside the light stands",
+     "details": [
+      "a camera on a tripod",
+      "a low wooden crate"
+     ]
+    },
+    "temper": {
+     "base": "earnest",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "earnest.face.2+wary.accent",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "작게 끄덕 · 진지한 눈 · 가방끈 옆구리에 꽉",
+     "en": "she gives one small determined nod, her head lifted and her eyes steady and serious; her right hand clamps her bag strap tight to her side",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "c427ba1789ef4373311bf16dc2f4b7dfcf3a95c0b9deb65cb73dd00246b420b0",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "0cc300e4f233d7e96341510b6f6ff8785f8ace28adf054c899d4a3a568ceb6c3",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "선택 세계컷 1번 PNG를 첨부. 원본 PNG는 Git에 올리지 않고 hash 기록.",
+  "cosplay": {
+   "source": "anime",
+   "game": "one_piece",
+   "character": "Viola",
+   "cut": "crop_set",
+   "round": 1,
+   "outfit": {
+    "key": "gc_crop_set__crop_wrap_skirt",
+    "design": "everyday.crop_wrap_skirt",
+    "ko": "크롭탑 + 슬릿 랩스커트",
+    "en": "a cropped top and a wrap skirt with a high slit",
+    "features": [
+     "allure"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "everyday",
+     "item": "crop_wrap_skirt"
+    }
+   }
+  }
+ },
+ "execution": "city-giza-fantasy-209ac389",
+ "imported": "2026-12-20",
+ "acceptance": "사용자 1번 선택 및 일상컷·main 일반 반영 승인",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../f9cbbc144c35/city-atelier-img/records"
+  ],
+  "usageCuts": 4696,
+  "cosplay": {
+   "rows": 427
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "qa": {
+  "reviewer": "GPT session",
+  "image_sha256": "0cc300e4f233d7e96341510b6f6ff8785f8ace28adf054c899d4a3a568ceb6c3",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "비올라 코스프레의 보라색 물방울 크롭 상의와 랩스커트, 붉은 꽃 장식이 보임. 얼굴·머리·몸은 참고 인물의 특징을 유지함.",
+   "바닥에 앉아 무릎을 세우고 가방 끈을 잡은 모습. 노출 의상은 불투명하며 팔·다리 추가나 분리가 보이지 않음.",
+   "장소 지시문의 사진기와 조명대가 고전 사진기로 나타남. 판타지 세계의 machinery 금지와 충돌하는 원본 계획을 그대로 따른 결과이며 재생성하지 않음."
+  ]
+ }
+}

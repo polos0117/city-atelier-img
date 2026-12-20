@@ -1,0 +1,180 @@
+{
+ "atelier": "city",
+ "card": "cairo-pyramids",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-pyramids_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "earrings"
+  },
+  "era": "now",
+  "place": "fitting_room",
+  "ofam": "swimwear",
+  "item": "sw_leopard_bikini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "dawn",
+  "event": "drawer_keepsake",
+  "season": "autumn",
+  "light": "low_warm",
+  "depth": "flat",
+  "expr": "surprised",
+  "preset": "gyaru_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "earnest.ev.wonder",
+   "sit": "ev.wonder",
+   "lead": "base",
+   "gap": false,
+   "ko": "곧게 멈춰 고개 숙여 살핌",
+   "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+   "expr": "pensive"
+  },
+  "poseBy": "event",
+  "vary": 3
+ },
+ "file": "cairo-pyramids_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a city of a myth-world on a great river at the edge of the desert: sun-warmed sandstone and white limestone, carved lotus and papyrus columns, walls painted in lapis blue, turquoise and gold, carved wooden lattice screens, pierced lanterns and drifting spirit lights, palm fronds and lotus blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the pyramids, the minarets or a skyline unless the place below names them.\n\nPlace: a boutique fitting room — a velvet curtain, a full-length mirror, a padded stool and hooks hung with clothes to try on\nEVENT — the picture is about this instant, caught mid-way: she has just pulled open an old drawer and found a folded note with a pressed flower inside — she is unfolding it carefully in both hands, a dried petal slipping onto her lap.\nSeason: autumn — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a leopard-print triangle bikini with a sheer black sarong tied low at the hip; styled with delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she has stopped with her back straight and her head bent attentively toward it, her shoulders square, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera slightly above, looking down at her; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a tall triangular shield of polished white stone edged in stepped gold — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-20",
+ "record": "records/cairo-pyramids/fantasy-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-pyramids",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "cairo-pyramids": {
+    "era": "now",
+    "place": "fitting_room",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "gyaru_chest",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "sw_leopard_bikini",
+    "expr": "surprised",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "ostyle": {
+     "acc": "earrings"
+    },
+    "event": "drawer_keepsake",
+    "time": "dawn",
+    "season": "autumn",
+    "turn": "",
+    "light": "low_warm",
+    "depth": "flat",
+    "poseBy": "event",
+    "temper": {
+     "base": "earnest",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "earnest.ev.wonder",
+     "sit": "ev.wonder",
+     "lead": "base",
+     "gap": false,
+     "ko": "곧게 멈춰 고개 숙여 살핌",
+     "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+     "expr": "pensive"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "c427ba1789ef4373311bf16dc2f4b7dfcf3a95c0b9deb65cb73dd00246b420b0",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "b38d00bf0838c5e5419e9d6a135092c4e52607f806be2ca4e73c885a1fa0f867",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "선택 세계컷 1번 PNG를 첨부. 원본 PNG는 Git에 올리지 않고 hash 기록."
+ },
+ "execution": "city-giza-fantasy-209ac389",
+ "imported": "2026-12-20",
+ "acceptance": "사용자 1번 선택 및 일상컷·main 일반 반영 승인",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../f9cbbc144c35/city-atelier-img/records"
+  ],
+  "usageCuts": 4696,
+  "cosplay": {
+   "rows": 427
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "qa": {
+  "reviewer": "GPT session",
+  "image_sha256": "b38d00bf0838c5e5419e9d6a135092c4e52607f806be2ca4e73c885a1fa0f867",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "레오파드 비키니 차림의 상반신 가까운 구도. 두 손으로 말린 꽃이 든 쪽지를 펼치고 꽃잎 하나가 떨어지는 사건이 보임.",
+   "눈은 쪽지를 향하며, 열린 서랍과 의상 커튼이 배경에 있음. 손은 팔에 자연스럽게 이어지고 추가 손가락은 보이지 않음."
+  ]
+ }
+}
