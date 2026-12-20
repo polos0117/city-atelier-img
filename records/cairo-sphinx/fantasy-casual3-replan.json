@@ -1,0 +1,93 @@
+{
+ "card": "cairo-sphinx",
+ "world": "fantasy",
+ "seed": 744239901,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:cairo_sham_el_nessim · lingerie · roleplay · swimwear · cosplay:wuthering_waves/Brant/formal · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  3
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/f9cbbc144c35/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../f9cbbc144c35/city-atelier-img/records",
+   "../97b0c5ea2301/city-atelier-img/records",
+   "../0369268ca0a1/city-atelier-img/records",
+   "../209ac3897f17/city-atelier-img/records"
+  ],
+  "usageCuts": 9578,
+  "cosplay": {
+   "rows": 427
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 3,
+   "era": "now",
+   "place": "kayak_river",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_far",
+   "use": "",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "boat_legs",
+   "gaze": "up",
+   "item": "sw_leopard_bikini",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "sheer_robe"
+   },
+   "time": "dawn",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "clear_mild",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "drowsy",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "drowsy.stranger.1+tenacious.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖히고 크게 하품 · 쥔 것을 하얗게 움켜쥠",
+    "en": "she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her; her right hand keeps a white-knuckled grip on what she was holding",
+    "expr": "exhausted"
+   }
+  }
+ ]
+}

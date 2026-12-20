@@ -1,0 +1,255 @@
+{
+ "atelier": "city",
+ "card": "cairo-sphinx",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-sphinx_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "festival_booth",
+  "ofam": "game_cosplay",
+  "item": "gc_formal__column_gown",
+  "posture": "run",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "time": "commute_am",
+  "event": "wear_train_billow",
+  "season": "summer",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "game",
+   "game": "wuthering_waves",
+   "character": "Brant",
+   "cut": "formal",
+   "round": 1,
+   "outfit": {
+    "key": "gc_formal__column_gown",
+    "design": "evening.column_gown",
+    "ko": "칼럼 가운",
+    "en": "a backless column gown",
+    "features": [
+     "act_evening",
+     "act_train",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "column_gown"
+    }
+   }
+  },
+  "expr": "surprised",
+  "preset": "run_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "low",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "drowsy.face.2",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": false,
+   "ko": "하품 참기 · 눈 질끈",
+   "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+   "expr": "sleepy"
+  },
+  "poseBy": "event",
+  "vary": 3,
+  "placeParts": {
+   "core": "a university festival lane of booths under bunting",
+   "layout": "at a stall counter",
+   "details": [
+    "hand-drawn signs without readable text",
+    "a balloon arch"
+   ]
+  }
+ },
+ "file": "cairo-sphinx_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a city of a myth-world on a great river at the edge of the desert: sun-warmed sandstone and white limestone, carved lotus and papyrus columns, walls painted in lapis blue, turquoise and gold, carved wooden lattice screens, pierced lanterns and drifting spirit lights, palm fronds and lotus blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the pyramids, the minarets or a skyline unless the place below names them.\n\nPlace: a university festival lane of booths under bunting, at a stall counter — hand-drawn signs without readable text and a balloon arch\nEVENT — the picture is about this instant, caught mid-way: a gust has caught her long hem and it is billowing up behind her like a sail — she is holding the bodice in place with one hand, half turning to look.\nSeason: summer — long, hot and dry days of strong sun and hard shadows, the evenings warm and close by the river.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a daring adult cosplay of Brant from Wuthering Waves, reinterpreted as a backless column gown; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Brant's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark). Her back is turned toward the camera here, so show it only through what can be seen from behind — a hair ornament, a back emblem, a cape, a carried or slung item — never by twisting her front toward the lens.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-20",
+ "record": "records/cairo-sphinx/fantasy-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-sphinx",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "cairo-sphinx": {
+    "era": "now",
+    "place": "festival_booth",
+    "ofam": "game_cosplay",
+    "item": "gc_formal__column_gown",
+    "treeV": 2,
+    "prop": "",
+    "preset": "run_lookback",
+    "use": "",
+    "posture": "run",
+    "support": "none",
+    "frame": "full_body",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "expr": "surprised",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "low",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "game",
+     "game": "wuthering_waves",
+     "character": "Brant",
+     "cut": "formal",
+     "round": 1,
+     "outfit": {
+      "key": "gc_formal__column_gown",
+      "design": "evening.column_gown",
+      "ko": "칼럼 가운",
+      "en": "a backless column gown",
+      "features": [
+       "act_evening",
+       "act_train",
+       "allure",
+       "heels"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "evening",
+       "item": "column_gown"
+      }
+     }
+    },
+    "event": "wear_train_billow",
+    "time": "commute_am",
+    "season": "summer",
+    "light": "dappled",
+    "depth": "flat",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "a university festival lane of booths under bunting",
+     "layout": "at a stall counter",
+     "details": [
+      "hand-drawn signs without readable text",
+      "a balloon arch"
+     ]
+    },
+    "poseBy": "event",
+    "temper": {
+     "base": "drowsy",
+     "second": "tenacious"
+    },
+    "reaction": {
+     "id": "drowsy.face.2",
+     "sit": "ev.mishap",
+     "lead": "base",
+     "gap": false,
+     "ko": "하품 참기 · 눈 질끈",
+     "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+     "expr": "sleepy"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "2360942d0202be26b189b43281cb2118853b91de2bec16295defd41d855c03bb",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "ec094e862e90cebc2af39c21119568b7126a906bb93378b076d720682c62ae2e",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original retained; no completed image regenerated.",
+  "cosplay": {
+   "source": "game",
+   "game": "wuthering_waves",
+   "character": "Brant",
+   "cut": "formal",
+   "round": 1,
+   "outfit": {
+    "key": "gc_formal__column_gown",
+    "design": "evening.column_gown",
+    "ko": "칼럼 가운",
+    "en": "a backless column gown",
+    "features": [
+     "act_evening",
+     "act_train",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "column_gown"
+    }
+   }
+  },
+  "retries": [
+   {
+    "n": 1,
+    "exposure": "bold",
+    "result": "filtered"
+   },
+   {
+    "n": 2,
+    "exposure": "low",
+    "result": "ok",
+    "png_sha256": "ec094e862e90cebc2af39c21119568b7126a906bb93378b076d720682c62ae2e"
+   }
+  ]
+ },
+ "execution": "city-sphinx-fantasy-78afbc",
+ "imported": "2026-12-20",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "ec094e862e90cebc2af39c21119568b7126a906bb93378b076d720682c62ae2e",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Wind lifts gown hem; yawning while stabilising neckline. Front orientation differs from original requested back view; low exposure requested after rejection.",
+   "View turned toward front rather than requested rear three-quarter."
+  ],
+  "cause": "Requested rear three-quarter versus generated front view"
+ },
+ "acceptance": "User approved completion and normal main push; world sheet selection 2"
+}
