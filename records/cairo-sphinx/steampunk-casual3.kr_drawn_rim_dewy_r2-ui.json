@@ -1,0 +1,197 @@
+{
+  "atelier": "city",
+  "card": "cairo-sphinx",
+  "slot": "casual3",
+  "treeV": 2,
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "cairo-sphinx_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "textured_swim"
+    },
+    "era": "now",
+    "place": "water_indoor_pool",
+    "ofam": "swimwear",
+    "item": "sw_hw_ring_onepiece",
+    "posture": "underwater_float",
+    "support": "underwater",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "night_out",
+    "event": "dive_find",
+    "season": "winter",
+    "light": "side",
+    "spot": "left_third",
+    "depth": "deep",
+    "view": "glass_water",
+    "expr": "soft_smile",
+    "preset": "uw_glass_reach",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "earnest",
+      "second": "nimble"
+    },
+    "reaction": {
+      "id": "earnest.any.1",
+      "sit": "ev.wonder",
+      "lead": "base",
+      "gap": false,
+      "ko": "어깨 반듯 · 정면으로",
+      "en": "she squares her shoulders and straightens her back, facing everything head-on",
+      "expr": "serious"
+    },
+    "poseBy": "event",
+    "wcol": true,
+    "vary": 3,
+    "placeParts": {
+      "core": "an indoor lap pool with a tiled deck",
+      "layout": "at the water edge",
+      "details": [
+        "tall windows",
+        "a wooden bench"
+      ]
+    }
+  },
+  "file": "cairo-sphinx_steampunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+  "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: an indoor lap pool with a tiled deck, at the water edge — tall windows and a wooden bench\nEVENT — the picture is about this instant, caught mid-way: she has just surfaced holding up a big shell she found on the bottom, water streaming off her hair and arm.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a one-piece swimsuit with a large metal ring at the bust joining two angled panels; styled with a textured crinkle swim fabric, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — mainly Nile blue with papyrus green; gunmetal trim and a touch of sandstone gold — light tones. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she squares her shoulders and straightens her back, facing everything head-on, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; seen from outside the water: the camera looks in through a thick clear observation window set into the pool wall — its rounded frame edge shows at one side of the image, faint reflections lie on the glass, and she floats in the water beyond it, light rippling around her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a fine brass-handled excavation brush — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "date": "2026-12-20",
+  "record": "records/cairo-sphinx/steampunk-casual3.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "cairo-sphinx",
+    "out": "casual",
+    "world": "steampunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 3,
+    "scenes": {
+      "cairo-sphinx": {
+        "era": "now",
+        "place": "water_indoor_pool",
+        "ofam": "swimwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "uw_glass_reach",
+        "use": "",
+        "posture": "underwater_float",
+        "support": "underwater",
+        "frame": "waist_up",
+        "body": "front",
+        "head": "tilt",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "sw_hw_ring_onepiece",
+        "expr": "soft_smile",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "vary": 3,
+        "wcol": true,
+        "ostyle": {
+          "material": "textured_swim"
+        },
+        "event": "dive_find",
+        "time": "night_out",
+        "view": "glass_water",
+        "season": "winter",
+        "turn": "",
+        "light": "side",
+        "depth": "deep",
+        "spot": "left_third",
+        "placeParts": {
+          "core": "an indoor lap pool with a tiled deck",
+          "layout": "at the water edge",
+          "details": [
+            "tall windows",
+            "a wooden bench"
+          ]
+        },
+        "poseBy": "event",
+        "temper": {
+          "base": "earnest",
+          "second": "nimble"
+        },
+        "reaction": {
+          "id": "earnest.any.1",
+          "sit": "ev.wonder",
+          "lead": "base",
+          "gap": false,
+          "ko": "어깨 반듯 · 정면으로",
+          "en": "she squares her shoulders and straightens her back, facing everything head-on",
+          "expr": "serious"
+        }
+      }
+    }
+  },
+  "execution": "city-sphinx-steampunk-1e8549",
+  "imported": "2026-12-20",
+  "acceptance": "User preapproved images and normal main publication; generated originals preserved.",
+  "read": {
+    "usage": 730,
+    "otherWorlds": {
+      "fantasy": 11,
+      "cyberpunk": 11
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT session)",
+    "endpoint": "images/edits",
+    "ref_sha256": "20bfcbeefe818d89f26871fbe83b994f4ee7eea0c2c67d3d568df1516808c188",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "77ebc6fe389cde2288b0d8ea7e19f66c2de545b47dd08120e4132619a4026071",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "retries": [],
+    "submitted_prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: an indoor lap pool with a tiled deck, at the water edge — tall windows and a wooden bench\nEVENT — the picture is about this instant, caught mid-way: she has just surfaced holding up a big shell she found on the bottom, water streaming off her hair and arm.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; lamps lit inside, the window dark with night.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a one-piece swimsuit with a large metal ring at the bust joining two angled panels; styled with a textured crinkle swim fabric, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — mainly Nile blue with papyrus green; gunmetal trim and a touch of sandstone gold — light tones. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she squares her shoulders and straightens her back, facing everything head-on, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; seen from outside the water: the camera looks in through a thick clear observation window set into the pool wall — its rounded frame edge shows at one side of the image, faint reflections lie on the glass, and she floats in the water beyond it, light rippling around her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a fine brass-handled excavation brush — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+    "note": "Original PNG retained in working area; only standard WebP encoding/resizing, no regenerated completed image."
+  },
+  "qa": {
+    "reviewer": "GPT session",
+    "image_sha256": "77ebc6fe389cde2288b0d8ea7e19f66c2de545b47dd08120e4132619a4026071",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "One hand holds a conch shell; the woman is at the pool surface behind a circular brass viewing-window frame.",
+      "The planned fully underwater floating event was rendered as standing or surfacing at the pool edge.",
+      "One main adult woman; no disconnected or extra limbs observed.",
+      "Rendering glossier and brushwork subtler than the specified painted finish; original preserved."
+    ],
+    "cause": "Fully underwater floating event versus surface pose."
+  }
+}

@@ -1,0 +1,638 @@
+{
+ "card": "cairo-sphinx",
+ "world": "steampunk",
+ "seed": 202612203,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:cairo_giza_sunset · lingerie · swimwear · roleplay · cosplay:zenless_zone_zero/Elfy/swim · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/2e59ba6568a6/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 11
+  },
+  "usage": [
+   "../2e59ba6568a6/city-atelier-img/records"
+  ],
+  "usageCuts": 730,
+  "cosplay": {
+   "rows": 69
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "cairo_giza_sunset",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ranch_vest",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wdet": true,
+   "color": "tonal",
+   "shade": "tonal_purple",
+   "denier": "d60",
+   "event": "c_cairo_sand_veil",
+   "time": "commute_pm",
+   "season": "spring",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 휙 비틀어 피함",
+    "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "inventor_lab",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "lg_sheer_tulle_cape",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "time": "commute_am",
+   "hair": "half_up",
+   "season": "summer",
+   "staging": "free",
+   "turn": "right",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "pencil_ear",
+   "placeParts": {
+    "core": "an inventor's workshop full of half-built clockwork machines",
+    "layout": "by the drafting table",
+    "details": [
+     "a shelf of springs and cogs"
+    ]
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "벌써 다음으로 고개",
+    "en": "her shoulders are light and her head quick, already turning to the next thing before the last is done",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "water_indoor_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "uw_glass_reach",
+   "use": "",
+   "posture": "underwater_float",
+   "support": "underwater",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_hw_ring_onepiece",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "textured_swim"
+   },
+   "event": "dive_find",
+   "time": "night_out",
+   "view": "glass_water",
+   "season": "winter",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an indoor lap pool with a tiled deck",
+    "layout": "at the water edge",
+    "details": [
+     "tall windows",
+     "a wooden bench"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "clock_gears",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sp_gears",
+   "use": "",
+   "kind": "hold",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cat_cafe_crop_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "event": "wear_tail_hold",
+   "time": "midday",
+   "season": "autumn",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "inside a great clock tower of giant turning brass gears",
+    "layout": "behind the glowing dial",
+    "details": [
+     "chains and counterweights",
+     "oil cans on a ledge"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "곧게 멈춰 고개 숙여 살핌",
+    "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "waterpark_wave",
+   "ofam": "game_cosplay",
+   "item": "gc_swim__plunge_onepiece",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_wave",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "zenless_zone_zero",
+    "character": "Elfy",
+    "cut": "swim",
+    "round": 1,
+    "outfit": {
+     "key": "gc_swim__plunge_onepiece",
+     "design": "swimwear.plunge_onepiece",
+     "ko": "딥 플런지 원피스",
+     "en": "a one-piece swimsuit with a deep plunging V and a secure wide waistband",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "plunge_onepiece"
+     },
+     "group": "onepiece"
+    }
+   },
+   "time": "past_midnight",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "clear_mild",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "drying_terrace",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw2_spider_gown",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "placement": "contrast_trim"
+   },
+   "time": "dawn",
+   "season": "winter",
+   "staging": "free",
+   "cityWeather": "winter_shower",
+   "light": "back",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "grass_skirt",
+   "placeParts": {
+    "core": "a rooftop drying terrace with the city beyond",
+    "details": [
+     "a parapet wall",
+     "a basket of pegs on a shelf"
+    ]
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "cairo_fanous_lane",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_rear",
+   "use": "",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pinup_lingerie",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "deep",
+   "shade": "midnight_navy",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "round_glasses",
+    "pattern": "plain"
+   },
+   "event": "gate_squeeze",
+   "time": "night_out",
+   "season": "spring",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "cairo_azhar_park",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "dt_corset_jeans",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "gingham",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "cropped_jacket",
+    "acc": "square_glasses",
+    "placement": "accent_repeat"
+   },
+   "situ": "strap",
+   "time": "commute_pm",
+   "season": "summer",
+   "cityWeather": "summer_sun",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "low_small"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "greenhouse",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "cs_jazz_leotard_cape_layer",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "time": "dawn",
+   "hair": "hairband",
+   "season": "autumn",
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "low_small"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a city rooftop with a water tank — holds a slender gold sceptre topped at chest height",
+    "A narrow wrought-iron glass pavilion for storm-watching at the edge of a sandstone headland, with a brass bell rope, clear panes and a low padded window seat — She stops to listen to the wind chime after the heavy weather has cleared, with a small folded paper tide chart resting on her lap",
+    "the harbour fish market on the bay — carries a brown paper parcel tied with string at her side",
+    "a flat white at a neighbourhood café on the way to work — seated on a chair",
+    "a small live house with a low stage — holds a slender gold sceptre topped at chest height",
+    "her living room with a deep sofa — standing",
+    "a convention photo zone under ring lights — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — holds a towel folded against her chest",
+    "the sandy edge of the Giza plateau at sunset — standing",
+    "an inventor's workshop — standing and leaning her upper body forward toward the camera from the hips",
+    "an indoor lap pool with lane ropes — floating fully underwater",
+    "inside a great clock tower — tightens a brass valve with a brass wrench",
+    "a water park wave pool — standing balanced on her board",
+    "a rooftop drying terrace with laundry lines overhead — standing close to a high shelf or line",
+    "an old-city lane strung overhead with traditional lanterns of metal and coloured glass for the festive month — standing at a work surface",
+    "the terraced gardens of a hilltop park in the old city — sitting on the ground",
+    "a glass greenhouse full of plants with a wooden potting bench — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "commute_am",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_sheer_tulle_cape",
+   "gsitu": "free",
+   "recent": [
+    "a city rooftop with a water tank — holds a slender gold sceptre topped at chest height",
+    "A narrow wrought-iron glass pavilion for storm-watching at the edge of a sandstone headland, with a brass bell rope, clear panes and a low padded window seat — She stops to listen to the wind chime after the heavy weather has cleared, with a small folded paper tide chart resting on her lap",
+    "the harbour fish market on the bay — carries a brown paper parcel tied with string at her side",
+    "a flat white at a neighbourhood café on the way to work — seated on a chair",
+    "a small live house with a low stage — holds a slender gold sceptre topped at chest height",
+    "her living room with a deep sofa — standing",
+    "a convention photo zone under ring lights — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — holds a towel folded against her chest",
+    "the sandy edge of the Giza plateau at sunset — standing",
+    "an inventor's workshop — standing and leaning her upper body forward toward the camera from the hips",
+    "an indoor lap pool with lane ropes — floating fully underwater",
+    "inside a great clock tower — tightens a brass valve with a brass wrench",
+    "a water park wave pool — standing balanced on her board",
+    "a rooftop drying terrace with laundry lines overhead — standing close to a high shelf or line",
+    "an old-city lane strung overhead with traditional lanterns of metal and coloured glass for the festive month — standing at a work surface",
+    "the terraced gardens of a hilltop park in the old city — sitting on the ground",
+    "a glass greenhouse full of plants with a wooden potting bench — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "time": "midday",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   }
+  }
+ ]
+}
