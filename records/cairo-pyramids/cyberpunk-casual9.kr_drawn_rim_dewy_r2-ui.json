@@ -1,0 +1,184 @@
+{
+ "atelier": "city",
+ "card": "cairo-pyramids",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-pyramids_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "sport_sunglasses"
+  },
+  "era": "now",
+  "place": "orchard_pick",
+  "ofam": "outdoor",
+  "item": "od_bib_overall",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "tilt",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "hip",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "commute_am",
+  "season": "autumn",
+  "cityWeather": "clear_mild",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "deep",
+  "color": "pattern",
+  "shade": "lilac_stripe",
+  "expr": "wistful",
+  "preset": "hair_hip_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "aloof.camera.4",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈를 겨우 한 번",
+   "en": "she barely glances at the lens, her chin level and her face carefully bored",
+   "expr": "bored"
+  },
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "cairo-pyramids_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cairo with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a rooftop hydroponic orchard at harvest high above the megacity — low branches heavy with fruit, a sleek folding picking ladder, stacked smart crates to sit on and a glowing-rimmed basket\nSeason: autumn — still-warm, sunny days slowly turning milder, the evenings by the river growing pleasant.\nWeather: a clear, mild day — soft sunshine and a light breeze off the river.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: rugged canvas bib overalls over a waffle-knit thermal top — in lilac-and-white stripes; the outfit colour reads clearly at first glance; styled with wraparound sport sunglasses, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand tucks hair behind her ear.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she barely glances at the lens, her chin level and her face carefully bored. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a palm-sized scanning lens of clear glass casting a fan of pale light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-20",
+ "record": "records/cairo-pyramids/cyberpunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-pyramids",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "cairo-pyramids": {
+    "era": "now",
+    "place": "orchard_pick",
+    "ofam": "outdoor",
+    "treeV": 2,
+    "prop": "",
+    "preset": "hair_hip_waist",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "side",
+    "head": "tilt",
+    "camera": "high",
+    "right": "hair_tuck",
+    "left": "hip",
+    "legs": "",
+    "gaze": "camera",
+    "item": "od_bib_overall",
+    "expr": "wistful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "color": "pattern",
+    "shade": "lilac_stripe",
+    "ostyle": {
+     "acc": "sport_sunglasses"
+    },
+    "time": "commute_am",
+    "season": "autumn",
+    "staging": "free",
+    "turn": "right",
+    "cityWeather": "clear_mild",
+    "light": "dappled",
+    "depth": "deep",
+    "spot": "left_third",
+    "temper": {
+     "base": "aloof",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "aloof.camera.4",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "렌즈를 겨우 한 번",
+     "en": "she barely glances at the lens, her chin level and her face carefully bored",
+     "expr": "bored"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "139114a9682b8df06d8281d8958cd538cc9c4d5c6b2aa37f5ab2c5b3a75b5e6d",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "98c8c126bb1f4ed38fe594bbcdfab0083d02e73305e58eb3f44e5247c7c3b8ca",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "선택 세계컷 4번 PNG를 첨부. 원본 PNG는 Git에 올리지 않고 hash 기록."
+ },
+ "execution": "city-giza-cyberpunk-97b0c5",
+ "imported": "2026-12-20",
+ "acceptance": "사용자 4번 선택 및 일상컷·main 일반 반영 승인",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "../0369268ca0a1/city-atelier-img/records"
+  ],
+  "usageCuts": 4707,
+  "cosplay": {
+   "rows": 429
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "qa": {
+  "reviewer": "GPT session",
+  "image_sha256": "98c8c126bb1f4ed38fe594bbcdfab0083d02e73305e58eb3f44e5247c7c3b8ca",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "보라·흰 줄무늬 이너와 멜빵옷·선글라스·수경 과수원. 머리 옆 손과 팔 연결 정상.",
+   "요구한 옆모습보다 3/4 정면이며 허리 아래 일부가 보임. 원본 유지."
+  ]
+ }
+}

@@ -1,0 +1,622 @@
+{
+ "card": "cairo-pyramids",
+ "world": "cyberpunk",
+ "seed": 738260080,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:cairo_giza_sunset · lingerie · swimwear · roleplay · cosplay:goddess_of_victory_nikke/Anis/winter · situ:sheer_light · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/0369268ca0a1/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "../0369268ca0a1/city-atelier-img/records"
+  ],
+  "usageCuts": 4707,
+  "cosplay": {
+   "rows": 429
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "cairo_giza_sunset",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_prop",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "fencing_set",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "matte_tech",
+    "pattern": "plain",
+    "placement": "top_only"
+   },
+   "event": "c_cairo_sand_veil",
+   "time": "midday",
+   "season": "summer",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "boudoir_set",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "horizon",
+   "item": "lg_couture_cupsculpt",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {},
+   "time": "past_midnight",
+   "season": "spring",
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sea_cave_skylight",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "sw_strappy_lattice",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {},
+   "time": "commute_pm",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "clear_mild",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "grass_skirt",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "orbit_lounge",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_hair_tuck",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_bartender_jumpsuit",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "event": "lost_found.book",
+   "season": "winter",
+   "turn": "",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a weightless lounge at the top station of the city's orbital elevator",
+    "layout": "at the round window",
+    "details": [
+     "padded walls",
+     "drink pouches drifting",
+     "a floating cushion"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "night_karaoke",
+   "ofam": "game_cosplay",
+   "item": "gc_winter__fur_coat_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "close_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "goddess_of_victory_nikke",
+    "character": "Anis",
+    "cut": "winter",
+    "round": 1,
+    "outfit": {
+     "key": "gc_winter__fur_coat_mini",
+     "design": "everyday.fur_coat_mini",
+     "ko": "퍼 코트 + 미니 원피스",
+     "en": "a short faux-fur coat open over a fitted mini dress",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "fur_coat_mini"
+     }
+    }
+   },
+   "event": "fam_wk_long_sleeves",
+   "time": "night_out",
+   "season": "winter",
+   "light": "top",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.face.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살 · 입 오므림",
+    "en": "her brows have pinched in at the mess, her lips pursed in neat disapproval",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "amuse_wheel",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "side_chair_read",
+   "use": "balloon_tie",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "at_prop",
+   "item": "pt_metallic_halter",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "denim",
+   "shade": "light_wash",
+   "ostyle": {
+    "fit": "high_waist",
+    "acc": "bangles"
+   },
+   "time": "commute_am",
+   "hair": "twin_tails",
+   "season": "autumn",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "cairo_azhar_park",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "handheld_play",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_leopard_bodycon",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "material": "vinyl",
+    "layer": "cropped_jacket",
+    "acc": "clear_glasses",
+    "placement": "contrast_trim"
+   },
+   "time": "night_out",
+   "season": "summer",
+   "turn": "front",
+   "cityWeather": "summer_sun",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "heels_kicked",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.familiar.3",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 기울여 줄 맞나 봄",
+    "en": "her head is tilted critically over her own things, checking that every one sits perfectly straight",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "street_cafe",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_rear",
+   "use": "",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "natural",
+   "left": "down",
+   "legs": "stand_relaxed",
+   "gaze": "down",
+   "item": "wk_mohair",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "denier": "d40",
+   "ostyle": {
+    "material": "corduroy",
+    "wear": "layer_peek"
+   },
+   "situ": "sheer_light",
+   "time": "dawn",
+   "light": "back",
+   "season": "spring",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반듯 · 옷 주름 하나 없이",
+    "en": "she holds herself neat and straight, her shoulders squared and every fold of her clothes in place",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "orchard_pick",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_bib_overall",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "lilac_stripe",
+   "ostyle": {
+    "acc": "sport_sunglasses"
+   },
+   "time": "commute_am",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "clear_mild",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the open deck of a commuter ferry crossing the strait between Europe and Asia — standing at a waist-high railing or sill",
+    "a cushioned seat in a little brass steam gondola puffing along a narrow canal between gaslit houses — seated on a chair",
+    "a cosy Victorian attic bedroom under a sloped ceiling — crouching down low",
+    "a sunny harbour jetty — swimming freestyle at an easy pace",
+    "her bedroom — standing",
+    "a bus shelter on a quiet street — lying on her back along an outdoor bench",
+    "a rooftop pool party at golden hour — kneeling upright on a soft surface",
+    "a ryokan guest room — lying on her left side",
+    "the sandy edge of the Giza plateau at sunset — holds a brass compass flat in her palm at chest height",
+    "a boudoir photo set — lying on her front",
+    "a sea cave under a coastal megastructure — standing",
+    "a weightless lounge at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "a private karaoke room with spinning coloured lights — standing",
+    "the cabin of a Ferris wheel high above an amusement park — ties the ribbon of a softly glowing balloon on a long ribbon around her wrist",
+    "the terraced gardens of a hilltop park in the old city — plays on a slim holo-console projecting a little glowing game field above her hands",
+    "a neighbourhood café with a counter and window seats — standing at a work surface",
+    "a rooftop hydroponic orchard at harvest high above the megacity — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "evkind": "breakdown",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_strappy_lattice",
+   "gsitu": "free",
+   "recent": [
+    "the open deck of a commuter ferry crossing the strait between Europe and Asia — standing at a waist-high railing or sill",
+    "a cushioned seat in a little brass steam gondola puffing along a narrow canal between gaslit houses — seated on a chair",
+    "a cosy Victorian attic bedroom under a sloped ceiling — crouching down low",
+    "a sunny harbour jetty — swimming freestyle at an easy pace",
+    "her bedroom — standing",
+    "a bus shelter on a quiet street — lying on her back along an outdoor bench",
+    "a rooftop pool party at golden hour — kneeling upright on a soft surface",
+    "a ryokan guest room — lying on her left side",
+    "the sandy edge of the Giza plateau at sunset — holds a brass compass flat in her palm at chest height",
+    "a boudoir photo set — lying on her front",
+    "a sea cave under a coastal megastructure — standing",
+    "a weightless lounge at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "a private karaoke room with spinning coloured lights — standing",
+    "the cabin of a Ferris wheel high above an amusement park — ties the ribbon of a softly glowing balloon on a long ribbon around her wrist",
+    "the terraced gardens of a hilltop park in the old city — plays on a slim holo-console projecting a little glowing game field above her hands",
+    "a neighbourhood café with a counter and window seats — standing at a work surface",
+    "a rooftop hydroponic orchard at harvest high above the megacity — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_pm",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  }
+ ]
+}
