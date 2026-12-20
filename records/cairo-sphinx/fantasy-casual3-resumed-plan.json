@@ -1,0 +1,80 @@
+{
+ "card": "cairo-sphinx",
+ "world": "fantasy",
+ "seed": 744239901,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:cairo_sham_el_nessim · lingerie · roleplay · swimwear · cosplay:wuthering_waves/Brant/formal · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  3
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/f9cbbc144c35/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../f9cbbc144c35/city-atelier-img/records",
+   "../97b0c5ea2301/city-atelier-img/records",
+   "../0369268ca0a1/city-atelier-img/records",
+   "../209ac3897f17/city-atelier-img/records"
+  ],
+  "usageCuts": 9578,
+  "cosplay": {
+   "rows": 427
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 3,
+   "era": "now",
+   "place": "water_river",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "towel",
+   "preset": "stand_hold_full",
+   "use": "towel_hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "horizon",
+   "item": "sport_onepiece",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "low"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dawn",
+   "season": "summer",
+   "light": "side",
+   "depth": "deep",
+   "view": "normal",
+   "spot": "left_third"
+  }
+ ],
+ "user_approved_change": {
+  "instruction": "3번 일상컷도 다른 장면으로 마저 작업해줘",
+  "scope": "Only unfinished slot 3; all completed images preserved",
+  "scene": "Preparing for a swim on a quiet river dock; opaque high-neck athletic one-piece, holding a towel; non-explicit everyday sports scene"
+ },
+ "validation_exceptions": [
+  "Preserve existing completed records: do not rewrite slot 11 gnot or other poses solely for statistical balance."
+ ]
+}
