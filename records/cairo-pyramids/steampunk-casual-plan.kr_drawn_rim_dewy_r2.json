@@ -1,0 +1,644 @@
+{
+ "card": "cairo-pyramids",
+ "world": "steampunk",
+ "seed": 737694842,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:cairo_sham_el_nessim · lingerie · swimwear · roleplay · cosplay:goddess_of_victory_nikke/Ade/sheer_robe · situ:sweat · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 4707,
+  "cosplay": {
+   "rows": 429
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "cairo_sham_el_nessim",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "caftan_evening",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "event": "c_cairo_egg_dye",
+   "time": "midday",
+   "season": "spring",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 휙 비틀어 피함",
+    "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "clock_gears",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "lg_leopard_satin_set",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles",
+    "placement": "tonal_layers"
+   },
+   "time": "dawn",
+   "hair": "tied",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "moment": "steam_puff",
+   "placeParts": {
+    "core": "inside a great clock tower of giant turning brass gears",
+    "details": [
+     "a small round window onto the city",
+     "a brass bell hanging above"
+    ]
+   },
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "kayak_river",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_paddle",
+   "use": "",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_flare_tankini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "event": "jacket_drape",
+   "time": "past_midnight",
+   "hair": "messy_bun",
+   "season": "summer",
+   "cityWeather": "summer_sun",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "calm.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "작게 끄덕 · 어깨 수평",
+    "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "greenhouse",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "rp_lab_roleplay_jumpsuit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "time": "night_out",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_sheer_robe__night_robe",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "goddess_of_victory_nikke",
+    "character": "Ade",
+    "cut": "sheer_robe",
+    "round": 1,
+    "outfit": {
+     "key": "gc_sheer_robe__night_robe",
+     "design": "cosplay.sheer_robe.night_robe",
+     "ko": "시폰 숏 로브 + 레이스 세트",
+     "en": "an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "night_robe"
+     }
+    }
+   },
+   "event": "wear_robe_sleeve_cup",
+   "time": "commute_am",
+   "season": "summer",
+   "turn": "",
+   "light": "dappled",
+   "depth": "layered",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a themed concept café of pastel booths",
+    "layout": "by the window",
+    "details": [
+     "a small photo corner of paper flowers",
+     "ribboned chairs"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "wrestling_room",
+   "ofam": "active",
+   "item": "ac_kneeskin_race",
+   "treeV": 2,
+   "prop": "",
+   "preset": "side_plank_full",
+   "use": "",
+   "posture": "side_plank",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "wcol": true,
+   "ostyle": {
+    "fit": "cropped",
+    "layer": "waist_tied",
+    "acc": "bangles"
+   },
+   "situ": "sweat",
+   "time": "commute_pm",
+   "season": "spring",
+   "turn": "front",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "cairo_metro_women",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_balloon_suspenders",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "silk_scarf"
+   },
+   "event": "fam_of_sheet_slide",
+   "time": "commute_am",
+   "season": "autumn",
+   "turn": "",
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "spa_hammam",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_onsen_haori",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_mint",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "event": "fam_ba_mirror_doodle",
+   "time": "dawn",
+   "hair": "one_side",
+   "season": "winter",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "calm.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "태연한 얼굴",
+    "en": "she keeps a perfectly straight face with her shoulders level, as if nothing at all is going on",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "moto_layby",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "dt_wrap_crop",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "mono",
+   "shade": "charcoal",
+   "ostyle": {
+    "material": "w_taffeta",
+    "pattern": "plain",
+    "placement": "bottom_only"
+   },
+   "time": "past_midnight",
+   "hair": "braid",
+   "season": "winter",
+   "staging": "free",
+   "cityWeather": "winter_shower",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "발끝에 무게 · 가뿐",
+    "en": "she is light on her feet, her weight on her toes and her shoulders loose, ready to slip through the crowd",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the open deck of a commuter ferry crossing the strait between Europe and Asia — standing at a waist-high railing or sill",
+    "a cushioned seat in a little brass steam gondola puffing along a narrow canal between gaslit houses — seated on a chair",
+    "a cosy Victorian attic bedroom under a sloped ceiling — crouching down low",
+    "a sunny harbour jetty — swimming freestyle at an easy pace",
+    "her bedroom — standing",
+    "a bus shelter on a quiet street — lying on her back along an outdoor bench",
+    "a rooftop pool party at golden hour — kneeling upright on a soft surface",
+    "a ryokan guest room — lying on her left side",
+    "the spring festival day — caught at the top of a joyful jump",
+    "inside a great clock tower — standing on one leg",
+    "a calm river between wooded banks — dips a varnished wooden paddle with brass tips into the water in a slow stroke",
+    "a glass greenhouse full of plants with a wooden potting bench — standing two rungs up a short step ladder set against the high shelves",
+    "a themed concept café of pastel booths — holds a gilt-cased stick of deep-red rouge with a tiny mirror lid",
+    "a wrestling club — holding a side plank on a mat",
+    "a crowded rush-hour ride on the city's metro in one of the carriages kept for women — holds a cloth-bound book with brass corner guards closed against her chest",
+    "a domed marble hammam with warm stone slabs and brass bowls — standing",
+    "a lay-by on a winding coastal road — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night_out",
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_lab_roleplay_jumpsuit",
+   "gsitu": "free",
+   "recent": [
+    "the open deck of a commuter ferry crossing the strait between Europe and Asia — standing at a waist-high railing or sill",
+    "a cushioned seat in a little brass steam gondola puffing along a narrow canal between gaslit houses — seated on a chair",
+    "a cosy Victorian attic bedroom under a sloped ceiling — crouching down low",
+    "a sunny harbour jetty — swimming freestyle at an easy pace",
+    "her bedroom — standing",
+    "a bus shelter on a quiet street — lying on her back along an outdoor bench",
+    "a rooftop pool party at golden hour — kneeling upright on a soft surface",
+    "a ryokan guest room — lying on her left side",
+    "the spring festival day — caught at the top of a joyful jump",
+    "inside a great clock tower — standing on one leg",
+    "a calm river between wooded banks — dips a varnished wooden paddle with brass tips into the water in a slow stroke",
+    "a glass greenhouse full of plants with a wooden potting bench — standing two rungs up a short step ladder set against the high shelves",
+    "a themed concept café of pastel booths — holds a gilt-cased stick of deep-red rouge with a tiny mirror lid",
+    "a wrestling club — holding a side plank on a mat",
+    "a crowded rush-hour ride on the city's metro in one of the carriages kept for women — holds a cloth-bound book with brass corner guards closed against her chest",
+    "a domed marble hammam with warm stone slabs and brass bowls — standing",
+    "a lay-by on a winding coastal road — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "midday",
+   "evkind": "breakdown",
+   "temper": {
+    "base": "calm",
+    "second": "nimble"
+   }
+  }
+ ]
+}
