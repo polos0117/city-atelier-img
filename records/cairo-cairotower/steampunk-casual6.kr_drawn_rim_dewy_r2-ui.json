@@ -1,0 +1,169 @@
+{
+ "atelier": "city",
+ "card": "cairo-cairotower",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "cairo-cairotower_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "dining_car",
+  "ofam": "winter_knit",
+  "item": "wk_shearling",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "top",
+  "right": "prop",
+  "left": "prop",
+  "use": "cup_wrap",
+  "legs": "knees_together",
+  "gaze": "",
+  "turn": "left",
+  "time": "dawn",
+  "season": "winter",
+  "light": "two_tone",
+  "spot": "right_third",
+  "depth": "flat",
+  "color": "pop",
+  "shade": "black_cobalt",
+  "expr": "pensive",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "mischievous",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "mischievous.any.1",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 으쓱 · 몸 삐딱",
+   "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+   "expr": "knowing_smirk"
+  },
+  "vary": 3
+ },
+ "file": "cairo-cairotower_steampunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Egyptian woman — the personification of Cairo — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cairo as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the dining car of a grand steam express — small tables with white cloths and brass lamps beside wide windows, buttoned velvet booth seats, a narrow aisle and a little service counter at the far end, the landscape rushing past\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; the first pale light at the window, the room still dim.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a cropped shearling-lined jacket over a ribbed knit dress — mostly black with one cobalt-blue piece or trim; the single accent piece stands out clearly at first glance; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a painted enamel mug in both hands, wrapped around its warm sides — her own right hand curls around the right side of the cup, her own left hand curls around the left side.\nLEGS: knees together, feet slightly apart.\nREACTION: her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a blue lotus blossom under a small glass bell jar — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-22",
+ "record": "records/cairo-cairotower/steampunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "cairo-cairotower",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "cairo-cairotower": {
+    "era": "now",
+    "place": "dining_car",
+    "ofam": "winter_knit",
+    "treeV": 2,
+    "prop": "",
+    "preset": "table_lean_use",
+    "use": "cup_wrap",
+    "posture": "sit_lean",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "top",
+    "right": "prop",
+    "left": "prop",
+    "legs": "knees_together",
+    "gaze": "",
+    "item": "wk_shearling",
+    "expr": "pensive",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "color": "pop",
+    "shade": "black_cobalt",
+    "ostyle": {
+     "acc": "bangles",
+     "pattern": "plain"
+    },
+    "time": "dawn",
+    "season": "winter",
+    "turn": "left",
+    "light": "two_tone",
+    "depth": "flat",
+    "spot": "right_third",
+    "temper": {
+     "base": "mischievous",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "mischievous.any.1",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 으쓱 · 몸 삐딱",
+     "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+     "expr": "knowing_smirk"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "fa069487a7b680f875d20a27ebd648ed73047a47a502d5aaa9695507ec6cbeff",
+  "ref_file": "/workspace/scratch/275bbafd06b7/generated_images/exec-ca826280-72fa-4167-8525-d7612ea4a060.png",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "11680b6562741828c19dc7515cf765c5cf11cf3184c85cb6d6d47ba5a2651342",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "Selected world-sheet 2 supplied as the only reference; original PNG preserved."
+ },
+ "execution": "city-cairo-steampunk-275bb",
+ "imported": "2026-12-22",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "11680b6562741828c19dc7515cf765c5cf11cf3184c85cb6d6d47ba5a2651342",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same selected adult character, brown hair, face beauty mark and body proportions.",
+   "Two arms and two legs connected naturally where visible; no additional limbs observed.",
+   "Rendering is more highly polished and realistic than the requested visible brushwork.",
+   "Both hands around warm mug, seated in steam-train dining car; black knit and cobalt trim."
+  ],
+  "cause": "Requested painterly finish versus polished rendering; any additional scene deviations listed in observations."
+ },
+ "acceptance": "사용자 세계컷 2 선택, 일상컷·등록·커밋·main 일반 반영 승인"
+}

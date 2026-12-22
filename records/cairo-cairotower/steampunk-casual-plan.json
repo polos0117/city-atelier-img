@@ -1,0 +1,631 @@
+{
+ "card": "cairo-cairotower",
+ "world": "steampunk",
+ "seed": 905240820,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:cairo_ahwa_tea · lingerie · swimwear · roleplay · cosplay:dc_justice_league/Ra's al Ghul/cutout_dress · situ:waist_tied · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 4986,
+  "cosplay": {
+   "rows": 434
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "cairo_ahwa_tea",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_eighties",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "w_taffeta",
+    "acc": "hair_scarf"
+   },
+   "event": "c_cairo_dice_throw",
+   "time": "night_out",
+   "season": "winter",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_boudoir_marabou",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "metallic",
+   "shade": "copper_metal",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "time": "commute_am",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "bedhead",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "mischievous.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "비밀 나누듯 비뚜름한 웃음",
+    "en": "she flashes the lens a sly sideways smirk with one eyebrow cocked, as if sharing a secret",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "water_resort",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hammock_lie_full",
+   "use": "",
+   "posture": "hammock_lie",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "sw_sarong_maxi",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "sheer_shirt"
+   },
+   "time": "midday",
+   "season": "spring",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "khamsin",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "lecture_hall",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_idol_stage_sculpt",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "event": "cue_dash",
+   "time": "past_midnight",
+   "season": "summer",
+   "turn": "",
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "cinema_lobby",
+   "ofam": "game_cosplay",
+   "item": "gc_cutout_dress__cutout_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_sit",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "dc_justice_league",
+    "character": "Ra's al Ghul",
+    "cut": "cutout_dress",
+    "round": 1,
+    "outfit": {
+     "key": "gc_cutout_dress__cutout_mini",
+     "design": "evening.cutout_mini",
+     "ko": "컷아웃 미니",
+     "en": "a cut-out mini dress",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cutout_mini"
+     }
+    }
+   },
+   "event": "fam_ev_necklace_clasp",
+   "time": "commute_pm",
+   "season": "spring",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a cinema lobby with a carpeted floor under warm lights",
+    "layout": "beside the ticket gate",
+    "details": [
+     "a row of padded seats",
+     "a drinks fridge",
+     "framed vintage reels"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "dining_car",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "cup_wrap",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "wk_shearling",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "black_cobalt",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "season": "winter",
+   "turn": "left",
+   "light": "two_tone",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "aquarium_tank",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "of_shirt_dress",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "tweed"
+   },
+   "time": "commute_am",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "travel_rural_station",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "tamb_shake",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "od_flannel_vest",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "twotone",
+   "shade": "charcoal_mustard",
+   "time": "dawn",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "clear_mild",
+   "light": "back",
+   "depth": "flat",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "곧은 몸 · 우아한 턱",
+    "en": "she holds herself beautifully straight with her chin poised at a graceful angle, her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "tram_stop",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "grunge",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "material": "velvet",
+    "acc": "round_glasses"
+   },
+   "situ": "waist_tied",
+   "time": "night_out",
+   "season": "spring",
+   "cityWeather": "khamsin",
+   "light": "side",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a quiet cobbled lane — hopping over a rain puddle mid-stride",
+    "the spring festival day — kneeling on the ground",
+    "an evening stroll along the Nile Corniche — standing at a waist-high railing or sill",
+    "a ride on a felucca — caught at the top of a joyful jump",
+    "an escape room dressed as an old study — holds a slim carved-bone stick of deep-red lip rouge",
+    "the serving hatch of a painted food wagon at an evening market — holds a pair of smoked-crystal spectacles in thin gold frames",
+    "a calm enchanted lake — swimming freestyle at an easy pace",
+    "a clear spring glowing with soft blue light in a mossy grotto — perched on a ledge or edge",
+    "a traditional street coffeehouse — standing",
+    "a cosy Victorian attic bedroom under a sloped ceiling — standing with her back gently arched and her weight shifted onto one hip",
+    "a resort cabana with a shaded daybed by the water — lying back in a woven hammock slung between two posts",
+    "a tiered university lecture hall — walking down the stairs one step at a time",
+    "a cinema lobby with a popcorn counter — seated on a chair",
+    "the dining car of a grand steam express — holds a painted enamel mug in both hands",
+    "a dim aquarium hall before a floor-to-ceiling tank — standing and leaning her upper body forward toward the camera from the hips",
+    "a small rural station with a wooden bench and a single platform — shakes a brass-rimmed tambourine with little cog-shaped jingles high above her head",
+    "a steam tram stop on a leafy boulevard — running mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "pastry"
+   ],
+   "time": "midday",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_sarong_maxi",
+   "gsitu": "free",
+   "recent": [
+    "a quiet cobbled lane — hopping over a rain puddle mid-stride",
+    "the spring festival day — kneeling on the ground",
+    "an evening stroll along the Nile Corniche — standing at a waist-high railing or sill",
+    "a ride on a felucca — caught at the top of a joyful jump",
+    "an escape room dressed as an old study — holds a slim carved-bone stick of deep-red lip rouge",
+    "the serving hatch of a painted food wagon at an evening market — holds a pair of smoked-crystal spectacles in thin gold frames",
+    "a calm enchanted lake — swimming freestyle at an easy pace",
+    "a clear spring glowing with soft blue light in a mossy grotto — perched on a ledge or edge",
+    "a traditional street coffeehouse — standing",
+    "a cosy Victorian attic bedroom under a sloped ceiling — standing with her back gently arched and her weight shifted onto one hip",
+    "a resort cabana with a shaded daybed by the water — lying back in a woven hammock slung between two posts",
+    "a tiered university lecture hall — walking down the stairs one step at a time",
+    "a cinema lobby with a popcorn counter — seated on a chair",
+    "the dining car of a grand steam express — holds a painted enamel mug in both hands",
+    "a dim aquarium hall before a floor-to-ceiling tank — standing and leaning her upper body forward toward the camera from the hips",
+    "a small rural station with a wooden bench and a single platform — shakes a brass-rimmed tambourine with little cog-shaped jingles high above her head",
+    "a steam tram stop on a leafy boulevard — running mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   }
+  }
+ ]
+}
