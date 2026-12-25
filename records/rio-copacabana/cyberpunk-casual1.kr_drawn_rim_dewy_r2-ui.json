@@ -1,0 +1,177 @@
+{
+ "atelier": "city",
+ "card": "rio-copacabana",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "rio-copacabana_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_iridescent",
+   "fit": "tailored",
+   "acc": "glasses_chain"
+  },
+  "era": "now",
+  "place": "rio_sunday_beach_road",
+  "ofam": "retro",
+  "item": "rt_sixties_shift",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "environmental",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "time": "midday",
+  "event": "c_rio_skate_wobble",
+  "season": "spring",
+  "cityWeather": "humid_heat",
+  "hair": "tucked",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "lifeMust": true,
+  "expr": "flustered",
+  "preset": "rail_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "nimble.ev",
+   "sit": "ev.mishap",
+   "lead": "second",
+   "gap": false,
+   "ko": "몸 휙 비틀어 피함",
+   "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+   "expr": "focused"
+  },
+  "poseBy": "event",
+  "wcol": "gpt",
+  "vary": 3
+ },
+ "file": "rio-copacabana_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Brazilian woman — the personification of Rio de Janeiro — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Rio de Janeiro as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Rio de Janeiro with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the long seaside road two centuries on, kept free for people on Sundays — bikes, light-wheeled skates and strollers flowing along the ocean, the wave promenade traced in light beside them and twin mountain peaks at the far end of the beach.\nCoverage: her outfit stays fully non-revealing here — covered and relaxed, nothing low-cut, cropped, sheer or tight-fitting.\nAround her, as her world makes them: a smart bottle with a glowing level line; a fresh green coconut cut open at the top, a softly glowing straw in it; glowing wireless ear-pieces.\nEVENT — the picture is about this instant, caught mid-way: she has just pushed off on borrowed roller skates for the first time and is windmilling both arms, knees bent, about to sit down hard on the seaside road.\nSeason: spring — warm days slowly growing hotter and more humid toward summer.\nWeather: a hot, humid day — heavy, sticky air, a hazy sun and everyone seeking the shade and the sea.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a 1960s shift dress with a rounded collar and low-heeled boots; styled with a thin iridescent coated sheen, a close, neatly tailored fit and reading glasses hanging on a slim chain around her neck, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a softly glowing ball of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — a kid on a bike swerves around her, grinning — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-25",
+ "record": "records/rio-copacabana/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "rio-copacabana",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "rio-copacabana": {
+    "era": "now",
+    "place": "rio_sunday_beach_road",
+    "ofam": "retro",
+    "treeV": 2,
+    "prop": "",
+    "preset": "rail_lookback",
+    "use": "",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "environmental",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "rt_sixties_shift",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "vary": 3,
+    "lifeMust": true,
+    "wcol": "gpt",
+    "ostyle": {
+     "material": "w_iridescent",
+     "fit": "tailored",
+     "acc": "glasses_chain"
+    },
+    "event": "c_rio_skate_wobble",
+    "time": "midday",
+    "hair": "tucked",
+    "season": "spring",
+    "cityWeather": "humid_heat",
+    "light": "side",
+    "depth": "deep",
+    "spot": "right_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "fiery",
+     "second": "nimble"
+    },
+    "reaction": {
+     "id": "nimble.ev",
+     "sit": "ev.mishap",
+     "lead": "second",
+     "gap": false,
+     "ko": "몸 휙 비틀어 피함",
+     "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "execution": "city-copacabana-cyberpunk-b9dcd1",
+ "imported": "2026-12-25",
+ "acceptance": "User selected world candidate 5 and authorized registration, commit and normal main push.",
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "8a200e57d431ba106a33bb37419f56cd20b7b8ff2b793f7c72b87d6d7879542d",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "f567fd7d92a0d6000723d4a591a66d4e8aaffb55f3fc073fc62c1227abdebe6e",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ],
+   "sha256": "dff43695282c957b5d8442248912539a3fa4987f250ea31681f9e386ced378c7"
+  },
+  "retries": [],
+  "note": "Original PNG retained unchanged; no exposure-based regeneration."
+ },
+ "qa": {
+  "reviewer": "city-copacabana-cyberpunk-b9dcd1",
+  "image_sha256": "f567fd7d92a0d6000723d4a591a66d4e8aaffb55f3fc073fc62c1227abdebe6e",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "One adult foreground woman with silver-white hair, brown skin and green eyes. No obvious extra or detached limbs; intimate areas covered; no visible logo or watermark.",
+   "Borrowed roller skates, off-balance bent knees, both arms windmilling and a swerving cyclist are visible together on the Sunday beachfront road."
+  ]
+ }
+}

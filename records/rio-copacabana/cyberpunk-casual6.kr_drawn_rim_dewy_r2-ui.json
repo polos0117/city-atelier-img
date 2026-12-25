@@ -1,0 +1,174 @@
+{
+ "atelier": "city",
+ "card": "rio-copacabana",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "rio-copacabana_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_tech_mesh",
+   "acc": "hair_scarf"
+  },
+  "era": "now",
+  "place": "rio_footvolley",
+  "ofam": "active",
+  "item": "golf_wear",
+  "posture": "side_plank",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_pm",
+  "event": "wear_golf_glove",
+  "season": "summer",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "confident",
+  "preset": "side_plank_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "nimble.face.1",
+   "sit": "ev.challenge",
+   "lead": "second",
+   "gap": false,
+   "ko": "눈이 재빨리 다음으로",
+   "en": "her eyes dart quickly to the side, already tracking the next thing, her brows lifted and alert",
+   "expr": "focused"
+  },
+  "poseBy": "event",
+  "wcol": "gpt",
+  "vary": 3
+ },
+ "file": "rio-copacabana_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Brazilian woman — the personification of Rio de Janeiro — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Rio de Janeiro as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Rio de Janeiro with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a sandy court on the beach two centuries on — two pairs of players keeping a ball in the air over a net of light with feet, chest and head, never their hands, the court lines glowing softly in the sand and a crowd cheering around it.\nAround her, as her world makes them: a pair of glowing inflatable thundersticks; a fresh green coconut cut open at the top, a softly glowing straw in it; a smart bottle with a glowing level line.\nEVENT — the picture is about this instant, caught mid-way: she is pulling her glove snug finger by finger, a club tucked under her arm, eyes already on the distance ahead.\nSeason: summer — December to March, hot, humid and stormy days, the heat broken by long spells of heavy rain.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; light glittering off the water, dappling her skin.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a fitted golf polo with a pleated mini skirt and a visor; styled with breathable technical mesh panels and a printed scarf tied as a headband, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her eyes dart quickly to the side, already tracking the next thing, her brows lifted and alert, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a softly glowing ball of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-25",
+ "record": "records/rio-copacabana/cyberpunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "rio-copacabana",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "rio-copacabana": {
+    "era": "now",
+    "place": "rio_footvolley",
+    "ofam": "active",
+    "item": "golf_wear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "side_plank_full",
+    "use": "",
+    "posture": "side_plank",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "with_body",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "expr": "confident",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "sport": true,
+    "wcol": "gpt",
+    "ostyle": {
+     "material": "w_tech_mesh",
+     "acc": "hair_scarf"
+    },
+    "event": "wear_golf_glove",
+    "time": "commute_pm",
+    "season": "summer",
+    "turn": "",
+    "light": "back",
+    "depth": "deep",
+    "view": "foreground",
+    "spot": "right_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "fiery",
+     "second": "nimble"
+    },
+    "reaction": {
+     "id": "nimble.face.1",
+     "sit": "ev.challenge",
+     "lead": "second",
+     "gap": false,
+     "ko": "눈이 재빨리 다음으로",
+     "en": "her eyes dart quickly to the side, already tracking the next thing, her brows lifted and alert",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "execution": "city-copacabana-cyberpunk-b9dcd1",
+ "imported": "2026-12-25",
+ "acceptance": "User selected world candidate 5 and authorized registration, commit and normal main push.",
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "8a200e57d431ba106a33bb37419f56cd20b7b8ff2b793f7c72b87d6d7879542d",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "1ae8d602524ae0fa6f5bd50f2467cc4e4f9da9c8fc04ee7429cd9835ff97f4a1",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ],
+   "sha256": "6e27f539bbd687b251d782325720721b4f3c7fa418ac1e617e519391c9b47ebf"
+  },
+  "retries": [],
+  "note": "Original PNG retained unchanged; no exposure-based regeneration."
+ },
+ "qa": {
+  "reviewer": "city-copacabana-cyberpunk-b9dcd1",
+  "image_sha256": "1ae8d602524ae0fa6f5bd50f2467cc4e4f9da9c8fc04ee7429cd9835ff97f4a1",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "One adult foreground woman with silver-white hair, brown skin and green eyes. No obvious extra or detached limbs; intimate areas covered; no visible logo or watermark.",
+   "A golf glove is pulled into place with the opposite hand, behind her a footvolley match and separate players; joined hands and fingers, visor and pleated skirt visible."
+  ]
+ }
+}
