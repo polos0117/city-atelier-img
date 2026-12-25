@@ -1,0 +1,614 @@
+{
+ "card": "rio-sugarloaf",
+ "world": "fantasy",
+ "seed": 25122502,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:rio_botanical_palms · lingerie · swimwear · roleplay · cosplay:goddess_of_victory_nikke/Sin/idol · situ:sweat · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 4784,
+  "cosplay": {
+   "rows": 435
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "rio_botanical_palms",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_leopard_swing_coat",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "ostyle": {
+    "wear": "collar_open",
+    "fit": "tailored"
+   },
+   "event": "gust_chase.umbrella",
+   "time": "dawn",
+   "season": "autumn",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "haughty",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "breakfast_corner",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "screen_left",
+   "item": "lg_leopard_satin_set",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "low_small",
+   "moment": "robe_pool",
+   "temper": {
+    "base": "haughty",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sea_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "behind_head",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "screen_right",
+   "item": "sw_leopard_bikini",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "time": "midday",
+   "season": "spring",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "humid_heat",
+   "light": "back",
+   "depth": "flat",
+   "spot": "left_third",
+   "moment": "water_trail",
+   "temper": {
+    "base": "haughty",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "haughty.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 돌리고 머리 넘김",
+    "en": "she has turned her shoulder to the people around her, chin lifted high, her left hand flicking her hair back over her shoulder",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "dining_car",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "hip",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_florist_apron_sculpt",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "time": "commute_am",
+   "hair": "tied",
+   "season": "winter",
+   "light": "dappled",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "haughty",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "item": "gc_idol__dance_crew",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "goddess_of_victory_nikke",
+    "character": "Sin",
+    "cut": "idol",
+    "round": 1,
+    "outfit": {
+     "key": "gc_idol__dance_crew",
+     "design": "cosplay.idol.dance_crew",
+     "ko": "댄스 크롭 + 카고 미니",
+     "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+     "features": [
+      "act_stage",
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "dance_crew"
+     }
+    }
+   },
+   "time": "commute_pm",
+   "season": "carnival",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "summer_storm",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a university festival lane of booths under bunting",
+    "layout": "in the middle of the walkway",
+    "details": [
+     "paper lanterns",
+     "a small stage beyond",
+     "a prize shelf of plush toys"
+    ]
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "rio_botequim",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_harvest_set",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "event": "harvest_basket",
+   "time": "night_out",
+   "season": "autumn",
+   "cityWeather": "clear_dry",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "haughty.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆에서 턱 들고 어깨 돌림",
+    "en": "she watches from the side with her chin raised and her shoulders turned away from it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "rio_reveillon",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_linen_set",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "shawl",
+    "acc": "belt"
+   },
+   "event": "c_rio_seventh_wave",
+   "time": "past_midnight",
+   "season": "summer",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "haughty",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "rooftop_cinema",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shoe_change_full",
+   "use": "",
+   "posture": "shoe_change",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "shoe_on",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "pt_tuxedo_mini",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "denier": "d40",
+   "time": "past_midnight",
+   "season": "winter",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "cold_front",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "haughty",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "haughty.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 몸 비낌",
+    "en": "she keeps her chin raised and her body angled away from the crowd, her shoulders turned aside",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "home_kitchen",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "heels_dangle",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "of_cropped_blazer",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "linen"
+   },
+   "situ": "sweat",
+   "time": "commute_pm",
+   "season": "spring",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "left_third"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a steam tram stop on a leafy boulevard — running mid-stride",
+    "a small rural station with a wooden bench and a single platform — shakes a brass-rimmed tambourine with little cog-shaped jingles high above her head",
+    "a dim aquarium hall before a floor-to-ceiling tank — standing and leaning her upper body forward toward the camera from the hips",
+    "the dining car of a grand steam express — holds a painted enamel mug in both hands",
+    "a cinema lobby with a popcorn counter — standing",
+    "a tiered university lecture hall — walking down the stairs one step at a time",
+    "a resort cabana with a shaded daybed by the water — lying back in a woven hammock slung between two posts",
+    "a cosy Victorian attic bedroom under a sloped ceiling — standing with her back gently arched and her weight shifted onto one hip",
+    "a stroll down the avenue of royal palms in the botanical garden — standing",
+    "a sunlit breakfast corner of a high-fantasy cottage in the early morning — lying on her front",
+    "a high-fantasy tidal swimming pool ringed by pale coral stone — reclining on her back",
+    "the dining carriage of a high-fantasy crystal-rail express — standing with her back gently arched and her weight shifted onto one hip",
+    "a university festival lane of booths under bunting and paper lanterns — standing two rungs up a short step ladder set against the high shelves",
+    "a corner boteco — standing at a waist-high railing or sill",
+    "New Year's Eve on Copacabana beach — hopping over a rain puddle mid-stride",
+    "a rooftop open-air shadow theatre at night — perched on an edge or step",
+    "her home kitchen with a counter — dangles a pair of embroidered silk heeled slippers from two fingers by their straps"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "midday",
+   "evkind": "prank",
+   "temper": {
+    "base": "haughty",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_leopard_bikini",
+   "gsitu": "free",
+   "recent": [
+    "a steam tram stop on a leafy boulevard — running mid-stride",
+    "a small rural station with a wooden bench and a single platform — shakes a brass-rimmed tambourine with little cog-shaped jingles high above her head",
+    "a dim aquarium hall before a floor-to-ceiling tank — standing and leaning her upper body forward toward the camera from the hips",
+    "the dining car of a grand steam express — holds a painted enamel mug in both hands",
+    "a cinema lobby with a popcorn counter — standing",
+    "a tiered university lecture hall — walking down the stairs one step at a time",
+    "a resort cabana with a shaded daybed by the water — lying back in a woven hammock slung between two posts",
+    "a cosy Victorian attic bedroom under a sloped ceiling — standing with her back gently arched and her weight shifted onto one hip",
+    "a stroll down the avenue of royal palms in the botanical garden — standing",
+    "a sunlit breakfast corner of a high-fantasy cottage in the early morning — lying on her front",
+    "a high-fantasy tidal swimming pool ringed by pale coral stone — reclining on her back",
+    "the dining carriage of a high-fantasy crystal-rail express — standing with her back gently arched and her weight shifted onto one hip",
+    "a university festival lane of booths under bunting and paper lanterns — standing two rungs up a short step ladder set against the high shelves",
+    "a corner boteco — standing at a waist-high railing or sill",
+    "New Year's Eve on Copacabana beach — hopping over a rain puddle mid-stride",
+    "a rooftop open-air shadow theatre at night — perched on an edge or step",
+    "her home kitchen with a counter — dangles a pair of embroidered silk heeled slippers from two fingers by their straps"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "haughty",
+    "second": "wary"
+   }
+  }
+ ]
+}

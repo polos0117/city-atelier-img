@@ -1,0 +1,250 @@
+{
+ "atelier": "city",
+ "card": "rio-sugarloaf",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "rio-sugarloaf_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "festival_booth",
+  "ofam": "game_cosplay",
+  "item": "gc_idol__dance_crew",
+  "posture": "ladder_climb",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "side",
+  "head": "with_body",
+  "camera": "high",
+  "right": "ladder_hold",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "left",
+  "time": "commute_pm",
+  "season": "carnival",
+  "cityWeather": "summer_storm",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "deep",
+  "cosplay": {
+   "source": "game",
+   "game": "goddess_of_victory_nikke",
+   "character": "Sin",
+   "cut": "idol",
+   "round": 1,
+   "outfit": {
+    "key": "gc_idol__dance_crew",
+    "design": "cosplay.idol.dance_crew",
+    "ko": "댄스 크롭 + 카고 미니",
+    "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+    "features": [
+     "act_stage",
+     "allure",
+     "pocket",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "dance_crew"
+    }
+   }
+  },
+  "expr": "sensual",
+  "preset": "ladder_look_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "haughty.any.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+   "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+   "expr": "smug"
+  },
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a university festival lane of booths under bunting",
+   "layout": "in the middle of the walkway",
+   "details": [
+    "paper lanterns",
+    "a small stage beyond",
+    "a prize shelf of plush toys"
+   ]
+  }
+ },
+ "file": "rio-sugarloaf_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Brazilian woman — the personification of Rio de Janeiro — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Rio de Janeiro as her world knows it — a city of a myth-world between rainforest mountains and the sea: sun-warmed white stone and painted tiles, black-and-white stone paving laid in waves, carved wooden shutters and wrought balconies, palm fronds and huge glossy tropical leaves, lantern-light and drifting spirit lights, tropical blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the granite peaks, the great statue or a skyline unless the place below names them.\n\nPlace: a university festival lane of booths under bunting, in the middle of the walkway — paper lanterns, a small stage beyond and a prize shelf of plush toys\nSeason: carnival days — the hot late-summer days before Lent, when the whole city fills with drums, brass bands, dancing crowds and costumes.\nWeather: a heavy summer downpour — warm tropical rain drumming down, the streets running with water, then steaming as the sun returns.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Sin from Goddess of Victory: NIKKE, reinterpreted as a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Sin's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing two rungs up a short step ladder set against the high shelves, one foot on a higher rung, her weight leaning in toward them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand grips the ladder rail at shoulder height.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she tilts her head back and looks down her nose, one shoulder raised and turned aside. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-25",
+ "record": "records/rio-sugarloaf/fantasy-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "rio-sugarloaf",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "rio-sugarloaf": {
+    "era": "now",
+    "place": "festival_booth",
+    "ofam": "game_cosplay",
+    "item": "gc_idol__dance_crew",
+    "treeV": 2,
+    "prop": "",
+    "preset": "ladder_look_waist",
+    "use": "",
+    "posture": "ladder_climb",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "side",
+    "head": "with_body",
+    "camera": "high",
+    "right": "ladder_hold",
+    "left": "natural",
+    "legs": "",
+    "gaze": "down",
+    "expr": "sensual",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "game",
+     "game": "goddess_of_victory_nikke",
+     "character": "Sin",
+     "cut": "idol",
+     "round": 1,
+     "outfit": {
+      "key": "gc_idol__dance_crew",
+      "design": "cosplay.idol.dance_crew",
+      "ko": "댄스 크롭 + 카고 미니",
+      "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+      "features": [
+       "act_stage",
+       "allure",
+       "pocket",
+       "strap"
+      ],
+      "kind": "variation",
+      "ref": {
+       "family": "roleplay",
+       "item": "dance_crew"
+      }
+     }
+    },
+    "time": "commute_pm",
+    "season": "carnival",
+    "staging": "free",
+    "turn": "left",
+    "cityWeather": "summer_storm",
+    "light": "back",
+    "depth": "deep",
+    "spot": "right_third",
+    "placeParts": {
+     "core": "a university festival lane of booths under bunting",
+     "layout": "in the middle of the walkway",
+     "details": [
+      "paper lanterns",
+      "a small stage beyond",
+      "a prize shelf of plush toys"
+     ]
+    },
+    "temper": {
+     "base": "haughty",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "haughty.any.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+     "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+     "expr": "smug"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "b5f1836f2220882d1d81d1aed3962a13c5b8c0e27ba5f17ef9d6b9f498331c0d",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "2613c26d315ac63acf2d3995c18771f97b7e7b20e9d84977a4c6d2f21148597f",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "원본 보존; 노출검열 재생성 없음; 비율 같은 정사각 원본만 표준 크기로 변환",
+  "submitted_prompt": "Use the attached image as the reference: the same adult Brazilian woman — the personification of Rio de Janeiro — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Rio de Janeiro as her world knows it — a city of a myth-world between rainforest mountains and the sea: sun-warmed white stone and painted tiles, black-and-white stone paving laid in waves, carved wooden shutters and wrought balconies, palm fronds and huge glossy tropical leaves, lantern-light and drifting spirit lights, tropical blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the granite peaks, the great statue or a skyline unless the place below names them.\n\nPlace: a university festival lane of booths under bunting, in the middle of the walkway — paper lanterns, a small stage beyond and a prize shelf of plush toys\nSeason: carnival days — the hot late-summer days before Lent, when the whole city fills with drums, brass bands, dancing crowds and costumes.\nWeather: a heavy summer downpour — warm tropical rain drumming down, the streets running with water, then steaming as the sun returns.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Sin from Goddess of Victory: NIKKE, reinterpreted as a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Sin's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing two rungs up a short step ladder set against the high shelves, one foot on a higher rung, her weight leaning in toward them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand grips the ladder rail at shoulder height.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she tilts her head back and looks down her nose, one shoulder raised and turned aside. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "cosplay": {
+   "source": "game",
+   "game": "goddess_of_victory_nikke",
+   "character": "Sin",
+   "cut": "idol",
+   "round": 1,
+   "outfit": {
+    "key": "gc_idol__dance_crew",
+    "design": "cosplay.idol.dance_crew",
+    "ko": "댄스 크롭 + 카고 미니",
+    "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+    "features": [
+     "act_stage",
+     "allure",
+     "pocket",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "roleplay",
+     "item": "dance_crew"
+    }
+   }
+  }
+ },
+ "execution": "bangsan-fantasy-20261225-f11d5f2ac30e",
+ "imported": "2026-12-25",
+ "qa": {
+  "reviewer": "bangsan-fantasy-20261225-f11d5f2ac30e",
+  "image_sha256": "2613c26d315ac63acf2d3995c18771f97b7e7b20e9d84977a4c6d2f21148597f",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult Brazilian woman: white-gold braids, dark skin, winged eye makeup and strong curvy figure; no explicit nudity.",
+   "White-purple stage costume and gloves; one hand holds ladder and the other touches a plush prize on shelf.",
+   "Outfit partially resembles requested cosplay but no clear signature mask; rain appears although not required."
+  ],
+  "cause": "Scene, staging or costume differences described in observations; preserved without regeneration."
+ },
+ "acceptance": "User selected world sheet 2 and authorized commits and normal main updates; QA differences recorded without replacing images."
+}
