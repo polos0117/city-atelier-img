@@ -1,0 +1,186 @@
+{
+ "atelier": "city",
+ "card": "rio-copacabana",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "rio-copacabana_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "glossy_swim",
+   "fit": "high_waist",
+   "layer": "boyfriend_shirt",
+   "acc": "wide_hat"
+  },
+  "era": "now",
+  "place": "rio_copacabana_beach",
+  "ofam": "swimwear",
+  "item": "sw_one_sleeve_surf",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "midday",
+  "event": "c_rio_footvolley_save",
+  "season": "spring",
+  "cityWeather": "humid_heat",
+  "hair": "twin_tails",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "expr": "focused",
+  "preset": "hammock_lie_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "cheerful",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "elegant.face.1",
+   "sit": "ev.challenge",
+   "lead": "second",
+   "gap": false,
+   "ko": "속눈썹 내리고 품위 있는 웃음",
+   "en": "she lowers her lashes with a refined little smile, her chin tipped at a graceful angle",
+   "expr": "soft_smile"
+  },
+  "poseBy": "event",
+  "eventPose": "move",
+  "wcol": true,
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "rio-copacabana_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Brazilian woman — the personification of Rio de Janeiro — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Rio de Janeiro as her world knows it — a city of a myth-world between rainforest mountains and the sea: sun-warmed white stone and painted tiles, black-and-white stone paving laid in waves, carved wooden shutters and wrought balconies, palm fronds and huge glossy tropical leaves, lantern-light and drifting spirit lights, tropical blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the granite peaks, the great statue or a skyline unless the place below names them.\n\nPlace: the long crescent beach of the capital on a hot bright day — white sand and rows of striped linen sunshades, the black-and-white stone waves of the promenade curving behind, a vendor cutting open green coconuts and rounded green peaks rising over the turquoise sea.\nAround her, as her world makes them: a fresh green coconut cut open at the top, a hollow reed straw in it; an oiled-paper umbrella painted with flowers; a woven rush mat; a painted silk folding fan.\nEVENT — the picture is about this instant, caught mid-way: the ball has just come flying at her — she is leaping sideways to chest it back over the net, sand spraying from her feet.\nSeason: spring — warm days slowly growing hotter and more humid toward summer.\nWeather: a hot, humid day — heavy, sticky air, a hazy sun and everyone seeking the shade and the sea.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nHair: her hair in two low, loose twin tails — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a one-shoulder surf bikini top with a single long fitted sleeve and a short front zip, paired with high-cut briefs; styled with a glossy wet-look swim fabric, a high-waisted line, an oversized men's dress shirt thrown on over it, half-buttoned with the sleeves rolled and a wide-brimmed hat, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — Atlantic turquoise, sunset orange and burnished gold, with rainforest green only in the embroidery. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she lowers her lashes with a refined little smile, her chin tipped at a graceful angle, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender gold wand trailing sparks that rise and bloom into tiny fireworks — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — players and onlookers along the net shout — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-25",
+ "record": "records/rio-copacabana/fantasy-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "rio-copacabana",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "rio-copacabana": {
+    "era": "now",
+    "place": "rio_copacabana_beach",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "hammock_lie_full",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "with_body",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "sw_one_sleeve_surf",
+    "expr": "focused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": true,
+    "wdet": true,
+    "ostyle": {
+     "material": "glossy_swim",
+     "fit": "high_waist",
+     "layer": "boyfriend_shirt",
+     "acc": "wide_hat"
+    },
+    "event": "c_rio_footvolley_save",
+    "time": "midday",
+    "hair": "twin_tails",
+    "season": "spring",
+    "cityWeather": "humid_heat",
+    "turn": "",
+    "light": "back",
+    "depth": "deep",
+    "view": "foreground",
+    "spot": "right_third",
+    "poseBy": "event",
+    "eventPose": "move",
+    "temper": {
+     "base": "cheerful",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "elegant.face.1",
+     "sit": "ev.challenge",
+     "lead": "second",
+     "gap": false,
+     "ko": "속눈썹 내리고 품위 있는 웃음",
+     "en": "she lowers her lashes with a refined little smile, her chin tipped at a graceful angle",
+     "expr": "soft_smile"
+    }
+   }
+  }
+ },
+ "execution": "city-copacabana-eefc8f",
+ "imported": "2026-12-25",
+ "acceptance": "User selected candidate 1 and authorized registration, commit and normal main push.",
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "d57e3e71d2e3b5eb2abf52585745ef341efbb6a86143b59a1db0a838055d4dac",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ],
+   "sha256": "90906e795992152f6bf40260ee22166cd42664a2411bfb8bf331dd52e60a0d43"
+  },
+  "note": "Original PNG retained locally; only WebP published. No exposure-based regeneration.",
+  "retries": [],
+  "ref_sha256": "9c91657c78a3757987b872a70b7b4918b042974d2495db758c928c45d1d888e0"
+ },
+ "qa": {
+  "reviewer": "city-copacabana-eefc8f",
+  "image_sha256": "d57e3e71d2e3b5eb2abf52585745ef341efbb6a86143b59a1db0a838055d4dac",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "One adult foreground woman; no obvious extra or detached limbs. Reference face, auburn hair and bronze skin retained. Intimate areas covered; no visible logo or watermark.",
+   "Airborne chest pass, ball, net and spraying sand are visible. Bikini lacks the planned single long sleeve and zip."
+  ],
+  "cause": "Outfit calls for one long sleeve and front zip; result has a sleeveless bikini."
+ }
+}
