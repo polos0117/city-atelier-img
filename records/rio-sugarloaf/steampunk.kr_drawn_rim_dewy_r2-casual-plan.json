@@ -1,0 +1,660 @@
+{
+ "card": "rio-sugarloaf",
+ "world": "steampunk",
+ "seed": 534477,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:rio_botanical_palms · lingerie · swimwear · roleplay · cosplay:lost_ark/Echidna/winter · situ:undone · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 4784,
+  "cosplay": {
+   "rows": 435
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "rio_botanical_palms",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jog_env",
+   "use": "",
+   "posture": "jog",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cropped_jersey",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "denier": "d60",
+   "ostyle": {
+    "acc": "hair_scarf"
+   },
+   "event": "cap_toss",
+   "time": "midday",
+   "hair": "tied",
+   "season": "summer",
+   "cityWeather": "humid_heat",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.face.1",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 악물고 눈 고정",
+    "en": "her jaw is clenched and her eyes locked on, her brows set in stubborn lines",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "clock_gears",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_cheek_high",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "cheek",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "window",
+   "item": "lg_bralette_bloomers",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "time": "night_out",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "gear_shadow",
+   "placeParts": {
+    "core": "inside a great clock tower of giant turning brass gears",
+    "details": [
+     "a small round window onto the city",
+     "oil cans on a ledge"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "rio_footvolley",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "float_lounge_top",
+   "use": "",
+   "kind": "hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_strappy_lattice",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "straw_hat"
+   },
+   "event": "c_rio_footvolley_save",
+   "time": "commute_pm",
+   "season": "spring",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "tube_post",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sp_spyglass",
+   "use": "",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_maid_sculpt",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "event": "wear_apron_handprints",
+   "time": "dawn",
+   "season": "carnival",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a pneumatic-tube post room with walls of brass tubes",
+    "layout": "at the sorting counter",
+    "details": [
+     "a rack of empty cartridges"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_winter__wk_puffer_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "lost_ark",
+    "character": "Echidna",
+    "cut": "winter",
+    "round": 1,
+    "outfit": {
+     "key": "gc_winter__wk_puffer_mini",
+     "design": "cosplay.winter.wk_puffer_mini",
+     "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+     "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "pocket"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "winter_knit",
+      "item": "wk_puffer_mini"
+     }
+    }
+   },
+   "time": "commute_am",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a board-game café",
+    "layout": "by the window",
+    "details": [
+     "tall shelves stacked with game boxes",
+     "a warm pendant lamp",
+     "a jar of meeples"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "vintage_shop",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_wall_use",
+   "use": "cup_wrap",
+   "kind": "both",
+   "posture": "sit_floor",
+   "support": "back_wall",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "gt_capelet_dress",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "vivid",
+   "shade": "sunflower",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "layer": "shawl",
+    "acc": "brooch",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "time": "past_midnight",
+   "season": "winter",
+   "turn": "left",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "zoo_walk",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "up",
+   "item": "ad_sky_pirate",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "wear": "collar_open"
+   },
+   "time": "commute_pm",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "clear_dry",
+   "light": "dappled",
+   "depth": "flat",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "pet_horse",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "uke_hug",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_softshell",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "grey_pink",
+   "ostyle": {
+    "material": "w_heathered_tweed",
+    "acc": "bangles",
+    "pattern": "paisley"
+   },
+   "situ": "undone",
+   "time": "midday",
+   "season": "spring",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "sea_breeze",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.face.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 한 번 · 입 그대로",
+    "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "lighthouse_stair",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_full",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_wool_coat",
+   "expr": "exhausted",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_red",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "event": "late_dash",
+   "time": "dawn",
+   "season": "carnival",
+   "turn": "",
+   "light": "two_tone",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a steam tram stop on a leafy boulevard — running mid-stride",
+    "a small rural station with a wooden bench and a single platform — shakes a brass-rimmed tambourine with little cog-shaped jingles high above her head",
+    "a dim aquarium hall before a floor-to-ceiling tank — standing and leaning her upper body forward toward the camera from the hips",
+    "the dining car of a grand steam express — holds a painted enamel mug in both hands",
+    "a cinema lobby with a popcorn counter — standing",
+    "a tiered university lecture hall — walking down the stairs one step at a time",
+    "a resort cabana with a shaded daybed by the water — lying back in a woven hammock slung between two posts",
+    "a cosy Victorian attic bedroom under a sloped ceiling — standing with her back gently arched and her weight shifted onto one hip",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "inside a great clock tower — perched on a ledge or edge",
+    "watching a game of footvolley on the beach — rests her fingertips on the edge of a brass-ringed cork float beneath her",
+    "a pneumatic-tube post room — looks through a brass spyglass with one eye",
+    "a board-game café — spinning on the spot mid-turn",
+    "a cosy secondhand outfitter — holds a painted enamel mug in both hands",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny stable yard beside an open stable door — hugs a small brass-fitted four-string guitar to her chest",
+    "inside a tall Victorian lighthouse — walking down the stairs one step at a time"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_maid_sculpt",
+   "gsitu": "free",
+   "recent": [
+    "a steam tram stop on a leafy boulevard — running mid-stride",
+    "a small rural station with a wooden bench and a single platform — shakes a brass-rimmed tambourine with little cog-shaped jingles high above her head",
+    "a dim aquarium hall before a floor-to-ceiling tank — standing and leaning her upper body forward toward the camera from the hips",
+    "the dining car of a grand steam express — holds a painted enamel mug in both hands",
+    "a cinema lobby with a popcorn counter — standing",
+    "a tiered university lecture hall — walking down the stairs one step at a time",
+    "a resort cabana with a shaded daybed by the water — lying back in a woven hammock slung between two posts",
+    "a cosy Victorian attic bedroom under a sloped ceiling — standing with her back gently arched and her weight shifted onto one hip",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "inside a great clock tower — perched on a ledge or edge",
+    "watching a game of footvolley on the beach — rests her fingertips on the edge of a brass-ringed cork float beneath her",
+    "a pneumatic-tube post room — looks through a brass spyglass with one eye",
+    "a board-game café — spinning on the spot mid-turn",
+    "a cosy secondhand outfitter — holds a painted enamel mug in both hands",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny stable yard beside an open stable door — hugs a small brass-fitted four-string guitar to her chest",
+    "inside a tall Victorian lighthouse — walking down the stairs one step at a time"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "commute_am",
+   "evkind": "prank",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
