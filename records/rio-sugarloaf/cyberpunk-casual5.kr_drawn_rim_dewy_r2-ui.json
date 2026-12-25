@@ -1,0 +1,252 @@
+{
+ "atelier": "city",
+ "card": "rio-sugarloaf",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "rio-sugarloaf_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "esports_arena",
+  "ofam": "game_cosplay",
+  "item": "gc_bunny__bunny",
+  "posture": "stair_down",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "floor",
+  "right": "rail",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "past_midnight",
+  "season": "winter",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "flat",
+  "situ": "tie_loose",
+  "cosplay": {
+   "source": "anime",
+   "game": "naruto_boruto_era",
+   "character": "Mito Uzumaki",
+   "cut": "bunny",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bunny__bunny",
+    "design": "roleplay.bunny",
+    "ko": "바니 코스튬",
+    "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+    "features": [
+     "act_ears",
+     "act_stage",
+     "act_tail",
+     "allure"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "roleplay",
+     "item": "bunny"
+    }
+   }
+  },
+  "expr": "serious",
+  "preset": "stair_down_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "calm.camera.4+wary.accent",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "조용히 렌즈를 봄 · 가방끈 옆구리에 꽉",
+   "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried; her left hand clamps her bag strap tight to her side",
+   "expr": "serious"
+  },
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "an esports arena of gaming booths on a stage",
+   "layout": "at the platform steps",
+   "details": [
+    "packed seats against a dark wall",
+    "stairs between the tiers",
+    "a front railing"
+   ]
+  }
+ },
+ "file": "rio-sugarloaf_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Brazilian woman — the personification of Rio de Janeiro — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Rio de Janeiro as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Rio de Janeiro with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an esports arena of gaming booths on a stage, at the platform steps — packed seats against a dark wall, stairs between the tiers and a front railing\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Mito Uzumaki from Naruto (Boruto-era adult looks), reinterpreted as a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — she has pulled her tie or neck scarf loose and let it hang open, the collar unfastened over her collarbones, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Mito Uzumaki's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking down the stairs one step at a time, her front foot reaching for the next step.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she regards the lens with a quiet, level look, her shoulders still and her head unhurried; her other hand clamps her bag strap tight to her side. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-25",
+ "record": "records/rio-sugarloaf/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "rio-sugarloaf",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "rio-sugarloaf": {
+    "era": "now",
+    "place": "esports_arena",
+    "ofam": "game_cosplay",
+    "item": "gc_bunny__bunny",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stair_down_full",
+    "use": "",
+    "posture": "stair_down",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "floor",
+    "right": "rail",
+    "left": "natural",
+    "legs": "",
+    "gaze": "camera",
+    "expr": "serious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "anime",
+     "game": "naruto_boruto_era",
+     "character": "Mito Uzumaki",
+     "cut": "bunny",
+     "round": 1,
+     "outfit": {
+      "key": "gc_bunny__bunny",
+      "design": "roleplay.bunny",
+      "ko": "바니 코스튬",
+      "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+      "features": [
+       "act_ears",
+       "act_stage",
+       "act_tail",
+       "allure"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "roleplay",
+       "item": "bunny"
+      }
+     }
+    },
+    "situ": "tie_loose",
+    "time": "past_midnight",
+    "season": "winter",
+    "staging": "free",
+    "turn": "left",
+    "light": "top",
+    "depth": "flat",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "an esports arena of gaming booths on a stage",
+     "layout": "at the platform steps",
+     "details": [
+      "packed seats against a dark wall",
+      "stairs between the tiers",
+      "a front railing"
+     ]
+    },
+    "temper": {
+     "base": "calm",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "calm.camera.4+wary.accent",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "조용히 렌즈를 봄 · 가방끈 옆구리에 꽉",
+     "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried; her left hand clamps her bag strap tight to her side",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "9827c93dfba1ef478ef196040764d7a5dc17820136260ade559762417361f016",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "c9eb5a9cb04be7f64e64f097eeb3467a5d27aead3d3657bcd16e5877b5dc4a72",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "Original preserved; no exposure-related regeneration. Square originals normalized only during WebP conversion.",
+  "submitted_prompt": "Use the attached image as the reference: the same adult Brazilian woman — the personification of Rio de Janeiro — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Rio de Janeiro as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Rio de Janeiro with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an esports arena of gaming booths on a stage, at the platform steps — packed seats against a dark wall, stairs between the tiers and a front railing\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Mito Uzumaki from Naruto (Boruto-era adult looks), reinterpreted as a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — she has pulled her tie or neck scarf loose and let it hang open, the collar unfastened over her collarbones, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Mito Uzumaki's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking down the stairs one step at a time, her front foot reaching for the next step.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she regards the lens with a quiet, level look, her shoulders still and her head unhurried; her other hand clamps her bag strap tight to her side. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "cosplay": {
+   "source": "anime",
+   "game": "naruto_boruto_era",
+   "character": "Mito Uzumaki",
+   "cut": "bunny",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bunny__bunny",
+    "design": "roleplay.bunny",
+    "ko": "바니 코스튬",
+    "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+    "features": [
+     "act_ears",
+     "act_stage",
+     "act_tail",
+     "allure"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "roleplay",
+     "item": "bunny"
+    }
+   }
+  }
+ },
+ "execution": "city-rio-sugarloaf-cyberpunk-480728",
+ "imported": "2026-12-25",
+ "qa": {
+  "reviewer": "city-rio-sugarloaf-cyberpunk-480728",
+  "image_sha256": "c9eb5a9cb04be7f64e64f097eeb3467a5d27aead3d3657bcd16e5877b5dc4a72",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman: silver hair, ice-blue eyes, warm skin and hourglass build.",
+   "No readable text, watermark or speech bubble; intimate areas covered; two arms and two legs connect naturally where visible.",
+   "Descending arena stairs, one hand grips bag strap while opposite arm hangs naturally; visible bunny ears, red tie, white-red spiral accents and heeled shoes.",
+   "Signature accessory interpreted as spiral motifs on outfit and bag; futuristic arena interiors remain closer to present-day architecture.",
+   "Concurrent steampunk set also used pose preset stair_down_full. That set was absent when this plan was generated; completed images preserved."
+  ],
+  "cause": "Scene, staging, costume or reference-accessory differences as recorded; preserved without regeneration."
+ },
+ "acceptance": "User selected world sheet 2 and authorized normal main publication; QA differences preserved in records."
+}
