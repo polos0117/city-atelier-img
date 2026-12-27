@@ -34,7 +34,7 @@
       "date_kst": "2026-12-27",
       "date_utc": "2026-12-27",
       "style": "kr_drawn_rim_dewy_r2",
-      "phase": "awaiting_world_selection",
+      "phase": "generating_casual",
       "missing": [
         "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
         "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
@@ -51,7 +51,10 @@
       ],
       "candidate_count": 6,
       "sheet": "busan-gamcheon-cyberpunk-world-sheet.png",
-      "checkpoint": "busan-gamcheon-cyberpunk-checkpoint.zip"
+      "checkpoint": "busan-gamcheon-cyberpunk-checkpoint.zip",
+      "selected_candidate": 2,
+      "selected_design": "ours1",
+      "world_image_commit": "63d6d450d1de7670d32fa51bff5842af1dcb067f"
     }
   ]
 }
