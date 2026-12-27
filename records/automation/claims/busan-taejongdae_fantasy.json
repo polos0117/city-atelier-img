@@ -1,14 +1,38 @@
 {
-  "slot": "busan-taejongdae_fantasy",
-  "execution": "city-taejongdae-fantasy-3cbdda",
-  "status": "done",
-  "started_at": "2026-11-26T01:59:22.442Z",
-  "stage": "registered",
-  "selected_candidate": 2,
-  "generated": 11,
-  "completed_at": "2026-11-26T02:25:34.763Z",
-  "registered": {
-    "world": 1,
-    "casual": 10
+ "slot": "busan-taejongdae_fantasy",
+ "execution": "city-taejongdae-fantasy-3cbdda",
+ "status": "done",
+ "started_at": "2026-11-26T01:59:22.442Z",
+ "stage": "registered",
+ "selected_candidate": 2,
+ "generated": 11,
+ "completed_at": "2026-11-26T02:25:34.763Z",
+ "registered": {
+  "world": 1,
+  "casual": 10
+ },
+ "runs": [
+  {
+   "key": "busan-taejongdae_fantasy",
+   "execution": "city-taejongdae-fantasy-8057da65",
+   "status": "working",
+   "claimed_at": "2026-12-27T09:12:43.804Z",
+   "date_kst": "2026-12-27",
+   "date_utc": "2026-12-27",
+   "missing": [
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
+    "busan-taejongdae_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp"
+   ]
   }
+ ]
 }
