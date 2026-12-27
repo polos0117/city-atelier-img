@@ -1,0 +1,642 @@
+{
+ "card": "bangkok-chatuchak",
+ "world": "fantasy",
+ "seed": 272205,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:bangkok_tuktuk_ride · lingerie · swimwear · roleplay · cosplay:one_piece/Charlotte Brûlée/bodysuit · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/7f5a494acaea/city-atelier-img,/workspace/scratch/7f5a494acaea/city-atelier-img-2,/workspace/scratch/7f5a494acaea/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../7f5a494acaea/city-atelier-img/records",
+   "../7f5a494acaea/city-atelier-img-2/records",
+   "../7f5a494acaea/city-atelier-img-3/records"
+  ],
+  "usageCuts": 5250,
+  "cosplay": {
+   "rows": 474
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "bangkok_tuktuk_ride",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_linen_set",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": "gpt",
+   "ostyle": {
+    "fit": "high_waist",
+    "acc": "hair_scarf"
+   },
+   "event": "c_bangkok_corner_swing",
+   "time": "night_out",
+   "hair": "tucked",
+   "season": "rainy",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밀어 맞섬",
+    "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "breakfast_corner",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "screen_left",
+   "item": "lg_harness_garter",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "season": "cool",
+   "staging": "free",
+   "turn": "left",
+   "light": "back",
+   "depth": "layered",
+   "spot": "low_small",
+   "moment": "robe_pool",
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_wave",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "sw_leopard_bikini",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "layer": "sheer_shirt",
+    "acc": "bangles"
+   },
+   "time": "dawn",
+   "hair": "messy_bun",
+   "season": "hot",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "summer_storm",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_cockpit",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "office_look",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "denier": "d80",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "event": "wear_uni_stack",
+   "time": "commute_am",
+   "hair": "braid",
+   "season": "songkran",
+   "turn": "",
+   "light": "dappled",
+   "depth": "layered",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_snack",
+   "ofam": "game_cosplay",
+   "item": "gc_bodysuit__lg_harness_body",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "one_piece",
+    "character": "Charlotte Brûlée",
+    "cut": "bodysuit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_bodysuit__lg_harness_body",
+     "design": "lingerie.lg_harness_body",
+     "ko": "하네스 보디수트",
+     "en": "a lined bodysuit overlaid with a geometric harness of narrow straps",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_harness_body"
+     }
+    }
+   },
+   "time": "midday",
+   "season": "hot",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "blazing_heat",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an amusement-park snack street of striped stalls",
+    "details": [
+     "a counter rail of napkins and straws",
+     "paper pinwheels on hooks"
+    ]
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밂",
+    "en": "she squares her shoulders and juts out her chin, refusing to give the crowd an inch",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "bangkok_weekend_market",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gothic_lolita",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "situ": "strap",
+   "time": "commute_pm",
+   "season": "rainy",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "flooded_lane",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "bangkok_yaowarat_night",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_beaded_cocktail",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "wear": "belted",
+    "layer": "shoulders_draped",
+    "acc": "fedora"
+   },
+   "event": "wear_sequin_one",
+   "time": "past_midnight",
+   "season": "cool",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "ferry_terminal",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "wk_mohair",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "metallic",
+   "shade": "champagne_gold",
+   "denier": "d40",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "earrings",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "time": "commute_am",
+   "hair": "pinned_up",
+   "season": "songkran",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "flat",
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "vineyard_rows",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_bib_overall",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_red",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "belt",
+    "placement": "bottom_only"
+   },
+   "time": "commute_pm",
+   "hair": "one_side",
+   "season": "hot",
+   "cityWeather": "summer_storm",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "riding in the open back seat of a tuk-tuk through Bangkok at night — holds a pewter cup at chest height",
+    "a sunlit breakfast corner of a high-fantasy cottage in the early morning — perched on a ledge or edge",
+    "a calm enchanted lake — standing balanced on her board",
+    "the helm deck of a winged sky-galleon moored at a sky-dock — seated on a chair",
+    "an amusement-park snack street of striped stalls selling cotton candy — standing on one leg",
+    "the vast weekend market — standing two rungs up a short step ladder set against the high shelves",
+    "Yaowarat Road — standing at a waist-high railing or sill",
+    "a high-fantasy river-ferry waiting hall — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunlit hillside vineyard — running mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "past_midnight",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_leopard_bikini",
+   "gsitu": "free",
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "riding in the open back seat of a tuk-tuk through Bangkok at night — holds a pewter cup at chest height",
+    "a sunlit breakfast corner of a high-fantasy cottage in the early morning — perched on a ledge or edge",
+    "a calm enchanted lake — standing balanced on her board",
+    "the helm deck of a winged sky-galleon moored at a sky-dock — seated on a chair",
+    "an amusement-park snack street of striped stalls selling cotton candy — standing on one leg",
+    "the vast weekend market — standing two rungs up a short step ladder set against the high shelves",
+    "Yaowarat Road — standing at a waist-high railing or sill",
+    "a high-fantasy river-ferry waiting hall — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunlit hillside vineyard — running mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "mischievous",
+    "second": "defiant"
+   }
+  }
+ ]
+}
