@@ -1,0 +1,40 @@
+{
+  "card": "bangkok-lumphini",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "selection": 4,
+  "design": "ours2",
+  "execution": "city-lumphini-cyberpunk-7f5a",
+  "status": "complete",
+  "world_count": 1,
+  "casual_count": 11,
+  "files": [
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
+  ],
+  "commits": {
+    "world": "68c99c6897c2b161f17a7bdfcf06b6ecd3d729a6",
+    "casual_images": "6edcffbf63534ee6ca295755fbfb7108658b13a6",
+    "casual_records": "733dc7917de91f694f7439c4f0ef587061699e7b",
+    "registry": "5364fccb42fc38a33cb83821f3ea86634bce7bb0"
+  },
+  "checks": {
+    "casual_bundle": "passed (11)",
+    "webp_decode": "passed (12)",
+    "remote_blob_sha": "passed (11)",
+    "thumbnails": "success",
+    "registry": "success"
+  },
+  "qa_notes": "신체 이상 없음. 일부 표정·의상·구도 차이는 개별 qa에 남기고 생성 원본을 보존하여 등록. 임의 재생성 없음.",
+  "completed_at": "2026-12-27T12:32:53.947908+00:00"
+}
