@@ -29,12 +29,12 @@
     {
       "key": "busan-gamcheon_cyberpunk",
       "execution": "city-gamcheon-cyberpunk-d412",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-27T05:35:00Z",
       "date_kst": "2026-12-27",
       "date_utc": "2026-12-27",
       "style": "kr_drawn_rim_dewy_r2",
-      "phase": "publishing_casual",
+      "phase": "complete",
       "missing": [
         "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
         "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
@@ -60,7 +60,16 @@
       "qa_deviations": [
         6,
         7
-      ]
+      ],
+      "done_at": "2026-12-27T06:11:22.587Z",
+      "done_by": "city-gamcheon-cyberpunk-d412",
+      "image_commit": "0cc6c9f469539570919b7891ab7086b86f378de8",
+      "record_commit": "33f7579b26280a552c7b45d93d3fa8545789a50d",
+      "code_commit": "fc158520d29cbfec20e125ec77c0736560e61634",
+      "registered_casual": 11,
+      "remaining": [],
+      "thumbnail_workflow": 52066778748,
+      "registration_workflow": 52066861989
     }
   ]
 }
