@@ -1,0 +1,167 @@
+{
+  "atelier": "city",
+  "card": "bangkok-lumphini",
+  "slot": "casual8",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "bangkok-lumphini_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "leather",
+      "wear": "off_shoulder",
+      "acc": "brooch"
+    },
+    "era": "now",
+    "place": "street_mall",
+    "ofam": "gothic",
+    "item": "gt_harness_mini",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "prop",
+    "left": "rail",
+    "use": "icecream_hold",
+    "legs": "",
+    "gaze": "at_prop",
+    "turn": "right",
+    "time": "commute_am",
+    "season": "cool",
+    "hair": "half_up",
+    "light": "low_warm",
+    "spot": "right_third",
+    "depth": "flat",
+    "expr": "",
+    "preset": "counter_cup",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "gentle",
+      "second": "drowsy"
+    },
+    "reaction": {
+      "id": "gentle.stranger.2",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+      "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+      "expr": "soft_smile"
+    },
+    "wcol": "gpt",
+    "vary": 3,
+    "staging": "free"
+  },
+  "file": "bangkok-lumphini_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "prompt": "Use the attached image as the reference: the same adult Thai woman — the personification of Bangkok — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Bangkok as her world knows it — a city of a myth-world on a great river: teak wood on tall stilts and carved gables, gilded carving and glittering mirror-glass mosaic, glazed tiles in green and orange, woven rattan, silk and lacquer, lantern-light on the water and drifting lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the palace spires, the river barges or a skyline unless the place below names them.\n\nPlace: a shopping mall atrium with a fountain and glass railings\nSeason: the cool season — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work.\nHair: her hair worn half-up, half-down — the top section tied back, the rest falling loose — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a fitted long-sleeve mini dress with a strappy body harness; styled with supple matte leather, worn slipping down off one shoulder and a small enamel brooch on the lapel or neckline, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nPROP: she holds an ice cream cone at chest height.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she has turned her shoulders aside to make room for others, her head tilted in welcome. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim carved-wood staff cradling a clear teardrop crystal filled with a miniature ripple — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "date": "2026-12-27",
+  "record": "records/bangkok-lumphini/fantasy-casual8.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "bangkok-lumphini",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 8,
+    "scenes": {
+      "bangkok-lumphini": {
+        "era": "now",
+        "place": "street_mall",
+        "ofam": "gothic",
+        "treeV": 2,
+        "prop": "",
+        "preset": "counter_cup",
+        "use": "icecream_hold",
+        "posture": "lean_rail",
+        "support": "none",
+        "frame": "waist_up",
+        "body": "side",
+        "head": "with_body",
+        "camera": "low",
+        "right": "prop",
+        "left": "rail",
+        "legs": "",
+        "gaze": "at_prop",
+        "item": "gt_harness_mini",
+        "expr": "",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "vary": 3,
+        "wcol": "gpt",
+        "ostyle": {
+          "material": "leather",
+          "wear": "off_shoulder",
+          "acc": "brooch"
+        },
+        "time": "commute_am",
+        "hair": "half_up",
+        "season": "cool",
+        "staging": "free",
+        "turn": "right",
+        "light": "low_warm",
+        "depth": "flat",
+        "spot": "right_third",
+        "temper": {
+          "base": "gentle",
+          "second": "drowsy"
+        },
+        "reaction": {
+          "id": "gentle.stranger.2",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+          "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+          "expr": "soft_smile"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "660327699fd65b8142316b5fc39f0b350ad8d066e8a85e1526af5ff3fdda1d3b",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "46e8f96b009fb6c3144bf43444a5f85b024c102f8d2e1a02cac2ffa0c9f0067e",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "note": "기준 그림은 사용자가 선택한 세계컷 5번. 완성 이미지를 노출검열로 재생성하지 않음."
+  },
+  "qa": {
+    "reviewer": "Codex",
+    "image_sha256": "46e8f96b009fb6c3144bf43444a5f85b024c102f8d2e1a02cac2ffa0c9f0067e",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "1254×1254 정사각 허리 위 구도, 쇼핑 아트리움 난간 옆",
+      "한 손에 아이스크림을 들고 반대 손은 난간에 둠, 양팔과 손의 연결 정상",
+      "녹색 의상과 갈색 가죽 하네스, 물방울 목걸이와 옥빛 긴 머리",
+      "금속·유리·목재·등불을 쓴 판타지 장소, 읽을 수 있는 글자·로고 없음"
+    ]
+  },
+  "execution": "lumphini-fantasy-0459",
+  "imported": "2026-12-27",
+  "acceptance": "user selection 5; casual generation, registration, commit and ordinary main update authorized"
+}

@@ -1,0 +1,169 @@
+{
+  "atelier": "city",
+  "card": "bangkok-lumphini",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "bangkok-lumphini_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "sheer_layer"
+    },
+    "era": "now",
+    "place": "bangkok_floating_market",
+    "ofam": "resort",
+    "item": "palazzo_bandeau",
+    "posture": "swim_crawl",
+    "support": "water",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "midday",
+    "event": "qt_raindrop_nose",
+    "season": "rainy",
+    "cityWeather": "monsoon_rain",
+    "light": "side",
+    "lifeMust": true,
+    "expr": "curious",
+    "preset": "swim_crawl_chest",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "gentle",
+      "second": "drowsy"
+    },
+    "reaction": {
+      "id": "gentle.ev.wonder",
+      "sit": "ev.wonder",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 기울이고 어깨 풀림",
+      "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+      "expr": "nostalgic"
+    },
+    "poseBy": "event",
+    "wcol": "gpt",
+    "wdet": true,
+    "vary": 3
+  },
+  "file": "bangkok-lumphini_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "Use the attached image as the reference: the same adult Thai woman — the personification of Bangkok — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Bangkok as her world knows it — a city of a myth-world on a great river: teak wood on tall stilts and carved gables, gilded carving and glittering mirror-glass mosaic, glazed tiles in green and orange, woven rattan, silk and lacquer, lantern-light on the water and drifting lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the palace spires, the river barges or a skyline unless the place below names them.\n\nPlace: a floating market on a canal of the capital in the bright morning — little wooden boats heaped with fruit, flowers and steaming pots crowding a wooden landing, vendors in wide woven hats grilling skewers and handing up little bowls of noodles.\nAround her, as her world makes them: a tiny glazed bowl of dark, fragrant noodle soup with fresh herbs and crisp garlic; skewers roasting over a charcoal brazier; a woven willow basket.\nEVENT — the picture is about this instant, caught mid-way: a single raindrop has just landed on the tip of her nose — she is looking up at the grey sky, one palm turned up to feel for the next.\nSeason: the rainy season — mid-May to October, the southwest monsoon bringing heavy afternoon downpours, September the wettest month.\nWeather: a monsoon downpour — warm, heavy rain drumming down in the afternoon, the streets running with water, then steaming as the sun returns.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: wide-leg palazzo trousers with a bandeau top and a wide-brimmed straw hat; styled with a translucent chiffon overlayer, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she has softened all over, her head tilted toward it and her shoulders dropped and rounded, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera at her eye level.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim carved-wood staff cradling a clear teardrop crystal filled with a miniature ripple — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "date": "2026-12-27",
+  "record": "records/bangkok-lumphini/fantasy-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "bangkok-lumphini",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 1,
+    "scenes": {
+      "bangkok-lumphini": {
+        "era": "now",
+        "place": "bangkok_floating_market",
+        "ofam": "resort",
+        "treeV": 2,
+        "prop": "",
+        "preset": "swim_crawl_chest",
+        "use": "",
+        "posture": "swim_crawl",
+        "support": "water",
+        "frame": "chest_up",
+        "body": "front_3q",
+        "head": "turn_side",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "palazzo_bandeau",
+        "expr": "curious",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "vary": 3,
+        "lifeMust": true,
+        "wcol": "gpt",
+        "wdet": true,
+        "ostyle": {
+          "material": "sheer_layer"
+        },
+        "event": "qt_raindrop_nose",
+        "time": "midday",
+        "season": "rainy",
+        "cityWeather": "monsoon_rain",
+        "turn": "",
+        "light": "side",
+        "poseBy": "event",
+        "temper": {
+          "base": "gentle",
+          "second": "drowsy"
+        },
+        "reaction": {
+          "id": "gentle.ev.wonder",
+          "sit": "ev.wonder",
+          "lead": "base",
+          "gap": false,
+          "ko": "고개 기울이고 어깨 풀림",
+          "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+          "expr": "nostalgic"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "660327699fd65b8142316b5fc39f0b350ad8d066e8a85e1526af5ff3fdda1d3b",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "820f0f75635e9763b76a470963edac2636c011569cafc495b8ad62c627ad8cc9",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "note": "기준 그림은 사용자가 선택한 세계컷 5번. 완성 이미지를 노출검열로 재생성하지 않음."
+  },
+  "qa": {
+    "reviewer": "Codex",
+    "image_sha256": "820f0f75635e9763b76a470963edac2636c011569cafc495b8ad62c627ad8cc9",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "1024×1536 세로, 수상시장에서 코끝 빗방울을 느끼며 하늘을 봄",
+      "한 손은 위로 펴고 반대 손은 국수 그릇을 듦, 팔·손 연결 정상",
+      "옥빛 머리와 얼굴·체형 유지, 녹색 밴도와 짚모자·시폰 덧옷",
+      "계획의 가슴 위 크롭보다 넓게 허리와 그릇까지 보여줌",
+      "현대 기기·로고 없음, 은밀한 부위 가림"
+    ],
+    "cause": "CROP: chest-up 아래 가장자리가 가슴 바로 아래여야 하나 허리·그릇까지 넓어진 구도. 몸 이상은 없어 원본 보존·등록."
+  },
+  "execution": "lumphini-fantasy-0459",
+  "imported": "2026-12-27",
+  "acceptance": "user selection 5; casual generation, registration, commit and ordinary main update authorized"
+}
