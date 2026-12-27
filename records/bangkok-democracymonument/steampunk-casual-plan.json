@@ -1,0 +1,630 @@
+{
+ "card": "bangkok-democracymonument",
+ "world": "steampunk",
+ "seed": 702812,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:bangkok_songkran · lingerie · swimwear · roleplay · cosplay:sword_art_online/Sinon/leotard · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/c0fc89acf3fd/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../c0fc89acf3fd/city-atelier-img/records"
+  ],
+  "usageCuts": 5045,
+  "cosplay": {
+   "rows": 456
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "bangkok_songkran",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_reach_full",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_halter_romper",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": "gpt",
+   "ostyle": {
+    "layer": "shawl"
+   },
+   "event": "c_bangkok_water_ambush",
+   "time": "midday",
+   "hair": "hat",
+   "season": "songkran",
+   "cityWeather": "blazing_heat",
+   "turn": "",
+   "light": "back",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "다 계획이었다는 듯 가슴 폄",
+    "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "diving_bell",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "watch_open",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_right",
+   "item": "lg_bralette_bloomers",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "hair": "pinned_up",
+   "season": "cool",
+   "staging": "free",
+   "turn": "front",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "low_small",
+   "moment": "steam_puff",
+   "placeParts": {
+    "core": "inside a brass diving bell resting on the sea floor",
+    "layout": "beside the round porthole",
+    "details": [
+     "a small bench",
+     "a barnacled ballast weight"
+    ]
+   },
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.gap",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 뒷목 긁으며 움츠림",
+    "en": "for once she hangs back, shoulders drawn in, her left hand rubbing the back of her neck, her head ducked",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "raft_river",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_trail",
+   "use": "",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_drape_twist",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "layer": "sheer_robe",
+    "acc": "hair_clip"
+   },
+   "event": "w_st_clockwork_bird",
+   "time": "night_out",
+   "season": "hot",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_stairs",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "hip",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_witch_party_bodysuit",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles",
+    "placement": "contrast_trim"
+   },
+   "time": "commute_pm",
+   "hair": "half_up",
+   "season": "rainy",
+   "cityWeather": "flooded_lane",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "night_karaoke",
+   "ofam": "game_cosplay",
+   "item": "gc_leotard__jazz_leotard",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "sword_art_online",
+    "character": "Sinon",
+    "cut": "leotard",
+    "round": 1,
+    "outfit": {
+     "key": "gc_leotard__jazz_leotard",
+     "design": "costume.jazz_leotard",
+     "ko": "재즈 무대",
+     "en": "a sequined jazz dance leotard with a short flared skirt",
+     "features": [
+      "act_dance",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "jazz_leotard"
+     }
+    }
+   },
+   "event": "wear_dance_shoe_sew",
+   "time": "past_midnight",
+   "season": "rainy",
+   "light": "top",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "gymnastics_hall",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "rhythmic_leotard",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "plaid",
+   "ostyle": {
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "situ": "strap",
+   "time": "dawn",
+   "season": "songkran",
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.stranger.1+bravado.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지 · 어깨 옆 주먹 불끈",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her; her right hand flexes into a fist held up by her shoulder",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "roller_boardwalk",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "skate_glide_full",
+   "use": "",
+   "posture": "skate_glide",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "skate_push",
+   "gaze": "screen_left",
+   "item": "sw_varsity",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "pattern": "check"
+   },
+   "time": "commute_am",
+   "season": "hot",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "summer_storm",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 움츠리고 수줍음",
+    "en": "for once she shrinks a little, her shoulders drawn in and her chin ducked, suddenly bashful",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "bangkok_boat_noodles",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_high_prop",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_balloon_suspenders",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "denier": "d40",
+   "ostyle": {
+    "acc": "brooch"
+   },
+   "event": "map_fork",
+   "time": "commute_pm",
+   "season": "cool",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 젖혀 웃어넘김",
+    "en": "she has squared her shoulders and thrown her head back, laughing it off with her chest pushed out",
+    "expr": "laughing_open"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "vineyard_rows",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_fisherman_knit",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "jewel",
+   "shade": "sapphire",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "event": "cap_toss",
+   "time": "midday",
+   "season": "hot",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "Songkran — standing two rungs up a short step ladder set against the high shelves",
+    "inside a brass diving bell resting on the sea floor — flips open a brass pocket watch on a chain to check the time",
+    "a canvas-and-brass river boat riding the white water of a rocky gorge — seated low in the small boat",
+    "the boarding steps of a biplane on a sunny grass airfield — standing with her back gently arched and her weight shifted onto one hip",
+    "a private karaoke room with spinning coloured lights — taps a brass-rimmed tambourine with little cog-shaped jingles against her hip",
+    "a gymnastics club — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny seaside boardwalk of polished planks lined with palms and brass lamp posts — gliding forward on her skates",
+    "a boat-noodle shop by the canal — hugs a small brass-fitted four-string guitar to her chest",
+    "a sunlit hillside vineyard — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_witch_party_bodysuit",
+   "gsitu": "free",
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "Songkran — standing two rungs up a short step ladder set against the high shelves",
+    "inside a brass diving bell resting on the sea floor — flips open a brass pocket watch on a chain to check the time",
+    "a canvas-and-brass river boat riding the white water of a rocky gorge — seated low in the small boat",
+    "the boarding steps of a biplane on a sunny grass airfield — standing with her back gently arched and her weight shifted onto one hip",
+    "a private karaoke room with spinning coloured lights — taps a brass-rimmed tambourine with little cog-shaped jingles against her hip",
+    "a gymnastics club — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny seaside boardwalk of polished planks lined with palms and brass lamp posts — gliding forward on her skates",
+    "a boat-noodle shop by the canal — hugs a small brass-fitted four-string guitar to her chest",
+    "a sunlit hillside vineyard — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "commute_am",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   }
+  }
+ ]
+}
