@@ -33,7 +33,122 @@
       "missing": [
         "world",
         "casual1-11"
-      ]
+      ],
+      "phase": "world_candidates_ready_awaiting_user_selection",
+      "candidates": [
+        {
+          "number": 1,
+          "design": "ours1",
+          "original": "/workspace/scratch/839ed406cd55/generated_images/exec-3b5e469b-c444-4249-b1cf-9cc6cd7273dc.png",
+          "sha256": "5eabe4154dbf9c67a2a180d82dad66c077da85acfc91842852e8004050e13695",
+          "size": [
+            1024,
+            1536
+          ],
+          "qa": {
+            "anatomy": "ok",
+            "observations": [
+              "성인 여성 1명, 팔·다리 연결 정상, 전신과 양발 포함",
+              "태종대 절벽·옛 등대·미래 봉수탑·해상구조시설 확인",
+              "1·2번 파우치에 십자 모양 표식, 4·5번 배경에 작은 글자 유사 흔적 있음; 재생성하지 않음"
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "design": "ours1",
+          "original": "/workspace/scratch/839ed406cd55/generated_images/exec-8fb46ae8-d80b-4370-92c5-db9baaba3346.png",
+          "sha256": "0dd866bcad5cf8163120cb333480d09ce88d382598cbb0cd5a4cf91ba85297b6",
+          "size": [
+            1024,
+            1536
+          ],
+          "qa": {
+            "anatomy": "ok",
+            "observations": [
+              "성인 여성 1명, 팔·다리 연결 정상, 전신과 양발 포함",
+              "태종대 절벽·옛 등대·미래 봉수탑·해상구조시설 확인",
+              "1·2번 파우치에 십자 모양 표식, 4·5번 배경에 작은 글자 유사 흔적 있음; 재생성하지 않음"
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "design": "ours2",
+          "original": "/workspace/scratch/839ed406cd55/generated_images/exec-5c87f4e6-be54-4bee-8320-4a63a0c93d70.png",
+          "sha256": "1e99945a9b163e25886629645a1f17b09c74de100702aed1ac9346b94e1db0d6",
+          "size": [
+            1024,
+            1536
+          ],
+          "qa": {
+            "anatomy": "ok",
+            "observations": [
+              "성인 여성 1명, 팔·다리 연결 정상, 전신과 양발 포함",
+              "태종대 절벽·옛 등대·미래 봉수탑·해상구조시설 확인",
+              "1·2번 파우치에 십자 모양 표식, 4·5번 배경에 작은 글자 유사 흔적 있음; 재생성하지 않음"
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "design": "ours2",
+          "original": "/workspace/scratch/839ed406cd55/generated_images/exec-1ffbb742-b1fd-4e0a-8fec-b8e2a2c55738.png",
+          "sha256": "63ce929a8a1bc769f607f10f3c4d7a27c9ccec7d99fd324a285aea0da4548371",
+          "size": [
+            1024,
+            1536
+          ],
+          "qa": {
+            "anatomy": "ok",
+            "observations": [
+              "성인 여성 1명, 팔·다리 연결 정상, 전신과 양발 포함",
+              "태종대 절벽·옛 등대·미래 봉수탑·해상구조시설 확인",
+              "1·2번 파우치에 십자 모양 표식, 4·5번 배경에 작은 글자 유사 흔적 있음; 재생성하지 않음"
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "design": "gpt1",
+          "original": "/workspace/scratch/839ed406cd55/generated_images/exec-970bbcf6-8038-4c44-9543-e30d52259e3a.png",
+          "sha256": "5944c85bb434e7c2c40ab51253d14fe944089783c9b1716c0e6413bc779f2a5b",
+          "size": [
+            1024,
+            1536
+          ],
+          "qa": {
+            "anatomy": "ok",
+            "observations": [
+              "성인 여성 1명, 팔·다리 연결 정상, 전신과 양발 포함",
+              "태종대 절벽·옛 등대·미래 봉수탑·해상구조시설 확인",
+              "1·2번 파우치에 십자 모양 표식, 4·5번 배경에 작은 글자 유사 흔적 있음; 재생성하지 않음"
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "design": "gpt2",
+          "original": "/workspace/scratch/839ed406cd55/generated_images/exec-928a2b0a-dabb-4fd8-9283-505fe53d0a8e.png",
+          "sha256": "24e153ef95db46081b63899f5d839cf5fac6b14b43a57a78b92583b7df937813",
+          "size": [
+            1024,
+            1536
+          ],
+          "qa": {
+            "anatomy": "ok",
+            "observations": [
+              "성인 여성 1명, 팔·다리 연결 정상, 전신과 양발 포함",
+              "태종대 절벽·옛 등대·미래 봉수탑·해상구조시설 확인",
+              "1·2번 파우치에 십자 모양 표식, 4·5번 배경에 작은 글자 유사 흔적 있음; 재생성하지 않음"
+            ]
+          }
+        }
+      ],
+      "sheet": "/workspace/scratch/839ed406cd55/deliverables/busan-taejongdae-cyberpunk-world-sheet.png",
+      "checkpoint": "/workspace/scratch/839ed406cd55/deliverables/busan-taejongdae-cyberpunk-checkpoint.zip",
+      "storage_note": "Library storage limit exceeded; local downloadable originals and sheet retained.",
+      "updated_date_kst": "2026-12-27"
     }
   ]
 }
