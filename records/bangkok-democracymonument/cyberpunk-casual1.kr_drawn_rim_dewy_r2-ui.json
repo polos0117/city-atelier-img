@@ -1,0 +1,169 @@
+{
+ "atelier": "city",
+ "card": "bangkok-democracymonument",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "bangkok-democracymonument_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {},
+  "era": "now",
+  "place": "bangkok_tuktuk_ride",
+  "ofam": "resort",
+  "item": "sundress_backless",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "top",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_pm",
+  "event": "qt_sunbeam_eyes",
+  "season": "rainy",
+  "hair": "one_side",
+  "light": "two_tone",
+  "spot": "right_third",
+  "depth": "layered",
+  "lifeMust": true,
+  "expr": "amused",
+  "preset": "sip_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "shy.any.1",
+   "sit": "ev.wonder",
+   "lead": "base",
+   "gap": false,
+   "ko": "몸 작게 말고 고개 푹",
+   "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+   "expr": "pensive"
+  },
+  "poseBy": "event",
+  "wcol": "gpt",
+  "vary": 3
+ },
+ "file": "bangkok-democracymonument_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Thai woman — the personification of Bangkok — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Bangkok as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Bangkok with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the open back of a sleek three-wheeled hover-cab weaving through the glowing lanes two centuries on at night, the warm air rushing in.\nAround her, as her world makes them: a sleek open three-wheeled hover-cab with a softly glowing canopy; a holographic phone screen projected from her wrist; a reflective sling bag with a glowing zip line.\nEVENT — the picture is about this instant, caught mid-way: a beam of sunlight has just fallen across her eyes — she is raising one hand to shade them, narrowing her eyes a little.\nSeason: the rainy season — mid-May to October, the southwest monsoon bringing heavy afternoon downpours, September the wettest month.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; low gold light through the window, long warm stripes across the walls.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a backless halter sundress with a short flared hem and espadrilles, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has made herself as small as she can, shoulders curled forward and her head ducked low, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim chrome light-stylus that casts a fine beam of restoring light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-27",
+ "record": "records/bangkok-democracymonument/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "bangkok-democracymonument",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "bangkok-democracymonument": {
+    "era": "now",
+    "place": "bangkok_tuktuk_ride",
+    "ofam": "resort",
+    "treeV": 2,
+    "prop": "",
+    "preset": "sip_close",
+    "use": "",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "top",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "sundress_backless",
+    "expr": "amused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "vary": 3,
+    "lifeMust": true,
+    "wcol": "gpt",
+    "ostyle": {},
+    "event": "qt_sunbeam_eyes",
+    "time": "commute_pm",
+    "hair": "one_side",
+    "season": "rainy",
+    "turn": "",
+    "light": "two_tone",
+    "depth": "layered",
+    "spot": "right_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "shy",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "shy.any.1",
+     "sit": "ev.wonder",
+     "lead": "base",
+     "gap": false,
+     "ko": "몸 작게 말고 고개 푹",
+     "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+     "expr": "pensive"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "a4ea8095a03ba3d2de06a8c9af07640bc384b3b73ea693dc8c81696a76aac919",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "cfc016e75cb7eafd8c9df2d6a4a32946125a1d35d1af7036f014eda99c26db49",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "submitted_prompt": "Use the attached image as the reference: the same adult Thai woman — the personification of Bangkok — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Bangkok as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Bangkok with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the open back of a sleek three-wheeled hover-cab weaving through the glowing lanes two centuries on at night, the warm air rushing in.\nAround her, as her world makes them: a sleek open three-wheeled hover-cab with a softly glowing canopy; a holographic phone screen projected from her wrist; a reflective sling bag with a glowing zip line.\nEVENT — the picture is about this instant, caught mid-way: a beam of sunlight has just fallen across her eyes — she is raising one hand to shade them, narrowing her eyes a little.\nSeason: the rainy season — mid-May to October, the southwest monsoon bringing heavy afternoon downpours, September the wettest month.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; low gold light through the window, long warm stripes across the walls.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a backless halter sundress with a short flared hem and espadrilles, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has made herself as small as she can, shoulders curled forward and her head ducked low, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera directly above her, looking straight down; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim chrome light-stylus that casts a fine beam of restoring light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "retries": []
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "cfc016e75cb7eafd8c9df2d6a4a32946125a1d35d1af7036f014eda99c26db49",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Seated in the open hover-cab, one hand shades her eyes and the other uses a wrist projection; both arms and legs connected.",
+   "Figure occupies more than the requested one-third of the image."
+  ],
+  "cause": "Nonblocking framing or scene differences retained as generated."
+ },
+ "execution": "city-democracy-cyberpunk-ccc601",
+ "imported": "2026-12-28",
+ "acceptance": "User selected world sheet 5; image and data publication on main authorized without further confirmation."
+}

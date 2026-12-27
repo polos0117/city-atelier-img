@@ -1,0 +1,658 @@
+{
+ "card": "bangkok-democracymonument",
+ "world": "cyberpunk",
+ "seed": 384861633,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:bangkok_tuktuk_ride · lingerie · swimwear · roleplay · cosplay:fate_grand_order/Brynhildr/swim · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5283,
+  "cosplay": {
+   "rows": 458
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "bangkok_tuktuk_ride",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sundress_backless",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": "gpt",
+   "ostyle": {},
+   "event": "qt_sunbeam_eyes",
+   "time": "commute_pm",
+   "hair": "one_side",
+   "season": "rainy",
+   "turn": "",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "breakfast_corner",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_lookback",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_bralette_bloomers",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "event": "key_snap",
+   "season": "cool",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "door_frame",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "orbit_berth",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_flip",
+   "use": "",
+   "posture": "float_flip",
+   "support": "zero_g",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "sw_flare_tankini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "boyfriend_shirt"
+   },
+   "season": "songkran",
+   "staging": "free",
+   "turn": "front",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "robe_pool",
+   "placeParts": {
+    "core": "a narrow capsule berth at the orbital elevator's top station",
+    "layout": "at the hatch",
+    "details": [
+     "storage nets of personal things",
+     "drifting earbuds on a cord"
+    ]
+   },
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "shy.face.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 숙여 눈만 들어 봄",
+    "en": "she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "football_stands",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_idol_stage_cape_layer",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "block",
+   "shade": "block_mustard",
+   "ostyle": {
+    "placement": "tonal_layers"
+   },
+   "event": "wear_stage_final_pose",
+   "time": "commute_am",
+   "season": "hot",
+   "cityWeather": "blazing_heat",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "shy.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "가장자리에서 고개만 까딱",
+    "en": "she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "waterpark_slide",
+   "ofam": "game_cosplay",
+   "item": "gc_swim__highleg_onepiece",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "low"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "fate_grand_order",
+    "character": "Brynhildr",
+    "cut": "swim",
+    "round": 1,
+    "outfit": {
+     "key": "gc_swim__highleg_onepiece",
+     "design": "swimwear.highleg_onepiece",
+     "ko": "하이레그 원피스",
+     "en": "a high-leg one-piece swimsuit with a high neckline",
+     "features": [
+      "allure",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "highleg_onepiece"
+     },
+     "group": "onepiece"
+    }
+   },
+   "time": "commute_pm",
+   "season": "hot",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "summer_storm",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "shy.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 반쯤 돌리고 손등을 뺨에",
+    "en": "she has turned her body half away from the onlookers, her right hand pressing the backs of its fingers to her cheek, her head ducked toward her shoulder",
+    "expr": "pensive"
+   },
+   "safety_adjustment": {
+    "reason": "Input rejected before image generation. Replanned this ungenerated outfit as a high-neck opaque one-piece swimsuit.",
+    "original_outfit": {
+     "key": "gc_swim__triangle_bikini_micro",
+     "design": "cosplay.swim.triangle_bikini_micro",
+     "ko": "끈 마이크로 비키니",
+     "en": "an opaque-lined string micro bikini with small triangle cups and tie-side bottoms",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "dedicated",
+     "group": "bikini"
+    }
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "vintage_shop",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "gt_mesh_duster",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "denim",
+   "shade": "denim_white",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "choker"
+   },
+   "time": "midday",
+   "season": "songkran",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "bangkok_canal_boat",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_cellar_vest",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "material": "corduroy",
+    "pattern": "check"
+   },
+   "event": "c_bangkok_wake_slap",
+   "time": "midday",
+   "season": "rainy",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "bangkok_flower_market",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "aerobics_80s",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "deep",
+   "shade": "espresso",
+   "denier": "d80",
+   "ostyle": {
+    "fit": "tailored",
+    "layer": "vest",
+    "acc": "silk_scarf",
+    "pattern": "plain"
+   },
+   "situ": "strap",
+   "time": "night_out",
+   "hair": "tied",
+   "season": "cool",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "cool_clear",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살 · 입 오므림",
+    "en": "her brows have pinched in at the mess, her lips pursed in neat disapproval",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "vineyard_rows",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "screen_left",
+   "item": "od_camp_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "matte_tech",
+    "wear": "sleeves_up"
+   },
+   "time": "commute_pm",
+   "season": "cool",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "cool_clear",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "riding in the open back seat of a tuk-tuk through Bangkok at night — brings a glass of glowing liquor on a lit base to her lips",
+    "a sunlit breakfast corner high in a megacity apartment in the early morning — standing with one foot up on a step",
+    "a narrow capsule berth at the orbital elevator's top station — floating upside down in weightlessness relative to the camera",
+    "the stands of a football stadium — walking down the stairs one step at a time",
+    "the splash pool at the foot of tall twisting water slides — kneeling on the ground",
+    "a cosy vintage shop tucked into a megacity arcade — standing two rungs up a short step ladder set against the high shelves",
+    "riding the fast boat along the narrow Saen Saep canal — standing at a waist-high railing or sill",
+    "the flower market by the river that stays open all night and is busiest before dawn — standing",
+    "a terraced vertical vineyard on a megacity tower — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_flare_tankini",
+   "gsitu": "free",
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "riding in the open back seat of a tuk-tuk through Bangkok at night — brings a glass of glowing liquor on a lit base to her lips",
+    "a sunlit breakfast corner high in a megacity apartment in the early morning — standing with one foot up on a step",
+    "a narrow capsule berth at the orbital elevator's top station — floating upside down in weightlessness relative to the camera",
+    "the stands of a football stadium — walking down the stairs one step at a time",
+    "the splash pool at the foot of tall twisting water slides — kneeling on the ground",
+    "a cosy vintage shop tucked into a megacity arcade — standing two rungs up a short step ladder set against the high shelves",
+    "riding the fast boat along the narrow Saen Saep canal — standing at a waist-high railing or sill",
+    "the flower market by the river that stays open all night and is busiest before dawn — standing",
+    "a terraced vertical vineyard on a megacity tower — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "dawn",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "shy",
+    "second": "tidy"
+   }
+  }
+ ]
+}
