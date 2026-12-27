@@ -30,11 +30,11 @@
       "key": "busan-gamcheon_cyberpunk",
       "execution": "city-gamcheon-cyberpunk-d412",
       "status": "working",
-      "claimed_at": "2026-12-27T14:35:00Z",
+      "claimed_at": "2026-12-27T05:35:00Z",
       "date_kst": "2026-12-27",
       "date_utc": "2026-12-27",
       "style": "kr_drawn_rim_dewy_r2",
-      "phase": "world-selection",
+      "phase": "awaiting_world_selection",
       "missing": [
         "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
         "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
@@ -48,7 +48,10 @@
         "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
         "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
         "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
-      ]
+      ],
+      "candidate_count": 6,
+      "sheet": "busan-gamcheon-cyberpunk-world-sheet.png",
+      "checkpoint": "busan-gamcheon-cyberpunk-checkpoint.zip"
     }
   ]
 }
