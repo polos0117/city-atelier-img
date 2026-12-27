@@ -1,0 +1,199 @@
+{
+  "atelier": "city",
+  "card": "busan-taejongdae",
+  "slot": "casual2",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "busan-taejongdae_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "embroidery",
+      "layer": "sheer_robe",
+      "acc": "bangles"
+    },
+    "era": "now",
+    "place": "neon_roof",
+    "ofam": "lingerie",
+    "item": "babydoll",
+    "posture": "sit_edge",
+    "support": "hip_edge",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "top_on",
+    "left": "top_on",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "turn": "right",
+    "time": "night_out",
+    "moment": "drone_light",
+    "season": "winter",
+    "cityWeather": "rare_snow",
+    "light": "side",
+    "spot": "left_third",
+    "depth": "deep",
+    "view": "foreground",
+    "expr": "knowing_smirk",
+    "preset": "dress_top_on",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "moderate"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "caring"
+    },
+    "reaction": {
+      "id": "bold.camera.4",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 살짝 젖히고 거만한 웃음",
+      "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+      "expr": "smug"
+    },
+    "wcol": true,
+    "vary": 3,
+    "staging": "free"
+  },
+  "file": "busan-taejongdae_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+  "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Busan with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a rain-slick rooftop under towering holographic billboards, neon light reflecting in the puddles\nSeason: winter — cool, dry and windy, milder than the rest of the country.\nWeather: a rare light snow — a few flakes drifting over the harbour, melting as they land.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: the blinking lights of a delivery drone hover just beyond her.\nOutfit: a babydoll slip with narrow straps, an empire waist and a softly flared hem; styled with tone-on-tone embroidery, a sheer chiffon robe falling open over it and a few thin stacked bangles on one wrist, some exposed shoulders, arms or lower legs, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — mainly cliff-rock grey with rescue-orange light and sea-foam white; platinum trim and a touch of deep sea blue — deep tones. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: perched on a ledge or edge.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly, her face turned a little toward the right of the frame; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: both hands pull a loose knit top down over her head, its hem still bunched above her lingerie.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a palm-sized glowing rescue beacon pulsing with warm orange light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-27",
+  "record": "records/busan-taejongdae/cyberpunk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "busan-taejongdae",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 2,
+    "scenes": {
+      "busan-taejongdae": {
+        "era": "now",
+        "place": "neon_roof",
+        "ofam": "lingerie",
+        "treeV": 2,
+        "prop": "",
+        "preset": "dress_top_on",
+        "use": "",
+        "posture": "sit_edge",
+        "support": "hip_edge",
+        "frame": "waist_up",
+        "body": "front",
+        "head": "tilt",
+        "camera": "low",
+        "right": "top_on",
+        "left": "top_on",
+        "legs": "",
+        "gaze": "camera",
+        "item": "babydoll",
+        "expr": "knowing_smirk",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "moderate"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "vary": 3,
+        "wcol": true,
+        "ostyle": {
+          "material": "embroidery",
+          "layer": "sheer_robe",
+          "acc": "bangles"
+        },
+        "time": "night_out",
+        "season": "winter",
+        "staging": "free",
+        "turn": "right",
+        "cityWeather": "rare_snow",
+        "light": "side",
+        "depth": "deep",
+        "view": "foreground",
+        "spot": "left_third",
+        "moment": "drone_light",
+        "temper": {
+          "base": "bold",
+          "second": "caring"
+        },
+        "reaction": {
+          "id": "bold.camera.4",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "고개 살짝 젖히고 거만한 웃음",
+          "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+          "expr": "smug"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "63ce929a8a1bc769f607f10f3c4d7a27c9ccec7d99fd324a285aea0da4548371",
+    "png_sha256": "24e141e4136d9754da8a7516e1a44cab159031fb4b34f7c7cc18e77dda3e615a",
+    "size": [
+      1254,
+      1254
+    ],
+    "stored_size": [
+      1024,
+      1024
+    ],
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "source_path": "/workspace/scratch/839ed406cd55/generated_images/exec-649fda58-9207-45c3-9056-c3412004c7d1.png",
+    "retries": [
+      {
+        "n": 1,
+        "exposure": "bold",
+        "result": "filtered",
+        "code": "moderation_blocked",
+        "request_id": "8039b061-768a-4a49-ab56-2507cc6215d3"
+      },
+      {
+        "n": 2,
+        "exposure": "bold",
+        "result": "filtered",
+        "code": "moderation_blocked",
+        "request_id": "380ddc79-2f75-41eb-ad20-ebb4d534db36"
+      },
+      {
+        "n": 3,
+        "exposure": "moderate",
+        "result": "ok",
+        "png_sha256": "24e141e4136d9754da8a7516e1a44cab159031fb4b34f7c7cc18e77dda3e615a"
+      }
+    ],
+    "note": "완성본 보존. 정사각 1254 원본은 표준 1024로 변환. 노출검열을 이유로 생성본을 다시 만들지 않음."
+  },
+  "execution": "city-taejongdae-cyberpunk-839ed",
+  "imported": "2026-12-27",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "24e141e4136d9754da8a7516e1a44cab159031fb4b34f7c7cc18e77dda3e615a",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "참조한 성인 한국 여성의 얼굴·녹색 눈·청흑색과 보라색 머리 유지; 노출 부위의 가슴 끝과 하반신 가려짐",
+      "그린 얼굴과 2D 색선·림 라이트·피부 물광 확인; 얼굴에도 약한 광택이 남음",
+      "옥상에서 두 손으로 머리 위 니트를 잡은 순간, 드론과 약한 눈발 확인",
+      "보통 단계로 생성; 원본 투명 판초 형태가 남고 허리보다 낮게 보이는 크롭"
+    ],
+    "cause": "각 기록 관찰에 적은 의상·배치·소품의 지시 차이는 보존하여 등록. 몸 이상은 관찰되지 않음."
+  },
+  "acceptance": "사용자 세계컷 4 선택 및 일상컷·등록·커밋·main 일반 반영 승인. 고른 안 2 동기화 예외 승인 응; 자동 등록으로 이미 반영됨."
+}

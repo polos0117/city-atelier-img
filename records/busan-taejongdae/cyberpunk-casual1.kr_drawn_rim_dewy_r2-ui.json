@@ -1,0 +1,186 @@
+{
+  "atelier": "city",
+  "card": "busan-taejongdae",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "busan-taejongdae_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "w_iridescent",
+      "wear": "half_tuck",
+      "fit": "high_waist",
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "busan_milmyeon_lunch",
+    "ofam": "retro",
+    "item": "nineties_windbreaker_track",
+    "posture": "sit_lean",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "commute_pm",
+    "event": "c_busan_noodle_endless",
+    "season": "summer",
+    "hair": "side_tail",
+    "light": "two_tone",
+    "spot": "right_third",
+    "depth": "deep",
+    "color": "vivid",
+    "shade": "fuchsia",
+    "lifeMust": true,
+    "expr": "playful",
+    "preset": "table_chin_high",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "bold",
+      "second": "caring"
+    },
+    "reaction": {
+      "id": "caring.ev.2",
+      "sit": "ev.challenge",
+      "lead": "second",
+      "gap": false,
+      "ko": "사람 없으면 둘레 것부터 챙김",
+      "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+      "expr": "gentle"
+    },
+    "poseBy": "event",
+    "wdet": true,
+    "vary": 3
+  },
+  "file": "busan-taejongdae_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Busan with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a cool noodle bar on a hot summer day two centuries on — chilled air drifting from glowing vents, a bowl of cold wheat noodles in icy broth topped with cucumber, pickled radish and half a boiled egg.\nAround her, as her world makes them: a self-chilling bowl of cold wheat noodles in icy broth with cucumber and half a boiled egg, frost glowing faintly on its rim; a whirring palm-sized electric fan; a glass of glowing liquor on a lit base.\nEVENT — the picture is about this instant, caught mid-way: she has just tried to slurp her icy wheat noodles in one go and they keep on coming — chopsticks raised high, cheeks puffed, the noodles still trailing down into the bowl.\nSeason: high summer, the beach season — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; low gold light through the window, long warm stripes across the walls.\nHair: her hair gathered into a loose low ponytail over one shoulder — same colour and length as the attached image.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a color-blocked 1990s windbreaker with matching track pants — in bright fuchsia; the outfit colour reads clearly at first glance; styled with a thin iridescent coated sheen, the top half-tucked at the front and a high-waisted line, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a palm-sized glowing rescue beacon pulsing with warm orange light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the server at the next table watches, impressed — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-27",
+  "record": "records/busan-taejongdae/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "busan-taejongdae",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 1,
+    "scenes": {
+      "busan-taejongdae": {
+        "era": "now",
+        "place": "busan_milmyeon_lunch",
+        "ofam": "retro",
+        "treeV": 2,
+        "prop": "",
+        "preset": "table_chin_high",
+        "use": "",
+        "posture": "sit_lean",
+        "support": "none",
+        "frame": "waist_up",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "high",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "nineties_windbreaker_track",
+        "expr": "playful",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "vary": 3,
+        "lifeMust": true,
+        "wdet": true,
+        "color": "vivid",
+        "shade": "fuchsia",
+        "ostyle": {
+          "material": "w_iridescent",
+          "wear": "half_tuck",
+          "fit": "high_waist",
+          "pattern": "plain"
+        },
+        "event": "c_busan_noodle_endless",
+        "time": "commute_pm",
+        "hair": "side_tail",
+        "season": "summer",
+        "turn": "",
+        "light": "two_tone",
+        "depth": "deep",
+        "spot": "right_third",
+        "poseBy": "event",
+        "temper": {
+          "base": "bold",
+          "second": "caring"
+        },
+        "reaction": {
+          "id": "caring.ev.2",
+          "sit": "ev.challenge",
+          "lead": "second",
+          "gap": false,
+          "ko": "사람 없으면 둘레 것부터 챙김",
+          "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+          "expr": "gentle"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT 세션)",
+    "endpoint": "images/edits",
+    "ref_sha256": "63ce929a8a1bc769f607f10f3c4d7a27c9ccec7d99fd324a285aea0da4548371",
+    "png_sha256": "43f42aba07cdbcf23d42884653d5694f11d4333584023dbef4552adab816b4a4",
+    "size": [
+      1254,
+      1254
+    ],
+    "stored_size": [
+      1024,
+      1024
+    ],
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "source_path": "/workspace/scratch/839ed406cd55/generated_images/exec-9ddd4653-648c-40f6-9146-b3efe13e9972.png",
+    "retries": [],
+    "note": "완성본 보존. 정사각 1254 원본은 표준 1024로 변환. 노출검열을 이유로 생성본을 다시 만들지 않음."
+  },
+  "execution": "city-taejongdae-cyberpunk-839ed",
+  "imported": "2026-12-27",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "43f42aba07cdbcf23d42884653d5694f11d4333584023dbef4552adab816b4a4",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "참조한 성인 한국 여성의 얼굴·녹색 눈·청흑색과 보라색 머리 유지; 노출 부위의 가슴 끝과 하반신 가려짐",
+      "그린 얼굴과 2D 색선·림 라이트·피부 물광 확인; 얼굴에도 약한 광택이 남음",
+      "식당에서 젓가락으로 들어 올린 밀면이 입과 그릇 사이에 이어진 순간, 배경 직원의 반응 확인",
+      "계획의 우측 1/3보다 중앙에 크게 배치; 장식 귀걸이와 일부 원본 디테일이 남음"
+    ],
+    "cause": "각 기록 관찰에 적은 의상·배치·소품의 지시 차이는 보존하여 등록. 몸 이상은 관찰되지 않음."
+  },
+  "acceptance": "사용자 세계컷 4 선택 및 일상컷·등록·커밋·main 일반 반영 승인. 고른 안 2 동기화 예외 승인 응; 자동 등록으로 이미 반영됨."
+}
