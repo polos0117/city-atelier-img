@@ -34,7 +34,7 @@
         "world",
         "casual1-11"
       ],
-      "phase": "world_candidates_ready_awaiting_user_selection",
+      "phase": "selected_world_registered_awaiting_pick_sync_approval",
       "candidates": [
         {
           "number": 1,
@@ -148,7 +148,17 @@
       "sheet": "/workspace/scratch/839ed406cd55/deliverables/busan-taejongdae-cyberpunk-world-sheet.png",
       "checkpoint": "/workspace/scratch/839ed406cd55/deliverables/busan-taejongdae-cyberpunk-checkpoint.zip",
       "storage_note": "Library storage limit exceeded; local downloadable originals and sheet retained.",
-      "updated_date_kst": "2026-12-27"
+      "updated_date_kst": "2026-12-27",
+      "selected": 4,
+      "design": "ours2",
+      "world_commit": "a77bce212b642955649ac3ee21a83c420ab46bae",
+      "world_registry_commit": "55b03302a42f252201cd0f6bf55484145c941899",
+      "thumbnail_workflow": {
+        "run_id": 52092083857,
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      "remaining": "공식 city-design.py picks로 고른 안 2 반영 예외 승인 대기; 이후 일상컷 11장"
     }
   ]
 }
