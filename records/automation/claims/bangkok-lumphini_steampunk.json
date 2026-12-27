@@ -31,13 +31,22 @@
     {
       "key": "bangkok-lumphini_steampunk",
       "execution": "city-lumphini-steampunk-0a101",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-27T11:31:05.134Z",
       "date_kst": "2026-12-27",
       "date_utc": "2026-12-27",
-      "stage": "casual-generation",
+      "stage": "complete",
       "selection": 3,
-      "world_commit": "efa597335de1d1cd28e7077b91a88f76365a5346"
+      "world_commit": "efa597335de1d1cd28e7077b91a88f76365a5346",
+      "done_by": "city-lumphini-steampunk-0a101",
+      "done_at": "2026-12-27T12:10:33.846Z",
+      "image_commit": "8c8b8f65326ee0d76697d8e58371376e965b0ac3",
+      "record_commit": "dc0ec8921009bbe642203bfd3149dd7dec48b289",
+      "code_commit": "f1c5786",
+      "count": {
+        "world": 1,
+        "casual": 11
+      }
     }
   ]
 }
