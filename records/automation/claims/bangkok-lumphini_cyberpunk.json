@@ -1,25 +1,47 @@
 {
-  "card": "bangkok-lumphini",
-  "world": "cyberpunk",
-  "execution": "city-lumphini-cyberpunk-4b6b",
-  "status": "complete",
-  "created": "2026-11-27T08:23:52.096Z",
-  "note": "User requested four world candidates and selection sheet; await representative selection.",
-  "done_by": "city-lumphini-cyberpunk-4b6b",
-  "done_at": "2026-11-27T08:33:20.471088+00:00",
-  "selection": 4,
-  "missing": [],
-  "runs": [
-    {
-      "key": "bangkok-lumphini_cyberpunk",
-      "execution": "city-lumphini-cyberpunk-4b6b",
-      "status": "complete",
-      "claimed_at": "2026-11-27T08:23:52.096Z",
-      "date_kst": "2026-11-27",
-      "date_utc": "2026-11-27",
-      "missing": [],
-      "done_at": "2026-11-27T08:33:20.471088+00:00",
-      "done_by": "city-lumphini-cyberpunk-4b6b"
-    }
-  ]
+ "card": "bangkok-lumphini",
+ "world": "cyberpunk",
+ "execution": "city-lumphini-cyberpunk-4b6b",
+ "status": "complete",
+ "created": "2026-11-27T08:23:52.096Z",
+ "note": "User requested four world candidates and selection sheet; await representative selection.",
+ "done_by": "city-lumphini-cyberpunk-4b6b",
+ "done_at": "2026-11-27T08:33:20.471088+00:00",
+ "selection": 4,
+ "missing": [],
+ "runs": [
+  {
+   "key": "bangkok-lumphini_cyberpunk",
+   "execution": "city-lumphini-cyberpunk-4b6b",
+   "status": "complete",
+   "claimed_at": "2026-11-27T08:23:52.096Z",
+   "date_kst": "2026-11-27",
+   "date_utc": "2026-11-27",
+   "missing": [],
+   "done_at": "2026-11-27T08:33:20.471088+00:00",
+   "done_by": "city-lumphini-cyberpunk-4b6b"
+  },
+  {
+   "key": "bangkok-lumphini_cyberpunk",
+   "execution": "city-lumphini-cyberpunk-7f5a",
+   "status": "working",
+   "claimed_at": "2026-12-27T11:47:05.185Z",
+   "date_kst": "2026-12-27",
+   "date_utc": "2026-12-27",
+   "missing": [
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
+    "bangkok-lumphini_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
+   ]
+  }
+ ]
 }
