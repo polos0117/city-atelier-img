@@ -1,0 +1,651 @@
+{
+ "card": "rio-lapaarches",
+ "world": "fantasy",
+ "seed": 336788120,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:rio_arpoador_sunset · lingerie · swimwear · roleplay · cosplay:fate_grand_order/Edmond Dantès (Avenger)/faithful · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 4880,
+  "cosplay": {
+   "rows": 441
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "rio_arpoador_sunset",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "romper_wrap",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "w_handspun",
+    "wear": "wrap_side",
+    "acc": "hat_on_back"
+   },
+   "event": "cap_toss",
+   "time": "commute_pm",
+   "hair": "tied",
+   "season": "summer",
+   "turn": "",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "magic_library",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "lg_boudoir_knicker",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {},
+   "time": "commute_am",
+   "season": "carnival",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "moment": "drifting_books",
+   "placeParts": {
+    "core": "a towering magic library",
+    "layout": "between the tall shelves",
+    "details": [
+     "books drifting slowly through the air",
+     "floating candles",
+     "a tall arched window"
+    ]
+   },
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.face.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "다정한 작은 웃음",
+    "en": "a tender little smile softens her whole face, her brows lifted kindly and her head inclined",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "rio_copacabana_beach",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_chest",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_mock",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "neutral",
+   "shade": "white",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "wide_hat",
+    "pattern": "dot"
+   },
+   "event": "c_rio_coconut_splash",
+   "time": "midday",
+   "hair": "side_tail",
+   "season": "autumn",
+   "turn": "",
+   "light": "back",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "moon_glade",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "up",
+   "item": "rp_dance_crew_corset",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {},
+   "time": "past_midnight",
+   "hair": "half_up",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "sea_breeze",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "moment": "magic_circle",
+   "placeParts": {
+    "core": "a moonlit forest glade",
+    "layout": "beside a ring of standing stones",
+    "details": [
+     "softly glowing mushrooms",
+     "drifting fireflies",
+     "silver ferns"
+    ]
+   },
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "shy.face.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 숙이고 눈 피함 · 볼 붉음",
+    "en": "her chin has dipped and her eyes slide shyly away, a blush spreading across her cheeks and her shoulders drawn up a little",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_faithful",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "cards_play",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "fate_grand_order",
+    "character": "Edmond Dantès (Avenger)",
+    "cut": "faithful",
+    "round": 1
+   },
+   "time": "dawn",
+   "season": "spring",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a board-game café",
+    "layout": "at a corner table",
+    "details": [
+     "tall shelves stacked with game boxes",
+     "mismatched chairs",
+     "a chalkboard of house rules without readable text"
+    ]
+   },
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "rio_botequim",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ww_florist_apron",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "cropped",
+    "acc": "square_glasses"
+   },
+   "situ": "wind",
+   "time": "night_out",
+   "season": "autumn",
+   "cityWeather": "clear_dry",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "rio_selaron_steps",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "steampunk",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_blue",
+   "ostyle": {
+    "wear": "collar_open",
+    "fit": "cropped",
+    "acc": "bangles"
+   },
+   "time": "commute_pm",
+   "season": "carnival",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "humid_heat",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "planetarium",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "behind_head",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "horizon",
+   "item": "of_vest_suit",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "block",
+   "shade": "block_mint",
+   "ostyle": {
+    "material": "w_handspun",
+    "fit": "high_waist",
+    "pattern": "stripe"
+   },
+   "time": "past_midnight",
+   "hair": "tucked",
+   "season": "winter",
+   "staging": "free",
+   "turn": "front",
+   "light": "top",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "rio_lapa_night",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_bell_bolero_longline",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "vivid",
+   "shade": "fuchsia",
+   "ostyle": {
+    "acc": "cloche",
+    "pattern": "plain"
+   },
+   "event": "fam_ev_necklace_clasp",
+   "time": "night_out",
+   "hair": "down",
+   "season": "summer",
+   "cityWeather": "humid_heat",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 풀림",
+    "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+    "expr": "nostalgic"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "inside a tall Victorian lighthouse — walking down the stairs one step at a time",
+    "a sunny stable yard beside an open stable door — hugs a small brass-fitted four-string guitar to her chest",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — standing and leaning her upper body forward toward the camera from the hips",
+    "a cosy secondhand outfitter — holds a painted enamel mug in both hands",
+    "a board-game café — spinning on the spot mid-turn",
+    "a pneumatic-tube post room — standing",
+    "watching a game of footvolley on the beach — standing",
+    "inside a great clock tower — perched on a ledge or edge",
+    "the rock headland at the end of the beach at a summer sunset — standing on one leg",
+    "a towering magic library where books drift slowly through the air between tall shelves — standing two rungs up a short step ladder set against the high shelves",
+    "a day on Copacabana beach — swimming freestyle at an easy pace",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — caught at the top of a joyful jump",
+    "a board-game café — lays one card from a hand of painted parchment game cards on the table",
+    "a corner boteco — standing at a waist-high railing or sill",
+    "the famous tiled stairway between two old quarters — hopping over a rain puddle mid-stride",
+    "a domed star chamber with a starry sky glowing across the ceiling — reclining on her back",
+    "a night out in Lapa — taps a wooden frame drum ringed with tiny silver bells against her hip"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "catch",
+    "snag",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "midday",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_dance_crew_corset",
+   "gsitu": "free",
+   "recent": [
+    "inside a tall Victorian lighthouse — walking down the stairs one step at a time",
+    "a sunny stable yard beside an open stable door — hugs a small brass-fitted four-string guitar to her chest",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — standing and leaning her upper body forward toward the camera from the hips",
+    "a cosy secondhand outfitter — holds a painted enamel mug in both hands",
+    "a board-game café — spinning on the spot mid-turn",
+    "a pneumatic-tube post room — standing",
+    "watching a game of footvolley on the beach — standing",
+    "inside a great clock tower — perched on a ledge or edge",
+    "the rock headland at the end of the beach at a summer sunset — standing on one leg",
+    "a towering magic library where books drift slowly through the air between tall shelves — standing two rungs up a short step ladder set against the high shelves",
+    "a day on Copacabana beach — swimming freestyle at an easy pace",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — caught at the top of a joyful jump",
+    "a board-game café — lays one card from a hand of painted parchment game cards on the table",
+    "a corner boteco — standing at a waist-high railing or sill",
+    "the famous tiled stairway between two old quarters — hopping over a rain puddle mid-stride",
+    "a domed star chamber with a starry sky glowing across the ceiling — reclining on her back",
+    "a night out in Lapa — taps a wooden frame drum ringed with tiny silver bells against her hip"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "catch",
+    "snag",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   }
+  }
+ ]
+}
