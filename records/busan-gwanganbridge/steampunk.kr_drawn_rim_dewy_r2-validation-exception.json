@@ -1,0 +1,36 @@
+{
+ "card": "busan-gwanganbridge",
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "approval": {
+  "date": "2026-12-27",
+  "user_message": "그대로 등록해줘",
+  "scope": "광안대교 스팀펑크 일상컷 11장 그대로 등록; 동시 완료 판타지 작업과의 중복 4건 예외",
+  "execution": "city-gwangan-steampunk-122987"
+ },
+ "internal_bundle_check": "passed — 11 cuts",
+ "cross_world_check": "failed — preserved",
+ "issues": [
+  {
+   "cut": 2,
+   "kind": "place_outfit",
+   "value": "breakfast_corner/lingerie"
+  },
+  {
+   "cut": 7,
+   "kind": "preset",
+   "value": "rail_sky_low"
+  },
+  {
+   "cut": 9,
+   "kind": "place_outfit",
+   "value": "busan_dwaeji_gukbap/workwear"
+  },
+  {
+   "cut": 9,
+   "kind": "preset",
+   "value": "walk_away"
+  }
+ ],
+ "images_regenerated": false
+}

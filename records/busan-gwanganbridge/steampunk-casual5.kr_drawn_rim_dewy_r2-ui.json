@@ -1,0 +1,249 @@
+{
+ "atelier": "city",
+ "card": "busan-gwanganbridge",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "busan-gwanganbridge_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "escape_room",
+  "ofam": "game_cosplay",
+  "item": "gc_slit_gown__gt_slit_maxi",
+  "posture": "ladder_climb",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "ladder_hold",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "turn": "front",
+  "time": "night_out",
+  "season": "autumn",
+  "light": "top",
+  "spot": "right_third",
+  "depth": "layered",
+  "cosplay": {
+   "source": "anime",
+   "game": "dc_justice_league",
+   "character": "Silver Banshee",
+   "cut": "slit_gown",
+   "round": 1,
+   "outfit": {
+    "key": "gc_slit_gown__gt_slit_maxi",
+    "design": "cosplay.slit_gown.gt_slit_maxi",
+    "ko": "홀터 슬릿 맥시",
+    "en": "a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit",
+    "features": [
+     "act_evening",
+     "allure",
+     "cleavage",
+     "heels",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "gothic",
+     "item": "gt_slit_maxi"
+    }
+   }
+  },
+  "expr": "nostalgic",
+  "preset": "ladder_look_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "bold.any.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 젖히고 턱 높이",
+   "en": "she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open",
+   "expr": "confident"
+  },
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "an escape room dressed as an old study",
+   "layout": "by the heavy wooden door",
+   "details": [
+    "locked chests",
+    "a padlocked cabinet with a shelf of curios"
+   ]
+  }
+ },
+ "file": "busan-gwanganbridge_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: an escape room dressed as an old study, by the heavy wooden door — locked chests and a padlocked cabinet with a shelf of curios\nSeason: autumn, the festival season — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Silver Banshee from DC Comics, reinterpreted as a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Silver Banshee's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing two rungs up a short step ladder set against the high shelves, one foot on a higher rung, her weight leaning in toward them.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one hand grips the ladder rail at shoulder height.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-27",
+ "record": "records/busan-gwanganbridge/steampunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "busan-gwanganbridge",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "busan-gwanganbridge": {
+    "era": "now",
+    "place": "escape_room",
+    "ofam": "game_cosplay",
+    "item": "gc_slit_gown__gt_slit_maxi",
+    "treeV": 2,
+    "prop": "",
+    "preset": "ladder_look_waist",
+    "use": "",
+    "posture": "ladder_climb",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "ladder_hold",
+    "left": "natural",
+    "legs": "",
+    "gaze": "horizon",
+    "expr": "nostalgic",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "anime",
+     "game": "dc_justice_league",
+     "character": "Silver Banshee",
+     "cut": "slit_gown",
+     "round": 1,
+     "outfit": {
+      "key": "gc_slit_gown__gt_slit_maxi",
+      "design": "cosplay.slit_gown.gt_slit_maxi",
+      "ko": "홀터 슬릿 맥시",
+      "en": "a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit",
+      "features": [
+       "act_evening",
+       "allure",
+       "cleavage",
+       "heels",
+       "strap"
+      ],
+      "kind": "variation",
+      "ref": {
+       "family": "gothic",
+       "item": "gt_slit_maxi"
+      }
+     }
+    },
+    "time": "night_out",
+    "season": "autumn",
+    "staging": "free",
+    "turn": "front",
+    "light": "top",
+    "depth": "layered",
+    "spot": "right_third",
+    "placeParts": {
+     "core": "an escape room dressed as an old study",
+     "layout": "by the heavy wooden door",
+     "details": [
+      "locked chests",
+      "a padlocked cabinet with a shelf of curios"
+     ]
+    },
+    "temper": {
+     "base": "bold",
+     "second": "nimble"
+    },
+    "reaction": {
+     "id": "bold.any.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 젖히고 턱 높이",
+     "en": "she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open",
+     "expr": "confident"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "f90e5b979283493bb812a21333dc9744cc76a716e33e151ef31c3d6168a44a21",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "ca7f4705d5acb2a35aa6eb94c3209a47d5a8c527cb19695b15105c1b32506842",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "선택한 세계컷 5번을 참고 이미지로 사용; 생성 원본 보존",
+  "cosplay": {
+   "source": "anime",
+   "game": "dc_justice_league",
+   "character": "Silver Banshee",
+   "cut": "slit_gown",
+   "round": 1,
+   "outfit": {
+    "key": "gc_slit_gown__gt_slit_maxi",
+    "design": "cosplay.slit_gown.gt_slit_maxi",
+    "ko": "홀터 슬릿 맥시",
+    "en": "a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit",
+    "features": [
+     "act_evening",
+     "allure",
+     "cleavage",
+     "heels",
+     "strap"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "gothic",
+     "item": "gt_slit_maxi"
+    }
+   }
+  }
+ },
+ "execution": "city-gwangan-steampunk-122987",
+ "imported": "2026-12-27",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "ca7f4705d5acb2a35aa6eb94c3209a47d5a8c527cb19695b15105c1b32506842",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "서재형 방탈출 공간과 사다리, 흑백 슬릿 드레스와 해골 장식이 보임",
+   "선택한 참고 그림의 얼굴·남색 머리 유지; 두 손과 팔의 연결 자연스러움",
+   "캐릭터 자체가 아닌 동일 인물의 코스프레로 확인; 은밀한 부위 가려짐"
+  ]
+ },
+ "acceptance": "user_approval_2026-12-27 — 그대로 등록해줘",
+ "approval": {
+  "date": "2026-12-27",
+  "user_message": "그대로 등록해줘",
+  "scope": "광안대교 스팀펑크 일상컷 11장 그대로 등록; 동시 완료 판타지 작업과의 중복 4건 예외",
+  "execution": "city-gwangan-steampunk-122987"
+ }
+}
