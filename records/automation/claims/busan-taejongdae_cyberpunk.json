@@ -27,14 +27,14 @@
     {
       "key": "busan-taejongdae_cyberpunk",
       "execution": "city-taejongdae-cyberpunk-839ed",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-27T09:51:21.308Z",
       "date_kst": "2026-12-27",
       "missing": [
         "world",
         "casual1-11"
       ],
-      "phase": "selected_world_registered_awaiting_pick_sync_approval",
+      "phase": "complete",
       "candidates": [
         {
           "number": 1,
@@ -154,11 +154,22 @@
       "world_commit": "a77bce212b642955649ac3ee21a83c420ab46bae",
       "world_registry_commit": "55b03302a42f252201cd0f6bf55484145c941899",
       "thumbnail_workflow": {
-        "run_id": 52092083857,
+        "run_id": 52100070349,
         "status": "completed",
-        "conclusion": "cancelled"
+        "conclusion": "success"
       },
-      "remaining": "공식 city-design.py picks로 고른 안 2 반영 예외 승인 대기; 이후 일상컷 11장"
+      "remaining": [],
+      "done_at": "2026-12-27T11:16:35.808Z",
+      "done_by": "city-taejongdae-cyberpunk-839ed",
+      "casual_images_commit": "ee43bf3d8616864191fdbe5d9dd2421b4e4efbea",
+      "casual_records_commit": "ba4120f27f1fd97582c7b4ce03ce999c1c203e7e",
+      "code_commit": "61cc66906ff0c76184636c9ea326d3e5710d7063",
+      "count": {
+        "world": 1,
+        "casual": 11
+      },
+      "pick_sync": "자동 등록 커밋 2b11865에서 우리 2안 반영 확인; 사용자 응 예외 승인 후에도 추가 설계표 변경 없음",
+      "qa_summary": "11장 묶음 검사 통과. 완성본 노출검열 재생성 없음. 장면·의상 차이는 각 기록의 QA에 보존."
     }
   ]
 }
