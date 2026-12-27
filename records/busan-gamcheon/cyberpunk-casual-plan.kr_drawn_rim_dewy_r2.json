@@ -1,0 +1,658 @@
+{
+  "card": "busan-gamcheon",
+  "world": "cyberpunk",
+  "seed": 271442,
+  "tree": 2,
+  "style": "kr_drawn_rim_dewy_r2",
+  "vary": 3,
+  "size": 11,
+  "required": "life:busan_huinnyeoul_walk · lingerie · swimwear · roleplay · cosplay:dc_justice_league/Lois Lane/corset · situ:waist_tied · ofree · gfree:swimwear+free",
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "fresh": false,
+  "cosplayRead": "/workspace/scratch/f52726b1f098/city-atelier-img",
+  "read": {
+    "otherWorlds": {
+      "fantasy": 11,
+      "steampunk": 11
+    },
+    "usage": [
+      "../f52726b1f098/city-atelier-img/records"
+    ],
+    "usageCuts": 4905,
+    "cosplay": {
+      "rows": 446
+    },
+    "pending": {
+      "roots": [],
+      "cuts": 0
+    }
+  },
+  "cuts": [
+    {
+      "n": 1,
+      "era": "now",
+      "place": "busan_huinnyeoul_walk",
+      "ofam": "active",
+      "treeV": 2,
+      "prop": "",
+      "preset": "yoga_warrior_full",
+      "use": "",
+      "posture": "yoga_warrior",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front_3q",
+      "head": "turn_side",
+      "camera": "low",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "yoga_set",
+      "expr": "relieved",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "vary": 3,
+      "lifeMust": true,
+      "wcol": true,
+      "wdet": true,
+      "ostyle": {
+        "material": "ribbed",
+        "acc": "hair_scarf"
+      },
+      "event": "c_busan_last_stamp",
+      "time": "commute_pm",
+      "season": "summer",
+      "cityWeather": "muggy",
+      "turn": "",
+      "light": "back",
+      "depth": "deep",
+      "spot": "right_third",
+      "poseBy": "event",
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 2,
+      "era": "now",
+      "place": "home_closet",
+      "ofam": "lingerie",
+      "treeV": 2,
+      "prop": "",
+      "preset": "floor_horizon",
+      "use": "",
+      "posture": "sit_floor",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front_3q",
+      "head": "turn_side",
+      "camera": "top",
+      "right": "lap",
+      "left": "floor_brace",
+      "legs": "cross_legged",
+      "gaze": "screen_right",
+      "item": "lg_jewel_crystal",
+      "expr": "proud",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "vary": 3,
+      "wcol": true,
+      "wdet": true,
+      "ostyle": {
+        "material": "embroidery",
+        "layer": "boyfriend_shirt"
+      },
+      "time": "dawn",
+      "season": "winter",
+      "staging": "free",
+      "turn": "right",
+      "light": "side",
+      "depth": "flat",
+      "spot": "left_third",
+      "moment": "robe_pool",
+      "placeParts": {
+        "core": "a walk-in closet with hanging rails",
+        "layout": "beside the vanity",
+        "details": [
+          "open shelves of folded knits",
+          "a jewellery tray"
+        ]
+      },
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 3,
+      "era": "now",
+      "place": "orbit_playroom",
+      "ofam": "swimwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "zg_cross_sip",
+      "use": "",
+      "kind": "raise",
+      "posture": "float_cross",
+      "support": "zero_g",
+      "frame": "three_quarter",
+      "body": "front",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "sw_sarong_maxi",
+      "expr": "calm",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "vary": 3,
+      "color": "neutral",
+      "shade": "oatmeal",
+      "ostyle": {
+        "fit": "high_waist"
+      },
+      "event": "wear_cover_knot",
+      "season": "autumn",
+      "turn": "",
+      "light": "two_tone",
+      "depth": "layered",
+      "view": "foreground",
+      "spot": "right_third",
+      "poseBy": "event",
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "drowsy.gap.2",
+        "sit": "ev.wonder",
+        "lead": "base",
+        "gap": true,
+        "ko": "기분 반전 — 눈 번쩍 · 어깨 폄",
+        "en": "for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back",
+        "expr": "surprised"
+      }
+    },
+    {
+      "n": 4,
+      "era": "now",
+      "place": "orbit_berth",
+      "ofam": "roleplay",
+      "treeV": 2,
+      "prop": "",
+      "preset": "zg_sleep_close",
+      "use": "",
+      "posture": "zg_sleep",
+      "support": "zero_g",
+      "frame": "waist_up",
+      "body": "front",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "rp_event_staff_gown",
+      "expr": "soft_smile",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "vary": 3,
+      "wcol": true,
+      "ostyle": {},
+      "event": "flower_offer",
+      "season": "early_summer",
+      "turn": "",
+      "light": "top",
+      "depth": "flat",
+      "view": "foreground",
+      "spot": "left_third",
+      "placeParts": {
+        "core": "a narrow capsule berth at the orbital elevator's top station",
+        "layout": "curled up inside",
+        "details": [
+          "a sleeping bag strapped to the padded wall",
+          "drifting earbuds on a cord"
+        ]
+      },
+      "poseBy": "event",
+      "eventPose": "move",
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "caring.ev.2",
+        "sit": "ev.encounter",
+        "lead": "second",
+        "gap": false,
+        "ko": "사람 없으면 둘레 것부터 챙김",
+        "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+        "expr": "gentle"
+      }
+    },
+    {
+      "n": 5,
+      "era": "now",
+      "place": "photo_studio",
+      "ofam": "game_cosplay",
+      "item": "gc_corset__gt_tulle_corset",
+      "treeV": 2,
+      "prop": "",
+      "preset": "curtsy_full",
+      "use": "",
+      "posture": "curtsy",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front",
+      "head": "over_shoulder",
+      "camera": "high",
+      "right": "skirt_spread",
+      "left": "skirt_spread",
+      "legs": "",
+      "gaze": "camera",
+      "expr": "heavy_lidded",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "vary": 3,
+      "cosplay": {
+        "source": "anime",
+        "game": "dc_justice_league",
+        "character": "Lois Lane",
+        "cut": "corset",
+        "round": 1,
+        "outfit": {
+          "key": "gc_corset__gt_tulle_corset",
+          "design": "gothic.gt_tulle_corset",
+          "ko": "튤 미니 + 코르셋 톱",
+          "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+          "features": [
+            "allure",
+            "legwear"
+          ],
+          "kind": "linked",
+          "ref": {
+            "family": "gothic",
+            "item": "gt_tulle_corset"
+          }
+        }
+      },
+      "time": "night_out",
+      "season": "typhoon",
+      "staging": "free",
+      "light": "low_warm",
+      "depth": "deep",
+      "spot": "right_third",
+      "placeParts": {
+        "core": "a photo studio with a seamless paper backdrop sweeping onto the floor",
+        "layout": "at the centre of the set",
+        "details": [
+          "softbox lights on stands",
+          "a fan for blowing hair"
+        ]
+      },
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "drowsy.camera.3",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "반쯤 감긴 눈으로 렌즈",
+        "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+        "expr": "heavy_lidded"
+      }
+    },
+    {
+      "n": 6,
+      "era": "now",
+      "place": "camel_ride",
+      "ofam": "outdoor",
+      "treeV": 2,
+      "prop": "",
+      "preset": "astride_reins",
+      "use": "",
+      "posture": "ride_astride",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "floor",
+      "right": "reins_both",
+      "left": "reins_both",
+      "legs": "astride_feet",
+      "gaze": "down",
+      "item": "od_flannel_vest",
+      "expr": "candid",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "vary": 3,
+      "color": "tonal",
+      "shade": "tonal_green",
+      "ostyle": {
+        "wear": "sleeves_up"
+      },
+      "situ": "waist_tied",
+      "time": "commute_pm",
+      "season": "spring",
+      "staging": "free",
+      "turn": "left",
+      "cityWeather": "sea_breeze",
+      "light": "dappled",
+      "depth": "deep",
+      "view": "foreground",
+      "spot": "low_small",
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "drowsy.any.2",
+        "sit": "familiar",
+        "lead": "base",
+        "gap": false,
+        "ko": "고개 어깨로 툭 · 축",
+        "en": "her head has drooped onto her own shoulder, her whole body sagging and her eyelids half closed",
+        "expr": "sleepy"
+      }
+    },
+    {
+      "n": 7,
+      "era": "now",
+      "place": "busan_gwangalli_night",
+      "ofam": "subculture",
+      "treeV": 2,
+      "prop": "",
+      "preset": "curtsy_waist",
+      "use": "",
+      "posture": "curtsy",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "side",
+      "head": "tilt",
+      "camera": "high",
+      "right": "skirt_spread",
+      "left": "skirt_spread",
+      "legs": "",
+      "gaze": "down",
+      "item": "gyaru",
+      "expr": "gentle",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "vary": 3,
+      "color": "pop",
+      "shade": "grey_pink",
+      "ostyle": {
+        "material": "lace_trim",
+        "pattern": "plain",
+        "placement": "piping"
+      },
+      "time": "past_midnight",
+      "hair": "one_side",
+      "season": "winter",
+      "staging": "free",
+      "turn": "left",
+      "cityWeather": "rare_snow",
+      "light": "side",
+      "depth": "flat",
+      "spot": "left_third",
+      "moment": "glitter_sticker",
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "caring.stranger.2",
+        "sit": "stranger",
+        "lead": "second",
+        "gap": false,
+        "ko": "둘레 사람 살피는 고개",
+        "en": "her head is turned to check on the people around her, her brows lifted with concern",
+        "expr": "gentle"
+      }
+    },
+    {
+      "n": 8,
+      "era": "now",
+      "place": "aquarium_tunnel",
+      "ofam": "office",
+      "treeV": 2,
+      "prop": "",
+      "preset": "light_check",
+      "use": "",
+      "kind": "raise",
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "side",
+      "head": "tilt",
+      "camera": "low",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "of_cardigan_set",
+      "expr": "surprised",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "vary": 3,
+      "wdet": true,
+      "color": "earth",
+      "shade": "rust",
+      "denier": "d40",
+      "ostyle": {
+        "acc": "square_glasses",
+        "pattern": "check"
+      },
+      "event": "reunion_run",
+      "time": "midday",
+      "season": "typhoon",
+      "turn": "",
+      "light": "low_warm",
+      "depth": "deep",
+      "view": "glass",
+      "spot": "right_third",
+      "poseBy": "event",
+      "eventPose": "move",
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 9,
+      "era": "now",
+      "place": "busan_dwaeji_gukbap",
+      "ofam": "workwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "table_lean_use",
+      "use": "",
+      "posture": "sit_lean",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "side",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "coverall_tied",
+      "expr": "flustered",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "vary": 3,
+      "wcol": true,
+      "ostyle": {
+        "material": "w_tech_mesh"
+      },
+      "event": "wear_mech_flag",
+      "time": "commute_am",
+      "season": "autumn",
+      "turn": "",
+      "light": "dappled",
+      "depth": "layered",
+      "view": "foreground",
+      "spot": "left_third",
+      "poseBy": "event",
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      },
+      "reaction": {
+        "id": "drowsy.face.2",
+        "sit": "ev.mishap",
+        "lead": "base",
+        "gap": false,
+        "ko": "하품 참기 · 눈 질끈",
+        "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+        "expr": "sleepy"
+      }
+    },
+    {
+      "n": 10,
+      "treeV": 2,
+      "sfree": true,
+      "ofree": true,
+      "recent": [
+        "a corner boteco — standing at a waist-high railing or sill",
+        "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+        "a carnival bloco — standing",
+        "a playful indoor clockwork miniature golf course — kneeling on the ground",
+        "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+        "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+        "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+        "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+        "a walk along the cliff-top lanes of Huinnyeoul Culture Village — in warrior two pose on a yoga mat",
+        "a walk-in closet with open shelves — sitting on the ground",
+        "a weightless recreation room at the top station of the city's orbital elevator — sips from a squeezable drink pouch through its short straw",
+        "a narrow capsule berth at the orbital elevator's top station — asleep upright inside a sleeping bag strapped to the padded wall",
+        "a photo studio with a seamless paper backdrop sweeping onto the floor — dropping into a curtain-call curtsy",
+        "a golden desert dune at sunset — seated astride",
+        "a beachfront bar on Gwangalli Beach at night — dropping into a curtain-call curtsy",
+        "an aquarium's glass walk-through tunnel with a handrail along the glass — holds a holographic phone screen projected from her wrist up at arm's length to take a selfie",
+        "a dwaeji-gukbap restaurant on Busan's gukbap street — eats from a bowl of hot food set on the table in front of her"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "snag"
+      ],
+      "time": "past_midnight",
+      "evkind": "craft_fail",
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      }
+    },
+    {
+      "n": 11,
+      "treeV": 2,
+      "sfree": true,
+      "gfree": "swimwear",
+      "gnot": "sw_sarong_maxi",
+      "gsitu": "free",
+      "recent": [
+        "a corner boteco — standing at a waist-high railing or sill",
+        "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+        "a carnival bloco — standing",
+        "a playful indoor clockwork miniature golf course — kneeling on the ground",
+        "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+        "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+        "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+        "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+        "a walk along the cliff-top lanes of Huinnyeoul Culture Village — in warrior two pose on a yoga mat",
+        "a walk-in closet with open shelves — sitting on the ground",
+        "a weightless recreation room at the top station of the city's orbital elevator — sips from a squeezable drink pouch through its short straw",
+        "a narrow capsule berth at the orbital elevator's top station — asleep upright inside a sleeping bag strapped to the padded wall",
+        "a photo studio with a seamless paper backdrop sweeping onto the floor — dropping into a curtain-call curtsy",
+        "a golden desert dune at sunset — seated astride",
+        "a beachfront bar on Gwangalli Beach at night — dropping into a curtain-call curtsy",
+        "an aquarium's glass walk-through tunnel with a handrail along the glass — holds a holographic phone screen projected from her wrist up at arm's length to take a selfie",
+        "a dwaeji-gukbap restaurant on Busan's gukbap street — eats from a bowl of hot food set on the table in front of her"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "snag"
+      ],
+      "time": "commute_am",
+      "temper": {
+        "base": "drowsy",
+        "second": "caring"
+      }
+    }
+  ]
+}

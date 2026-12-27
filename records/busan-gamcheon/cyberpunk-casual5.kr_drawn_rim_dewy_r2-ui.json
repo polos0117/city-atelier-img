@@ -1,0 +1,251 @@
+{
+  "atelier": "city",
+  "card": "busan-gamcheon",
+  "slot": "casual5",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "photo_studio",
+    "ofam": "game_cosplay",
+    "item": "gc_corset__gt_tulle_corset",
+    "posture": "curtsy",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "over_shoulder",
+    "camera": "high",
+    "right": "skirt_spread",
+    "left": "skirt_spread",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "time": "night_out",
+    "season": "typhoon",
+    "light": "low_warm",
+    "spot": "right_third",
+    "depth": "deep",
+    "cosplay": {
+      "source": "anime",
+      "game": "dc_justice_league",
+      "character": "Lois Lane",
+      "cut": "corset",
+      "round": 1,
+      "outfit": {
+        "key": "gc_corset__gt_tulle_corset",
+        "design": "gothic.gt_tulle_corset",
+        "ko": "튤 미니 + 코르셋 톱",
+        "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+        "features": [
+          "allure",
+          "legwear"
+        ],
+        "kind": "linked",
+        "ref": {
+          "family": "gothic",
+          "item": "gt_tulle_corset"
+        }
+      }
+    },
+    "expr": "heavy_lidded",
+    "preset": "curtsy_full",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "drowsy",
+      "second": "caring"
+    },
+    "reaction": {
+      "id": "drowsy.camera.3",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "반쯤 감긴 눈으로 렌즈",
+      "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+      "expr": "heavy_lidded"
+    },
+    "vary": 3,
+    "staging": "free",
+    "placeParts": {
+      "core": "a photo studio with a seamless paper backdrop sweeping onto the floor",
+      "layout": "at the centre of the set",
+      "details": [
+        "softbox lights on stands",
+        "a fan for blowing hair"
+      ]
+    }
+  },
+  "file": "busan-gamcheon_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+  "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Busan — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Busan as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Busan with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a photo studio with a seamless paper backdrop sweeping onto the floor, at the centre of the set — softbox lights on stands and a fan for blowing hair\nSeason: late summer, the typhoon season — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Lois Lane from DC Comics, reinterpreted as a layered tulle mini skirt with a corset top, striped tights and platform shoes; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Lois Lane's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: dropping into a curtain-call curtsy — one foot slipped behind the other, both knees softly bent, her head inclined.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body facing the camera; head turned back over her shoulder; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: both hands lightly hold the sides of her skirt or hem out a little.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she blinks at the lens with heavy, half-closed eyes, her head drooping to one side. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-27",
+  "record": "records/busan-gamcheon/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "busan-gamcheon",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 5,
+    "scenes": {
+      "busan-gamcheon": {
+        "era": "now",
+        "place": "photo_studio",
+        "ofam": "game_cosplay",
+        "item": "gc_corset__gt_tulle_corset",
+        "treeV": 2,
+        "prop": "",
+        "preset": "curtsy_full",
+        "use": "",
+        "posture": "curtsy",
+        "support": "none",
+        "frame": "full_body",
+        "body": "front",
+        "head": "over_shoulder",
+        "camera": "high",
+        "right": "skirt_spread",
+        "left": "skirt_spread",
+        "legs": "",
+        "gaze": "camera",
+        "expr": "heavy_lidded",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "vary": 3,
+        "cosplay": {
+          "source": "anime",
+          "game": "dc_justice_league",
+          "character": "Lois Lane",
+          "cut": "corset",
+          "round": 1,
+          "outfit": {
+            "key": "gc_corset__gt_tulle_corset",
+            "design": "gothic.gt_tulle_corset",
+            "ko": "튤 미니 + 코르셋 톱",
+            "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+            "features": [
+              "allure",
+              "legwear"
+            ],
+            "kind": "linked",
+            "ref": {
+              "family": "gothic",
+              "item": "gt_tulle_corset"
+            }
+          }
+        },
+        "time": "night_out",
+        "season": "typhoon",
+        "staging": "free",
+        "light": "low_warm",
+        "depth": "deep",
+        "spot": "right_third",
+        "placeParts": {
+          "core": "a photo studio with a seamless paper backdrop sweeping onto the floor",
+          "layout": "at the centre of the set",
+          "details": [
+            "softbox lights on stands",
+            "a fan for blowing hair"
+          ]
+        },
+        "temper": {
+          "base": "drowsy",
+          "second": "caring"
+        },
+        "reaction": {
+          "id": "drowsy.camera.3",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "반쯤 감긴 눈으로 렌즈",
+          "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+          "expr": "heavy_lidded"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "endpoint": "images/edits",
+    "ref_sha256": "b2aa26e8f269955079d464be2fc2f070af95f8fcd8277606c6621dce4b229b5c",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "371a4267f57b34504777a0e248a113424ede0f493d0fc7e4c1c05fc6770e254b",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "sha256": "734d2738d66f159f30a031ec91cd7dbeca1122c1acaeebad4722ab32f947cbc6"
+    },
+    "note": "Original preserved. No regeneration for exposure or rendering differences.",
+    "cosplay": {
+      "source": "anime",
+      "game": "dc_justice_league",
+      "character": "Lois Lane",
+      "cut": "corset",
+      "round": 1,
+      "outfit": {
+        "key": "gc_corset__gt_tulle_corset",
+        "design": "gothic.gt_tulle_corset",
+        "ko": "튤 미니 + 코르셋 톱",
+        "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+        "features": [
+          "allure",
+          "legwear"
+        ],
+        "kind": "linked",
+        "ref": {
+          "family": "gothic",
+          "item": "gt_tulle_corset"
+        }
+      }
+    }
+  },
+  "read": {
+    "otherWorlds": {
+      "fantasy": 11,
+      "steampunk": 11
+    },
+    "usage": [
+      "../f52726b1f098/city-atelier-img/records"
+    ],
+    "usageCuts": 4905,
+    "cosplay": {
+      "rows": 446
+    },
+    "pending": {
+      "roots": [],
+      "cuts": 0
+    }
+  },
+  "execution": "city-gamcheon-cyberpunk-d412",
+  "imported": "2026-12-27",
+  "acceptance": "User selected world candidate 2 and authorized completion, registration and non-force main publication.",
+  "qa": {
+    "reviewer": "GPT",
+    "image_sha256": "371a4267f57b34504777a0e248a113424ede0f493d0fc7e4c1c05fc6770e254b",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "Same short-haired adult woman in a photo studio, holding the two sides of a tulle mini skirt in a curtsy.",
+      "Corset, red tie and camera convey the planned Lois Lane cosplay while retaining the reference face.",
+      "Full-body 1024x1536 view includes both feet; both arms and crossed legs remain visibly connected."
+    ],
+    "cause": ""
+  }
+}
