@@ -1,0 +1,649 @@
+{
+ "card": "busan-gamcheon",
+ "world": "fantasy",
+ "seed": 342415631,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:busan_film_festival · lingerie · swimwear · roleplay · cosplay:dc_justice_league/Big Barda/mini_dress · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/f52726b1f098/city-atelier-img,../city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "../f52726b1f098/city-atelier-img/records"
+  ],
+  "usageCuts": 4894,
+  "cosplay": {
+   "rows": 448
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "busan_film_festival",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "trad_goth",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wdet": true,
+   "event": "w_fa_wisp_wrong_way",
+   "time": "commute_pm",
+   "hair": "half_up",
+   "season": "autumn",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "potion_lab",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "potion_hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_right",
+   "item": "open_shirt_lingerie",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {},
+   "time": "midday",
+   "season": "typhoon",
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "left_third",
+   "moment": "magic_circle",
+   "placeParts": {
+    "core": "an alchemist's potion workshop with a bubbling cauldron",
+    "layout": "beside the hearth",
+    "details": [
+     "a crooked stool",
+     "copper alembics"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "gentle.familiar.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "천천히 쓰다듬으며 고개 숙임",
+    "en": "she smooths her own things with slow strokes of her left hand, her head bent tenderly over them",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sea_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hanbok_coverup",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "anklet"
+   },
+   "event": "wear_cover_wind",
+   "time": "past_midnight",
+   "season": "early_summer",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "dining_car",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "rp_sailor_stage_gown",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "night_out",
+   "season": "spring",
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "gentle.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆 사람에게 몸 기울여 팔에 손",
+    "en": "she has bent a little toward someone just out of frame, her left hand resting lightly on their arm at the frame edge",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "item": "gc_mini_dress__cocktail_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "dc_justice_league",
+    "character": "Big Barda",
+    "cut": "mini_dress",
+    "round": 1,
+    "outfit": {
+     "key": "gc_mini_dress__cocktail_mini",
+     "design": "evening.cocktail_mini",
+     "ko": "칵테일 미니",
+     "en": "a structured cocktail mini dress with heels",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cocktail_mini"
+     }
+    }
+   },
+   "event": "sneak_taste.popcorn_tub",
+   "time": "dawn",
+   "season": "winter",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "the plaza at the foot of a roller coaster",
+    "layout": "beside the photo booth",
+    "details": [
+     "a railing and steps at the exit gate",
+     "a queue line of zigzag rails"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "gentle.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "미안한 듯 고개 기울이고 웃음",
+    "en": "she has her head tilted with an apologetic little smile, her shoulders hunched sheepishly",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "water_dive_pool",
+   "ofam": "active",
+   "item": "ac_kneeskin_race",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "color": "pattern",
+   "shade": "lilac_stripe",
+   "ostyle": {
+    "material": "matte_tech",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "time": "commute_am",
+   "hair": "tucked",
+   "season": "summer",
+   "turn": "left",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a deep indoor diving pool of clear blue water",
+    "layout": "at the edge of the deck",
+    "details": [
+     "a large glass observation window in the side wall"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "busan_gwangalli_night",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "sax_play",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dt_square_neck",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "deep",
+   "shade": "oxblood",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "layer": "cardigan",
+    "pattern": "plain"
+   },
+   "time": "night_out",
+   "hair": "twin_tails",
+   "season": "early_summer",
+   "turn": "front",
+   "cityWeather": "sea_breeze",
+   "light": "low_warm",
+   "depth": "flat",
+   "moment": "confetti",
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "airship_deck",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "down",
+   "item": "cs_belly_dance_tailored",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "block",
+   "shade": "block_tangerine",
+   "denier": "d40",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "situ": "wind",
+   "time": "commute_pm",
+   "season": "typhoon",
+   "staging": "free",
+   "turn": "front",
+   "cityWeather": "typhoon_rain",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "gentle.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 둥글게",
+    "en": "she tilts her head with her shoulders rounded and soft, her whole body gentle and unhurried",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "busan_eomuk_cart",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "power_glam",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "beret"
+   },
+   "event": "c_busan_broth_cup",
+   "time": "commute_pm",
+   "hair": "messy_bun",
+   "season": "winter",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "an open-air screening of the Busan International Film Festival under the great lit cantilever roof of the Busan Cinema Center — seated sideways on a stool or bench",
+    "an alchemist's potion workshop — holds a small potion bottle of glowing liquid loosely",
+    "a high-fantasy tidal swimming pool ringed by pale coral stone — walking down the stairs one step at a time",
+    "the dining carriage of a high-fantasy crystal-rail express — standing on one leg",
+    "the plaza at the foot of a roller coaster — standing at a waist-high railing or sill",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "a beachfront bar on Gwangalli Beach at night — plays a curved brass horn with a reed mouthpiece and leaf-engraved bell",
+    "the deck of a magic sky-ship sailing above the clouds — standing at a waist-high railing or sill",
+    "a street cart selling long skewers of Busan fish cake simmering in hot broth on a cold evening — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "snag"
+   ],
+   "time": "dawn",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_sailor_stage_gown",
+   "gsitu": "free",
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "an open-air screening of the Busan International Film Festival under the great lit cantilever roof of the Busan Cinema Center — seated sideways on a stool or bench",
+    "an alchemist's potion workshop — holds a small potion bottle of glowing liquid loosely",
+    "a high-fantasy tidal swimming pool ringed by pale coral stone — walking down the stairs one step at a time",
+    "the dining carriage of a high-fantasy crystal-rail express — standing on one leg",
+    "the plaza at the foot of a roller coaster — standing at a waist-high railing or sill",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "a beachfront bar on Gwangalli Beach at night — plays a curved brass horn with a reed mouthpiece and leaf-engraved bell",
+    "the deck of a magic sky-ship sailing above the clouds — standing at a waist-high railing or sill",
+    "a street cart selling long skewers of Busan fish cake simmering in hot broth on a cold evening — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "snag"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "gentle",
+    "second": "mischievous"
+   }
+  }
+ ]
+}
