@@ -1,0 +1,628 @@
+{
+ "card": "bangkok-democracymonument",
+ "world": "fantasy",
+ "seed": 271248,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:bangkok_floating_market · lingerie · swimwear · roleplay · cosplay:konosuba/Hyoizaburo/faithful · situ:snow_flurry · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5283,
+  "cosplay": {
+   "rows": 457
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "bangkok_floating_market",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_tiered_maxi",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": "gpt",
+   "ostyle": {
+    "acc": "hair_scarf"
+   },
+   "event": "c_bangkok_boat_bump",
+   "time": "midday",
+   "season": "hot",
+   "cityWeather": "blazing_heat",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "suite_balcony",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "up",
+   "item": "satin_teddy",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "layer": "boyfriend_shirt"
+   },
+   "time": "past_midnight",
+   "season": "rainy",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "flooded_lane",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "moment": "robe_pool",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sea_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "top_on",
+   "left": "top_on",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_puff_balconette",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "textured_swim",
+    "fit": "high_waist",
+    "acc": "earrings"
+   },
+   "time": "commute_pm",
+   "hair": "messy_bun",
+   "season": "cool",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "cool_clear",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "wet_fringe",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "dining_car",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_bunny_cape_layer",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "event": "qt_cup_slide",
+   "time": "commute_am",
+   "hair": "twin_tails",
+   "season": "songkran",
+   "turn": "",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 · 어깨 뺌",
+    "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_faithful",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_raise_3q",
+   "use": "mic_sing",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "window",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "konosuba",
+    "character": "Hyoizaburo",
+    "cut": "faithful",
+    "round": 1
+   },
+   "time": "night_out",
+   "season": "songkran",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "layered",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a themed concept café of pastel booths",
+    "layout": "by the window",
+    "details": [
+     "plush toys on a shelf",
+     "little round tables"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "ski_lift",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "goggles_dangle",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "screen_left",
+   "item": "wk_shearling",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "black_cobalt",
+   "ostyle": {
+    "wear": "belted",
+    "pattern": "plain"
+   },
+   "situ": "snow_flurry",
+   "time": "dawn",
+   "hair": "pinned_up",
+   "season": "cool",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "cool_clear",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "bangkok_express_boat",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_lookback",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_square_neck",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "metallic",
+   "shade": "gunmetal",
+   "ostyle": {
+    "pattern": "floral"
+   },
+   "event": "w_fa_owl_letter",
+   "time": "commute_pm",
+   "season": "rainy",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "playground",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "slide_full",
+   "use": "",
+   "posture": "slide_sit",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "slide_edges",
+   "left": "slide_edges",
+   "legs": "",
+   "gaze": "camera",
+   "item": "y2k_lowrise",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "fit": "tailored",
+    "layer": "shoulders_draped"
+   },
+   "time": "midday",
+   "season": "hot",
+   "turn": "front",
+   "cityWeather": "summer_storm",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.face.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 한 번 · 입 그대로",
+    "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "bangkok_yaowarat_night",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "up",
+   "item": "slip_dress",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "vivid",
+   "shade": "sunflower",
+   "ostyle": {
+    "wear": "belted",
+    "fit": "midi",
+    "pattern": "gradient"
+   },
+   "time": "past_midnight",
+   "season": "cool",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "cool_clear",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "팔꿈치 붙이고 곁눈질",
+    "en": "she keeps herself pulled in tight with her chin drawn back, eyeing the crowd from the corner of her eye",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "a weekend at a floating market on a Bangkok canal — standing",
+    "a hotel suite balcony high above the city at night — caught at the top of a joyful jump",
+    "a high-fantasy tidal swimming pool ringed by pale coral stone — perched on a ledge or edge",
+    "the dining carriage of a high-fantasy crystal-rail express — standing",
+    "a themed concept café of pastel booths — holds a carved speaking-shell that carries her voice close to her lips",
+    "the seat of a chairlift gliding above snowy slopes — dangles a pair of carved horn snow goggles with thin slits by the strap",
+    "commuting on the Chao Phraya express boat — seated on a chair",
+    "a village green play yard — sitting at the top of a playground slide",
+    "Yaowarat Road — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "satin_teddy",
+   "gsitu": "free",
+   "recent": [
+    "a corner boteco — standing at a waist-high railing or sill",
+    "a stroll down the avenue of royal palms in the botanical garden — jogging at an easy pace",
+    "a carnival bloco — standing",
+    "a playful indoor clockwork miniature golf course — kneeling on the ground",
+    "a themed concept café of pastel booths — plays with a brass lever box wired to a clockwork game cabinet in both hands",
+    "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — lying back in a woven hammock slung between two posts",
+    "watching a game of footvolley on the beach — standing shin-deep in the shallows",
+    "a sunlit breakfast corner in the early morning — perched on a ledge or edge",
+    "a weekend at a floating market on a Bangkok canal — standing",
+    "a hotel suite balcony high above the city at night — caught at the top of a joyful jump",
+    "a high-fantasy tidal swimming pool ringed by pale coral stone — perched on a ledge or edge",
+    "the dining carriage of a high-fantasy crystal-rail express — standing",
+    "a themed concept café of pastel booths — holds a carved speaking-shell that carries her voice close to her lips",
+    "the seat of a chairlift gliding above snowy slopes — dangles a pair of carved horn snow goggles with thin slits by the strap",
+    "commuting on the Chao Phraya express boat — seated on a chair",
+    "a village green play yard — sitting at the top of a playground slide",
+    "Yaowarat Road — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "commute_am",
+   "evkind": "festival",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   }
+  }
+ ]
+}
