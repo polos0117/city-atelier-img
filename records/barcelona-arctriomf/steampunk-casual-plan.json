@@ -1,0 +1,663 @@
+{
+ "card": "barcelona-arctriomf",
+ "world": "steampunk",
+ "seed": 458709243,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:barcelona_park_terrace · lingerie · swimwear · roleplay · cosplay:genshin_impact/Furina/formal · situ:sheer_light · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 5155,
+  "cosplay": {
+   "rows": 466
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "barcelona_park_terrace",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_wrap_crop",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "material": "satin",
+    "fit": "tailored",
+    "acc": "hair_ribbon"
+   },
+   "event": "qt_firefly",
+   "season": "autumn",
+   "turn": "",
+   "light": "dappled",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_boudoir_tap",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "event": "trophy_lift",
+   "time": "commute_pm",
+   "season": "winter",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a photo studio with a seamless paper backdrop sweeping onto the floor",
+    "layout": "at the centre of the set",
+    "details": [
+     "a fan for blowing hair",
+     "coiled cables underfoot"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "barcelona_barceloneta_beach",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_knee",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "chin_knee",
+   "left": "floor_brace",
+   "legs": "knee_up",
+   "gaze": "camera",
+   "item": "sw_leopard_bikini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "boyfriend_shirt",
+    "acc": "straw_hat",
+    "placement": "contrast_trim"
+   },
+   "time": "midday",
+   "hair": "hat",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "sea_breeze",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "water_trail",
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "water_dive_pool",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "rp_secretary_gown",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "time": "past_midnight",
+   "season": "spring",
+   "staging": "free",
+   "light": "top",
+   "depth": "deep",
+   "view": "glass_water",
+   "spot": "left_third",
+   "moment": "lipstick_fresh",
+   "placeParts": {
+    "core": "a deep indoor diving pool of clear blue water",
+    "layout": "beside the observation glass",
+    "details": [
+     "a steel ladder down the side",
+     "a lifeguard chair"
+    ]
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "item": "gc_formal__high_slit_gown",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shoe_change_full",
+   "use": "",
+   "posture": "shoe_change",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "genshin_impact",
+    "character": "Furina",
+    "cut": "formal",
+    "round": 1,
+    "outfit": {
+     "key": "gc_formal__high_slit_gown",
+     "design": "evening.high_slit_gown",
+     "ko": "하이슬릿 가운",
+     "en": "a long gown with a high leg slit",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "high_slit_gown"
+     }
+    }
+   },
+   "event": "heel_stuck",
+   "time": "night_out",
+   "season": "summer",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an amusement-park parade street lined with spectators",
+    "layout": "on a kerb along the route",
+    "details": [
+     "balloon sellers by a hedge"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "barcelona_rambla_stroll",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_reach_full",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "decora",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "fit": "cropped",
+    "acc": "bangles",
+    "pattern": "animal"
+   },
+   "event": "c_barcelona_rose_given",
+   "time": "midday",
+   "season": "winter",
+   "cityWeather": "north_wind",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "airship_cabin",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "book_read",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "rt_pannier_corset",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "situ": "sheer_light",
+   "time": "commute_am",
+   "light": "back",
+   "season": "spring",
+   "turn": "right",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 보조개 · 어깨 으쓱",
+    "en": "she tilts her head right over with a pinched dimple of a smile, her shoulders scrunched up cutely",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "sports_wall",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "ac_running_singlet",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "pattern",
+   "shade": "plaid",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "oversized",
+    "layer": "waist_tied",
+    "acc": "hair_scarf",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "time": "night_out",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "flower_shop",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_cape_coat",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "earth",
+   "shade": "sand",
+   "ostyle": {
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "event": "fam_wk_long_sleeves",
+   "time": "commute_am",
+   "hair": "hairband",
+   "season": "summer",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "멋쩍은 보조개 웃음",
+    "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a wind-rippled desert dune trail — running mid-stride",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — seated",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "sitting on the long — standing",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — sitting on the ground",
+    "a summer day on Barceloneta beach — sitting on the ground",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water",
+    "an amusement-park parade street lined with spectators — perched on an edge or step",
+    "a stroll down La Rambla — standing two rungs up a short step ladder set against the high shelves",
+    "the lounge of a brass dirigible gondola — reads a cloth-bound book with brass corner guards held open in both hands",
+    "an indoor climbing wall of coloured holds — standing and leaning her upper body forward toward the camera from the hips",
+    "a small flower shop crowded with buckets of fresh cut flowers — carries a zinc bucket of fresh cut tulips by its handle at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "confetti",
+    "catch",
+    "snag",
+    "breakfast"
+   ],
+   "time": "dawn",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_secretary_gown",
+   "gsitu": "free",
+   "recent": [
+    "a wind-rippled desert dune trail — running mid-stride",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — seated",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "sitting on the long — standing",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — sitting on the ground",
+    "a summer day on Barceloneta beach — sitting on the ground",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — chest-deep in the water",
+    "an amusement-park parade street lined with spectators — perched on an edge or step",
+    "a stroll down La Rambla — standing two rungs up a short step ladder set against the high shelves",
+    "the lounge of a brass dirigible gondola — reads a cloth-bound book with brass corner guards held open in both hands",
+    "an indoor climbing wall of coloured holds — standing and leaning her upper body forward toward the camera from the hips",
+    "a small flower shop crowded with buckets of fresh cut flowers — carries a zinc bucket of fresh cut tulips by its handle at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "confetti",
+    "catch",
+    "snag",
+    "breakfast"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "haughty",
+    "second": "charming"
+   }
+  }
+ ]
+}

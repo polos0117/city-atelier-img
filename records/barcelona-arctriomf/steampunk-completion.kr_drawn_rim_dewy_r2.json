@@ -1,0 +1,53 @@
+{
+ "card": "barcelona-arctriomf",
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "execution": "city-ccd68617-arc-steampunk",
+ "date": "2026-12-28",
+ "selected_world_sheet": 5,
+ "world_design": "gpt1",
+ "world_images": 1,
+ "casual_images": 11,
+ "originals_preserved": true,
+ "anatomy_regenerations": 0,
+ "exposure_regenerations": 0,
+ "checks": [
+  "all 11 records validated by casual-plan --check",
+  "protected prompt/design files unchanged from current origin/main",
+  "original and reference SHA256 verified",
+  "registered dimensions verified"
+ ],
+ "qa_observations": {
+  "1": {
+   "passed": false,
+   "anatomy": "ok",
+   "observations": [
+    "Same silver-blue haired adult woman; two connected arms, visible natural hands; no apparent watermark.",
+    "Red wrap crop top and skirt carry the selected world image colours and arch trim; mosaic terrace and brass gas lamps are visible.",
+    "A glowing firefly sits on the back of the raised hand, matching the planned event.",
+    "The planned face close-up is rendered as a seated three-quarter portrait; the insect is larger than a natural firefly. Original preserved unchanged."
+   ],
+   "cause": "Planned face_close framing versus generated seated wider crop; creature scale is enlarged."
+  },
+  "5": {
+   "passed": false,
+   "anatomy": "ok",
+   "observations": [
+    "Same silver-blue haired adult woman in a blue-gold formal cosplay gown, with both arms, hands, legs and shoes connected.",
+    "Gaslit parade street and high-slit gown visible; no apparent watermark.",
+    "The intended stuck-heel mishap is subtle and the woman is standing against a wall instead of visibly working on the shoe; original retained."
+   ],
+   "cause": "Planned heel_stuck event action is not clearly rendered."
+  },
+  "11": {
+   "passed": false,
+   "anatomy": "ok",
+   "observations": [
+    "Same silver-blue haired adult woman; left hand holds the rail, right arm lowered beside her body, both boots visible and connected.",
+    "Steam carriage, dry platform, lifted skirt panel and opaque shorts render the designed railway role-play scene.",
+    "The requested ticket punch is interpreted as a small brass bell-shaped tool; original preserved unchanged."
+   ],
+   "cause": "Ticket punch prop is rendered as a bell-shaped object."
+  }
+ }
+}
