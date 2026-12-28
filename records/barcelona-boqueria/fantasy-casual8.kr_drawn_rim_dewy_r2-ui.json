@@ -1,0 +1,171 @@
+{
+ "atelier": "city",
+ "card": "barcelona-boqueria",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "barcelona-boqueria_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "brooch"
+  },
+  "era": "now",
+  "place": "barcelona_tapas_bar",
+  "ofam": "retro",
+  "item": "rt_pannier_corset",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "night_out",
+  "event": "c_barcelona_porron_pour",
+  "season": "winter",
+  "light": "top",
+  "spot": "right_third",
+  "depth": "flat",
+  "color": "block",
+  "shade": "block_fuchsia",
+  "expr": "focused",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "charming"
+  },
+  "reaction": {
+   "id": "charming.ev",
+   "sit": "ev.challenge",
+   "lead": "second",
+   "gap": false,
+   "ko": "멋쩍은 보조개 웃음",
+   "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+   "expr": "playful"
+  },
+  "poseBy": "event",
+  "eventPose": "move",
+  "vary": 3
+ },
+ "file": "barcelona-boqueria_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference: the same adult Spanish woman — the personification of Barcelona — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Barcelona as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a crowded tavern counter of carved dark wood in the old stone quarter — little earthenware plates to share, hanging hams and lantern-light glowing on the wine cups.\nAround her, as her world makes them: little earthenware plates of olives, cured ham and fried potatoes beside slices of bread rubbed with tomato and olive oil; a small glazed porcelain wine cup; lantern-orbs of soft magical light floating overhead.\nEVENT — the picture is about this instant, caught mid-way: she is holding the long-spouted glass wine jug up at arm's length, a thin red stream arcing down into her open mouth — and just starting to wobble off target.\nSeason: winter — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a laced boned corset bodice over a short skirt puffed wide at the hips by side panniers, lace-edged stockings — colour-blocked in fuchsia, cobalt and lemon yellow, bold separate panels of each; every colour reads clearly at first glance; styled with a small enamel brooch on the lapel or neckline, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she tilts her head right over with a sheepish dimpled smile, as if that could fix it, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a wicker basket brimming with jewel-bright fruit that glows faintly — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the whole bar counts along and cheers — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-28",
+ "record": "records/barcelona-boqueria/fantasy-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "barcelona-boqueria",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "barcelona-boqueria": {
+    "era": "now",
+    "place": "barcelona_tapas_bar",
+    "ofam": "retro",
+    "treeV": 2,
+    "prop": "",
+    "preset": "table_lean_use",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "rt_pannier_corset",
+    "expr": "focused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "color": "block",
+    "shade": "block_fuchsia",
+    "ostyle": {
+     "acc": "brooch"
+    },
+    "event": "c_barcelona_porron_pour",
+    "time": "night_out",
+    "season": "winter",
+    "turn": "",
+    "light": "top",
+    "depth": "flat",
+    "spot": "right_third",
+    "poseBy": "event",
+    "eventPose": "move",
+    "temper": {
+     "base": "bold",
+     "second": "charming"
+    },
+    "reaction": {
+     "id": "charming.ev",
+     "sit": "ev.challenge",
+     "lead": "second",
+     "gap": false,
+     "ko": "멋쩍은 보조개 웃음",
+     "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+     "expr": "playful"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "efafefd77c892295201feff5179c575758903472c1b1602ace97a207ebae0c62",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "659dd91a765ae920f572ff5c5696d815575ddd3058db99016c7f5fba1a492de6",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "선택한 세계컷 5번 원본 PNG 참조; 원본 PNG는 Git에 올리지 않음"
+ },
+ "execution": "boqueria-fantasy-35b86",
+ "imported": "2026-12-28",
+ "acceptance": "user approved commit and ordinary main push; world sheet selection 5",
+ "qa": {
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "1254×1254 정사각 원본; 표준 1024×1024로 변환",
+   "타파스 바 카운터와 토마토 빵·감자·올리브 등 도시 생활 소품이 보임",
+   "긴 주둥이 유리 포도주병을 높이 들어 붉은 줄기를 입으로 받고 일부가 턱으로 흐르는 인물 사건을 확인",
+   "한 손은 병을 들고 다른 손은 몸 옆에 펼쳐짐; 두 팔과 손의 연결에 뚜렷한 이상 없음",
+   "분홍·코발트·노랑의 코르셋과 파니에 치마로 의상 계열이 읽힘",
+   "주변 성인들은 주인공보다 흐리게 처리됨; 배경의 웃는 표정은 계획의 절제된 반응보다 크게 표현됨"
+  ],
+  "reviewer": "GPT",
+  "image_sha256": "659dd91a765ae920f572ff5c5696d815575ddd3058db99016c7f5fba1a492de6"
+ }
+}

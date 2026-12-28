@@ -1,0 +1,651 @@
+{
+ "card": "barcelona-boqueria",
+ "world": "fantasy",
+ "seed": 454070584,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:barcelona_park_terrace · lingerie · swimwear · roleplay · cosplay:solo_leveling/Lee Joohee/bodysuit · situ:waist_tied · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 5111,
+  "cosplay": {
+   "rows": 462
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "barcelona_park_terrace",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ac_tennis_dress",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "oversized"
+   },
+   "event": "qt_firefly",
+   "season": "spring",
+   "turn": "",
+   "light": "back",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "window_seat",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "open_shirt_lingerie",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "hair_ribbon"
+   },
+   "time": "commute_am",
+   "season": "winter",
+   "staging": "free",
+   "turn": "left",
+   "light": "dappled",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "bedhead",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "bold.face.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 똑바로",
+    "en": "her chin is up and her eyes are steady and direct, her shoulders squared, not a trace of hesitation",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "beach_club",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "float_lounge_full",
+   "use": "float_rest_back",
+   "kind": "hold",
+   "posture": "float_lounge",
+   "support": "float_raft",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "behind_head",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "sw_strappy_lattice",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "straw_hat"
+   },
+   "time": "past_midnight",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "thunderstorm",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "stair_landing",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_full",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "witch_party",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "event": "cue_dash",
+   "time": "night_out",
+   "season": "summer",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stairwell landing with worn stone steps",
+    "layout": "by the tall window",
+    "details": [
+     "a wide sill"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "item": "gc_bodysuit__lg_min_monochrome_body",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "lipstick_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_right",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "solo_leveling",
+    "character": "Lee Joohee",
+    "cut": "bodysuit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_bodysuit__lg_min_monochrome_body",
+     "design": "lingerie.lg_min_monochrome_body",
+     "ko": "모노크롬 보디수트",
+     "en": "a minimal monochrome bodysuit with a square neckline and no trim",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_min_monochrome_body"
+     }
+    }
+   },
+   "time": "commute_pm",
+   "season": "autumn",
+   "staging": "free",
+   "light": "top",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an escape room dressed as an old study",
+    "layout": "in front of the bookcase",
+    "details": [
+     "a wall of clue cards without readable text",
+     "a leather armchair",
+     "a ticking mantel clock"
+    ]
+   },
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "bold.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "구경꾼에게 손 높이 손짓",
+    "en": "she turns to the onlookers with her left hand raised high to wave them closer, her shoulders back",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "flower_market",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "umbrella_hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "wk_cape_coat",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "dusty",
+   "shade": "clay_pink",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "hair": "braid",
+   "season": "summer",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "sea_breeze",
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "bold.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 움츠리고 수줍음",
+    "en": "for once she shrinks a little, her shoulders drawn in and her chin ducked, suddenly bashful",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "barcelona_castells",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "biker",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "navy_yellow",
+   "ostyle": {
+    "acc": "choker",
+    "pattern": "plain"
+   },
+   "situ": "waist_tied",
+   "time": "midday",
+   "season": "spring",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "sea_fog",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "barcelona_tapas_bar",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_pannier_corset",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_fuchsia",
+   "ostyle": {
+    "acc": "brooch"
+   },
+   "event": "c_barcelona_porron_pour",
+   "time": "night_out",
+   "season": "winter",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "멋쩍은 보조개 웃음",
+    "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "barcelona_barceloneta_beach",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_halter_romper",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "material": "w_handspun",
+    "acc": "anklet"
+   },
+   "time": "commute_pm",
+   "season": "summer",
+   "turn": "right",
+   "cityWeather": "sunny",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 보조개 · 어깨 으쓱",
+    "en": "she tilts her head right over with a pinched dimple of a smile, her shoulders scrunched up cutely",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a wind-rippled desert dune trail — running mid-stride",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — seated",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "sitting on the long — standing",
+    "a cushioned window seat in her flat — kneeling upright on a soft surface",
+    "a beach club of white daybeds and parasols on the sand — rests her fingertips on the edge of a floating lily-pad raft heaped with silk cushions beneath her",
+    "a stairwell landing with a tall window — walking down the stairs one step at a time",
+    "an escape room dressed as an old study — holds a slim carved-bone stick of deep-red lip rouge",
+    "an open-air flower market — holds an oiled-paper umbrella painted with flowers open over her shoulder",
+    "watching castells in a square of the old town at the city festival — standing two rungs up a short step ladder set against the high shelves",
+    "an evening of tapas at a crowded bar counter — eats from a bowl of hot food set on the table in front of her",
+    "a summer day on Barceloneta beach — swimming freestyle at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "open_shirt_lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a wind-rippled desert dune trail — running mid-stride",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — seated",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "sitting on the long — standing",
+    "a cushioned window seat in her flat — kneeling upright on a soft surface",
+    "a beach club of white daybeds and parasols on the sand — rests her fingertips on the edge of a floating lily-pad raft heaped with silk cushions beneath her",
+    "a stairwell landing with a tall window — walking down the stairs one step at a time",
+    "an escape room dressed as an old study — holds a slim carved-bone stick of deep-red lip rouge",
+    "an open-air flower market — holds an oiled-paper umbrella painted with flowers open over her shoulder",
+    "watching castells in a square of the old town at the city festival — standing two rungs up a short step ladder set against the high shelves",
+    "an evening of tapas at a crowded bar counter — eats from a bowl of hot food set on the table in front of her",
+    "a summer day on Barceloneta beach — swimming freestyle at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "commute_am",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "bold",
+    "second": "charming"
+   }
+  }
+ ]
+}
