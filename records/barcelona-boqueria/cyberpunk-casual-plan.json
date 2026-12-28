@@ -1,0 +1,646 @@
+{
+ "card": "barcelona-boqueria",
+ "world": "cyberpunk",
+ "seed": 456582919,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:barcelona_magic_fountain · lingerie · swimwear · roleplay · cosplay:honkai_star_rail/Phainon/knit · situ:sweat · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 5122,
+  "cosplay": {
+   "rows": 464
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "barcelona_magic_fountain",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_beaded_cocktail",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "ostyle": {
+    "acc": "cloche"
+   },
+   "event": "qt_raindrop_nose",
+   "time": "night_out",
+   "season": "spring",
+   "cityWeather": "long_rain",
+   "turn": "",
+   "light": "side",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "sky_dome",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cp_dome",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_couture_cupsculpt",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "layer": "stockings_garter"
+   },
+   "event": "jacket_drape",
+   "season": "winter",
+   "cityWeather": "north_wind",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a park under a giant dome whose ceiling shows a projected blue sky",
+    "details": [
+     "tidy flowerbeds",
+     "maintenance drones gliding overhead"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "barcelona_barceloneta_beach",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "float_front_waist",
+   "use": "float_rest_front",
+   "kind": "hold",
+   "posture": "float_front",
+   "support": "float_raft",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "sw_leopard_bikini",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "acc": "sunglasses"
+   },
+   "time": "midday",
+   "hair": "half_up",
+   "season": "summer",
+   "staging": "free",
+   "turn": "front",
+   "cityWeather": "thunderstorm",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "football_stands",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lifeguard_event",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "event": "wear_guard_whistle",
+   "time": "commute_am",
+   "season": "autumn",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "item": "gc_knit__dongtan_knit_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "honkai_star_rail",
+    "character": "Phainon",
+    "cut": "knit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_knit__dongtan_knit_mini",
+     "design": "dongtan.dongtan_knit_mini",
+     "ko": "몸에 붙는 니트 미니 원피스",
+     "en": "a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "dongtan",
+      "item": "dongtan_knit_mini"
+     }
+    }
+   },
+   "time": "past_midnight",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an esports arena of gaming booths on a stage",
+    "layout": "in an aisle",
+    "details": [
+     "packed seats against a dark wall",
+     "a front railing"
+    ]
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "군것질하며 구경 · 입가 부스러기",
+    "en": "she nibbles the snack in her left hand while she watches the people around her, a crumb on her lip",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "gymnastics_hall",
+   "ofam": "active",
+   "item": "rhythmic_leotard",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gym_beam_full",
+   "use": "",
+   "posture": "gym_beam",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "wcol": true,
+   "denier": "d40",
+   "ostyle": {
+    "acc": "hair_scarf"
+   },
+   "situ": "sweat",
+   "time": "dawn",
+   "season": "autumn",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "barcelona_gothic_lanes",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "yami_kawaii",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "material": "washed_denim",
+    "layer": "cropped_jacket",
+    "pattern": "plain"
+   },
+   "event": "c_barcelona_siesta_square",
+   "time": "dawn",
+   "hair": "pinned_up",
+   "season": "winter",
+   "turn": "",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 볼 가득 우물우물",
+    "en": "even in the middle of it her cheeks are round and full with a mouthful she has not finished, still chewing",
+    "expr": "relieved"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "sculpture_park",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "od_fleece_shorts",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "polka",
+   "ostyle": {
+    "acc": "bucket_hat",
+    "pattern": "plain",
+    "placement": "bottom_only"
+   },
+   "time": "past_midnight",
+   "season": "spring",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "sunny",
+   "light": "side",
+   "depth": "layered",
+   "spot": "low_small",
+   "moment": "grass_skirt",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "간식 앞 어깨 으쓱 · 볼 빵빵",
+    "en": "her shoulders are hunched happily over her snacks, her cheeks bulging as she chews",
+    "expr": "relieved"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "conductor_podium",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "conduct_beat_three",
+   "use": "",
+   "posture": "conduct",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "baton_beat",
+   "left": "baton_beat",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_glitter_bodysuit",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "time": "night_out",
+   "season": "autumn",
+   "staging": "free",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a wind-rippled desert dune trail — running mid-stride",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — seated",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing",
+    "a park under a giant dome whose ceiling shows a projected blue sky — sitting on the ground",
+    "a summer day on Barceloneta beach — folds her forearm on a glowing hover-float skimming the water beneath her chest",
+    "the stands of a football stadium — walking down the stairs one step at a time",
+    "an esports arena — standing at a waist-high railing or sill",
+    "a neon gymnastics hall — balanced on the balance beam in an arabesque",
+    "wandering the narrow stone lanes of the Gothic Quarter — hopping over a rain puddle mid-stride",
+    "a rooftop sculpture park above the megacity — caught at the top of a joyful jump",
+    "a sleek concert hall seen from the conductor's podium — standing on the low podium facing the orchestra"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "confetti",
+    "lantern",
+    "breakfast"
+   ],
+   "time": "commute_pm",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_leopard_bikini",
+   "gsitu": "free",
+   "recent": [
+    "a wind-rippled desert dune trail — running mid-stride",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — seated",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing",
+    "a park under a giant dome whose ceiling shows a projected blue sky — sitting on the ground",
+    "a summer day on Barceloneta beach — folds her forearm on a glowing hover-float skimming the water beneath her chest",
+    "the stands of a football stadium — walking down the stairs one step at a time",
+    "an esports arena — standing at a waist-high railing or sill",
+    "a neon gymnastics hall — balanced on the balance beam in an arabesque",
+    "wandering the narrow stone lanes of the Gothic Quarter — hopping over a rain puddle mid-stride",
+    "a rooftop sculpture park above the megacity — caught at the top of a joyful jump",
+    "a sleek concert hall seen from the conductor's podium — standing on the low podium facing the orchestra"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "confetti",
+    "lantern",
+    "breakfast"
+   ],
+   "time": "midday",
+   "evkind": "prank",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   }
+  }
+ ]
+}
