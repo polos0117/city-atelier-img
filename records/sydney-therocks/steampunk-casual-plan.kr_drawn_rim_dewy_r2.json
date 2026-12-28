@@ -1,0 +1,635 @@
+{
+ "card": "sydney-therocks",
+ "world": "steampunk",
+ "seed": 42492204,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:sydney_jacaranda_bloom · lingerie · swimwear · roleplay · cosplay:marvel_endgame/She-Hulk (Jennifer Walters)/slit_gown · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 5158,
+  "cosplay": {
+   "rows": 469
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sydney_jacaranda_bloom",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "yami_kawaii",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "leather",
+    "fit": "oversized",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "event": "flower_offer",
+   "time": "midday",
+   "season": "spring",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 볼 가득 우물우물",
+    "en": "even in the middle of it her cheeks are round and full with a mouthful she has not finished, still chewing",
+    "expr": "relieved"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_chain",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "event": "leaf_jump",
+   "time": "commute_am",
+   "season": "autumn",
+   "turn": "",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 먹을 것 쪽으로 고개 · 코",
+    "en": "her head has turned toward the nearest food even in the middle of it, her nose lifted to the smell and her eyes lit up",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sea_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_clasp",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "knees_together",
+   "gaze": "down",
+   "item": "sw_keyhole_monokini",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "boyfriend_shirt",
+    "acc": "bangles"
+   },
+   "time": "night_out",
+   "season": "winter",
+   "staging": "free",
+   "cityWeather": "crisp_clear",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "aloof.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 돌리고 폰은 골반 옆",
+    "en": "her head is turned away from the crowd, her right hand holding her phone low at her hip, her shoulders loose",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "car_seat",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_sailor_stage_jumpsuit",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "dawn",
+   "hair": "one_side",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "front",
+   "light": "back",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "item": "gc_slit_gown__tango_dress",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "marvel_endgame",
+    "character": "She-Hulk (Jennifer Walters)",
+    "cut": "slit_gown",
+    "round": 1,
+    "outfit": {
+     "key": "gc_slit_gown__tango_dress",
+     "design": "costume.tango_dress",
+     "ko": "탱고 드레스",
+     "en": "a backless high-slit tango dress",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "tango_dress"
+     }
+    }
+   },
+   "time": "commute_pm",
+   "season": "winter",
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "오물오물 · 행복한 눈",
+    "en": "her cheeks are round and full as she chews, her eyes half closed with bliss",
+    "expr": "relieved"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "stage_fireworks",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shoe_change_full",
+   "use": "",
+   "posture": "shoe_change",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "shoe_on",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "pt_white_fox_shrug",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles",
+    "placement": "contrast_trim"
+   },
+   "time": "past_midnight",
+   "hair": "tucked",
+   "season": "spring",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "hot_northwesterly",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "heels_kicked",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "camel_ride",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "astride_reins",
+   "use": "",
+   "posture": "ride_astride",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "reins_both",
+   "left": "reins_both",
+   "legs": "astride_feet",
+   "gaze": "horizon",
+   "item": "od_convertible",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "denier": "d80",
+   "ostyle": {
+    "material": "corduroy",
+    "wear": "collar_open"
+   },
+   "situ": "wind",
+   "time": "commute_pm",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "east_coast_low",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "sydney_manly_ferry",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_harvest_set",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "acc": "brooch"
+   },
+   "event": "c_sydney_whale_spout",
+   "time": "midday",
+   "hair": "down",
+   "season": "summer",
+   "cityWeather": "hot_northwesterly",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "sydney_nye_fireworks",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "heels_shoulder",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "ev_leopard_fur_coat",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "fedora"
+   },
+   "time": "past_midnight",
+   "season": "winter",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "east_coast_low",
+   "light": "side",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a wind-rippled desert dune trail — running mid-stride",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — seated",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "spring under the jacaranda trees in full violet bloom — pulls a tweed flat cap with a short stiff brim snugly onto her head",
+    "a cosy Victorian attic bedroom under a sloped ceiling — lying on her front",
+    "a grand seaside tidal swimming pool on the rocky shore — kneeling on the ground",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing on one leg",
+    "a riverside seating area waiting for festival fireworks — perched on an edge or step",
+    "a golden desert dune at sunset — seated astride",
+    "riding the harbour ferry between Circular Quay and Manly — standing at a waist-high railing or sill",
+    "New Year's Eve on the harbour foreshore at midnight — slings a pair of buttoned leather heeled boots with brass eyelets back over her shoulder by their straps"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "confetti",
+    "catch",
+    "snag",
+    "ferry"
+   ],
+   "time": "dawn",
+   "evkind": "prank",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_sailor_stage_jumpsuit",
+   "gsitu": "free",
+   "recent": [
+    "a wind-rippled desert dune trail — running mid-stride",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — seated",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "spring under the jacaranda trees in full violet bloom — pulls a tweed flat cap with a short stiff brim snugly onto her head",
+    "a cosy Victorian attic bedroom under a sloped ceiling — lying on her front",
+    "a grand seaside tidal swimming pool on the rocky shore — kneeling on the ground",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing on one leg",
+    "a riverside seating area waiting for festival fireworks — perched on an edge or step",
+    "a golden desert dune at sunset — seated astride",
+    "riding the harbour ferry between Circular Quay and Manly — standing at a waist-high railing or sill",
+    "New Year's Eve on the harbour foreshore at midnight — slings a pair of buttoned leather heeled boots with brass eyelets back over her shoulder by their straps"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "confetti",
+    "catch",
+    "snag",
+    "ferry"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "aloof",
+    "second": "glutton"
+   }
+  }
+ ]
+}
