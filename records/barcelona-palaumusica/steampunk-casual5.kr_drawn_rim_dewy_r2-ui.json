@@ -1,0 +1,242 @@
+{
+ "atelier": "city",
+ "card": "barcelona-palaumusica",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "barcelona-palaumusica_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_parade",
+  "ofam": "game_cosplay",
+  "item": "gc_festival__yukata_slit",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "past_midnight",
+  "event": "drum_march",
+  "season": "summer",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "anime",
+   "game": "jujutsu_kaisen",
+   "character": "Suguru Geto",
+   "cut": "festival",
+   "round": 1,
+   "outfit": {
+    "key": "gc_festival__yukata_slit",
+    "design": "cosplay.festival.yukata_slit",
+    "ko": "트임 유카타",
+    "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "playful",
+  "preset": "lean_in_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "earnest"
+  },
+  "reaction": {
+   "id": "shy.ev.festive",
+   "sit": "ev.festive",
+   "lead": "base",
+   "gap": false,
+   "ko": "가장자리에서 고개만 까딱",
+   "en": "she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm",
+   "expr": "soft_smile"
+  },
+  "poseBy": "event",
+  "vary": 3,
+  "placeParts": {
+   "core": "an amusement-park parade street lined with spectators",
+   "layout": "on a kerb along the route",
+   "details": [
+    "balloon sellers by a hedge",
+    "costumed dancers"
+   ]
+  }
+ },
+ "file": "barcelona-palaumusica_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Spanish woman — the personification of Barcelona — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Barcelona as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: an amusement-park parade street lined with spectators, on a kerb along the route — balloon sellers by a hedge and costumed dancers\nEVENT — the picture is about this instant, caught mid-way: a procession of drummers has just swept past and she has been caught up marching at the front, swinging her arms in time, a ribbon someone pressed into her hand streaming behind her.\nSeason: summer — late May to late September, warm to hot days, long hours of sunshine and a sea breeze along the shore.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Suguru Geto from Jujutsu Kaisen, reinterpreted as a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Suguru Geto's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — drummers and banners fill the street behind her — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-28",
+ "record": "records/barcelona-palaumusica/steampunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "barcelona-palaumusica",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "barcelona-palaumusica": {
+    "era": "now",
+    "place": "amuse_parade",
+    "ofam": "game_cosplay",
+    "item": "gc_festival__yukata_slit",
+    "treeV": 2,
+    "prop": "",
+    "preset": "lean_in_high",
+    "use": "",
+    "posture": "lean_in",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "expr": "playful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "anime",
+     "game": "jujutsu_kaisen",
+     "character": "Suguru Geto",
+     "cut": "festival",
+     "round": 1,
+     "outfit": {
+      "key": "gc_festival__yukata_slit",
+      "design": "cosplay.festival.yukata_slit",
+      "ko": "트임 유카타",
+      "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+      "features": [
+       "act_robe",
+       "allure",
+       "cleavage"
+      ],
+      "kind": "dedicated"
+     }
+    },
+    "event": "drum_march",
+    "time": "past_midnight",
+    "season": "summer",
+    "turn": "",
+    "light": "side",
+    "depth": "flat",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "an amusement-park parade street lined with spectators",
+     "layout": "on a kerb along the route",
+     "details": [
+      "balloon sellers by a hedge",
+      "costumed dancers"
+     ]
+    },
+    "poseBy": "event",
+    "temper": {
+     "base": "shy",
+     "second": "earnest"
+    },
+    "reaction": {
+     "id": "shy.ev.festive",
+     "sit": "ev.festive",
+     "lead": "base",
+     "gap": false,
+     "ko": "가장자리에서 고개만 까딱",
+     "en": "she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm",
+     "expr": "soft_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "53d1a91fdac48195452527a67ed25b11fd6998fdaca14f590cf561f9f2738948",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "59d165d823c0a07aa2874253998b7b6657930586f44209ce8f95ddce6f182b04",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "Original preserved unchanged. WebP conversion only.",
+  "retries": [],
+  "cosplay": {
+   "source": "anime",
+   "game": "jujutsu_kaisen",
+   "character": "Suguru Geto",
+   "cut": "festival",
+   "round": 1,
+   "outfit": {
+    "key": "gc_festival__yukata_slit",
+    "design": "cosplay.festival.yukata_slit",
+    "ko": "트임 유카타",
+    "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  }
+ },
+ "execution": "catalunya-steampunk-8ef672",
+ "imported": "2026-12-28",
+ "read": {
+  "usage": 5059,
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  }
+ },
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "59d165d823c0a07aa2874253998b7b6657930586f44209ce8f95ddce6f182b04",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "성인 여성의 게토 스구루 축제 유카타 코스프레. 북 행렬 옆에서 리본을 흔들며 걷는 순간.",
+   "보라·금색 코스튬을 입고 연두색 머리·주근깨를 유지함. 양팔과 양다리 연결 정상.",
+   "행렬 맨 앞보다 가장자리에서 걷는 장면으로 표현됨."
+  ],
+  "cause": "행렬 맨 앞보다 가장자리에서 걷는 장면으로 표현됨."
+ },
+ "acceptance": "user selected world 4 and authorized all casual work, commits and ordinary main update; original retained"
+}

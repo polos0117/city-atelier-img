@@ -1,0 +1,187 @@
+{
+ "atelier": "city",
+ "card": "barcelona-palaumusica",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "barcelona-palaumusica_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "w_taffeta",
+   "acc": "pearls",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "barcelona_magic_fountain",
+  "ofam": "evening",
+  "item": "low_back_evening",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "night_out",
+  "event": "heel_stuck",
+  "season": "spring",
+  "cityWeather": "sea_breeze",
+  "hair": "tucked",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "deep",
+  "color": "pop",
+  "shade": "grey_pink",
+  "expr": "mildly_annoyed",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "earnest"
+  },
+  "reaction": {
+   "id": "earnest.ev.mishap",
+   "sit": "ev.mishap",
+   "lead": "second",
+   "gap": false,
+   "ko": "반듯이 버티고 끝까지 따라봄",
+   "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+   "expr": "focused"
+  },
+  "poseBy": "event",
+  "vary": 3
+ },
+ "file": "barcelona-palaumusica_steampunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "Use the attached image as the reference: the same adult Spanish woman — the personification of Barcelona — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Barcelona as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the great illuminated fountain at the foot of the exhibition hill at nightfall — thousands of jets lit rose, gold and blue by brass lamps behind coloured glass and timed to a band, crowds along the wide stone steps and the domed palace glowing above.\nAround her, as her world makes them: warm gas lamps in polished brass and etched glass; a folding wooden bellows camera; a brass pocket watch on a chain.\nEVENT — the picture is about this instant, caught mid-way: her heel has just jammed in a gap between the cobblestones — she is tugging her foot free with one hand braced on the wall beside her, the shoe tilted at an angle.\nSeason: spring — March to late May, mild and changeable days, sometimes a sea fog rolling in off the still-cool water.\nWeather: a warm day cooled by a breeze off the Mediterranean — wind tugging at hair, awnings and sunshades.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: an evening dress, modest at the front with a deeply cut low back — mostly dove grey with one hot-pink piece or trim; the single accent piece stands out clearly at first glance; styled with a crisp rustling taffeta and a single strand of small pearls, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a long brass tuning key with a tiny pressure gauge set in its handle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-28",
+ "record": "records/barcelona-palaumusica/steampunk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "barcelona-palaumusica",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "barcelona-palaumusica": {
+    "era": "now",
+    "place": "barcelona_magic_fountain",
+    "ofam": "evening",
+    "treeV": 2,
+    "prop": "",
+    "preset": "rail_sky_low",
+    "use": "",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "low_back_evening",
+    "expr": "mildly_annoyed",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "vary": 3,
+    "color": "pop",
+    "shade": "grey_pink",
+    "ostyle": {
+     "material": "w_taffeta",
+     "acc": "pearls",
+     "pattern": "plain"
+    },
+    "event": "heel_stuck",
+    "time": "night_out",
+    "hair": "tucked",
+    "season": "spring",
+    "cityWeather": "sea_breeze",
+    "turn": "",
+    "light": "side",
+    "depth": "deep",
+    "spot": "left_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "shy",
+     "second": "earnest"
+    },
+    "reaction": {
+     "id": "earnest.ev.mishap",
+     "sit": "ev.mishap",
+     "lead": "second",
+     "gap": false,
+     "ko": "반듯이 버티고 끝까지 따라봄",
+     "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "53d1a91fdac48195452527a67ed25b11fd6998fdaca14f590cf561f9f2738948",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "696eadef3fd48c20bf4e7dd5535b10d12b000d8ceef06225690a33d2f84c8359",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "note": "Original preserved unchanged. WebP conversion only.",
+  "retries": []
+ },
+ "execution": "catalunya-steampunk-8ef672",
+ "imported": "2026-12-28",
+ "read": {
+  "usage": 5059,
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  }
+ },
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "696eadef3fd48c20bf4e7dd5535b10d12b000d8ceef06225690a33d2f84c8359",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "저녁 분수 앞에서 한 손으로 벽을 짚고 다른 손으로 치맛자락을 잡아 굽을 빼려는 장면.",
+   "가로 전신과 양손·양발 연결 정상.",
+   "구두 굽이 돌 틈에 낀 원인이 뚜렷하지 않음. 구두 대신 긴 장화가 표현됨."
+  ],
+  "cause": "구두 굽이 돌 틈에 낀 원인이 뚜렷하지 않음. 구두 대신 긴 장화가 표현됨."
+ },
+ "acceptance": "user selected world 4 and authorized all casual work, commits and ordinary main update; original retained"
+}

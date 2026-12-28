@@ -1,0 +1,648 @@
+{
+ "card": "barcelona-palaumusica",
+ "world": "steampunk",
+ "seed": 451664091,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:barcelona_boqueria · lingerie · swimwear · roleplay · cosplay:jujutsu_kaisen/Suguru Geto/festival · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 5059,
+  "cosplay": {
+   "rows": 461
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "barcelona_boqueria",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "behind_head_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_corset_jeans",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "tailored",
+    "layer": "cardigan",
+    "acc": "hair_clip"
+   },
+   "event": "magic_trick",
+   "time": "midday",
+   "hair": "pinned_up",
+   "season": "autumn",
+   "turn": "",
+   "light": "dappled",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "diving_bell",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_garter_highwaist",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "layer": "boyfriend_shirt"
+   },
+   "event": "gpt_shadow_bridge",
+   "season": "summer",
+   "turn": "",
+   "light": "two_tone",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "inside a brass diving bell resting on the sea floor",
+    "layout": "at the curved riveted wall",
+    "details": [
+     "a small bench",
+     "a thick glass porthole onto fish and swaying kelp",
+     "a glowing deck lamp"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "paddle_kneel_env",
+   "use": "",
+   "posture": "board_kneel",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "paddle_both",
+   "left": "paddle_both",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "sw_leopard_bikini",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "acc": "wide_hat"
+   },
+   "time": "commute_am",
+   "hair": "braid",
+   "season": "winter",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "north_wind",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "pool_gear_room",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hang_line",
+   "use": "sheet_hang",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_event_staff_leotard",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "night_out",
+   "season": "spring",
+   "turn": "right",
+   "light": "side",
+   "depth": "layered",
+   "spot": "right_third",
+   "moment": "pencil_ear",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "shy.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "움츠려 몸 반쯤 돌림",
+    "en": "she has shrunk back from the people around her, shoulders drawn up, her chin tucked low and her body turned half away",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "item": "gc_festival__yukata_slit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "jujutsu_kaisen",
+    "character": "Suguru Geto",
+    "cut": "festival",
+    "round": 1,
+    "outfit": {
+     "key": "gc_festival__yukata_slit",
+     "design": "cosplay.festival.yukata_slit",
+     "ko": "트임 유카타",
+     "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "drum_march",
+   "time": "past_midnight",
+   "season": "summer",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an amusement-park parade street lined with spectators",
+    "layout": "on a kerb along the route",
+    "details": [
+     "balloon sellers by a hedge",
+     "costumed dancers"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "shy.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "가장자리에서 고개만 까딱",
+    "en": "she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "waterpark_slide",
+   "ofam": "active",
+   "item": "ac_kneeskin_race",
+   "treeV": 2,
+   "prop": "",
+   "preset": "slide_splash_full",
+   "use": "",
+   "posture": "slide_splash",
+   "support": "water",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "color": "pattern",
+   "shade": "gingham",
+   "ostyle": {
+    "material": "ribbed",
+    "layer": "waist_tied",
+    "pattern": "plain"
+   },
+   "situ": "strap",
+   "time": "commute_pm",
+   "hair": "half_up",
+   "season": "winter",
+   "turn": "left",
+   "cityWeather": "sunny",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "shy.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨로 얼굴 반 가리고 눈만",
+    "en": "she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "barcelona_churros",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "flapper",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "denim",
+   "shade": "mid_wash",
+   "ostyle": {
+    "wear": "belted"
+   },
+   "event": "c_barcelona_churro_sink",
+   "time": "midday",
+   "season": "autumn",
+   "turn": "",
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "barcelona_magic_fountain",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "low_back_evening",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "grey_pink",
+   "ostyle": {
+    "material": "w_taffeta",
+    "acc": "pearls",
+    "pattern": "plain"
+   },
+   "event": "heel_stuck",
+   "time": "night_out",
+   "hair": "tucked",
+   "season": "spring",
+   "cityWeather": "sea_breeze",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "반듯이 버티고 끝까지 따라봄",
+    "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "travel_dunes",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_cape_coat",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "denier": "d80",
+   "ostyle": {},
+   "time": "dawn",
+   "hair": "messy_bun",
+   "season": "winter",
+   "cityWeather": "north_wind",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hushed high-fantasy listening chamber — reclining on her back",
+    "a Korean jjimjilbang hall with heated floors and sleeping mats — holds a wide-brimmed woven straw hat tied with a faded ribbon against her chest",
+    "shopping in La Boqueria — standing close to a high shelf or line",
+    "an acrobats' hall — mid-turn in a rhythmic gymnastics routine",
+    "the plaza at the foot of a roller coaster — hopping over a rain puddle mid-stride",
+    "the dining carriage of a high-fantasy crystal-rail express — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "the grassy edge of a floating island high in the sky — standing",
+    "inside a canvas bell tent at a glamping site — standing on one leg",
+    "shopping in La Boqueria — standing",
+    "inside a brass diving bell resting on the sea floor — flips open a brass pocket watch on a chain to check the time",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — writes in a notebook with a pen on the table",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "a wind-rippled desert dune trail — running mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "breakfast",
+    "lantern"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_event_staff_leotard",
+   "gsitu": "free",
+   "recent": [
+    "a hushed high-fantasy listening chamber — reclining on her back",
+    "a Korean jjimjilbang hall with heated floors and sleeping mats — holds a wide-brimmed woven straw hat tied with a faded ribbon against her chest",
+    "shopping in La Boqueria — standing close to a high shelf or line",
+    "an acrobats' hall — mid-turn in a rhythmic gymnastics routine",
+    "the plaza at the foot of a roller coaster — hopping over a rain puddle mid-stride",
+    "the dining carriage of a high-fantasy crystal-rail express — carries a brass-bound memory glass that keeps a captured image by its grip at her side",
+    "the grassy edge of a floating island high in the sky — standing",
+    "inside a canvas bell tent at a glamping site — standing on one leg",
+    "shopping in La Boqueria — standing",
+    "inside a brass diving bell resting on the sea floor — flips open a brass pocket watch on a chain to check the time",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — writes in a notebook with a pen on the table",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "a wind-rippled desert dune trail — running mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "breakfast",
+    "lantern"
+   ],
+   "time": "commute_am",
+   "evkind": "prank",
+   "temper": {
+    "base": "shy",
+    "second": "earnest"
+   }
+  }
+ ]
+}
