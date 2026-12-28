@@ -1,0 +1,643 @@
+{
+ "card": "barcelona-palaumusica",
+ "world": "cyberpunk",
+ "seed": 1628125,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:barcelona_boqueria · lingerie · swimwear · roleplay · cosplay:fate_grand_order/Arash/slit_gown · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 11
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 5059,
+  "cosplay": {
+   "rows": 462
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "barcelona_boqueria",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_sixties_shift",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "w_iridescent",
+    "acc": "wide_hat"
+   },
+   "event": "c_barcelona_ham_slice",
+   "time": "dawn",
+   "season": "autumn",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "window_seat",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "lap",
+   "left": "floor_brace",
+   "legs": "cross_legged",
+   "gaze": "screen_left",
+   "item": "garter_set",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "time": "commute_am",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "layered",
+   "spot": "right_third",
+   "moment": "robe_pool",
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "orbit_playroom",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_lookback",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "float_tucked",
+   "gaze": "camera",
+   "item": "sw_drape_knot_bikini",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "dusty",
+   "shade": "dusty_lilac",
+   "ostyle": {
+    "material": "textured_swim",
+    "fit": "high_waist",
+    "layer": "boyfriend_shirt",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "hair": "side_tail",
+   "season": "spring",
+   "light": "two_tone",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "zg_hair",
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_stairs",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_full",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_florist_apron_sculpt",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "event": "wear_apron_handprints",
+   "time": "commute_pm",
+   "season": "winter",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "반듯이 버티고 끝까지 따라봄",
+    "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "home_bedroom",
+   "ofam": "game_cosplay",
+   "item": "gc_slit_gown__gt_slit_maxi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shoe_change_full",
+   "use": "",
+   "posture": "shoe_change",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "shoe_on",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "fate_grand_order",
+    "character": "Arash",
+    "cut": "slit_gown",
+    "round": 1,
+    "outfit": {
+     "key": "gc_slit_gown__gt_slit_maxi",
+     "design": "cosplay.slit_gown.gt_slit_maxi",
+     "ko": "홀터 슬릿 맥시",
+     "en": "a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_slit_maxi"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "midday",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_strike_full",
+   "use": "",
+   "posture": "kendo_strike",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "oversized",
+    "acc": "hair_scarf",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "event": "sp_kendo_men_off",
+   "time": "night_out",
+   "season": "summer",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "stair_landing",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "window_chin",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "chin_rail",
+   "left": "rail",
+   "legs": "",
+   "gaze": "window",
+   "item": "gt_tulle_corset",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "bodycon",
+    "acc": "brooch"
+   },
+   "time": "past_midnight",
+   "season": "spring",
+   "staging": "free",
+   "turn": "front",
+   "light": "side",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stairwell landing with worn stone steps",
+    "layout": "by the tall window",
+    "details": [
+     "a wide sill"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "cafe_cat",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "down",
+   "item": "of_peplum",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "denier": "d40",
+   "ostyle": {
+    "material": "knit",
+    "layer": "shoulders_draped",
+    "acc": "square_glasses"
+   },
+   "time": "midday",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "light": "dappled",
+   "depth": "layered",
+   "spot": "low_small",
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "barcelona_magic_fountain",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_knit_bodycon",
+   "expr": "unimpressed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "twotone",
+   "shade": "green_ivory",
+   "ostyle": {
+    "fit": "tailored",
+    "pattern": "plain"
+   },
+   "event": "w_cy_ad_follow",
+   "time": "night_out",
+   "season": "spring",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a wind-rippled desert dune trail — running mid-stride",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — seated",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "shopping in La Boqueria — standing",
+    "a cushioned window seat in her flat — sitting on the ground",
+    "a weightless recreation room at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "the boarding ramp of a VTOL craft on a rooftop pad — walking down the stairs one step at a time",
+    "her bedroom — perched on an edge or step",
+    "a neon kendo hall — stepping in for a kendo head strike",
+    "a stairwell landing with a tall window — standing at a waist-high railing or sill",
+    "a cosy cat café with floor cushions — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "past_midnight",
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "garter_set",
+   "gsitu": "free",
+   "recent": [
+    "a wind-rippled desert dune trail — running mid-stride",
+    "an evening at the Magic Fountain at the foot of Montjuïc — standing at a waist-high railing or sill",
+    "an afternoon snack of churros dipped in thick hot chocolate at a café — seated",
+    "the splash pool at the foot of tall twisting water slides — splashing down at the foot of the water slide",
+    "an amusement-park parade street lined with spectators — standing and leaning her upper body forward toward the camera from the hips",
+    "the equipment room of a swimming club — pins a freshly washed sheet to the line above her",
+    "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "shopping in La Boqueria — standing",
+    "a cushioned window seat in her flat — sitting on the ground",
+    "a weightless recreation room at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "the boarding ramp of a VTOL craft on a rooftop pad — walking down the stairs one step at a time",
+    "her bedroom — perched on an edge or step",
+    "a neon kendo hall — stepping in for a kendo head strike",
+    "a stairwell landing with a tall window — standing at a waist-high railing or sill",
+    "a cosy cat café with floor cushions — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "dawn",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "aloof",
+    "second": "earnest"
+   }
+  }
+ ]
+}
