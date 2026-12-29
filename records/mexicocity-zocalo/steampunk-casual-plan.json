@@ -1,0 +1,638 @@
+{
+  "card": "mexicocity-zocalo",
+  "world": "steampunk",
+  "seed": 512294,
+  "tree": 2,
+  "style": "kr_drawn_rim_dewy_r2",
+  "vary": 3,
+  "size": 11,
+  "required": "life:mexicocity_tamales · lingerie · swimwear · roleplay · cosplay:nier_automata_cast/Anemone/cutout_dress · situ:wet · ofree · gfree:lingerie+free",
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "fresh": false,
+  "cosplayRead": "city-atelier-img",
+  "read": {
+    "otherWorlds": {
+      "fantasy": 0,
+      "cyberpunk": 0
+    },
+    "usage": [
+      "city-atelier-img/records",
+      "city-atelier-img-2/records",
+      "city-atelier-img-3/records"
+    ],
+    "usageCuts": 5547,
+    "cosplay": {
+      "rows": 477
+    },
+    "pending": {
+      "roots": [],
+      "cuts": 0
+    }
+  },
+  "cuts": [
+    {
+      "n": 1,
+      "era": "now",
+      "place": "mexicocity_tamales",
+      "ofam": "workwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "vside_sit",
+      "use": "",
+      "posture": "sit_chair",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "high",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "ww_chef_whites",
+      "expr": "surprised",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "vary": 3,
+      "lifeMust": true,
+      "wdet": true,
+      "ostyle": {
+        "material": "tweed",
+        "wear": "collar_open",
+        "acc": "brooch",
+        "pattern": "plain"
+      },
+      "event": "confetti_parade",
+      "time": "dawn",
+      "hair": "down",
+      "season": "warm_spring",
+      "cityWeather": "warm_dry",
+      "turn": "",
+      "light": "side",
+      "depth": "flat",
+      "spot": "right_third",
+      "poseBy": "event",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 2,
+      "era": "now",
+      "place": "breakfast_corner",
+      "ofam": "lingerie",
+      "treeV": 2,
+      "prop": "",
+      "preset": "pin_doorway",
+      "use": "",
+      "posture": "doorway_lean",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front",
+      "head": "turn_side",
+      "camera": "low",
+      "right": "wall_overhead",
+      "left": "hip",
+      "legs": "",
+      "gaze": "camera",
+      "item": "lg_tiered_babydoll",
+      "expr": "heavy_lidded",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "vary": 3,
+      "wcol": true,
+      "wdet": true,
+      "ostyle": {
+        "wear": "off_shoulder",
+        "acc": "neck_ribbon"
+      },
+      "hair": "tucked",
+      "season": "cold_dry",
+      "staging": "free",
+      "turn": "left",
+      "light": "two_tone",
+      "depth": "deep",
+      "view": "glass",
+      "spot": "left_third",
+      "moment": "bubbles_float",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 3,
+      "era": "now",
+      "place": "wake_lake",
+      "ofam": "swimwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "paddle_kneel_env",
+      "use": "",
+      "posture": "board_kneel",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "paddle_both",
+      "left": "paddle_both",
+      "legs": "",
+      "gaze": "screen_left",
+      "item": "sw_skirted_pinup",
+      "expr": "candid",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "vary": 3,
+      "wcol": true,
+      "wdet": true,
+      "ostyle": {
+        "material": "glossy_swim",
+        "acc": "straw_hat"
+      },
+      "time": "midday",
+      "hair": "twin_tails",
+      "season": "jacaranda",
+      "staging": "free",
+      "turn": "front",
+      "light": "dappled",
+      "depth": "deep",
+      "view": "foreground",
+      "spot": "low_small",
+      "moment": "sand_legs",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      },
+      "reaction": {
+        "id": "mischievous.any.2",
+        "sit": "stranger",
+        "lead": "base",
+        "gap": false,
+        "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+        "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+        "expr": "playful"
+      }
+    },
+    {
+      "n": 4,
+      "era": "now",
+      "place": "library_reading",
+      "ofam": "roleplay",
+      "treeV": 2,
+      "prop": "",
+      "preset": "bench_sit",
+      "use": "melon_offer",
+      "posture": "sit_chair",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "top",
+      "right": "prop",
+      "left": "lap",
+      "legs": "knees_together",
+      "gaze": "window",
+      "item": "rp_santa_party_corset",
+      "expr": "calm",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "vary": 3,
+      "ostyle": {
+        "layer": "stockings_garter",
+        "pattern": "plain"
+      },
+      "time": "commute_pm",
+      "hair": "side_tail",
+      "season": "cold_dry",
+      "staging": "free",
+      "turn": "left",
+      "light": "low_warm",
+      "depth": "layered",
+      "spot": "low_small",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      },
+      "reaction": null,
+      "reactionWhy": "rate"
+    },
+    {
+      "n": 5,
+      "era": "now",
+      "place": "arcade_hall",
+      "ofam": "game_cosplay",
+      "item": "gc_cutout_dress__pt_cutout_mini",
+      "treeV": 2,
+      "prop": "",
+      "preset": "dress_heel_on",
+      "use": "",
+      "posture": "sit_chair",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front",
+      "head": "turn_side",
+      "camera": "floor",
+      "right": "shoe_on",
+      "left": "natural",
+      "legs": "",
+      "gaze": "down",
+      "expr": "knowing_smirk",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "vary": 3,
+      "cosplay": {
+        "source": "game",
+        "game": "nier_automata_cast",
+        "character": "Anemone",
+        "cut": "cutout_dress",
+        "round": 1,
+        "outfit": {
+          "key": "gc_cutout_dress__pt_cutout_mini",
+          "design": "party.pt_cutout_mini",
+          "ko": "사이드 컷아웃 미니",
+          "en": "a fitted mini dress with small side cutouts and pointed heels",
+          "features": [
+            "allure",
+            "heels"
+          ],
+          "kind": "linked",
+          "ref": {
+            "family": "party",
+            "item": "pt_cutout_mini"
+          }
+        }
+      },
+      "situ": "wet",
+      "time": "past_midnight",
+      "season": "rainy_summer",
+      "staging": "free",
+      "turn": "right",
+      "light": "top",
+      "depth": "deep",
+      "view": "foreground",
+      "spot": "right_third",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      },
+      "reaction": {
+        "id": "sulky.stranger.1",
+        "sit": "stranger",
+        "lead": "second",
+        "gap": false,
+        "ko": "소매 꾹 · 볼 부풂 · 눈 돌림",
+        "en": "she tugs her sleeve down hard over her knuckles with her left hand, her cheeks puffed and her eyes sliding away from the crowd",
+        "expr": "mildly_annoyed"
+      }
+    },
+    {
+      "n": 6,
+      "era": "now",
+      "place": "mexicocity_garibaldi",
+      "ofam": "traditional",
+      "treeV": 2,
+      "prop": "",
+      "preset": "squat_side_high",
+      "use": "",
+      "posture": "squat",
+      "support": "none",
+      "frame": "full_body",
+      "body": "side",
+      "head": "with_body",
+      "camera": "high",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "huipil_modern",
+      "expr": "soft_smile",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "vary": 3,
+      "wcol": true,
+      "ostyle": {
+        "acc": "bangles"
+      },
+      "event": "fam_tr_sash_wind",
+      "time": "night_out",
+      "season": "jacaranda",
+      "turn": "",
+      "light": "side",
+      "depth": "deep",
+      "spot": "left_third",
+      "poseBy": "event",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      },
+      "reaction": {
+        "id": "mischievous.ev.mishap",
+        "sit": "ev.mishap",
+        "lead": "base",
+        "gap": false,
+        "ko": "어깨 으쓱 · 시치미",
+        "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+        "expr": "half_smile"
+      }
+    },
+    {
+      "n": 7,
+      "era": "now",
+      "place": "mexicocity_pulqueria",
+      "ofam": "subculture",
+      "treeV": 2,
+      "prop": "",
+      "preset": "sideways_lookback",
+      "use": "",
+      "posture": "sit_sideways",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "rear_3q",
+      "head": "over_shoulder",
+      "camera": "eye",
+      "right": "",
+      "left": "",
+      "legs": "",
+      "gaze": "",
+      "item": "punk_jacket",
+      "expr": "determined",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold",
+        "action_level": "mostly active"
+      },
+      "aspect": "1:1",
+      "unlocked": [],
+      "vary": 3,
+      "denier": "d60",
+      "ostyle": {
+        "acc": "newsboy_cap"
+      },
+      "event": "c_mexicocity_first_pulque",
+      "time": "night_out",
+      "season": "warm_spring",
+      "light": "top",
+      "depth": "flat",
+      "view": "foreground",
+      "spot": "right_third",
+      "poseBy": "event",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      },
+      "reaction": {
+        "id": "sulky.ev.2",
+        "sit": "ev.challenge",
+        "lead": "second",
+        "gap": false,
+        "ko": "이 와중에도 입 삐죽",
+        "en": "her cheeks are puffed and her lower lip pushed out in a pout, even in the middle of it",
+        "expr": "unimpressed"
+      }
+    },
+    {
+      "n": 8,
+      "era": "now",
+      "place": "wood_shop",
+      "ofam": "streetwear",
+      "treeV": 2,
+      "prop": "",
+      "preset": "hair_close",
+      "use": "",
+      "posture": "stand",
+      "support": "none",
+      "frame": "face_close",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "low",
+      "right": "hair_tuck",
+      "left": "out",
+      "legs": "",
+      "gaze": "horizon",
+      "item": "sw_track_jacket",
+      "expr": "relieved",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "vary": 3,
+      "wcol": true,
+      "ostyle": {
+        "material": "w_heathered_tweed",
+        "acc": "hair_clip"
+      },
+      "time": "commute_am",
+      "hair": "one_side",
+      "season": "rainy_summer",
+      "staging": "free",
+      "turn": "left",
+      "light": "back",
+      "depth": "flat",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      },
+      "reaction": {
+        "id": "mischievous.any.1",
+        "sit": "stranger",
+        "lead": "base",
+        "gap": false,
+        "ko": "어깨 으쓱 · 몸 삐딱",
+        "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+        "expr": "knowing_smirk"
+      }
+    },
+    {
+      "n": 9,
+      "era": "now",
+      "place": "zipline",
+      "ofam": "outdoor",
+      "treeV": 2,
+      "prop": "",
+      "preset": "harness_vsign",
+      "use": "",
+      "posture": "sit_harness",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "side",
+      "head": "with_body",
+      "camera": "top",
+      "right": "line_one",
+      "left": "v_sign",
+      "legs": "",
+      "gaze": "screen_right",
+      "item": "od_fishing_vest",
+      "expr": "wink",
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "3:2",
+      "unlocked": [],
+      "vary": 3,
+      "color": "pattern",
+      "shade": "gold_stars",
+      "ostyle": {
+        "wear": "sleeves_up",
+        "acc": "hair_ribbon",
+        "pattern": "quilted"
+      },
+      "time": "commute_pm",
+      "hair": "hairband",
+      "season": "rainy_summer",
+      "staging": "free",
+      "turn": "right",
+      "cityWeather": "downpour",
+      "light": "back",
+      "depth": "deep",
+      "view": "foreground",
+      "spot": "left_third",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      },
+      "reaction": {
+        "id": "mischievous.camera.3",
+        "sit": "camera",
+        "lead": "base",
+        "gap": false,
+        "ko": "윙크 · 혀 살짝",
+        "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+        "expr": "wink"
+      }
+    },
+    {
+      "n": 10,
+      "treeV": 2,
+      "sfree": true,
+      "ofree": true,
+      "recent": [
+        "a hushed gramophone listening salon — standing",
+        "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+        "a bright dog café with wooden benches — crouching down low",
+        "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+        "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+        "a quiet library reading room with tall bookshelves — standing",
+        "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+        "a mountain lodge with a front counter and a fireplace — lying on her front",
+        "a breakfast stop at a street-corner tamal cart on the way to work — seated on a chair",
+        "a sunlit breakfast corner in the early morning — standing in a doorway",
+        "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+        "a quiet library reading room with tall bookshelves — holds a wedge of watermelon out toward the camera",
+        "an arcade hall of upright cabinets whose screens show only coloured glow — seated on a chair",
+        "an evening at Plaza Garibaldi — crouching down low",
+        "an evening at a pulquería — seated sideways on a stool or bench",
+        "a storybook gaslamp woodworking studio — standing",
+        "a brass pulley line across a forested gorge — seated in the flight harness high above the ground"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "pastry",
+        "catch",
+        "lantern",
+        "breakfast"
+      ],
+      "time": "commute_am",
+      "evkind": "craft_fail",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      }
+    },
+    {
+      "n": 11,
+      "treeV": 2,
+      "sfree": true,
+      "gfree": "lingerie",
+      "gnot": "lg_tiered_babydoll",
+      "gsitu": "free",
+      "recent": [
+        "a hushed gramophone listening salon — standing",
+        "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+        "a bright dog café with wooden benches — crouching down low",
+        "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+        "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+        "a quiet library reading room with tall bookshelves — standing",
+        "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+        "a mountain lodge with a front counter and a fireplace — lying on her front",
+        "a breakfast stop at a street-corner tamal cart on the way to work — seated on a chair",
+        "a sunlit breakfast corner in the early morning — standing in a doorway",
+        "a calm lake behind a little brass steam launch — kneeling on her paddleboard on calm water",
+        "a quiet library reading room with tall bookshelves — holds a wedge of watermelon out toward the camera",
+        "an arcade hall of upright cabinets whose screens show only coloured glow — seated on a chair",
+        "an evening at Plaza Garibaldi — crouching down low",
+        "an evening at a pulquería — seated sideways on a stool or bench",
+        "a storybook gaslamp woodworking studio — standing",
+        "a brass pulley line across a forested gorge — seated in the flight harness high above the ground"
+      ],
+      "axes": {
+        "overall_intensity": "strong",
+        "skin_exposure": "bold"
+      },
+      "aspect": "2:3",
+      "unlocked": [],
+      "often": [
+        "pastry",
+        "catch",
+        "lantern",
+        "breakfast"
+      ],
+      "time": "midday",
+      "temper": {
+        "base": "mischievous",
+        "second": "sulky"
+      }
+    }
+  ]
+}
