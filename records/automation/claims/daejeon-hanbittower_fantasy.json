@@ -60,11 +60,18 @@
         "daejeon-hanbittower_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
         "daejeon-hanbittower_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp"
       ],
-      "stage": "awaiting_world_selection",
+      "stage": "generating_casual",
       "selection_sheet_library_id": "libfile_fde3_f-7e7f05830fe0819185e039ddf77572f2_98b1a6e2ce088191ba8bb0642c227ef6",
       "checkpoint_library_id": "libfile_fde3_f-7b69dbb78dfc81919d1c02cd021edcc2_98b1a6e2ce088191ba8bb0642c227ef6",
       "manifest_library_id": "libfile_fde3_f-2df072a52308819190bac58929519b3f_98b1a6e2ce088191ba8bb0642c227ef6",
-      "world_candidates": 6
+      "world_candidates": 6,
+      "selection": 4,
+      "design": "ours2",
+      "world_commit": "5cb833ed2bbbe0bda539829380ef68ef6fc0c384",
+      "world_record_commit": "9572e28da1b6e6970f0291dffa43e14895d06e7b",
+      "world_registered_commit": "789689d",
+      "casual_generated": 9,
+      "updated_at": "2026-12-29T13:53:50.632Z"
     }
   ]
 }
