@@ -1,0 +1,197 @@
+{
+ "atelier": "city",
+ "card": "mexicocity-chapultepec",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "mexicocity-chapultepec_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "organza",
+   "wear": "off_shoulder",
+   "layer": "leather_jacket",
+   "acc": "neck_ribbon"
+  },
+  "era": "now",
+  "place": "puppet_theatre",
+  "ofam": "gothic",
+  "item": "gt_capelet_dress",
+  "posture": "chair_straddle",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "midday",
+  "event": "wear_goth_teacup",
+  "season": "jacaranda",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "expr": "calm",
+  "preset": "pin_straddle",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "gentle"
+  },
+  "reaction": {
+   "id": "gentle.ev.wonder",
+   "sit": "ev.wonder",
+   "lead": "second",
+   "gap": false,
+   "ko": "고개 기울이고 어깨 풀림",
+   "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+   "expr": "nostalgic"
+  },
+  "poseBy": "event",
+  "wcol": "gpt",
+  "vary": 3
+ },
+ "file": "mexicocity-chapultepec_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a city of a myth-world on a high mountain lake: white stone and carved pale wood, glazed painted tiles, canals crossed by little arched bridges, strings of lace-fine cut-silk banners, lantern-light and drifting spirit lights, marigolds and blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the volcanoes, the hilltop castle or a skyline unless the place below names them.\n\nPlace: a small high-fantasy puppet theatre — a few short rows of carved benches facing a little curtained stage, enchanted marionettes hanging from a rail at its side and tiny spirit footlights along the stage lip\nEVENT — the picture is about this instant, caught mid-way: she is lifting a tiny rose-patterned teacup, a lace cuff falling back from her wrist, pausing to breathe in the steam before the first sip.\nSeason: jacaranda time in March — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a short dark dress with a hooded capelet; styled with a crisp translucent organza overlay on a full lining, worn slipping down off one shoulder, a short soft leather jacket over it and a narrow satin ribbon tied at her throat, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she has softened all over, her head tilted toward it and her shoulders dropped and rounded, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender silver wand wound with a living flowering vine whose tips glow softly — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-29",
+ "record": "records/mexicocity-chapultepec/fantasy-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "mexicocity-chapultepec",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "mexicocity-chapultepec": {
+    "era": "now",
+    "place": "puppet_theatre",
+    "ofam": "gothic",
+    "treeV": 2,
+    "prop": "",
+    "preset": "pin_straddle",
+    "use": "",
+    "posture": "chair_straddle",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "gt_capelet_dress",
+    "expr": "calm",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": "gpt",
+    "ostyle": {
+     "material": "organza",
+     "wear": "off_shoulder",
+     "layer": "leather_jacket",
+     "acc": "neck_ribbon"
+    },
+    "event": "wear_goth_teacup",
+    "time": "midday",
+    "season": "jacaranda",
+    "turn": "",
+    "light": "top",
+    "depth": "flat",
+    "view": "foreground",
+    "spot": "left_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "drowsy",
+     "second": "gentle"
+    },
+    "reaction": {
+     "id": "gentle.ev.wonder",
+     "sit": "ev.wonder",
+     "lead": "second",
+     "gap": false,
+     "ko": "고개 기울이고 어깨 풀림",
+     "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+     "expr": "nostalgic"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "cea7bf18e8bebe0e94980889a67da7b6c8c90dca22be83b9de42818436aec3b4",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "b0423bf5a74fdb08c0126a936d5b53733a3a9f4a0247aae1f5744ac4311a1fa8",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "Original PNG preserved; no exposure-based regeneration.",
+  "submitted_prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a city of a myth-world on a high mountain lake: white stone and carved pale wood, glazed painted tiles, canals crossed by little arched bridges, strings of lace-fine cut-silk banners, lantern-light and drifting spirit lights, marigolds and blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the volcanoes, the hilltop castle or a skyline unless the place below names them.\n\nPlace: a small high-fantasy puppet theatre — a few short rows of carved benches facing a little curtained stage, enchanted marionettes hanging from a rail at its side and tiny spirit footlights along the stage lip\nEVENT — the picture is about this instant, caught mid-way: she is lifting a tiny rose-patterned teacup, a lace cuff falling back from her wrist, pausing to breathe in the steam before the first sip.\nSeason: jacaranda time in March — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a short dark dress with a hooded capelet; styled with a crisp translucent organza overlay on a full lining, worn slipping down off one shoulder, a short soft leather jacket over it and a narrow satin ribbon tied at her throat, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: she has softened all over, her head tilted toward it and her shoulders dropped and rounded, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slender silver wand wound with a living flowering vine whose tips glow softly — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC."
+ },
+ "execution": "city-chapultepec-fantasy-874f",
+ "imported": "2026-12-29",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5484,
+  "cosplay": {
+   "rows": 474
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "qa": {
+  "reviewer": "GPT session",
+  "image_sha256": "b0423bf5a74fdb08c0126a936d5b53733a3a9f4a0247aae1f5744ac4311a1fa8",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Both hands hold a rose-patterned teacup near the nose; puppet stage establishes the location.",
+   "Visible body is connected; lower body outside the square crop.",
+   "Painterly adult character; no logo or watermark observed; original retained."
+  ],
+  "cause": ""
+ },
+ "acceptance": "User authorized character completion, commits and ordinary main publication; selected world sheet 6."
+}

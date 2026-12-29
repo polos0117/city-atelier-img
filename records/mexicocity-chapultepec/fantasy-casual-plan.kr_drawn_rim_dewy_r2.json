@@ -1,0 +1,651 @@
+{
+ "card": "mexicocity-chapultepec",
+ "world": "fantasy",
+ "seed": 523416551,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:mexicocity_taqueria · lingerie · swimwear · roleplay · cosplay:bayonetta_cast/Jeanne/street · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5484,
+  "cosplay": {
+   "rows": 474
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "mexicocity_taqueria",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gothic_lolita",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wdet": true,
+   "ostyle": {
+    "fit": "oversized"
+   },
+   "event": "c_mexicocity_pineapple_flick",
+   "time": "night_out",
+   "season": "jacaranda",
+   "cityWeather": "warm_dry",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "home_closet",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "lg_out_bustier_skirt",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "time": "commute_pm",
+   "season": "warm_spring",
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "bubbles_float",
+   "placeParts": {
+    "core": "a walk-in closet with hanging rails",
+    "layout": "before the full-length mirror",
+    "details": [
+     "open shelves of folded knits"
+    ]
+   },
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "moon_glade",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_lev",
+   "use": "",
+   "posture": "levitate",
+   "support": "levitate",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_pareo_set",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "glossy_swim",
+    "fit": "high_waist",
+    "acc": "wide_hat"
+   },
+   "event": "wear_cover_wind",
+   "time": "past_midnight",
+   "hair": "pinned_up",
+   "season": "cold_dry",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a moonlit forest glade",
+    "layout": "under the arching boughs",
+    "details": [
+     "drifting fireflies",
+     "a still pool mirroring the sky"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "drowsy.gap.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈 번쩍 · 어깨 폄",
+    "en": "for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "flower_shop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "window",
+   "item": "rp_lab_roleplay_gown",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "ostyle": {
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "time": "dawn",
+   "season": "rainy_summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "low_small",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_street__short_jacket",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "strap",
+   "left": "out",
+   "legs": "",
+   "gaze": "window",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "bayonetta_cast",
+    "character": "Jeanne",
+    "cut": "street",
+    "round": 1,
+    "outfit": {
+     "key": "gc_street__short_jacket",
+     "design": "cosplay.street.short_jacket",
+     "ko": "오픈 숏 재킷 + 브라렛 + 미니",
+     "en": "an open cropped jacket over a bralette and a fitted micro mini skirt",
+     "features": [
+      "allure",
+      "cleavage",
+      "collar",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "situ": "strap",
+   "time": "commute_am",
+   "season": "cold_dry",
+   "staging": "free",
+   "turn": "right",
+   "light": "dappled",
+   "depth": "flat",
+   "placeParts": {
+    "core": "a board-game café",
+    "layout": "by the window",
+    "details": [
+     "a wooden table spread with cards and dice",
+     "a jar of meeples",
+     "a sand timer"
+    ]
+   },
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "drowsy.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖히고 크게 하품",
+    "en": "she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her",
+    "expr": "exhausted"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "puppet_theatre",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_capelet_dress",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "organza",
+    "wear": "off_shoulder",
+    "layer": "leather_jacket",
+    "acc": "neck_ribbon"
+   },
+   "event": "wear_goth_teacup",
+   "time": "midday",
+   "season": "jacaranda",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 풀림",
+    "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+    "expr": "nostalgic"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "airship_cabin",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "lipstick_hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_right",
+   "item": "ev_corset_gown",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "tonal",
+   "shade": "tonal_teal",
+   "ostyle": {
+    "layer": "sheer_robe",
+    "acc": "lace_gloves",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "hair": "tied",
+   "season": "rainy_summer",
+   "staging": "free",
+   "turn": "front",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "low_small",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "sports_studio",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "bottle_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "golf_skort",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "earrings"
+   },
+   "time": "past_midnight",
+   "hair": "half_up",
+   "season": "warm_spring",
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "right_third",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "mexicocity_metro",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_stand",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "strap_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ww_harvest_set",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "wear": "collar_open"
+   },
+   "time": "commute_am",
+   "season": "jacaranda",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a late-night taquería counter — running mid-stride",
+    "a walk-in closet with open shelves — kneeling upright on a soft surface",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — levitating a hand's breadth above the ground",
+    "a small flower shop crowded with buckets of fresh cut flowers — standing",
+    "a board-game café — standing",
+    "a small high-fantasy puppet theatre — sitting astride a chair turned backwards",
+    "the lounge of a magic sky-ship — holds a slim carved-bone stick of deep-red lip rouge",
+    "a mirrored dance — holds a leather waterskin at chest height",
+    "a packed rush-hour ride on the city's metro — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "snag"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_lab_roleplay_gown",
+   "gsitu": "free",
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a late-night taquería counter — running mid-stride",
+    "a walk-in closet with open shelves — kneeling upright on a soft surface",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — levitating a hand's breadth above the ground",
+    "a small flower shop crowded with buckets of fresh cut flowers — standing",
+    "a board-game café — standing",
+    "a small high-fantasy puppet theatre — sitting astride a chair turned backwards",
+    "the lounge of a magic sky-ship — holds a slim carved-bone stick of deep-red lip rouge",
+    "a mirrored dance — holds a leather waterskin at chest height",
+    "a packed rush-hour ride on the city's metro — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "snag"
+   ],
+   "time": "midday",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   }
+  }
+ ]
+}
