@@ -1,0 +1,642 @@
+{
+ "card": "sydney-fortdenison",
+ "world": "fantasy",
+ "seed": 515988501,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:sydney_terrace_balcony · lingerie · swimwear · roleplay · cosplay:konosuba/Beldia/festival · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5481,
+  "cosplay": {
+   "rows": 471
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sydney_terrace_balcony",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "satin_pyjamas",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {},
+   "event": "qt_petal_cheek",
+   "time": "night_out",
+   "hair": "hat",
+   "season": "spring",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.face.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 악물고 눈 고정",
+    "en": "her jaw is clenched and her eyes locked on, her brows set in stubborn lines",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "breakfast_corner",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_tummy",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "side",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "camera",
+   "item": "open_shirt_lingerie",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "season": "winter",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "deep",
+   "view": "door_frame",
+   "spot": "right_third",
+   "moment": "robe_pool",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "glamping_deck",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "sw_one_sleeve_surf",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "fit": "high_waist",
+    "layer": "boyfriend_shirt"
+   },
+   "time": "midday",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "east_coast_low",
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "water_trail",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.any.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 젖혀 비낌 · 고개 돌림",
+    "en": "she leans back with her shoulders loose and her head tilted away, her body angled off to one side",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_cockpit",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_mechanic_jumpsuit_bodysuit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "aurora",
+   "shade": "aurora_teal",
+   "denier": "d60",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "event": "wear_mech_flag",
+   "time": "commute_pm",
+   "season": "spring",
+   "turn": "",
+   "light": "dappled",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "item": "gc_festival__yukata_daily",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "konosuba",
+    "character": "Beldia",
+    "cut": "festival",
+    "round": 1,
+    "outfit": {
+     "key": "gc_festival__yukata_daily",
+     "design": "cosplay.festival.yukata_daily",
+     "ko": "짧은 유카타",
+     "en": "a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "traditional",
+      "item": "yukata_daily"
+     }
+    }
+   },
+   "event": "wear_robe_jegi",
+   "time": "commute_am",
+   "season": "winter",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "the plaza at the foot of a roller coaster",
+    "details": [
+     "its looping track rising high behind her past a wall of ads",
+     "a ride photo screen"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "puppet_theatre",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "st_croc_trench",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "situ": "strap",
+   "time": "dawn",
+   "season": "spring",
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.camera.4+tenacious.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번 · 쥔 것을 하얗게 움켜쥠",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored; her left hand keeps a white-knuckled grip on what she was holding",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "soccer_pitch",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "yoga_warrior_full",
+   "use": "",
+   "posture": "yoga_warrior",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "yoga_arms",
+   "left": "yoga_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "figure_skate_practice",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "twotone",
+   "shade": "pink_scarlet",
+   "ostyle": {
+    "pattern": "tie_dye"
+   },
+   "time": "past_midnight",
+   "hair": "one_side",
+   "season": "autumn",
+   "turn": "right",
+   "cityWeather": "crisp_clear",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "sydney_blue_mountains",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "ad_mountain",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "denier": "d80",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "time": "commute_pm",
+   "hair": "side_tail",
+   "season": "summer",
+   "staging": "free",
+   "cityWeather": "southerly_buster",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "sydney_flat_white",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_canvas_apron",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "tonal",
+   "shade": "tonal_ivory",
+   "ostyle": {
+    "wear": "collar_open",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "event": "c_sydney_milk_fern",
+   "time": "commute_am",
+   "season": "winter",
+   "cityWeather": "crisp_clear",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 한 번 · 입 그대로",
+    "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the front seat of a clockwork brass roller coaster at the top of its climb — seated on a chair",
+    "the leather passenger seat of an open brass steam car puffing slowly along a sunny coast road — lays a fingertip on a brass pocket telegraph with a folded telegram slip resting on her chest",
+    "a golf course green on a sunny morning — lying on her front",
+    "a swordsmanship club hall of polished boards — stepping in for a kendo head strike",
+    "the plaza at the foot of a roller coaster — running mid-stride",
+    "a second-hand book stall under an awning on a quiet street — standing two rungs up a short step ladder set against the high shelves",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "a mountain lodge with a front counter and a fireplace — kneeling upright on a soft surface",
+    "an evening on the upstairs balcony of an old terrace house — standing",
+    "a sunlit breakfast corner of a high-fantasy cottage in the early morning — lying on her front",
+    "a glamping deck beside a lake — kneeling on the ground",
+    "the helm deck of a winged sky-galleon moored at a sky-dock — seated on a chair",
+    "the plaza at the foot of a roller coaster — caught at the top of a joyful jump",
+    "a small high-fantasy puppet theatre — standing two rungs up a short step ladder set against the high shelves",
+    "a tournament green of short grass with chalked lines — in warrior two pose on a yoga mat",
+    "a day trip west of the city to the Blue Mountains — standing at a waist-high railing or sill",
+    "a flat white at a neighbourhood café on the way to work — carries a brass-bound memory glass that keeps a captured image by its grip at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "pastry"
+   ],
+   "time": "midday",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_mechanic_jumpsuit_bodysuit",
+   "gsitu": "free",
+   "recent": [
+    "the front seat of a clockwork brass roller coaster at the top of its climb — seated on a chair",
+    "the leather passenger seat of an open brass steam car puffing slowly along a sunny coast road — lays a fingertip on a brass pocket telegraph with a folded telegram slip resting on her chest",
+    "a golf course green on a sunny morning — lying on her front",
+    "a swordsmanship club hall of polished boards — stepping in for a kendo head strike",
+    "the plaza at the foot of a roller coaster — running mid-stride",
+    "a second-hand book stall under an awning on a quiet street — standing two rungs up a short step ladder set against the high shelves",
+    "inside a brass diving bell resting on the sea floor — seated on a chair",
+    "a mountain lodge with a front counter and a fireplace — kneeling upright on a soft surface",
+    "an evening on the upstairs balcony of an old terrace house — standing",
+    "a sunlit breakfast corner of a high-fantasy cottage in the early morning — lying on her front",
+    "a glamping deck beside a lake — kneeling on the ground",
+    "the helm deck of a winged sky-galleon moored at a sky-dock — seated on a chair",
+    "the plaza at the foot of a roller coaster — caught at the top of a joyful jump",
+    "a small high-fantasy puppet theatre — standing two rungs up a short step ladder set against the high shelves",
+    "a tournament green of short grass with chalked lines — in warrior two pose on a yoga mat",
+    "a day trip west of the city to the Blue Mountains — standing at a waist-high railing or sill",
+    "a flat white at a neighbourhood café on the way to work — carries a brass-bound memory glass that keeps a captured image by its grip at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "pastry"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
