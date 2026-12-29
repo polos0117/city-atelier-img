@@ -1,0 +1,645 @@
+{
+ "card": "mexicocity-chapultepec",
+ "world": "steampunk",
+ "seed": 202612291,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:mexicocity_tianguis · lingerie · swimwear · roleplay · cosplay:one_piece/Jinbe/bunny · situ:waist_tied · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5484,
+  "cosplay": {
+   "rows": 475
+  },
+  "pending": {
+   "roots": [
+    "pack"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "mexicocity_tianguis",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_halter_midi_knit",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "denier": "d40",
+   "ostyle": {
+    "acc": "waist_chain"
+   },
+   "event": "c_mexicocity_mask_try",
+   "time": "commute_am",
+   "season": "jacaranda",
+   "cityWeather": "warm_dry",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.ev.prank",
+    "sit": "ev.prank",
+    "lead": "second",
+    "gap": false,
+    "ko": "어떻게 되나 고개 갸웃",
+    "en": "she has her head cocked to watch how it plays out, her eyes bright with interest",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "breakfast_corner",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_chin_high",
+   "use": "melon_offer",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "chin_table",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_feather_robe",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "neck_ribbon"
+   },
+   "season": "warm_spring",
+   "staging": "free",
+   "turn": "right",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "aloof",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "home_closet",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "sw_resort_shirtdress",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "sheer_shirt",
+    "acc": "anklet"
+   },
+   "time": "past_midnight",
+   "season": "rainy_summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "robe_pool",
+   "placeParts": {
+    "core": "a walk-in closet with hanging rails",
+    "layout": "before the full-length mirror",
+    "details": [
+     "hat boxes"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.any.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "목 빼고 상체 기울임",
+    "en": "she cranes her neck to see better, her whole upper body tipped forward and her head cocked",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "tube_post",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_majorette_corset",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "event": "wear_stage_inear",
+   "time": "dawn",
+   "hair": "braid",
+   "season": "cold_dry",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a pneumatic-tube post room with walls of brass tubes",
+    "layout": "at the sorting counter",
+    "details": [
+     "pressure dials",
+     "a rack of empty cartridges"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "item": "gc_bunny__backless_bunny",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "one_piece",
+    "character": "Jinbe",
+    "cut": "bunny",
+    "round": 1,
+    "outfit": {
+     "key": "gc_bunny__backless_bunny",
+     "design": "cosplay.bunny.backless_bunny",
+     "ko": "오픈백 바니",
+     "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "legwear",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "wear_stage_final_pose",
+   "time": "night_out",
+   "season": "rainy_summer",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "the plaza at the foot of a roller coaster",
+    "layout": "at the exit gate",
+    "details": [
+     "its looping track rising high behind her past a wall of ads"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_track",
+   "ofam": "active",
+   "item": "fencing_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "block_set_full",
+   "use": "",
+   "posture": "block_crouch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "wdet": true,
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "wear_fence_mask",
+   "time": "commute_pm",
+   "season": "warm_spring",
+   "turn": "",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.face.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 눈 반짝",
+    "en": "her head is cocked sharply to one side, her eyes wide and bright and her brows raised with interest",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "mexicocity_taqueria",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "rt_60s_apres_ski",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "vivid",
+   "shade": "poppy_red",
+   "denier": "d80",
+   "ostyle": {
+    "wear": "layer_peek",
+    "fit": "tailored",
+    "acc": "blanket_scarf"
+   },
+   "situ": "waist_tied",
+   "time": "past_midnight",
+   "season": "cold_dry",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "clear_cold",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "night_livehouse",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "dangle_far",
+   "gaze": "horizon",
+   "item": "pt_white_fox_shrug",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "night_out",
+   "hair": "twin_tails",
+   "season": "jacaranda",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "멈칫 · 고개 내밀고 손가락질",
+    "en": "she has frozen to stare at something new, her head pushed forward and her right hand pointing straight at it",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "wood_shop",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "hammer_side",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "st_leopard_leather_biker",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "square_glasses",
+    "placement": "tonal_layers"
+   },
+   "time": "midday",
+   "season": "cold_dry",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "low_small"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a weekly tianguis market closing off a neighbourhood street — standing close to a high shelf or line",
+    "a sunlit breakfast corner in the early morning — holds a wedge of watermelon out toward the camera",
+    "a walk-in closet with open shelves — standing on one leg",
+    "a pneumatic-tube post room — standing at a waist-high railing or sill",
+    "the plaza at the foot of a roller coaster — caught at the top of a joyful jump",
+    "a running track with lane lines and a grandstand — crouched in the sprinter's set position at the starting blocks",
+    "a late-night taquería counter — hopping over a rain puddle mid-stride",
+    "a small live house with a low stage — perched on a ledge or edge",
+    "a storybook gaslamp woodworking studio — carries a small forging hammer head-down at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "lantern",
+    "pastry"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "aloof",
+    "second": "curious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_resort_shirtdress",
+   "gsitu": "free",
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a weekly tianguis market closing off a neighbourhood street — standing close to a high shelf or line",
+    "a sunlit breakfast corner in the early morning — holds a wedge of watermelon out toward the camera",
+    "a walk-in closet with open shelves — standing on one leg",
+    "a pneumatic-tube post room — standing at a waist-high railing or sill",
+    "the plaza at the foot of a roller coaster — caught at the top of a joyful jump",
+    "a running track with lane lines and a grandstand — crouched in the sprinter's set position at the starting blocks",
+    "a late-night taquería counter — hopping over a rain puddle mid-stride",
+    "a small live house with a low stage — perched on a ledge or edge",
+    "a storybook gaslamp woodworking studio — carries a small forging hammer head-down at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "lantern",
+    "pastry"
+   ],
+   "time": "midday",
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "aloof",
+    "second": "curious"
+   }
+  }
+ ]
+}
