@@ -42,7 +42,7 @@
     {
       "key": "daejeon-hanbittower_fantasy",
       "execution": "city-hanbit-fantasy-63d7",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-29T13:13:03.573Z",
       "date_kst": "2026-12-29",
       "date_utc": "2026-12-29",
@@ -60,7 +60,7 @@
         "daejeon-hanbittower_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
         "daejeon-hanbittower_fantasy_kr_drawn_rim_dewy_r2_f_casual11.webp"
       ],
-      "stage": "generating_casual",
+      "stage": "complete",
       "selection_sheet_library_id": "libfile_fde3_f-7e7f05830fe0819185e039ddf77572f2_98b1a6e2ce088191ba8bb0642c227ef6",
       "checkpoint_library_id": "libfile_fde3_f-7b69dbb78dfc81919d1c02cd021edcc2_98b1a6e2ce088191ba8bb0642c227ef6",
       "manifest_library_id": "libfile_fde3_f-2df072a52308819190bac58929519b3f_98b1a6e2ce088191ba8bb0642c227ef6",
@@ -70,8 +70,14 @@
       "world_commit": "5cb833ed2bbbe0bda539829380ef68ef6fc0c384",
       "world_record_commit": "9572e28da1b6e6970f0291dffa43e14895d06e7b",
       "world_registered_commit": "789689d",
-      "casual_generated": 9,
-      "updated_at": "2026-12-29T13:53:50.632Z"
+      "casual_generated": 11,
+      "updated_at": "2026-12-29T13:53:50.632Z",
+      "done_at": "2026-12-29T14:02:26.300Z",
+      "done_by": "city-hanbit-fantasy-63d7",
+      "image_commit": "e6585dc3d0c4841449d5105e81b3be9a3db5f34d",
+      "record_commit": "a62da3beae3214f79d5cbeb6f397bdb3403bd23a",
+      "catalog_commit": "abe2bfbb862a98df1c601583da87b04ea2b7adf9",
+      "resolution": "선택 4번(기본 2안) 대표컷 1 + 일상컷 11 · 설명 색인 11 · 썸네일 자동화 성공. 표정·의상 차이 2건은 검수에 기록, 노출 사유 재생성 없음."
     }
   ]
 }
