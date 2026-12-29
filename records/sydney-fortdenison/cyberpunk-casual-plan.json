@@ -1,0 +1,663 @@
+{
+ "card": "sydney-fortdenison",
+ "world": "cyberpunk",
+ "seed": 521982389,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:sydney_flat_white · lingerie · swimwear · roleplay · cosplay:jujutsu_kaisen/Ryomen Sukuna (Heian era)/leotard · situ:wind · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/7b2443821d0b/city-atelier-img,/workspace/scratch/7b2443821d0b/city-atelier-img-2,/workspace/scratch/7b2443821d0b/city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 11
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5481,
+  "cosplay": {
+   "rows": 497
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sydney_flat_white",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_60s_apres_ski",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "denier": "d80",
+   "ostyle": {
+    "wear": "half_tuck",
+    "acc": "fedora"
+   },
+   "event": "c_sydney_cockatoo_rail",
+   "time": "commute_am",
+   "hair": "tied",
+   "season": "autumn",
+   "turn": "",
+   "light": "back",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "orbit_berth",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_top",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "natural",
+   "left": "natural",
+   "legs": "float_drift",
+   "gaze": "horizon",
+   "item": "lg_out_blazer",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "zg_hair",
+   "placeParts": {
+    "core": "a narrow capsule berth at the orbital elevator's top station",
+    "layout": "beside the storage nets",
+    "details": [
+     "a strapped-down tablet",
+     "drifting earbuds on a cord"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 비낀 채 고개만 반쯤",
+    "en": "her body stays turned three-quarters away, shoulders loose, only her head half turned",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "sky_dome",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "item": "heritage_pattern_swim",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "metallic",
+   "shade": "sapphire_foil",
+   "ostyle": {
+    "placement": "piping"
+   },
+   "time": "commute_pm",
+   "hair": "twin_tails",
+   "season": "spring",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "hot_northwesterly",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "right_third",
+   "moment": "ar_window",
+   "placeParts": {
+    "core": "a park under a giant dome whose ceiling shows a projected blue sky",
+    "details": [
+     "a curved glass wall far off"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "food_truck",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "rp_office_look_bodysuit",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "time": "past_midnight",
+   "hair": "down",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "southerly_buster",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 돌리고 폰은 골반 옆",
+    "en": "her head is turned away from the crowd, her left hand holding her phone low at her hip, her shoulders loose",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "item": "gc_leotard__ballet_practice",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "jujutsu_kaisen",
+    "character": "Ryomen Sukuna (Heian era)",
+    "cut": "leotard",
+    "round": 1,
+    "outfit": {
+     "key": "gc_leotard__ballet_practice",
+     "design": "active.ballet_practice",
+     "ko": "발레 연습복 — 레오타드 + 랩스커트",
+     "en": "a ballet leotard with a short wrap skirt, tights and leg warmers",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "legwear",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "ballet_practice"
+     }
+    }
+   },
+   "time": "night_out",
+   "season": "spring",
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "low_small",
+   "placeParts": {
+    "core": "an esports arena of gaming booths on a stage",
+    "layout": "at the platform steps",
+    "details": [
+     "a giant LED screen",
+     "stairs between the tiers"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "가방끈 꽉 · 눈으로 사람들 훑음",
+    "en": "she clamps her bag strap tight to her side with her right hand, her eyes flicking across the people around her",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "cycling_kit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "color": "pop",
+   "shade": "white_lilac",
+   "denier": "d40",
+   "ostyle": {
+    "layer": "waist_tied",
+    "pattern": "plain"
+   },
+   "event": "sp_cycle_finish",
+   "time": "midday",
+   "hair": "half_up",
+   "season": "summer",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "sydney_vivid_lights",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_leopard_fur_coat",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "hide_behind.fan",
+   "time": "night_out",
+   "hair": "hairband",
+   "season": "winter",
+   "cityWeather": "crisp_clear",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "sydney_fish_market",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dt_halter_midi_knit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "denier": "d60",
+   "ostyle": {
+    "fit": "bodycon",
+    "acc": "sunglasses"
+   },
+   "situ": "wind",
+   "time": "commute_am",
+   "season": "autumn",
+   "staging": "free",
+   "cityWeather": "east_coast_low",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "aloof.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "flower_market",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "up",
+   "item": "wk_shearling",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "sorbet",
+   "shade": "lemon_sorbet",
+   "denier": "d40",
+   "ostyle": {
+    "wear": "belted",
+    "acc": "fur_collar",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "east_coast_low",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "팔꿈치 붙이고 곁눈질",
+    "en": "she keeps herself pulled in tight with her chin drawn back, eyeing the crowd from the corner of her eye",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a flat white at a neighbourhood café on the way to work — holds a wedge of watermelon out toward the camera",
+    "a narrow capsule berth at the orbital elevator's top station — floating weightless in mid-air with nothing beneath her",
+    "a park under a giant dome whose ceiling shows a projected blue sky — standing with her back gently arched and her weight shifted onto one hip",
+    "the glowing serving window of a hover food truck at a night market — standing at a waist-high railing or sill",
+    "an esports arena — walking down the stairs one step at a time",
+    "a neon velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "the city's winter festival of light — standing",
+    "the harbour fish market on the bay — standing close to a high shelf or line",
+    "an open-air flower market — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "pastry"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "heritage_pattern_swim",
+   "gsitu": "free",
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a flat white at a neighbourhood café on the way to work — holds a wedge of watermelon out toward the camera",
+    "a narrow capsule berth at the orbital elevator's top station — floating weightless in mid-air with nothing beneath her",
+    "a park under a giant dome whose ceiling shows a projected blue sky — standing with her back gently arched and her weight shifted onto one hip",
+    "the glowing serving window of a hover food truck at a night market — standing at a waist-high railing or sill",
+    "an esports arena — walking down the stairs one step at a time",
+    "a neon velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "the city's winter festival of light — standing",
+    "the harbour fish market on the bay — standing close to a high shelf or line",
+    "an open-air flower market — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "pastry"
+   ],
+   "time": "past_midnight",
+   "evkind": "breakdown",
+   "temper": {
+    "base": "aloof",
+    "second": "wary"
+   }
+  }
+ ]
+}

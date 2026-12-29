@@ -1,0 +1,250 @@
+{
+ "atelier": "city",
+ "card": "sydney-fortdenison",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sydney-fortdenison_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "esports_arena",
+  "ofam": "game_cosplay",
+  "item": "gc_leotard__ballet_practice",
+  "posture": "stair_down",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "worm",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_right",
+  "turn": "right",
+  "time": "night_out",
+  "season": "spring",
+  "light": "low_warm",
+  "spot": "low_small",
+  "depth": "deep",
+  "cosplay": {
+   "source": "anime",
+   "game": "jujutsu_kaisen",
+   "character": "Ryomen Sukuna (Heian era)",
+   "cut": "leotard",
+   "round": 1,
+   "outfit": {
+    "key": "gc_leotard__ballet_practice",
+    "design": "active.ballet_practice",
+    "ko": "발레 연습복 — 레오타드 + 랩스커트",
+    "en": "a ballet leotard with a short wrap skirt, tights and leg warmers",
+    "features": [
+     "act_active",
+     "act_dance",
+     "allure",
+     "legwear",
+     "sportswear"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "active",
+     "item": "ballet_practice"
+    }
+   }
+  },
+  "expr": "serious",
+  "preset": "stair_down_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "wary.stranger.1",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "가방끈 꽉 · 눈으로 사람들 훑음",
+   "en": "she clamps her bag strap tight to her side with her right hand, her eyes flicking across the people around her",
+   "expr": "serious"
+  },
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "an esports arena of gaming booths on a stage",
+   "layout": "at the platform steps",
+   "details": [
+    "a giant LED screen",
+    "stairs between the tiers"
+   ]
+  }
+ },
+ "file": "sydney-fortdenison_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Sydney with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an esports arena of gaming booths on a stage, at the platform steps — a giant LED screen and stairs between the tiers\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Ryomen Sukuna (Heian era) from Jujutsu Kaisen, reinterpreted as a ballet leotard with a short wrap skirt, tights and leg warmers; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Ryomen Sukuna (Heian era)'s single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: walking down the stairs one step at a time, her front foot reaching for the next step.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she clamps her bag strap tight to her side with one hand, her eyes flicking across the people around her. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-29",
+ "record": "records/sydney-fortdenison/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sydney-fortdenison",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "sydney-fortdenison": {
+    "era": "now",
+    "place": "esports_arena",
+    "ofam": "game_cosplay",
+    "item": "gc_leotard__ballet_practice",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stair_down_env",
+    "use": "",
+    "posture": "stair_down",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "worm",
+    "right": "natural",
+    "left": "natural",
+    "legs": "",
+    "gaze": "screen_right",
+    "expr": "serious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "anime",
+     "game": "jujutsu_kaisen",
+     "character": "Ryomen Sukuna (Heian era)",
+     "cut": "leotard",
+     "round": 1,
+     "outfit": {
+      "key": "gc_leotard__ballet_practice",
+      "design": "active.ballet_practice",
+      "ko": "발레 연습복 — 레오타드 + 랩스커트",
+      "en": "a ballet leotard with a short wrap skirt, tights and leg warmers",
+      "features": [
+       "act_active",
+       "act_dance",
+       "allure",
+       "legwear",
+       "sportswear"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "active",
+       "item": "ballet_practice"
+      }
+     }
+    },
+    "time": "night_out",
+    "season": "spring",
+    "staging": "free",
+    "turn": "right",
+    "light": "low_warm",
+    "depth": "deep",
+    "spot": "low_small",
+    "placeParts": {
+     "core": "an esports arena of gaming booths on a stage",
+     "layout": "at the platform steps",
+     "details": [
+      "a giant LED screen",
+      "stairs between the tiers"
+     ]
+    },
+    "temper": {
+     "base": "aloof",
+     "second": "wary"
+    },
+    "reaction": {
+     "id": "wary.stranger.1",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "가방끈 꽉 · 눈으로 사람들 훑음",
+     "en": "she clamps her bag strap tight to her side with her right hand, her eyes flicking across the people around her",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "2a5e0864704bf0aeac2d7c53200af59d084ae742a4a1f4b307b107f2be6a9e85",
+  "reference": "selected world sheet 3, original PNG",
+  "size": [
+   1024,
+   1536
+  ],
+  "output_size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "b459973e15235f4f3c846e3f4577adbcf3caefeb4db564fdffa8e9236f142be5",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original PNG retained in checkpoint only; repository stores WebP and hashes.",
+  "cosplay": {
+   "source": "anime",
+   "game": "jujutsu_kaisen",
+   "character": "Ryomen Sukuna (Heian era)",
+   "cut": "leotard",
+   "round": 1,
+   "outfit": {
+    "key": "gc_leotard__ballet_practice",
+    "design": "active.ballet_practice",
+    "ko": "발레 연습복 — 레오타드 + 랩스커트",
+    "en": "a ballet leotard with a short wrap skirt, tights and leg warmers",
+    "features": [
+     "act_active",
+     "act_dance",
+     "allure",
+     "legwear",
+     "sportswear"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "active",
+     "item": "ballet_practice"
+    }
+   }
+  }
+ },
+ "execution": "city-fortdenison-cyberpunk-7b244",
+ "imported": "2026-12-29",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "b459973e15235f4f3c846e3f4577adbcf3caefeb4db564fdffa8e9236f142be5",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Reference woman's auburn hair, eye colour, face and two-arm body retained under the cosplay.",
+   "Sukuna-inspired facial and arm markings, rope fastening, leotard, wrap skirt and leg warmers identify the chosen costume.",
+   "Two arms and two legs connect naturally as she descends arena stairs; one hand grips the bag strap.",
+   "The low viewpoint and arena are present, but she fills the frame instead of remaining small in its lower portion."
+  ],
+  "cause": "COMPOSITION environmental scale was enlarged."
+ },
+ "acceptance": "User authorized character completion and normal main publication; world sheet 3 selected."
+}
