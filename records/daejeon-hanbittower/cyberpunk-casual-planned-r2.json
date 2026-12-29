@@ -1,0 +1,651 @@
+{
+ "card": "daejeon-hanbittower",
+ "world": "cyberpunk",
+ "seed": 202612293,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:daejeon_gapcheon_bike · lingerie · swimwear · roleplay · cosplay:black_clover/Mereoleona Vermillion/leotard · situ:sheer_light · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/f8d85804c2ea/city-atelier-img,../city-atelier-img,../city-atelier-img-2,../city-atelier-img-3",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 11
+  },
+  "usage": [
+   "../f8d85804c2ea/city-atelier-img/records",
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 3270,
+  "cosplay": {
+   "rows": 314
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "daejeon_gapcheon_bike",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_bike",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dongtan_tube_leggings",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "satin"
+   },
+   "event": "giant_bubble",
+   "time": "midday",
+   "season": "autumn",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "spa_lounge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_eye",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "floor_front",
+   "left": "head_rest",
+   "legs": "legs_bent_side",
+   "gaze": "screen_right",
+   "item": "front_lace_corset",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "bangles"
+   },
+   "time": "dawn",
+   "season": "summer",
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "bedhead",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "jetski_jetty",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "astride_ride",
+   "use": "",
+   "posture": "ride_astride",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_zipfront_sport",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "toile",
+   "ostyle": {
+    "material": "glossy_swim",
+    "layer": "boyfriend_shirt",
+    "acc": "wide_hat",
+    "pattern": "plain"
+   },
+   "event": "wave_crash",
+   "time": "commute_pm",
+   "hair": "braid",
+   "season": "winter",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_diner",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "window_chin",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cabin_crew_retro",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "event": "gpt_belt_stop",
+   "time": "past_midnight",
+   "hair": "one_side",
+   "season": "monsoon",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_leotard__jazz_leotard",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "black_clover",
+    "character": "Mereoleona Vermillion",
+    "cut": "leotard",
+    "round": 1,
+    "outfit": {
+     "key": "gc_leotard__jazz_leotard",
+     "design": "costume.jazz_leotard",
+     "ko": "재즈 무대",
+     "en": "a sequined jazz dance leotard with a short flared skirt",
+     "features": [
+      "act_dance",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "jazz_leotard"
+     }
+    }
+   },
+   "time": "night_out",
+   "season": "spring",
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a themed concept café of pastel booths",
+    "layout": "in the photo corner",
+    "details": [
+     "heart-shaped mirrors",
+     "a dessert display case"
+    ]
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "herb_shop",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_pinafore",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "deep",
+   "shade": "black_cherry",
+   "denier": "d60",
+   "ostyle": {
+    "material": "linen",
+    "acc": "fedora",
+    "pattern": "plain"
+   },
+   "event": "hand_almost",
+   "time": "commute_am",
+   "season": "autumn",
+   "turn": "",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "daejeon_skyroad",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sc_vintage_scholar",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "denier": "d80",
+   "ostyle": {
+    "acc": "baseball_cap"
+   },
+   "situ": "sheer_light",
+   "time": "commute_pm",
+   "hair": "half_up",
+   "light": "back",
+   "season": "spring",
+   "turn": "front",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "glitter_sticker",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "cheerful.camera.3+mischievous.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈에 활짝 · 어깨 으쓱 · 등 뒤로 뭔가 숨김",
+    "en": "she beams straight into the lens with her head tipped to one side and her shoulders scrunched up high; her right hand hides something small behind her back",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "sports_rink",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "reach_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "reach",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "jetset_swim",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pastel",
+   "shade": "pastel_apricot",
+   "ostyle": {
+    "acc": "brooch",
+    "pattern": "plain"
+   },
+   "time": "midday",
+   "season": "summer",
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "daejeon_science_campus",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jog_env",
+   "use": "",
+   "posture": "jog",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ac_dance_set",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "block",
+   "shade": "block_plum",
+   "ostyle": {
+    "fit": "oversized",
+    "layer": "waist_tied",
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "event": "c_daejeon_water_rocket",
+   "time": "midday",
+   "season": "winter",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a ride along the riverside cycle path of the Gapcheon on a public rental bicycle — walking",
+    "a quiet spa lounge of robes — lying on her left side",
+    "a sunny marina jetty — seated astride",
+    "a retro American diner — standing at a waist-high railing or sill",
+    "a themed concept café of pastel booths — standing with her back gently arched and her weight shifted onto one hip",
+    "an old herbalist's shop deep in the megacity — standing",
+    "an evening on the old-town shopping street of Eunhaeng-dong under the Skyroad — standing and leaning her upper body forward toward the camera from the hips",
+    "a roller rink under coloured lights — standing",
+    "a lunch break on the lawn of the science university campus in the research district — jogging at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "catch"
+   ],
+   "time": "commute_am",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_zipfront_sport",
+   "gsitu": "free",
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a ride along the riverside cycle path of the Gapcheon on a public rental bicycle — walking",
+    "a quiet spa lounge of robes — lying on her left side",
+    "a sunny marina jetty — seated astride",
+    "a retro American diner — standing at a waist-high railing or sill",
+    "a themed concept café of pastel booths — standing with her back gently arched and her weight shifted onto one hip",
+    "an old herbalist's shop deep in the megacity — standing",
+    "an evening on the old-town shopping street of Eunhaeng-dong under the Skyroad — standing and leaning her upper body forward toward the camera from the hips",
+    "a roller rink under coloured lights — standing",
+    "a lunch break on the lawn of the science university campus in the research district — jogging at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "catch"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   }
+  }
+ ]
+}
