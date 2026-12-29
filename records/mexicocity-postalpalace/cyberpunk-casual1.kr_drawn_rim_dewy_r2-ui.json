@@ -1,0 +1,184 @@
+{
+  "atelier": "city",
+  "card": "mexicocity-postalpalace",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "mexicocity-postalpalace_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "wear": "half_tuck"
+    },
+    "era": "now",
+    "place": "mexicocity_tamales",
+    "ofam": "workwear",
+    "item": "leather_apron_top",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "turn": "",
+    "time": "commute_am",
+    "event": "w_cy_ad_follow",
+    "season": "jacaranda",
+    "cityWeather": "warm_dry",
+    "light": "dappled",
+    "spot": "left_third",
+    "depth": "deep",
+    "view": "glass",
+    "denier": "d40",
+    "lifeMust": true,
+    "expr": "unimpressed",
+    "preset": "chair_3q_high",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "aloof",
+      "second": "collector"
+    },
+    "reaction": {
+      "id": "collector.ev",
+      "sit": "ev.mishap",
+      "lead": "second",
+      "gap": false,
+      "ko": "이 와중에 챙길 것부터",
+      "en": "her eyes have already found the one small thing worth keeping in all of it",
+      "expr": "curious"
+    },
+    "poseBy": "event",
+    "eventPose": "stand",
+    "wcol": true,
+    "wdet": true,
+    "vary": 3
+  },
+  "file": "mexicocity-postalpalace_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Mexico City with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a breakfast cart kept two centuries on at a street corner in the early morning — a big covered pot of tamales steaming in their corn husks on a softly glowing warmer, the vendor pouring hot atole into cups for commuters.\nAround her, as her world makes them: a steaming tamal in its corn husk and a self-warming cup of hot, thick atole; a chip ring tapped on a glowing pay pad; a holographic phone screen projected from her wrist.\nEVENT — the picture is about this instant, caught mid-way: a small floating ad panel has started following her along the walkway, bobbing at her shoulder — she has stopped and is shooing it off with the back of her hand, one brow raised.\nSeason: jacaranda time in March — the city's jacaranda trees in full violet bloom, purple blossoms carpeting the pavements.\nWeather: a warm, dry, sunny day — bright highland sun and dry air before the rains.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a leather work apron over a sleeveless fitted top and slim work trousers, gauntlet gloves tucked in the belt; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with the top half-tucked at the front, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — mainly lake turquoise with marigold orange; gunmetal trim and a touch of vivid magenta pink — muted tones. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: her eyes have already found the one small thing worth keeping in all of it, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a folded paper letter sealed inside a slim glass envelope that glows faintly — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-29",
+  "record": "records/mexicocity-postalpalace/cyberpunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "mexicocity-postalpalace",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 1,
+    "scenes": {
+      "mexicocity-postalpalace": {
+        "era": "now",
+        "place": "mexicocity_tamales",
+        "ofam": "workwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "chair_3q_high",
+        "use": "",
+        "posture": "stand",
+        "support": "none",
+        "frame": "waist_up",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "high",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "leather_apron_top",
+        "expr": "unimpressed",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold",
+          "action_level": "mostly active"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "vary": 3,
+        "lifeMust": true,
+        "wcol": true,
+        "wdet": true,
+        "denier": "d40",
+        "ostyle": {
+          "wear": "half_tuck"
+        },
+        "event": "w_cy_ad_follow",
+        "time": "commute_am",
+        "season": "jacaranda",
+        "cityWeather": "warm_dry",
+        "turn": "",
+        "light": "dappled",
+        "depth": "deep",
+        "view": "glass",
+        "spot": "left_third",
+        "poseBy": "event",
+        "eventPose": "stand",
+        "temper": {
+          "base": "aloof",
+          "second": "collector"
+        },
+        "reaction": {
+          "id": "collector.ev",
+          "sit": "ev.mishap",
+          "lead": "second",
+          "gap": false,
+          "ko": "이 와중에 챙길 것부터",
+          "en": "her eyes have already found the one small thing worth keeping in all of it",
+          "expr": "curious"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "9547fe4a22c28b52f6c0873ca0f6a0128eabd9065f659f0791f03ed7fe1eac66",
+    "reference_image": "exec-c447296d-cfd9-4782-8fbe-c2389ccb5fb8.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "413b6f818b3bfe836bacbfbb3311372c408704e4fe2b6ca4a09afd82dc14db14",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "retries": [],
+    "submitted_prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Mexico City with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a breakfast cart kept two centuries on at a street corner in the early morning — a big covered pot of tamales steaming in their corn husks on a softly glowing warmer, the vendor pouring hot atole into cups for commuters.\nAround her, as her world makes them: a steaming tamal in its corn husk and a self-warming cup of hot, thick atole; a chip ring tapped on a glowing pay pad; a holographic phone screen projected from her wrist.\nEVENT — the picture is about this instant, caught mid-way: a small floating ad panel has started following her along the walkway, bobbing at her shoulder — she has stopped and is shooing it off with the back of her hand, one brow raised.\nSeason: jacaranda time in March — the city's jacaranda trees in full violet bloom, purple blossoms carpeting the pavements.\nWeather: a warm, dry, sunny day — bright highland sun and dry air before the rains.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a leather work apron over a sleeveless fitted top and slim work trousers, gauntlet gloves tucked in the belt; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque; styled with the top half-tucked at the front, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image — mainly lake turquoise with marigold orange; gunmetal trim and a touch of vivid magenta pink — muted tones. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: her eyes have already found the one small thing worth keeping in all of it, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a folded paper letter sealed inside a slim glass envelope that glows faintly — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+    "note": "Original retained. No regeneration for exposure or QA style/composition differences."
+  },
+  "execution": "city-postal-cyber-496cc",
+  "imported": "2026-12-29",
+  "qa": {
+    "reviewer": "Codex",
+    "image_sha256": "413b6f818b3bfe836bacbfbb3311372c408704e4fe2b6ca4a09afd82dc14db14",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Breakfast cart, tamal and atole, raised hand shooing a floating panel; lavender hair and face retained.",
+      "Crop extends below the waist rather than the exact waist-up crop.",
+      "Two naturally connected arms and legs where visible; no detached or extra limbs observed. Facial and body sheen stronger than the requested soft facial finish."
+    ],
+    "cause": "Framing, posture or garment differs as observed; preserved under project QA rules."
+  },
+  "acceptance": "User chose world candidate 3 and authorized this casual set, normal main publication and automatic registration."
+}

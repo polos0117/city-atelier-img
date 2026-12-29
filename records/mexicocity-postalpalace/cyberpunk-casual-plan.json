@@ -1,0 +1,664 @@
+{
+ "card": "mexicocity-postalpalace",
+ "world": "cyberpunk",
+ "seed": 12292149,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:mexicocity_tamales · lingerie · swimwear · roleplay · cosplay:demon_slayer/Shinobu Kocho/bodysuit · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/f8d85804c2ea/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "../f8d85804c2ea/city-atelier-img/records"
+  ],
+  "usageCuts": 2966,
+  "cosplay": {
+   "rows": 283
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "mexicocity_tamales",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_3q_high",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "leather_apron_top",
+   "expr": "unimpressed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "wdet": true,
+   "denier": "d40",
+   "ostyle": {
+    "wear": "half_tuck"
+   },
+   "event": "w_cy_ad_follow",
+   "time": "commute_am",
+   "season": "jacaranda",
+   "cityWeather": "warm_dry",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "cyber_clinic",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "can_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "lg_min_scoop",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "layer": "stockings_garter"
+   },
+   "time": "midday",
+   "hair": "half_up",
+   "season": "warm_spring",
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "deep",
+   "spot": "low_small",
+   "placeParts": {
+    "core": "a cramped cyber-clinic with a reclining treatment chair",
+    "layout": "beside the recliner",
+    "details": [
+     "spare cybernetic hands in a case"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "water_resort",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "halter_bikini",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_sky",
+   "ostyle": {
+    "fit": "high_waist",
+    "pattern": "dot"
+   },
+   "event": "slide_splash",
+   "time": "dawn",
+   "season": "rainy_summer",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.face.1",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "작고 반짝이는 데 눈 꽂힘",
+    "en": "her eyes have caught on something small and shiny, lit up with a covetous sparkle",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "capsule_hotel",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_wall_use",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "back_wall",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "majorette",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {},
+   "event": "wear_stage_heel_back",
+   "season": "cold_dry",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "the inside of a capsule-hotel pod",
+    "layout": "at the open pod hatch",
+    "details": [
+     "a folded yukata",
+     "a hanging privacy blind",
+     "a tiny shelf of toiletries"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "item": "gc_bodysuit__lg_harness_body",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "demon_slayer",
+    "character": "Shinobu Kocho",
+    "cut": "bodysuit",
+    "round": 1,
+    "outfit": {
+     "key": "gc_bodysuit__lg_harness_body",
+     "design": "lingerie.lg_harness_body",
+     "ko": "하네스 보디수트",
+     "en": "a lined bodysuit overlaid with a geometric harness of narrow straps",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_harness_body"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "commute_pm",
+   "season": "jacaranda",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "warm_dry",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an amusement-park parade street lined with spectators",
+    "details": [
+     "a railing of waving hands",
+     "balloon sellers by a hedge"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 돌리고 폰은 골반 옆",
+    "en": "her head is turned away from the crowd, her left hand holding her phone low at her hip, her shoulders loose",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "zoo_feeding",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "phone_look",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "jungle_explorer",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "sorbet",
+   "shade": "melon",
+   "ostyle": {
+    "placement": "piping"
+   },
+   "time": "past_midnight",
+   "season": "warm_spring",
+   "staging": "free",
+   "turn": "front",
+   "cityWeather": "warm_dry",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "studio_sound",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_lookback",
+   "use": "",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_cardigan_set",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "event": "work_show.yarn_ball",
+   "time": "night_out",
+   "season": "cold_dry",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "aloof.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 한 번 · 입 그대로",
+    "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "mexicocity_taqueria",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lace_stool",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "skater",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "earth",
+   "shade": "cinnamon",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "event": "c_mexicocity_pineapple_flick",
+   "time": "past_midnight",
+   "season": "rainy_summer",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "tram_stop",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "opera_coat",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_teal",
+   "ostyle": {
+    "fit": "tailored",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "hair": "hairband",
+   "season": "cold_dry",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "clear_cold",
+   "light": "dappled",
+   "depth": "flat",
+   "moment": "glitter_sticker",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a breakfast stop at a street-corner tamal cart on the way to work — seated on a chair",
+    "a cramped cyber-clinic — holds a can of soda loosely",
+    "a resort cabana with a shaded daybed by the water — swimming freestyle at an easy pace",
+    "the inside of a capsule-hotel pod — eats from a steaming cup of instant noodles with chopsticks with chopsticks",
+    "an amusement-park parade street lined with spectators — standing on one leg",
+    "a raised wooden feeding deck at the zoo — holds a holographic phone screen projected from her wrist at chest height",
+    "a foley recording booth with microphones and boxes of noisy props — carries an acoustic guitar by its neck at her side",
+    "a late-night taquería counter — seated sideways on a stool or bench",
+    "a maglev tram stop on a leafy boulevard — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "catch",
+    "snag",
+    "breakfast"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_min_scoop",
+   "gsitu": "free",
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a breakfast stop at a street-corner tamal cart on the way to work — seated on a chair",
+    "a cramped cyber-clinic — holds a can of soda loosely",
+    "a resort cabana with a shaded daybed by the water — swimming freestyle at an easy pace",
+    "the inside of a capsule-hotel pod — eats from a steaming cup of instant noodles with chopsticks with chopsticks",
+    "an amusement-park parade street lined with spectators — standing on one leg",
+    "a raised wooden feeding deck at the zoo — holds a holographic phone screen projected from her wrist at chest height",
+    "a foley recording booth with microphones and boxes of noisy props — carries an acoustic guitar by its neck at her side",
+    "a late-night taquería counter — seated sideways on a stool or bench",
+    "a maglev tram stop on a leafy boulevard — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "catch",
+    "snag",
+    "breakfast"
+   ],
+   "time": "commute_pm",
+   "evkind": "breakdown",
+   "temper": {
+    "base": "aloof",
+    "second": "collector"
+   }
+  }
+ ]
+}

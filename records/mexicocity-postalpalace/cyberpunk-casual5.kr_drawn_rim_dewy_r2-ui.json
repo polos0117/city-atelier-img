@@ -1,0 +1,252 @@
+{
+  "atelier": "city",
+  "card": "mexicocity-postalpalace",
+  "slot": "casual5",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "mexicocity-postalpalace_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "amuse_parade",
+    "ofam": "game_cosplay",
+    "item": "gc_bodysuit__lg_harness_body",
+    "posture": "leg_kick_back",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "tilt",
+    "camera": "low",
+    "right": "wave",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "screen_left",
+    "turn": "left",
+    "time": "commute_pm",
+    "season": "jacaranda",
+    "cityWeather": "warm_dry",
+    "light": "back",
+    "spot": "right_third",
+    "depth": "flat",
+    "view": "foreground",
+    "situ": "strap",
+    "cosplay": {
+      "source": "anime",
+      "game": "demon_slayer",
+      "character": "Shinobu Kocho",
+      "cut": "bodysuit",
+      "round": 1,
+      "outfit": {
+        "key": "gc_bodysuit__lg_harness_body",
+        "design": "lingerie.lg_harness_body",
+        "ko": "하네스 보디수트",
+        "en": "a lined bodysuit overlaid with a geometric harness of narrow straps",
+        "features": [
+          "allure",
+          "cleavage",
+          "strap",
+          "undies"
+        ],
+        "kind": "linked",
+        "ref": {
+          "family": "lingerie",
+          "item": "lg_harness_body"
+        }
+      }
+    },
+    "expr": "nostalgic",
+    "preset": "leg_kick_back_full",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "aloof",
+      "second": "collector"
+    },
+    "reaction": {
+      "id": "aloof.stranger.2",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 돌리고 폰은 골반 옆",
+      "en": "her head is turned away from the crowd, her left hand holding her phone low at her hip, her shoulders loose",
+      "expr": "bored"
+    },
+    "vary": 3,
+    "staging": "free",
+    "placeParts": {
+      "core": "an amusement-park parade street lined with spectators",
+      "details": [
+        "a railing of waving hands",
+        "balloon sellers by a hedge"
+      ]
+    }
+  },
+  "file": "mexicocity-postalpalace_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+  "prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Mexico City with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an amusement-park parade street lined with spectators — a railing of waving hands and balloon sellers by a hedge\nSeason: jacaranda time in March — the city's jacaranda trees in full violet bloom, purple blossoms carpeting the pavements.\nWeather: a warm, dry, sunny day — bright highland sun and dry air before the rains.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Shinobu Kocho from Demon Slayer, reinterpreted as a lined bodysuit overlaid with a geometric harness of narrow straps; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Shinobu Kocho's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing on one leg, the other knee bent so that foot kicks up lightly behind her, toes pointed, her weight easy on the standing leg.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, facing the left of the frame, so her own left side is toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one hand is raised beside her face, waving.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: her head is turned away from the crowd, her other hand holding her phone low at her hip, her shoulders loose. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-29",
+  "record": "records/mexicocity-postalpalace/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "mexicocity-postalpalace",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 5,
+    "scenes": {
+      "mexicocity-postalpalace": {
+        "era": "now",
+        "place": "amuse_parade",
+        "ofam": "game_cosplay",
+        "item": "gc_bodysuit__lg_harness_body",
+        "treeV": 2,
+        "prop": "",
+        "preset": "leg_kick_back_full",
+        "use": "",
+        "posture": "leg_kick_back",
+        "support": "none",
+        "frame": "full_body",
+        "body": "side",
+        "head": "tilt",
+        "camera": "low",
+        "right": "wave",
+        "left": "natural",
+        "legs": "",
+        "gaze": "screen_left",
+        "expr": "nostalgic",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "vary": 3,
+        "cosplay": {
+          "source": "anime",
+          "game": "demon_slayer",
+          "character": "Shinobu Kocho",
+          "cut": "bodysuit",
+          "round": 1,
+          "outfit": {
+            "key": "gc_bodysuit__lg_harness_body",
+            "design": "lingerie.lg_harness_body",
+            "ko": "하네스 보디수트",
+            "en": "a lined bodysuit overlaid with a geometric harness of narrow straps",
+            "features": [
+              "allure",
+              "cleavage",
+              "strap",
+              "undies"
+            ],
+            "kind": "linked",
+            "ref": {
+              "family": "lingerie",
+              "item": "lg_harness_body"
+            }
+          }
+        },
+        "situ": "strap",
+        "time": "commute_pm",
+        "season": "jacaranda",
+        "staging": "free",
+        "turn": "left",
+        "cityWeather": "warm_dry",
+        "light": "back",
+        "depth": "flat",
+        "view": "foreground",
+        "spot": "right_third",
+        "placeParts": {
+          "core": "an amusement-park parade street lined with spectators",
+          "details": [
+            "a railing of waving hands",
+            "balloon sellers by a hedge"
+          ]
+        },
+        "temper": {
+          "base": "aloof",
+          "second": "collector"
+        },
+        "reaction": {
+          "id": "aloof.stranger.2",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "고개 돌리고 폰은 골반 옆",
+          "en": "her head is turned away from the crowd, her left hand holding her phone low at her hip, her shoulders loose",
+          "expr": "bored"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "9547fe4a22c28b52f6c0873ca0f6a0128eabd9065f659f0791f03ed7fe1eac66",
+    "reference_image": "exec-c447296d-cfd9-4782-8fbe-c2389ccb5fb8.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "88dbea6a7b590ae51c0d56fd276e7bde3ea5d7d01ee3eea32e31d93a097c35ae",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "retries": [],
+    "submitted_prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Mexico City with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an amusement-park parade street lined with spectators — a railing of waving hands and balloon sellers by a hedge\nSeason: jacaranda time in March — the city's jacaranda trees in full violet bloom, purple blossoms carpeting the pavements.\nWeather: a warm, dry, sunny day — bright highland sun and dry air before the rains.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Shinobu Kocho from Demon Slayer, reinterpreted as a lined bodysuit overlaid with a geometric harness of narrow straps; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Shinobu Kocho's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing on one leg, the other knee bent so that foot kicks up lightly behind her, toes pointed, her weight easy on the standing leg.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body in side profile, facing the left of the frame, so her own left side is toward the camera; head tilted slightly; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one hand is raised beside her face, waving.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: her head is turned away from the crowd, her other hand holding her phone low at her hip, her shoulders loose. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+    "note": "Original retained. No regeneration for exposure or QA style/composition differences.",
+    "cosplay": {
+      "source": "anime",
+      "game": "demon_slayer",
+      "character": "Shinobu Kocho",
+      "cut": "bodysuit",
+      "round": 1,
+      "outfit": {
+        "key": "gc_bodysuit__lg_harness_body",
+        "design": "lingerie.lg_harness_body",
+        "ko": "하네스 보디수트",
+        "en": "a lined bodysuit overlaid with a geometric harness of narrow straps",
+        "features": [
+          "allure",
+          "cleavage",
+          "strap",
+          "undies"
+        ],
+        "kind": "linked",
+        "ref": {
+          "family": "lingerie",
+          "item": "lg_harness_body"
+        }
+      }
+    }
+  },
+  "execution": "city-postal-cyber-496cc",
+  "imported": "2026-12-29",
+  "qa": {
+    "reviewer": "Codex",
+    "image_sha256": "88dbea6a7b590ae51c0d56fd276e7bde3ea5d7d01ee3eea32e31d93a097c35ae",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Adult cosplay, butterfly accessories and patterned cloak over a lined strapped bodysuit; one hand waving, other holding a phone.",
+      "Pose is three-quarter toward the viewer rather than strict side profile.",
+      "Two naturally connected arms and legs where visible; no detached or extra limbs observed. Facial and body sheen stronger than the requested soft facial finish."
+    ],
+    "cause": "Framing, posture or garment differs as observed; preserved under project QA rules."
+  },
+  "acceptance": "User chose world candidate 3 and authorized this casual set, normal main publication and automatic registration."
+}
