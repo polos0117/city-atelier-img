@@ -82,7 +82,7 @@
   },
   "generation": {
     "model": "image_gen",
-    "endpoint": "image_gen.text2im",
+    "endpoint": "images/generations",
     "size": [
       1024,
       1536
@@ -95,7 +95,12 @@
     "selection": 4,
     "selected_by": "user",
     "selected_at": "2026-12-29T13:32:50.228487+00:00",
-    "retries": []
+    "retries": [],
+    "tool": "image_gen (GPT session)",
+    "png_sha256": "008901e1cfd9cf4ebe6854571d39d59fbc6b7d664ce755cf2c1650af4d39a3d8",
+    "webp": {
+      "quality": 92
+    }
   },
   "qa": {
     "reviewer": "city-hanbit-fantasy-63d7",
@@ -108,5 +113,7 @@
       "Original preserved; no exposure-based regeneration."
     ]
   },
-  "acceptance": "User chose sheet number 4 and authorized main updates."
+  "acceptance": "User chose sheet number 4 and authorized main updates.",
+  "execution": "city-hanbit-fantasy-63d7",
+  "imported": "2026-12-29"
 }

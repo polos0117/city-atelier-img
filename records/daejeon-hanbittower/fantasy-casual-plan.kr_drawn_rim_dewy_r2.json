@@ -1,0 +1,639 @@
+{
+ "card": "daejeon-hanbittower",
+ "world": "fantasy",
+ "seed": 631704,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:daejeon_yuseong_footbath · lingerie · swimwear · roleplay · cosplay:code_geass/C.C./backless · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 5312,
+  "cosplay": {
+   "rows": 483
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "daejeon_yuseong_footbath",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hanbok_formal",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "event": "c_daejeon_footbath_hot",
+   "time": "night_out",
+   "season": "autumn",
+   "cityWeather": "clear_sky",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "curious.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 바짝 · 목 쭉",
+    "en": "she has dropped her head right down to see what went wrong, her shoulders hunched in and her neck craned",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "ryokan_room",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtain_open_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_fan_pleat",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "sheer_robe"
+   },
+   "event": "note_slide",
+   "time": "past_midnight",
+   "season": "monsoon",
+   "light": "top",
+   "depth": "layered",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_wave",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_couture_fringe",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "layer": "boyfriend_shirt"
+   },
+   "time": "commute_pm",
+   "hair": "one_side",
+   "season": "spring",
+   "staging": "free",
+   "turn": "left",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "water_trail",
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "magic_library",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_lev_read",
+   "use": "",
+   "kind": "both",
+   "posture": "levitate_cross",
+   "support": "levitate",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_snow_queen",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_cape_swirl",
+   "time": "commute_am",
+   "season": "winter",
+   "turn": "",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a towering magic library",
+    "layout": "on a rolling ladder",
+    "details": [
+     "books drifting slowly through the air",
+     "a tall arched window"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "curious.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 쭉 내밀어 구경",
+    "en": "she leans her upper body far out over the edge for a better look, her neck craned",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_carousel",
+   "ofam": "game_cosplay",
+   "item": "gc_backless__satin_bodycon",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shoe_change_full",
+   "use": "",
+   "posture": "shoe_change",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "shoe_on",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "code_geass",
+    "character": "C.C.",
+    "cut": "backless",
+    "round": 1,
+    "outfit": {
+     "key": "gc_backless__satin_bodycon",
+     "design": "cosplay.backless.satin_bodycon",
+     "ko": "등 파인 새틴 홀터 미니",
+     "en": "a fitted satin halter mini dress open at the back down to the waist",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "situ": "wind",
+   "time": "midday",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "muggy",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an amusement-park carousel at rest",
+    "layout": "at the platform edge",
+    "details": [
+     "a waiting rail along the barrier wall",
+     "a band organ"
+    ]
+   },
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "curious.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "멈칫 · 고개 내밀고 손가락질",
+    "en": "she has frozen to stare at something new, her head pushed forward and her left hand pointing straight at it",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "campus_lawn",
+   "ofam": "active",
+   "item": "ski_suit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "yoga_tree_full",
+   "use": "",
+   "posture": "yoga_tree",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "wcol": true,
+   "ostyle": {
+    "material": "ribbed"
+   },
+   "event": "wear_ski_goggle_ring",
+   "time": "midday",
+   "season": "summer",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "curious.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 가늘게 · 고개 내밂",
+    "en": "she squints at it with her brows knitted in fascination, her head pushed a little forward",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "sculpture_park",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "wk_cable_knit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "fur_cuff_gloves"
+   },
+   "time": "dawn",
+   "hair": "half_up",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "lake_fog",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "low_small",
+   "moment": "grass_skirt",
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "daejeon_gapcheon_bike",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "umbrella_hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "dy_puff_mini_dress",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_red",
+   "ostyle": {
+    "material": "w_handspun",
+    "pattern": "check"
+   },
+   "time": "dawn",
+   "season": "monsoon",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "monsoon_rain",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "stage_redcarpet",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "puddle_hop_full",
+   "use": "",
+   "posture": "puddle_hop",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_white_fox_shrug",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "time": "night_out",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "snowfall",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "curious.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 옆으로 꺾고 렌즈 관찰",
+    "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "the free open-air foot bath of Yuseong Hot Spring — standing",
+    "a ryokan guest room — standing",
+    "a calm enchanted lake — standing balanced on her board",
+    "a towering magic library where books drift slowly through the air between tall shelves — reads a glowing spellbook with drifting rune light held open in both hands",
+    "an amusement-park carousel at rest — perched on an edge or step",
+    "a sunny campus lawn under old trees — standing in tree pose on a yoga mat",
+    "a high-fantasy sculpture garden — caught at the top of a joyful jump",
+    "a ride along the riverside cycle path of the Gapcheon on a public rental bicycle — holds an oiled-paper umbrella painted with flowers open over her shoulder",
+    "a red carpet and award hall with camera flashes — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "catch",
+    "breakfast"
+   ],
+   "time": "commute_am",
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_snow_queen",
+   "gsitu": "free",
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "the free open-air foot bath of Yuseong Hot Spring — standing",
+    "a ryokan guest room — standing",
+    "a calm enchanted lake — standing balanced on her board",
+    "a towering magic library where books drift slowly through the air between tall shelves — reads a glowing spellbook with drifting rune light held open in both hands",
+    "an amusement-park carousel at rest — perched on an edge or step",
+    "a sunny campus lawn under old trees — standing in tree pose on a yoga mat",
+    "a high-fantasy sculpture garden — caught at the top of a joyful jump",
+    "a ride along the riverside cycle path of the Gapcheon on a public rental bicycle — holds an oiled-paper umbrella painted with flowers open over her shoulder",
+    "a red carpet and award hall with camera flashes — hopping over a rain puddle mid-stride"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "catch",
+    "breakfast"
+   ],
+   "time": "commute_pm",
+   "evkind": "rush",
+   "temper": {
+    "base": "curious",
+    "second": "elegant"
+   }
+  }
+ ]
+}
