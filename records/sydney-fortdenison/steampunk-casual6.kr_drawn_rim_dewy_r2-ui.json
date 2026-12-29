@@ -1,0 +1,174 @@
+{
+ "atelier": "city",
+ "card": "sydney-fortdenison",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sydney-fortdenison_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "cropped",
+   "layer": "waist_tied",
+   "pattern": "plain",
+   "placement": "top_only"
+  },
+  "era": "now",
+  "place": "baseball_diamond",
+  "ofam": "active",
+  "item": "ac_climb_set",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "pop_unwrap",
+  "kind": "both",
+  "legs": "",
+  "gaze": "",
+  "turn": "front",
+  "time": "midday",
+  "season": "winter",
+  "cityWeather": "crisp_clear",
+  "hair": "pinned_up",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "denim",
+  "shade": "black_denim",
+  "expr": "gentle",
+  "preset": "edge_both",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "tidy"
+  },
+  "reaction": {
+   "id": "tidy.stranger.2",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "반듯 · 옷 주름 하나 없이",
+   "en": "she holds herself neat and straight, her shoulders squared and every fold of her clothes in place",
+   "expr": "serious"
+  },
+  "vary": 3
+ },
+ "file": "sydney-fortdenison_steampunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a brass-railed sporting club diamond — a raked dirt infield, white canvas bases and a wrought-iron backstop\nSeason: winter — June to August, mild, cool and mostly sunny days with chilly mornings by the sea.\nWeather: a crisp, clear sunny day — cool clean air, a deep blue sky and the harbour sparkling.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a fitted climbing tank and stretchy climbing trousers with a chalk bag at the hip — in washed black denim with the colour on the top only, the bottom in a soft neutral; the outfit colour reads clearly at first glance; styled with a slightly cropped cut and a shirt tied around the waist by its sleeves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: perched on a ledge or edge.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she peels the wrapper off a frozen fruit ice on a wooden stick — her own right hand peels the wrapper, her own left hand holds the stick.\nREACTION: she holds herself neat and straight, her shoulders squared and every fold of her clothes in place. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a coiled firing lanyard ending in a polished brass toggle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-29",
+ "record": "records/sydney-fortdenison/steampunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sydney-fortdenison",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "sydney-fortdenison": {
+    "era": "now",
+    "place": "baseball_diamond",
+    "ofam": "active",
+    "treeV": 2,
+    "prop": "",
+    "preset": "edge_both",
+    "use": "pop_unwrap",
+    "kind": "both",
+    "posture": "sit_edge",
+    "support": "hip_edge",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "legs": "",
+    "gaze": "",
+    "item": "ac_climb_set",
+    "expr": "gentle",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "color": "denim",
+    "shade": "black_denim",
+    "ostyle": {
+     "fit": "cropped",
+     "layer": "waist_tied",
+     "pattern": "plain",
+     "placement": "top_only"
+    },
+    "time": "midday",
+    "hair": "pinned_up",
+    "season": "winter",
+    "turn": "front",
+    "cityWeather": "crisp_clear",
+    "light": "back",
+    "depth": "deep",
+    "spot": "right_third",
+    "temper": {
+     "base": "haughty",
+     "second": "tidy"
+    },
+    "reaction": {
+     "id": "tidy.stranger.2",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "반듯 · 옷 주름 하나 없이",
+     "en": "she holds herself neat and straight, her shoulders squared and every fold of her clothes in place",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "1591d3625cf157714d28ae2253bb3b360cc08a3b7ec441878a0b4839b10c0b81",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "993943a8b54d030cbf433b165c7c82c7df86f63db4a6cee8732404da54ac5209",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original PNG retained in checkpoint; not uploaded to Git.",
+  "submitted_prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a brass-railed sporting club diamond — a raked dirt infield, white canvas bases and a wrought-iron backstop\nSeason: winter — June to August, mild, cool and mostly sunny days with chilly mornings by the sea.\nWeather: a crisp, clear sunny day — cool clean air, a deep blue sky and the harbour sparkling.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a fitted climbing tank and stretchy climbing trousers with a chalk bag at the hip — in washed black denim with the colour on the top only, the bottom in a soft neutral; the outfit colour reads clearly at first glance; styled with a slightly cropped cut and a shirt tied around the waist by its sleeves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: perched on a ledge or edge.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she peels the wrapper off a frozen fruit ice on a wooden stick — her own right hand peels the wrapper, her own left hand holds the stick.\nREACTION: she holds herself neat and straight, her shoulders squared and every fold of her clothes in place. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a coiled firing lanyard ending in a polished brass toggle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC."
+ },
+ "execution": "city-fortdenison-steampunk-32f3",
+ "imported": "2026-12-29",
+ "acceptance": "User selected world sheet 4; authorized completion and non-forced main update.",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "993943a8b54d030cbf433b165c7c82c7df86f63db4a6cee8732404da54ac5209",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "같은 얼굴·청회색 올림머리·보라색 눈을 유지한다. 정사각 원본이다.",
+   "운동장 가장자리에 앉아 오른손으로 포장을 벗기고 왼손으로 아이스바 막대를 든다. 보이는 팔·손·다리에 뚜렷한 연결 이상이 없다.",
+   "클라이밍 탱크·초크백은 보이지만 긴 바지가 짧은 반바지로 바뀌었다."
+  ],
+  "cause": "의상 줄의 climbing trousers가 노출·스타일링 줄과 함께 반바지로 해석됐다."
+ }
+}
