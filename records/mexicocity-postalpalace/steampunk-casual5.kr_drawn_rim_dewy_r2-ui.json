@@ -1,0 +1,236 @@
+{
+ "atelier": "city",
+ "card": "mexicocity-postalpalace",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "mexicocity-postalpalace_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_parade",
+  "ofam": "game_cosplay",
+  "item": "gc_formal__column_gown",
+  "posture": "jump_up",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front",
+  "head": "with_body",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "night_out",
+  "event": "cm_map_upside",
+  "season": "warm_spring",
+  "cityWeather": "warm_dry",
+  "light": "side",
+  "spot": "left_third",
+  "depth": "flat",
+  "cosplay": {
+   "source": "game",
+   "game": "zenless_zone_zero",
+   "character": "Caesar King",
+   "cut": "formal",
+   "round": 1,
+   "outfit": {
+    "key": "gc_formal__column_gown",
+    "design": "evening.column_gown",
+    "ko": "칼럼 가운",
+    "en": "a backless column gown",
+    "features": [
+     "act_evening",
+     "act_train",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "column_gown"
+    }
+   }
+  },
+  "expr": "pensive",
+  "preset": "jump_up_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "bold"
+  },
+  "reaction": null,
+  "poseBy": "event",
+  "eventPose": "stand",
+  "vary": 3,
+  "placeParts": {
+   "core": "an amusement-park parade street lined with spectators",
+   "details": [
+    "a railing of waving hands",
+    "balloon sellers by a hedge"
+   ]
+  }
+ },
+ "file": "mexicocity-postalpalace_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: an amusement-park parade street lined with spectators — a railing of waving hands and balloon sellers by a hedge\nEVENT — the picture is about this instant, caught mid-way: she has stopped at a street corner with a big paper map unfolded wide in both hands, turning it the other way up and glancing at the street sign above her.\nSeason: the warm dry spring — March to May, bright warm days before the rains, the air still dry.\nWeather: a warm, dry, sunny day — bright highland sun and dry air before the rains.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Caesar King from Zenless Zone Zero, reinterpreted as a backless column gown; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Caesar King's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-29",
+ "record": "records/mexicocity-postalpalace/steampunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "mexicocity-postalpalace",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "mexicocity-postalpalace": {
+    "era": "now",
+    "place": "amuse_parade",
+    "ofam": "game_cosplay",
+    "item": "gc_formal__column_gown",
+    "treeV": 2,
+    "prop": "",
+    "preset": "jump_up_env",
+    "use": "",
+    "posture": "jump_up",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front",
+    "head": "with_body",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "expr": "pensive",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "game",
+     "game": "zenless_zone_zero",
+     "character": "Caesar King",
+     "cut": "formal",
+     "round": 1,
+     "outfit": {
+      "key": "gc_formal__column_gown",
+      "design": "evening.column_gown",
+      "ko": "칼럼 가운",
+      "en": "a backless column gown",
+      "features": [
+       "act_evening",
+       "act_train",
+       "allure",
+       "heels"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "evening",
+       "item": "column_gown"
+      }
+     }
+    },
+    "event": "cm_map_upside",
+    "time": "night_out",
+    "season": "warm_spring",
+    "cityWeather": "warm_dry",
+    "turn": "",
+    "light": "side",
+    "depth": "flat",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "an amusement-park parade street lined with spectators",
+     "details": [
+      "a railing of waving hands",
+      "balloon sellers by a hedge"
+     ]
+    },
+    "poseBy": "event",
+    "eventPose": "stand",
+    "temper": {
+     "base": "earnest",
+     "second": "bold"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "0c3b847dd1610376c0394e45bba53905e0d57c04d9db7d0565f3212def6f6ef0",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "b1bae2191ac3316a9b0fecd8c1fc31b5db22e1792b69717e8f6cf78ef758266e",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ],
+   "sha256": "fca77d9c10b4a6d5513b7be3d7984607d406fe714f52e446a3f8da8f69acbd90"
+  },
+  "retries": [],
+  "submitted_prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: an amusement-park parade street lined with spectators — a railing of waving hands and balloon sellers by a hedge\nEVENT — the picture is about this instant, caught mid-way: she has stopped at a street corner with a big paper map unfolded wide in both hands, turning it the other way up and glancing at the street sign above her.\nSeason: the warm dry spring — March to May, bright warm days before the rains, the air still dry.\nWeather: a warm, dry, sunny day — bright highland sun and dry air before the rains.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Caesar King from Zenless Zone Zero, reinterpreted as a backless column gown; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Caesar King's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: slightly furrowed brow, softened eyes, lips lightly pressed together. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "note": "Original PNG retained in checkpoint; no regeneration for exposure.",
+  "cosplay": {
+   "source": "game",
+   "game": "zenless_zone_zero",
+   "character": "Caesar King",
+   "cut": "formal",
+   "outfit": {
+    "key": "gc_formal__column_gown",
+    "design": "evening.column_gown",
+    "ko": "칼럼 가운",
+    "en": "a backless column gown",
+    "features": [
+     "act_evening",
+     "act_train",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "column_gown"
+    }
+   }
+  }
+ },
+ "execution": "city-postalpalace-steampunk-244105",
+ "imported": "2026-12-29",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "b1bae2191ac3316a9b0fecd8c1fc31b5db22e1792b69717e8f6cf78ef758266e",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "세로 전신. 검정·적색과 금색 별 장식의 긴 예복, 양손의 펼친 종이 지도, 가스등 퍼레이드 거리가 보임.",
+   "양팔과 양발 연결 정상. 사건이 지도 보기로 읽히나 지도를 거꾸로 돌렸다는 방향은 한 장에서 확정하기 어려움. 캐릭터의 은빛 포니테일 유지."
+  ]
+ },
+ "acceptance": "user authorization: chosen world 3; complete casual set and normal main update"
+}

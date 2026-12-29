@@ -1,0 +1,663 @@
+{
+ "card": "mexicocity-postalpalace",
+ "world": "steampunk",
+ "seed": 244105370,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:mexicocity_panaderia · lingerie · swimwear · roleplay · cosplay:zenless_zone_zero/Caesar King/formal · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/244105370174/city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records"
+  ],
+  "usageCuts": 5309,
+  "cosplay": {
+   "rows": 481
+  },
+  "pending": {
+   "roots": [
+    "."
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "mexicocity_panaderia",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_chef_whites",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "ostyle": {
+    "wear": "collar_open",
+    "acc": "fedora",
+    "pattern": "plain"
+   },
+   "event": "c_mexicocity_bread_tray",
+   "time": "commute_am",
+   "season": "rainy_summer",
+   "light": "dappled",
+   "depth": "layered",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "fitting_room",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "top",
+   "right": "top_on",
+   "left": "top_on",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_fan_pleat",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "sheer_robe",
+    "acc": "hair_ribbon"
+   },
+   "time": "commute_pm",
+   "hair": "messy_bun",
+   "season": "jacaranda",
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "earnest.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 바로 · 예의 바른 웃음",
+    "en": "she looks straight into the lens with her chin level and a small polite smile, her shoulders square",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "banana_boat",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "astride_ride",
+   "use": "",
+   "posture": "ride_astride",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "handle_both",
+   "left": "handle_both",
+   "legs": "astride_feet",
+   "gaze": "down",
+   "item": "sw_one_sleeve_surf",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "fit": "high_waist",
+    "acc": "straw_hat"
+   },
+   "time": "midday",
+   "hair": "side_tail",
+   "season": "cold_dry",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "clear_cold",
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "sand_legs",
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "tailor_room",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hang_line",
+   "use": "box_shelf",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_clock_strike",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "time": "past_midnight",
+   "hair": "down",
+   "season": "cold_dry",
+   "turn": "right",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a sewing and alteration room",
+    "layout": "beside the dress form",
+    "details": [
+     "spools of thread on a rack",
+     "a pincushion"
+    ]
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "earnest.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "반듯이 작게 인사",
+    "en": "she keeps her back straight and gives a small polite bow to someone just out of frame",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "item": "gc_formal__column_gown",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "zenless_zone_zero",
+    "character": "Caesar King",
+    "cut": "formal",
+    "round": 1,
+    "outfit": {
+     "key": "gc_formal__column_gown",
+     "design": "evening.column_gown",
+     "ko": "칼럼 가운",
+     "en": "a backless column gown",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "column_gown"
+     }
+    }
+   },
+   "event": "cm_map_upside",
+   "time": "night_out",
+   "season": "warm_spring",
+   "cityWeather": "warm_dry",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an amusement-park parade street lined with spectators",
+    "details": [
+     "a railing of waving hands",
+     "balloon sellers by a hedge"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sea_cave_skylight",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "od_convertible",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "denier": "d80",
+   "ostyle": {
+    "material": "corduroy",
+    "wear": "sleeves_up",
+    "layer": "vest"
+   },
+   "time": "midday",
+   "season": "warm_spring",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "warm_dry",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "mexicocity_chapultepec",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "droparm_tank",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "pattern",
+   "shade": "breton",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "event": "flower_offer",
+   "time": "commute_pm",
+   "hair": "one_side",
+   "season": "rainy_summer",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "ornament_gallery",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "specs_lip",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "of_winter_coat_dress",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pastel",
+   "shade": "pistachio",
+   "denier": "d60",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "time": "dawn",
+   "season": "cold_dry",
+   "staging": "free",
+   "light": "two_tone",
+   "depth": "flat",
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "canal_gondola",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "fan_hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "up",
+   "item": "st_parachute_set",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "twotone",
+   "shade": "mint_wine",
+   "ostyle": {
+    "material": "w_waxed_cotton",
+    "wear": "layer_peek",
+    "pattern": "stripe"
+   },
+   "situ": "strap",
+   "time": "night_out",
+   "hair": "twin_tails",
+   "season": "jacaranda",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "warm_dry",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "bold.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "구경꾼에게 손 높이 손짓",
+    "en": "she turns to the onlookers with her left hand raised high to wave them closer, her shoulders back",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "choosing sweet breads at a neighbourhood panadería — carries a brown paper parcel tied with string at her side",
+    "a boutique fitting room — perched on a ledge or edge",
+    "a long striped canvas float with brass grab handles bobbing on a turquoise bay — seated astride",
+    "a sewing and alteration room with a cutting table — lifts a small storage box onto the shelf above her",
+    "an amusement-park parade street lined with spectators — caught at the top of a joyful jump",
+    "a sea cave with a round opening in its rock ceiling — standing on one leg",
+    "a Sunday in Chapultepec forest park — plays on a clockwork brass pocket game box with tiny levers and a ticking dial held up above her face",
+    "a clockwork ornament shop with winding keys and brass garlands — rests one earpiece of a pair of brass-rimmed spectacles with a fine chain against her lower lip in thought",
+    "a cushioned seat in a little brass steam gondola puffing along a narrow canal between gaslit houses — holds a pleated paper fan open near her chest"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "catch",
+    "breakfast"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_fan_pleat",
+   "gsitu": "free",
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "choosing sweet breads at a neighbourhood panadería — carries a brown paper parcel tied with string at her side",
+    "a boutique fitting room — perched on a ledge or edge",
+    "a long striped canvas float with brass grab handles bobbing on a turquoise bay — seated astride",
+    "a sewing and alteration room with a cutting table — lifts a small storage box onto the shelf above her",
+    "an amusement-park parade street lined with spectators — caught at the top of a joyful jump",
+    "a sea cave with a round opening in its rock ceiling — standing on one leg",
+    "a Sunday in Chapultepec forest park — plays on a clockwork brass pocket game box with tiny levers and a ticking dial held up above her face",
+    "a clockwork ornament shop with winding keys and brass garlands — rests one earpiece of a pair of brass-rimmed spectacles with a fine chain against her lower lip in thought",
+    "a cushioned seat in a little brass steam gondola puffing along a narrow canal between gaslit houses — holds a pleated paper fan open near her chest"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "catch",
+    "breakfast"
+   ],
+   "time": "commute_am",
+   "evkind": "rush",
+   "temper": {
+    "base": "earnest",
+    "second": "bold"
+   }
+  }
+ ]
+}
