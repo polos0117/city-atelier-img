@@ -1,0 +1,170 @@
+{
+ "atelier": "city",
+ "card": "mexicocity-chapultepec",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "mexicocity-chapultepec_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "layer_peek",
+   "acc": "lace_gloves"
+  },
+  "era": "now",
+  "place": "pet_dove_square",
+  "ofam": "subculture",
+  "item": "sc_cow_fur_y2k",
+  "posture": "bench_lie",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "floor",
+  "right": "behind_head",
+  "left": "chest_hand",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "midday",
+  "moment": "balloon_string",
+  "season": "jacaranda",
+  "cityWeather": "warm_dry",
+  "hair": "twin_tails",
+  "light": "dappled",
+  "spot": "left_third",
+  "depth": "deep",
+  "expr": "curious",
+  "preset": "bench_lie_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "collector.stranger.1",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "주운 것을 들어 봄",
+   "en": "she holds a small find up in her left hand to look at it, paying the people around her no mind",
+   "expr": "curious"
+  },
+  "vary": 3,
+  "staging": "free"
+ },
+ "file": "mexicocity-chapultepec_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Mexico City with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a sunny stone square with a fountain, one tame white dove perched on the fountain rim close beside her, waiting to be fed\nSeason: jacaranda time in March — the city's jacaranda trees in full violet bloom, purple blossoms carpeting the pavements.\nWeather: a warm, dry, sunny day — bright highland sun and dry air before the rains.\nTime of day: midday — bright, even daylight; hard bright sun, crisp short shadows on the ground.\nHair: her hair in two low, loose twin tails — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a balloon string is looped around her wrist, the balloon floating out of frame above.\nOutfit: a Y2K look — a cropped black-and-white cow-print faux-fur jacket over a glossy vinyl bra top, a pleated mini skirt and platform boots; styled with an inner layer peeking out at the hem and cuffs and short lace gloves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: lying on her back along an outdoor bench.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nMOMENT: one arm bends behind her head, the hand cradling the back of her head.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she holds a small find up in her other hand to look at it, paying the people around her no mind. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a palm-sized shard of old stained glass floating above her hand in a cradle of soft light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne woman in focus with exactly one animal companion as the scene describes — a separate animal at its own natural scale, its body never merged with hers, not a second human; no other animals. Natural hands with five fingers, no text, numbers, logo or watermark.",
+ "date": "2026-12-29",
+ "record": "records/mexicocity-chapultepec/cyberpunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "mexicocity-chapultepec",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "mexicocity-chapultepec": {
+    "era": "now",
+    "place": "pet_dove_square",
+    "ofam": "subculture",
+    "treeV": 2,
+    "prop": "",
+    "preset": "bench_lie_full",
+    "use": "",
+    "posture": "bench_lie",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "floor",
+    "right": "behind_head",
+    "left": "chest_hand",
+    "legs": "",
+    "gaze": "screen_left",
+    "item": "sc_cow_fur_y2k",
+    "expr": "curious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "ostyle": {
+     "wear": "layer_peek",
+     "acc": "lace_gloves"
+    },
+    "time": "midday",
+    "hair": "twin_tails",
+    "season": "jacaranda",
+    "staging": "free",
+    "turn": "left",
+    "cityWeather": "warm_dry",
+    "light": "dappled",
+    "depth": "deep",
+    "spot": "left_third",
+    "moment": "balloon_string",
+    "temper": {
+     "base": "shy",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "collector.stranger.1",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "주운 것을 들어 봄",
+     "en": "she holds a small find up in her left hand to look at it, paying the people around her no mind",
+     "expr": "curious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "61440e57deb82c1f6f5bb3d2d0ada90e7fbc215dad1015a1dcd54ba3f38eb4af",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "65d9e78ded26082b6a9a4f6e41bdabb5c117f22d82ac8eace231607888df2c89",
+  "webp": {
+   "quality": 90,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "Original PNG preserved in checkpoint; WebP only uploaded."
+ },
+ "execution": "chapultepec-cyberpunk-2d5a",
+ "imported": "2026-12-29",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "65d9e78ded26082b6a9a4f6e41bdabb5c117f22d82ac8eace231607888df2c89",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult identity, dark curls with warm tips and facial proportions retained.",
+   "Intimate areas covered; no visible watermark or speech bubble.",
+   "Adult woman sits reclining on a bench rather than lying along it; balloon cord and glass charm in hand."
+  ],
+  "cause": "Some fixed pose or outfit details were loosely interpreted."
+ },
+ "acceptance": "User selected world 5 and preauthorized registration after QA; no discretionary regeneration."
+}

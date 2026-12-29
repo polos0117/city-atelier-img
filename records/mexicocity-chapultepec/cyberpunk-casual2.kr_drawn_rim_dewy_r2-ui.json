@@ -1,0 +1,186 @@
+{
+ "atelier": "city",
+ "card": "mexicocity-chapultepec",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "mexicocity-chapultepec_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "off_shoulder",
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "home_veranda",
+  "ofam": "lingerie",
+  "item": "lg_out_bralette_suit",
+  "posture": "doorway_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "over_shoulder",
+  "camera": "high",
+  "right": "wall_overhead",
+  "left": "hip",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "commute_pm",
+  "moment": "bubbles_float",
+  "season": "cold_dry",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "layered",
+  "view": "foreground",
+  "expr": "half_smile",
+  "preset": "pin_doorway",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "collector"
+  },
+  "reaction": {
+   "id": "shy.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 너머로 렌즈를 살짝",
+   "en": "she peeks at the lens over her own raised shoulder, her chin dipped and her cheeks pink",
+   "expr": "flustered"
+  },
+  "wcol": "gpt",
+  "wdet": true,
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "a sunny enclosed veranda",
+   "layout": "by the sliding door",
+   "details": [
+    "a basket of folded laundry",
+    "a shelf of pots"
+   ]
+  }
+ },
+ "file": "mexicocity-chapultepec_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference: the same adult Mexican woman — the personification of Mexico City — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Mexico City as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Mexico City with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a sunny enclosed veranda, by the sliding door — a basket of folded laundry and a shelf of pots\nSeason: the cool dry season — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; low gold light through the window, long warm stripes across the walls.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a lace bralette under an open double-breasted jacket with matching tailored shorts; styled with worn slipping down off one shoulder and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit wears the same colour combination as her outfit in the attached image. Its base colour is the main colour of the outfit, the other colours are secondary pieces and the accent colour shows only as small accents — everyday clothes in those colours, not the costume itself.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing in a doorway, one shoulder leaning against the door frame, her hips angled away from it.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head turned back over her shoulder; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nMOMENT: one forearm rests up against the wall or frame above her head.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she peeks at the lens over her own raised shoulder, her chin dipped and her cheeks pink. Her face shape and features stay exactly as in the attached image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a palm-sized shard of old stained glass floating above her hand in a cradle of soft light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-29",
+ "record": "records/mexicocity-chapultepec/cyberpunk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "mexicocity-chapultepec",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "mexicocity-chapultepec": {
+    "era": "now",
+    "place": "home_veranda",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "pin_doorway",
+    "use": "",
+    "posture": "doorway_lean",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "over_shoulder",
+    "camera": "high",
+    "right": "wall_overhead",
+    "left": "hip",
+    "legs": "",
+    "gaze": "camera",
+    "item": "lg_out_bralette_suit",
+    "expr": "half_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wcol": "gpt",
+    "wdet": true,
+    "ostyle": {
+     "wear": "off_shoulder",
+     "acc": "hair_ribbon"
+    },
+    "time": "commute_pm",
+    "season": "cold_dry",
+    "staging": "free",
+    "light": "side",
+    "depth": "layered",
+    "view": "foreground",
+    "spot": "right_third",
+    "moment": "bubbles_float",
+    "placeParts": {
+     "core": "a sunny enclosed veranda",
+     "layout": "by the sliding door",
+     "details": [
+      "a basket of folded laundry",
+      "a shelf of pots"
+     ]
+    },
+    "temper": {
+     "base": "shy",
+     "second": "collector"
+    },
+    "reaction": {
+     "id": "shy.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 너머로 렌즈를 살짝",
+     "en": "she peeks at the lens over her own raised shoulder, her chin dipped and her cheeks pink",
+     "expr": "flustered"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "61440e57deb82c1f6f5bb3d2d0ada90e7fbc215dad1015a1dcd54ba3f38eb4af",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "2dfd27878f2c68964c2ae2384eb9c3550e6843b5a88b68bb9786ca76e4b5b720",
+  "webp": {
+   "quality": 90,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "Original PNG preserved in checkpoint; WebP only uploaded."
+ },
+ "execution": "chapultepec-cyberpunk-2d5a",
+ "imported": "2026-12-29",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "2dfd27878f2c68964c2ae2384eb9c3550e6843b5a88b68bb9786ca76e4b5b720",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult identity, dark curls with warm tips and facial proportions retained.",
+   "Intimate areas covered; no visible watermark or speech bubble.",
+   "Bralette and open suit jacket by a veranda doorway; side view replaces the planned front-oriented frame."
+  ],
+  "cause": "Some fixed pose or outfit details were loosely interpreted."
+ },
+ "acceptance": "User selected world 5 and preauthorized registration after QA; no discretionary regeneration."
+}
