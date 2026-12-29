@@ -1,0 +1,648 @@
+{
+ "card": "sydney-botanicgarden",
+ "world": "cyberpunk",
+ "seed": 511427820,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:sydney_park_bbq · lingerie · swimwear · roleplay · cosplay:record_of_ragnarok/Hades/mini_dress · situ:sheer_light · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "steampunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5448,
+  "cosplay": {
+   "rows": 470
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sydney_park_bbq",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_halter_romper",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "acc": "sun_visor"
+   },
+   "event": "c_sydney_ibis_snatch",
+   "time": "midday",
+   "hair": "hat",
+   "season": "spring",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "travel_lodge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_tummy",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_out_slip_coat",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_forest",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "event": "pillow_burst",
+   "time": "commute_am",
+   "season": "autumn",
+   "turn": "",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "orbit_playroom",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_glass_wave",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_shirtdress",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "event": "pl_orbit_droplet",
+   "view": "glass_space",
+   "season": "summer",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "car_seat",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "backrest_both",
+   "left": "backrest_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_vinyl_stage_corset",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "time": "commute_pm",
+   "hair": "side_tail",
+   "season": "winter",
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "layered",
+   "spot": "right_third",
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "item": "gc_mini_dress__sequin_mini",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shoe_change_full",
+   "use": "",
+   "posture": "shoe_change",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "shoe_on",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "record_of_ragnarok",
+    "character": "Hades",
+    "cut": "mini_dress",
+    "round": 1,
+    "outfit": {
+     "key": "gc_mini_dress__sequin_mini",
+     "design": "evening.sequin_mini",
+     "ko": "스팽글 미니",
+     "en": "a sequined bodycon mini dress",
+     "features": [
+      "act_evening",
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "sequin_mini"
+     }
+    }
+   },
+   "situ": "sheer_light",
+   "time": "dawn",
+   "season": "winter",
+   "light": "back",
+   "turn": "left",
+   "cityWeather": "crisp_clear",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "the plaza at the foot of a roller coaster",
+    "details": [
+     "its looping track rising high behind her past a wall of ads",
+     "a railing and steps at the exit gate"
+    ]
+   },
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "손수건 내밀 준비",
+    "en": "she holds out a spare handkerchief in her left hand, ready to offer it to whoever needs it",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "puppet_theatre",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "go_fur_collar_cloak",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "wdet": true,
+   "event": "wear_gloves_off",
+   "time": "past_midnight",
+   "hair": "tied",
+   "season": "autumn",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "drowsy.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "하품 참기 · 눈 질끈",
+    "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "wine_cellar",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "pt_sequin_mini",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "dusty",
+   "shade": "dusty_teal",
+   "ostyle": {
+    "fit": "bodycon",
+    "layer": "cropped_jacket"
+   },
+   "time": "night_out",
+   "season": "spring",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "flat",
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.face.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "걱정스러운 눈썹 · 고개 기울임",
+    "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "aquarium_tunnel",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "photo_album",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "of_winter_coat_dress",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "neon",
+   "shade": "ultraviolet",
+   "denier": "d40",
+   "ostyle": {
+    "acc": "corsage",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "time": "commute_pm",
+   "hair": "down",
+   "season": "autumn",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "herb_shop",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "wk_shearling",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "wine_paisley",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "time": "midday",
+   "hair": "tucked",
+   "season": "winter",
+   "staging": "free",
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "drowsy.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈 번쩍 · 어깨 폄",
+    "en": "for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a high-fantasy woodworker's studio inside a great tree — sweeps the floor beside her with a small hand brush",
+    "the city's winter festival of light — hopping over a rain puddle mid-stride",
+    "an evening on the upstairs balcony of an old terrace house — standing at a waist-high railing or sill",
+    "a flat white at a neighbourhood café on the way to work — seated",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — holds a carved wooden fiddle and its bow",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a sturdy wooden raft riding the white water of a rocky gorge — seated low in the small boat",
+    "a boudoir photo set — dropping into a curtain-call curtsy",
+    "a sausage sizzle in a harbourside park — caught at the top of a joyful jump",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a weightless recreation room at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "the driver's seat of a small car parked on a quiet street — sitting astride a chair turned backwards",
+    "the plaza at the foot of a roller coaster — perched on an edge or step",
+    "a small old-fashioned puppet theatre tucked inside the megacity — standing",
+    "a sleek wine vault deep under the megacity — standing",
+    "an aquarium's glass walk-through tunnel with a handrail along the glass — slips the corner of a freshly printed instant photo with a faint holographic edge into an album",
+    "an old herbalist's shop deep in the megacity — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "catch",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "dawn",
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_out_slip_coat",
+   "gsitu": "free",
+   "recent": [
+    "a high-fantasy woodworker's studio inside a great tree — sweeps the floor beside her with a small hand brush",
+    "the city's winter festival of light — hopping over a rain puddle mid-stride",
+    "an evening on the upstairs balcony of an old terrace house — standing at a waist-high railing or sill",
+    "a flat white at a neighbourhood café on the way to work — seated",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — holds a carved wooden fiddle and its bow",
+    "a moonlit forest glade carpeted with softly glowing mushrooms and flowers — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a sturdy wooden raft riding the white water of a rocky gorge — seated low in the small boat",
+    "a boudoir photo set — dropping into a curtain-call curtsy",
+    "a sausage sizzle in a harbourside park — caught at the top of a joyful jump",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a weightless recreation room at the top station of the city's orbital elevator — floating weightless in mid-air with nothing beneath her",
+    "the driver's seat of a small car parked on a quiet street — sitting astride a chair turned backwards",
+    "the plaza at the foot of a roller coaster — perched on an edge or step",
+    "a small old-fashioned puppet theatre tucked inside the megacity — standing",
+    "a sleek wine vault deep under the megacity — standing",
+    "an aquarium's glass walk-through tunnel with a handrail along the glass — slips the corner of a freshly printed instant photo with a faint holographic edge into an album",
+    "an old herbalist's shop deep in the megacity — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "catch",
+    "ferry",
+    "breakfast"
+   ],
+   "time": "commute_am",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "drowsy",
+    "second": "caring"
+   }
+  }
+ ]
+}

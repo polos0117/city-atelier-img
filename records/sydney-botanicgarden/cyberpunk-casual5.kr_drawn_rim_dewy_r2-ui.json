@@ -1,0 +1,223 @@
+{
+ "atelier": "city",
+ "card": "sydney-botanicgarden",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sydney-botanicgarden_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_coaster",
+  "ofam": "game_cosplay",
+  "item": "gc_mini_dress__sequin_mini",
+  "posture": "shoe_change",
+  "support": "hip_edge",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "shoe_on",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "left",
+  "time": "dawn",
+  "season": "winter",
+  "cityWeather": "crisp_clear",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "flat",
+  "situ": "sheer_light",
+  "cosplay": {
+   "source": "anime",
+   "game": "record_of_ragnarok",
+   "character": "Hades",
+   "cut": "mini_dress",
+   "round": 1,
+   "outfit": {
+    "key": "gc_mini_dress__sequin_mini",
+    "design": "evening.sequin_mini",
+    "ko": "스팽글 미니",
+    "en": "a sequined bodycon mini dress",
+    "features": [
+     "act_evening",
+     "act_sequin",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "sequin_mini"
+    }
+   }
+  },
+  "expr": "wink",
+  "preset": "shoe_change_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "caring.stranger.1",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "손수건 내밀 준비",
+   "en": "she holds out a spare handkerchief in her left hand, ready to offer it to whoever needs it",
+   "expr": "gentle"
+  },
+  "vary": 3,
+  "placeParts": {
+   "core": "the plaza at the foot of a roller coaster",
+   "details": [
+    "its looping track rising high behind her past a wall of ads",
+    "a railing and steps at the exit gate"
+   ]
+  }
+ },
+ "file": "sydney-botanicgarden_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Sydney with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the plaza at the foot of a roller coaster — its looping track rising high behind her past a wall of ads and a railing and steps at the exit gate\nSeason: winter — June to August, mild, cool and mostly sunny days with chilly mornings by the sea.\nWeather: a crisp, clear sunny day — cool clean air, a deep blue sky and the harbour sparkling.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Hades from Record of Ragnarok, reinterpreted as a sequined bodycon mini dress; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Hades's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: perched on an edge or step, one foot raised and crossed over her other knee as she slips her high-heeled shoe back on.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand slips a high-heeled shoe onto her foot, her heel lifted — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she holds out a spare handkerchief in her left hand, ready to offer it to whoever needs it. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-29",
+ "record": "records/sydney-botanicgarden/cyberpunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sydney-botanicgarden",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "sydney-botanicgarden": {
+    "era": "now",
+    "place": "amuse_coaster",
+    "ofam": "game_cosplay",
+    "item": "gc_mini_dress__sequin_mini",
+    "treeV": 2,
+    "prop": "",
+    "preset": "shoe_change_full",
+    "use": "",
+    "posture": "shoe_change",
+    "support": "hip_edge",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "shoe_on",
+    "left": "natural",
+    "legs": "",
+    "gaze": "down",
+    "expr": "wink",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "source": "anime",
+     "game": "record_of_ragnarok",
+     "character": "Hades",
+     "cut": "mini_dress",
+     "round": 1,
+     "outfit": {
+      "key": "gc_mini_dress__sequin_mini",
+      "design": "evening.sequin_mini",
+      "ko": "스팽글 미니",
+      "en": "a sequined bodycon mini dress",
+      "features": [
+       "act_evening",
+       "act_sequin",
+       "allure",
+       "heels"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "evening",
+       "item": "sequin_mini"
+      }
+     }
+    },
+    "situ": "sheer_light",
+    "time": "dawn",
+    "season": "winter",
+    "light": "back",
+    "turn": "left",
+    "cityWeather": "crisp_clear",
+    "depth": "flat",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "the plaza at the foot of a roller coaster",
+     "details": [
+      "its looping track rising high behind her past a wall of ads",
+      "a railing and steps at the exit gate"
+     ]
+    },
+    "temper": {
+     "base": "drowsy",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "caring.stranger.1",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "손수건 내밀 준비",
+     "en": "she holds out a spare handkerchief in her left hand, ready to offer it to whoever needs it",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "f677a6d07ef974010986bbe4c98593fc1c9c7afd2273d86972ef86e67bd07a3d",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "82e68e679c9fe19e0b62dd80ebade087d08e715fff9b63c5d51db9b1da795fcc",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original PNG retained in checkpoint; not uploaded to Git.",
+  "cosplay": {
+   "source": "anime",
+   "game": "record_of_ragnarok",
+   "character": "Hades",
+   "cut": "mini_dress"
+  },
+  "submitted_prompt": "Use the attached image as the reference: the same adult Australian woman — the personification of Sydney — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Sydney as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Sydney with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: the plaza at the foot of a roller coaster — its looping track rising high behind her past a wall of ads and a railing and steps at the exit gate\nSeason: winter — June to August, mild, cool and mostly sunny days with chilly mornings by the sea.\nWeather: a crisp, clear sunny day — cool clean air, a deep blue sky and the harbour sparkling.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Hades from Record of Ragnarok, reinterpreted as a sequined bodycon mini dress; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Hades's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: perched on an edge or step, one foot raised and crossed over her other knee as she slips her high-heeled shoe back on.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand slips a high-heeled shoe onto her foot, her heel lifted — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she holds out a spare handkerchief in her left hand, ready to offer it to whoever needs it. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body."
+ },
+ "execution": "city-royalbotanic-cyberpunk-27807",
+ "imported": "2026-12-29",
+ "acceptance": "User selected world sheet 5; authorized completion and non-forced main update.",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "82e68e679c9fe19e0b62dd80ebade087d08e715fff9b63c5d51db9b1da795fcc",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "The Hades-inspired purple-and-gold mini dress, skull ornament, shoe adjustment and handkerchief are visible.",
+   "She looks toward the camera instead of down at the shoe as planned."
+  ],
+  "cause": "Planned downward gaze differs."
+ }
+}
