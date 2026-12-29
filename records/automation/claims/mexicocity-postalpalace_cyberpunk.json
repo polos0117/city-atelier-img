@@ -4,11 +4,19 @@
   {
    "key": "mexicocity-postalpalace_cyberpunk",
    "execution": "city-postal-cyber-496cc",
-   "status": "working",
+   "status": "done",
    "claimed_at": "2026-12-29T12:29:29.979Z",
    "date_kst": "2026-12-29",
    "date_utc": "2026-12-29",
-   "note": "World candidates pending user selection; shared Git worktree. CLI push authentication unavailable."
+   "note": "Completed: selected world candidate 3, 11 casual cuts, WebP and records on main, thumbnails succeeded, registry has no missing slots.",
+   "finished_at": "2026-12-29T13:11:55.162Z",
+   "world_candidate": 3,
+   "commits": {
+    "world": "f77740e4e4ca5ce6acb89b397e487cb5e9fd7971",
+    "casual_images": "b7ad64ddac7f8b51bbaee6fa8b8b25cfce5f380d",
+    "casual_records": "5c3075abb231f4d4fe33e83f17973e3813835ac8",
+    "registration": "eedb5047716333af3ed2434df00c7cd5a8578989"
+   }
   }
  ]
 }
