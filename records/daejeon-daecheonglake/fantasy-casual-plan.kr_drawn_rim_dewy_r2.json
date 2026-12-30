@@ -1,0 +1,653 @@
+{
+ "card": "daejeon-daecheonglake",
+ "world": "fantasy",
+ "seed": 633735652,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:daejeon_jungang_market · lingerie · swimwear · roleplay · cosplay:one_piece/Dracule Mihawk/leotard · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5649,
+  "cosplay": {
+   "rows": 489
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "daejeon_jungang_market",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hanbok_formal",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "event": "wear_robe_fan_petal",
+   "time": "midday",
+   "season": "winter",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "ryokan_room",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_clasp",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "lap",
+   "left": "natural",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "lg_out_bustier_skirt",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "embroidery",
+    "wear": "off_shoulder"
+   },
+   "time": "night_out",
+   "hair": "hairband",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.familiar.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "보물 하나를 빛에 비춰 봄 · 나머지는 줄지어",
+    "en": "she holds one small treasure up to the light in her right hand, the rest of her collection laid out in neat rows before her",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "magic_library",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_lev_read",
+   "use": "spellbook_read",
+   "kind": "both",
+   "posture": "levitate_cross",
+   "support": "levitate",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "sw_koi_twins",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "fit": "high_waist",
+    "layer": "sheer_shirt",
+    "acc": "hair_ribbon"
+   },
+   "time": "dawn",
+   "season": "spring",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "layered",
+   "spot": "right_third",
+   "moment": "flour_cheek",
+   "placeParts": {
+    "core": "a towering magic library",
+    "layout": "at a reading table",
+    "details": [
+     "books drifting slowly through the air",
+     "a velvet armchair",
+     "a tall arched window"
+    ]
+   },
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "줄지은 보물 흐뭇하게",
+    "en": "she gazes proudly over her treasures laid out in rows, her head tilted",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "hair_salon",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "backrest_both",
+   "left": "backrest_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_star_crown",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {},
+   "time": "past_midnight",
+   "hair": "pinned_up",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "shy.face.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 숙이고 눈 피함 · 볼 붉음",
+    "en": "her chin has dipped and her eyes slide shyly away, a blush spreading across her cheeks and her shoulders drawn up a little",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "item": "gc_leotard__dance_leotard",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "anime",
+    "game": "one_piece",
+    "character": "Dracule Mihawk",
+    "cut": "leotard",
+    "round": 1,
+    "outfit": {
+     "key": "gc_leotard__dance_leotard",
+     "design": "active.dance_leotard",
+     "ko": "레오타드 + 랩 스커트",
+     "en": "a leotard with a wrap skirt",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "dance_leotard"
+     }
+    }
+   },
+   "time": "commute_am",
+   "season": "monsoon",
+   "staging": "free",
+   "turn": "right",
+   "cityWeather": "muggy",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a university festival lane of booths under bunting",
+    "layout": "near the small stage",
+    "details": [
+     "paper lanterns",
+     "folding tables of snacks",
+     "a prize shelf of plush toys"
+    ]
+   },
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반짝이는 것 쪽으로 고개",
+    "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "glider_launch",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "glider_launch_run",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "bar_both",
+   "left": "bar_both",
+   "legs": "step_forward",
+   "gaze": "down",
+   "item": "od_fishing_vest",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "breton",
+   "ostyle": {
+    "wear": "collar_open",
+    "pattern": "plain"
+   },
+   "time": "commute_pm",
+   "season": "summer",
+   "staging": "free",
+   "turn": "front",
+   "cityWeather": "muggy",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "daejeon_science_campus",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_halter_midi_knit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "sorbet",
+   "shade": "lychee",
+   "denier": "d80",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "event": "leaf_jump",
+   "time": "commute_pm",
+   "season": "autumn",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "daejeon_bakery_tour",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_rear",
+   "use": "",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_edwardian_tea_dress",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "fit": "midi",
+    "layer": "cardigan",
+    "acc": "beret"
+   },
+   "event": "c_daejeon_bread_rush",
+   "time": "commute_am",
+   "season": "monsoon",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "daejeon_gapcheon_bike",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jog_env",
+   "use": "",
+   "posture": "jog",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "jog_arms",
+   "left": "jog_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "wetsuit_half",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "jewel",
+   "shade": "ruby",
+   "ostyle": {
+    "material": "terry",
+    "pattern": "stripe"
+   },
+   "situ": "strap",
+   "time": "midday",
+   "season": "spring",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "shy.face.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 숙여 눈만 들어 봄",
+    "en": "she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a night of stargazing at the Daejeon Citizen's Observatory — standing at a waist-high railing or sill",
+    "a running track with lane lines and a grandstand — standing",
+    "a swan-shaped brass pedal boat on a calm park lake — fans her face with a wide-brimmed straw boater with a striped silk band",
+    "a lunch break on the lawn of the science university campus in the research district — running mid-stride",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — dropping into a curtain-call curtsy",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "a backstage dressing room with a bulb-lit mirror — holds a pair of brass-rimmed spectacles with a fine chain",
+    "a sunny enclosed veranda with drying racks overhead — lying on her front",
+    "Jungang Market by Daejeon Station — standing two rungs up a short step ladder set against the high shelves",
+    "a ryokan guest room — kneeling on the ground",
+    "a towering magic library where books drift slowly through the air between tall shelves — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a bright hair salon — sitting astride a chair turned backwards",
+    "a university festival lane of booths under bunting and paper lanterns — caught at the top of a joyful jump",
+    "a grassy clifftop launch above a wide valley — standing",
+    "a lunch break on the lawn of the science university campus in the research district — standing",
+    "a bakery pilgrimage in Daejeon's old downtown — standing at a work surface",
+    "a ride along the riverside cycle path of the Gapcheon on a public rental bicycle — jogging at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gnot": "rp_star_crown",
+   "gsitu": "free",
+   "recent": [
+    "a night of stargazing at the Daejeon Citizen's Observatory — standing at a waist-high railing or sill",
+    "a running track with lane lines and a grandstand — standing",
+    "a swan-shaped brass pedal boat on a calm park lake — fans her face with a wide-brimmed straw boater with a striped silk band",
+    "a lunch break on the lawn of the science university campus in the research district — running mid-stride",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — dropping into a curtain-call curtsy",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "a backstage dressing room with a bulb-lit mirror — holds a pair of brass-rimmed spectacles with a fine chain",
+    "a sunny enclosed veranda with drying racks overhead — lying on her front",
+    "Jungang Market by Daejeon Station — standing two rungs up a short step ladder set against the high shelves",
+    "a ryokan guest room — kneeling on the ground",
+    "a towering magic library where books drift slowly through the air between tall shelves — reads a glowing spellbook with drifting rune light held open in both hands",
+    "a bright hair salon — sitting astride a chair turned backwards",
+    "a university festival lane of booths under bunting and paper lanterns — caught at the top of a joyful jump",
+    "a grassy clifftop launch above a wide valley — standing",
+    "a lunch break on the lawn of the science university campus in the research district — standing",
+    "a bakery pilgrimage in Daejeon's old downtown — standing at a work surface",
+    "a ride along the riverside cycle path of the Gapcheon on a public rental bicycle — jogging at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "time": "past_midnight",
+   "evkind": "prank",
+   "temper": {
+    "base": "shy",
+    "second": "collector"
+   }
+  }
+ ]
+}
