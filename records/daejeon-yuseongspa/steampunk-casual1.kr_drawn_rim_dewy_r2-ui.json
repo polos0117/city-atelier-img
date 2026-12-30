@@ -1,0 +1,175 @@
+{
+ "atelier": "city",
+ "card": "daejeon-yuseongspa",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "daejeon-yuseongspa_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "cropped",
+   "acc": "glasses_chain",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "daejeon_station_noodles",
+  "ofam": "workwear",
+  "item": "ww_denim_jumpsuit",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "worm",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "commute_pm",
+  "event": "c_daejeon_bread_rush",
+  "season": "summer",
+  "cityWeather": "muggy",
+  "light": "low_warm",
+  "spot": "right_third",
+  "depth": "flat",
+  "view": "foreground",
+  "lifeMust": true,
+  "expr": "determined",
+  "preset": "worm_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "calm"
+  },
+  "reaction": {
+   "id": "calm.ev.challenge",
+   "sit": "ev.challenge",
+   "lead": "second",
+   "gap": false,
+   "ko": "꼿꼿 · 군더더기 없음",
+   "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+   "expr": "focused"
+  },
+  "poseBy": "event",
+  "eventPose": "move",
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "daejeon-yuseongspa_steampunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Daejeon — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Daejeon as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the gaslit platform of the great railway junction — a little noodle counter steaming under the glass roof, travellers slurping bowls of thick wheat noodles in hot broth while the steam locomotive is turned around.\nAround her, as her world makes them: an enamel bowl of thick wheat noodles in hot clear broth with sliced spring onion and a pair of wooden chopsticks; a punched cardboard tram ticket; a brass pocket watch on a chain.\nEVENT — the picture is about this instant, caught mid-way: the bakery has just brought out a fresh tray and the whole line surges forward — she is hurrying along with her own tray piled high with warm bread.\nSeason: high summer — hot and humid, a little milder than the other big cities.\nWeather: a hot, humid day — heavy air and a hazy sun over the mountains.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a fitted short-sleeve denim work jumpsuit, unzipped a little at the collar, with a wide canvas belt; styled with a slightly cropped cut and reading glasses hanging on a slim chain around her neck, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the right third of the frame, open space of the place to her left; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a long brass valve key with a turned wooden grip — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the line of customers presses forward — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-30",
+ "record": "records/daejeon-yuseongspa/steampunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "daejeon-yuseongspa",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "daejeon-yuseongspa": {
+    "era": "now",
+    "place": "daejeon_station_noodles",
+    "ofam": "workwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "worm_hair",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "worm",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "ww_denim_jumpsuit",
+    "expr": "determined",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "lifeMust": true,
+    "wdet": true,
+    "ostyle": {
+     "fit": "cropped",
+     "acc": "glasses_chain",
+     "pattern": "plain"
+    },
+    "event": "c_daejeon_bread_rush",
+    "time": "commute_pm",
+    "season": "summer",
+    "cityWeather": "muggy",
+    "turn": "",
+    "light": "low_warm",
+    "depth": "flat",
+    "view": "foreground",
+    "spot": "right_third",
+    "poseBy": "event",
+    "eventPose": "move",
+    "temper": {
+     "base": "earnest",
+     "second": "calm"
+    },
+    "reaction": {
+     "id": "calm.ev.challenge",
+     "sit": "ev.challenge",
+     "lead": "second",
+     "gap": false,
+     "ko": "꼿꼿 · 군더더기 없음",
+     "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "a17f69edd9d5d86b5178ed0800152ebd19cc04fd025ddd12bdaf2a906b1b4966",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "78605ca6214d77e1d4afbab41a26e2ff15ac9169f88d07ff747c0d69c0351f37",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original retained; only WebP uploaded."
+ },
+ "execution": "city-yuseong-steampunk-4ddab6",
+ "imported": "2026-12-30",
+ "acceptance": "user authorized registration and normal main update after selecting world candidate 6",
+ "qa": {
+  "reviewer": "city-yuseong-steampunk-4ddab6",
+  "image_sha256": "78605ca6214d77e1d4afbab41a26e2ff15ac9169f88d07ff747c0d69c0351f37",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Square 1254x1254 source; blue-haired adult subject, both arms connected while holding bread tray; station noodles and brass steam locomotive visible.",
+   "Background adults and gauge/ticket markings retained; world costume replaced with workwear."
+  ]
+ }
+}
