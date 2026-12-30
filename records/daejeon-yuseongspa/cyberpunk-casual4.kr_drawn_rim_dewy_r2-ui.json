@@ -1,0 +1,194 @@
+{
+ "atelier": "city",
+ "card": "daejeon-yuseongspa",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "daejeon-yuseongspa_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "earrings",
+   "pattern": "plain",
+   "placement": "tonal_layers"
+  },
+  "era": "now",
+  "place": "water_indoor_pool",
+  "ofam": "roleplay",
+  "item": "rp_police_gown",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "floor",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "midday",
+  "event": "gpt_shadow_bridge",
+  "season": "spring",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "layered",
+  "view": "foreground",
+  "expr": "focused",
+  "preset": "collar_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "drowsy.face.1",
+   "sit": "ev.wonder",
+   "lead": "base",
+   "gap": false,
+   "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+   "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+   "expr": "heavy_lidded"
+  },
+  "poseBy": "event",
+  "wdet": true,
+  "vary": 3,
+  "placeParts": {
+   "core": "an indoor lap pool with a tiled deck",
+   "layout": "at the water edge",
+   "details": [
+    "tall windows",
+    "a wall clock"
+   ]
+  }
+ },
+ "file": "daejeon-yuseongspa_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Daejeon — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Daejeon as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Daejeon with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an indoor lap pool with a tiled deck, at the water edge — tall windows and a wall clock\nEVENT — the picture is about this instant, caught mid-way: a low lamp is throwing her shadow huge across the blank wall — she has brought her two raised hands together and their shadows have just joined into an arched bridge, and she is holding them perfectly still so it does not break.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a police-style party costume cut as a floor-length gown with a high side slit — navy blue, a short-brimmed cap and silver buttons, no real insignia; styled with delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim glass vial of glowing hot-spring water — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-30",
+ "record": "records/daejeon-yuseongspa/cyberpunk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "daejeon-yuseongspa",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "daejeon-yuseongspa": {
+    "era": "now",
+    "place": "water_indoor_pool",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "collar_waist",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "floor",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "rp_police_gown",
+    "expr": "focused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wdet": true,
+    "ostyle": {
+     "acc": "earrings",
+     "pattern": "plain",
+     "placement": "tonal_layers"
+    },
+    "event": "gpt_shadow_bridge",
+    "time": "midday",
+    "season": "spring",
+    "turn": "",
+    "light": "low_warm",
+    "depth": "layered",
+    "view": "foreground",
+    "spot": "left_third",
+    "placeParts": {
+     "core": "an indoor lap pool with a tiled deck",
+     "layout": "at the water edge",
+     "details": [
+      "tall windows",
+      "a wall clock"
+     ]
+    },
+    "poseBy": "event",
+    "temper": {
+     "base": "drowsy",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "drowsy.face.1",
+     "sit": "ev.wonder",
+     "lead": "base",
+     "gap": false,
+     "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+     "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+     "expr": "heavy_lidded"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "ref_sha256": "9ff541d46307c6ba91b53a442dc7fbf52d983f5d337e799461b5ee6c5d9da617",
+  "reference_file": "/workspace/scratch/7b6d3dccbdfa/deliverables/world-6.png",
+  "size": [
+   1254,
+   1254
+  ],
+  "target_size": [
+   1024,
+   1024
+  ],
+  "png_sha256": "e33dbbb6614a4f0c7db48a9176aa6618cda6c9e4b7f1bcf86e2e15fb3e00bb51",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "35e38f754e8ef3345253217b0533d1ec1804ebaa5f169c5e1f4cac99d8d22740"
+  },
+  "submitted_prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Daejeon — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Daejeon as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Daejeon with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: an indoor lap pool with a tiled deck, at the water edge — tall windows and a wall clock\nEVENT — the picture is about this instant, caught mid-way: a low lamp is throwing her shadow huge across the blank wall — she has brought her two raised hands together and their shadows have just joined into an arched bridge, and she is holding them perfectly still so it does not break.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; light glittering off the water, dappling her skin.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a police-style party costume cut as a floor-length gown with a high side slit — navy blue, a short-brimmed cap and silver buttons, no real insignia; styled with delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, the framing stays as close as COMPOSITION says. She does not look at or play to the camera unless the event makes her.\nREACTION: her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim glass vial of glowing hot-spring water — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "retries": []
+ },
+ "execution": "city-yuseong-cyberpunk-7b6d",
+ "imported": "2026-12-30",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "e33dbbb6614a4f0c7db48a9176aa6618cda6c9e4b7f1bcf86e2e15fb3e00bb51",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "두 손을 머리 위에서 연결한 아치와 벽의 그림자; 두 팔의 자연스러운 연결.",
+   "표정이 그림자보다 관객을 향함.",
+   "얼굴과 갈색 머리의 동일 인물 참고, 성인 여성, 은밀한 부위 가림."
+  ],
+  "cause": "계획 대비 머리 길이·시선·크롭·의상 등 차이를 관찰에 기록, 원본 그대로 유지."
+ },
+ "acceptance": "사용자 세계컷 6번 선택, 완료 후 커밋과 main 일반 반영 승인. 노출 사유 재생성 없음."
+}
