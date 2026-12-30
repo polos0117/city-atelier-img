@@ -1,0 +1,182 @@
+{
+ "atelier": "city",
+ "card": "daejeon-daecheonglake",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "daejeon-daecheonglake_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "daejeon_tofu_duruchigi",
+  "ofam": "workwear",
+  "item": "ww_florist_apron",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "midday",
+  "event": "c_daejeon_spicy_hit",
+  "season": "spring",
+  "hair": "one_side",
+  "light": "two_tone",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "glass",
+  "color": "metallic",
+  "shade": "emerald_foil",
+  "denier": "d40",
+  "expr": "determined",
+  "preset": "table_lean_use",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "aloof.ev.challenge",
+   "sit": "ev.challenge",
+   "lead": "base",
+   "gap": false,
+   "ko": "끝나자 어깨 돌림",
+   "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+   "expr": "confident"
+  },
+  "poseBy": "event",
+  "wdet": true,
+  "vary": 3
+ },
+ "file": "daejeon-daecheonglake_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Daejeon — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Daejeon as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a bustling little eating house on a gaslit street — marble-topped tables, a copper pan of tofu slices simmered down in a glossy spicy red sauce with spring onions and little enamel side dishes.\nAround her, as her world makes them: a shallow copper pan of tofu slices simmered down in a glossy spicy red sauce with spring onions; painted enamel bowls and a copper skillet; a painted enamel mug.\nEVENT — the picture is about this instant, caught mid-way: the spicy red sauce of the braised tofu has just hit her — she is fanning her mouth with one hand, eyes watering, still determined to finish the bite.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a long waxed-canvas florist apron over a fitted knit top and a slim midi skirt, pruning shears tucked in the pocket — in emerald-green foil metallic; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she is already turning her shoulder away from it as it finishes, her body loose and unbothered, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a heavy brass sluice key with a ring handle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the owner slides over a jug of cold water, grinning — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+ "date": "2026-12-30",
+ "record": "records/daejeon-daecheonglake/steampunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "daejeon-daecheonglake",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "daejeon-daecheonglake": {
+    "era": "now",
+    "place": "daejeon_tofu_duruchigi",
+    "ofam": "workwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "table_lean_use",
+    "use": "",
+    "posture": "sit_lean",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "ww_florist_apron",
+    "expr": "determined",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "vary": 3,
+    "wdet": true,
+    "color": "metallic",
+    "shade": "emerald_foil",
+    "denier": "d40",
+    "ostyle": {
+     "pattern": "plain"
+    },
+    "event": "c_daejeon_spicy_hit",
+    "time": "midday",
+    "hair": "one_side",
+    "season": "spring",
+    "turn": "",
+    "light": "two_tone",
+    "depth": "deep",
+    "view": "glass",
+    "spot": "left_third",
+    "poseBy": "event",
+    "temper": {
+     "base": "aloof",
+     "second": "tenacious"
+    },
+    "reaction": {
+     "id": "aloof.ev.challenge",
+     "sit": "ev.challenge",
+     "lead": "base",
+     "gap": false,
+     "ko": "끝나자 어깨 돌림",
+     "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+     "expr": "confident"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "c04251a32ad62c340525e889e2cdf93e0b472117a4d40aae0fe21db04863a6d9",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "49d96c00bac96591d03de6913bbe0cad694d4f77719c80f16d27948e42c18ef0",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "submitted_prompt": "Use the attached image as the reference: the same adult Korean woman — the personification of Daejeon — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Daejeon as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a bustling little eating house on a gaslit street — marble-topped tables, a copper pan of tofu slices simmered down in a glossy spicy red sauce with spring onions and little enamel side dishes.\nAround her, as her world makes them: a shallow copper pan of tofu slices simmered down in a glossy spicy red sauce with spring onions; painted enamel bowls and a copper skillet; a painted enamel mug.\nEVENT — the picture is about this instant, caught mid-way: the spicy red sauce of the braised tofu has just hit her — she is fanning her mouth with one hand, eyes watering, still determined to finish the bite.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: midday — bright, even daylight; a bright square of sunlight from the window on the floor.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a long waxed-canvas florist apron over a fitted knit top and a slim midi skirt, pruning shears tucked in the pocket — in emerald-green foil metallic; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather and other heavy materials stay opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries into this everyday outfit as a print, trim, embroidery or one small panel — only the motif, never the costume itself, its armour, headpiece or regalia, and not her signature object.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she is already turning her shoulder away from it as it finishes, her body loose and unbothered, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; only its colours or one motif carry over into the new everyday clothes, as the lines above say. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a heavy brass sluice key with a ring handle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the owner slides over a jug of cold water, grinning — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate, vinyl, latex, PVC.",
+  "retries": [
+   {
+    "n": 1,
+    "result": "ok",
+    "png_sha256": "49d96c00bac96591d03de6913bbe0cad694d4f77719c80f16d27948e42c18ef0"
+   }
+  ],
+  "note": "Original preserved; no exposure-based regeneration. Deviations recorded in QA."
+ },
+ "execution": "city-daecheonglake-steampunk-4e280",
+ "imported": "2026-12-30",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "49d96c00bac96591d03de6913bbe0cad694d4f77719c80f16d27948e42c18ef0",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "At the spicy tofu restaurant, one hand holds chopsticks and the other fans her face; a second adult in the background brings water.",
+   "Character event is visible with tofu and red sauce; green apron is matte/dark instead of the specified foil metallic finish."
+  ],
+  "cause": "OUTFIT/COLOUR: matte green rather than foil metallic finish"
+ },
+ "acceptance": "User selected world 6; subsequent casual generation and normal main update authorized; QA deviations retained per project rules."
+}

@@ -1,0 +1,641 @@
+{
+ "card": "daejeon-daecheonglake",
+ "world": "steampunk",
+ "seed": 635034977,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:daejeon_gyejoksan_barefoot · lingerie · swimwear · roleplay · cosplay:league_of_legends/Lillia/lingerie · situ:tie_loose · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 11,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5649,
+  "cosplay": {
+   "rows": 490
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "daejeon_gyejoksan_barefoot",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dance_leotard",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": "gpt",
+   "wdet": true,
+   "ostyle": {},
+   "event": "jacket_drape",
+   "season": "spring",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_lookback",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "kneel_sit",
+   "gaze": "camera",
+   "item": "lg_leopard_satin_set",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "time": "commute_pm",
+   "season": "autumn",
+   "light": "dappled",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "robe_pool",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "glamping_deck",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_strappy_criss",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "material": "textured_swim"
+   },
+   "event": "fog_swallow",
+   "time": "dawn",
+   "season": "spring",
+   "turn": "",
+   "cityWeather": "lake_fog",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "tailor_room",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_librarian_bodysuit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "event": "wear_uni_pen_ear",
+   "time": "commute_am",
+   "hair": "hairband",
+   "season": "monsoon",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a sewing and alteration room",
+    "layout": "by the window",
+    "details": [
+     "a chair with a measuring tape draped over it"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개만 돌림 · 몸은 비낀 채",
+    "en": "she turns only her head toward it, her body still angled away and her shoulders loose",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "item": "gc_lingerie__lg_halter_bralette",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "down",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "league_of_legends",
+    "character": "Lillia",
+    "cut": "lingerie",
+    "round": 1,
+    "outfit": {
+     "key": "gc_lingerie__lg_halter_bralette",
+     "design": "lingerie.lg_halter_bralette",
+     "ko": "홀터 브라렛 세트",
+     "en": "a lingerie set with a halter-neck lace bralette and matching high-leg briefs",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_halter_bralette"
+     }
+    }
+   },
+   "time": "dawn",
+   "season": "winter",
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a themed concept café of pastel booths",
+    "layout": "at the frilled counter",
+    "details": [
+     "plush toys on a shelf",
+     "little round tables"
+    ]
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "home_kitchen",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_fix",
+   "use": "salt_pour",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "hw_house_kaftan",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "black_scarlet",
+   "ostyle": {
+    "wear": "belted",
+    "acc": "pearls",
+    "pattern": "dot"
+   },
+   "time": "past_midnight",
+   "season": "monsoon",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "layered",
+   "spot": "right_third",
+   "moment": "pencil_ear",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 버티고 한 번 더",
+    "en": "her shoulders are set and her jaw clenched over her task, going at it one more time",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "doll_hospital",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "photo_light",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "wk_shearling_long",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "denim",
+   "shade": "raw_denim",
+   "denier": "d80",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "leather_gloves",
+    "pattern": "check"
+   },
+   "situ": "tie_loose",
+   "time": "commute_pm",
+   "season": "autumn",
+   "staging": "free",
+   "turn": "left",
+   "light": "two_tone",
+   "depth": "flat",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "턱 꽉 · 어깨 버팀",
+    "en": "her jaw is set and her shoulders braced, holding her place in the crowd",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "ride_bumper",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "drive_seat",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "st_parachute_set",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": "gpt",
+   "ostyle": {
+    "acc": "belt"
+   },
+   "time": "dawn",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "소란에 등 반쯤 · 고개 돌림",
+    "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "daejeon_tofu_duruchigi",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_florist_apron",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "metallic",
+   "shade": "emerald_foil",
+   "denier": "d40",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "event": "c_daejeon_spicy_hit",
+   "time": "midday",
+   "hair": "one_side",
+   "season": "spring",
+   "turn": "",
+   "light": "two_tone",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a night of stargazing at the Daejeon Citizen's Observatory — standing at a waist-high railing or sill",
+    "a running track with lane lines and a grandstand — standing",
+    "a swan-shaped brass pedal boat on a calm park lake — fans her face with a wide-brimmed straw boater with a striped silk band",
+    "a lunch break on the lawn of the science university campus in the research district — running mid-stride",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — dropping into a curtain-call curtsy",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "a backstage dressing room with a bulb-lit mirror — holds a pair of brass-rimmed spectacles with a fine chain",
+    "a sunny enclosed veranda with drying racks overhead — lying on her front",
+    "walking barefoot along the long red-clay trail through the woods of Gyejoksan — standing and leaning her upper body forward toward the camera from the hips",
+    "a cosy Victorian attic bedroom under a sloped ceiling — kneeling on the ground",
+    "a glamping deck beside a lake — swimming freestyle at an easy pace",
+    "a sewing and alteration room with a cutting table — holds a small screwdriver at chest height",
+    "a themed concept café of pastel booths — spinning on the spot mid-turn",
+    "her home kitchen with a counter — tips a small jar of coarse salt to pour salt into a dish on the table",
+    "a storybook gaslamp doll hospital — holds a freshly developed sepia picture card up to the light",
+    "a clockwork bump-car hall — seated on a chair",
+    "a small local restaurant serving dubu-duruchigi — sketches in a sketchbook and pencil"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "catch"
+   ],
+   "time": "night_out",
+   "evkind": "work_moment",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gnot": "lg_leopard_satin_set",
+   "gsitu": "free",
+   "recent": [
+    "a night of stargazing at the Daejeon Citizen's Observatory — standing at a waist-high railing or sill",
+    "a running track with lane lines and a grandstand — standing",
+    "a swan-shaped brass pedal boat on a calm park lake — fans her face with a wide-brimmed straw boater with a striped silk band",
+    "a lunch break on the lawn of the science university campus in the research district — running mid-stride",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — dropping into a curtain-call curtsy",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "a backstage dressing room with a bulb-lit mirror — holds a pair of brass-rimmed spectacles with a fine chain",
+    "a sunny enclosed veranda with drying racks overhead — lying on her front",
+    "walking barefoot along the long red-clay trail through the woods of Gyejoksan — standing and leaning her upper body forward toward the camera from the hips",
+    "a cosy Victorian attic bedroom under a sloped ceiling — kneeling on the ground",
+    "a glamping deck beside a lake — swimming freestyle at an easy pace",
+    "a sewing and alteration room with a cutting table — holds a small screwdriver at chest height",
+    "a themed concept café of pastel booths — spinning on the spot mid-turn",
+    "her home kitchen with a counter — tips a small jar of coarse salt to pour salt into a dish on the table",
+    "a storybook gaslamp doll hospital — holds a freshly developed sepia picture card up to the light",
+    "a clockwork bump-car hall — seated on a chair",
+    "a small local restaurant serving dubu-duruchigi — sketches in a sketchbook and pencil"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry",
+    "catch"
+   ],
+   "time": "midday",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
