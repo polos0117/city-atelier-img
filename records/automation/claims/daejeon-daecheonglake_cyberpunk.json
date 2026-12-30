@@ -20,24 +20,21 @@
   {
    "key": "daejeon-daecheonglake_cyberpunk",
    "execution": "city-daecheonglake-cyberpunk-8efa87",
-   "status": "working",
+   "status": "done",
    "claimed_at": "2026-12-30T12:45:23.042Z",
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-30",
-   "missing": [
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual3.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual7.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual8.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual10.webp",
-    "daejeon-daecheonglake_cyberpunk_kr_drawn_rim_dewy_r2_f_casual11.webp"
-   ]
+   "missing": [],
+   "ended_at": "2026-12-30T13:05:36.023Z",
+   "finished_by": "city-daecheonglake-cyberpunk-8efa87",
+   "selected_world": 5,
+   "registered": {
+    "world": 1,
+    "casual": 11
+   },
+   "image_commit": "af3dcd3f2991ef3fa79b92b1a16f28d582ca3df1",
+   "records_commit": "70ea434d26d64cd3e2077c6762a23f9e2b6ecfca",
+   "code_commit": "fe204d0583c01a70dc60d607380505b23a6bd860"
   }
  ]
 }
