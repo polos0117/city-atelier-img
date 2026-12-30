@@ -1,0 +1,653 @@
+{
+ "card": "daejeon-yuseongspa",
+ "world": "fantasy",
+ "seed": 783003,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "vary": 3,
+ "size": 11,
+ "required": "life:daejeon_station_noodles · lingerie · swimwear · roleplay · cosplay:super_mario_bros_cast/Princess Daisy/sheer_robe · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "fresh": false,
+ "cosplayRead": "city-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "cyberpunk": 0
+  },
+  "usage": [
+   "city-atelier-img/records",
+   "city-atelier-img-2/records",
+   "city-atelier-img-3/records"
+  ],
+  "usageCuts": 5616,
+  "cosplay": {
+   "rows": 486
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "daejeon_station_noodles",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_70s_prairie_dress",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "lifeMust": true,
+   "wcol": true,
+   "denier": "d40",
+   "ostyle": {
+    "wear": "belted"
+   },
+   "event": "c_daejeon_bread_rush",
+   "time": "night_out",
+   "hair": "messy_bun",
+   "season": "winter",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "now",
+   "place": "isle_edge",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "lg_fan_pleat",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "wdet": true,
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "time": "commute_am",
+   "hair": "half_up",
+   "season": "monsoon",
+   "staging": "free",
+   "turn": "left",
+   "cityWeather": "muggy",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "magic_circle",
+   "placeParts": {
+    "core": "the grassy edge of a floating island high in the sky",
+    "layout": "beside a lone tree",
+    "details": [
+     "roots dangling into empty air",
+     "a small waterfall spilling off the rim"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "backstage_dressing",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "sw_koi_twins",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "earrings"
+   },
+   "time": "midday",
+   "season": "summer",
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.face.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "걱정스러운 눈썹 · 고개 기울임",
+    "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_cockpit",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_snow_queen",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "event": "wear_cape_swirl",
+   "time": "commute_pm",
+   "season": "autumn",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "layered",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "item": "gc_sheer_robe__lg_kimono_robe",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "source": "game",
+    "game": "super_mario_bros_cast",
+    "character": "Princess Daisy",
+    "cut": "sheer_robe",
+    "round": 1,
+    "outfit": {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    }
+   },
+   "event": "wear_robe_sleeve_cup",
+   "time": "dawn",
+   "season": "spring",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an escape room dressed as an old study",
+    "layout": "at the cluttered desk",
+    "details": [
+     "locked chests",
+     "an old globe",
+     "a leather armchair"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "daejeon_daecheong_cherry",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "dt_halter_midi_knit",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "wdet": true,
+   "color": "sorbet",
+   "shade": "blueberry_milk",
+   "ostyle": {
+    "layer": "cropped_jacket",
+    "acc": "statement_necklace",
+    "pattern": "plain"
+   },
+   "situ": "strap",
+   "time": "commute_pm",
+   "season": "spring",
+   "staging": "free",
+   "turn": "left",
+   "light": "dappled",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "sports_track",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jog_env",
+   "use": "",
+   "posture": "jog",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sprint_kit",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "twotone",
+   "shade": "sky_choc",
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "plain"
+   },
+   "event": "ice_slip",
+   "time": "past_midnight",
+   "hair": "twin_tails",
+   "season": "winter",
+   "cityWeather": "snowfall",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈살 · 볼 부풂",
+    "en": "for once she is cross: her brows knitted, her cheeks puffed and her chin set",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "listening_room",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "notebook_write",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "of_turtleneck_trousers",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "wcol": true,
+   "ostyle": {
+    "acc": "brooch"
+   },
+   "time": "dawn",
+   "hair": "tucked",
+   "season": "autumn",
+   "turn": "right",
+   "light": "top",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "둘레 사람 살피는 고개",
+    "en": "her head is turned to check on the people around her, her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 9,
+   "era": "now",
+   "place": "library_reading",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "go_fur_collar_cloak",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold",
+    "action_level": "mostly active"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "black_scarlet",
+   "ostyle": {
+    "acc": "corsage"
+   },
+   "event": "craft_mess.lipstick",
+   "time": "past_midnight",
+   "hair": "down",
+   "season": "winter",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 10,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a quick bowl of thick wheat noodles at the noodle counter on the platform of Daejeon Station — spinning on the spot mid-turn",
+    "the grassy edge of a floating island high in the sky — standing on one leg",
+    "a backstage dressing room with a bulb-lit mirror — standing two rungs up a short step ladder set against the high shelves",
+    "the helm deck of a winged sky-galleon moored at a sky-dock — seated on a chair",
+    "an escape room dressed as an old study — sitting astride a chair turned backwards",
+    "a spring walk on the long cherry-blossom road that winds around Daecheong Lake — swimming breaststroke",
+    "a running track with lane lines and a grandstand — jogging at an easy pace",
+    "a hushed high-fantasy listening chamber — writes in a notebook with a pen on the table",
+    "a quiet library reading room with tall bookshelves — carries a brass-bound memory glass that keeps a captured image by its grip at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "catch"
+   ],
+   "time": "commute_am",
+   "evkind": "seasonal",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 11,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gnot": "sw_koi_twins",
+   "gsitu": "free",
+   "recent": [
+    "a hushed gramophone listening salon — standing",
+    "a wide avenue lined with golden ginkgo trees in autumn — holds a pair of round tinted spectacles in brass rims",
+    "a bright dog café with wooden benches — crouching down low",
+    "a brass-railed sporting club diamond — peels the wrapper off a frozen fruit ice on a wooden stick",
+    "a board-game café — standing with her back gently arched and her weight shifted onto one hip",
+    "a quiet library reading room with tall bookshelves — standing",
+    "an early swim in an ocean pool cut into the rock shelf at the end of the beach — kneeling upright on a soft surface",
+    "a mountain lodge with a front counter and a fireplace — lying on her front",
+    "a quick bowl of thick wheat noodles at the noodle counter on the platform of Daejeon Station — spinning on the spot mid-turn",
+    "the grassy edge of a floating island high in the sky — standing on one leg",
+    "a backstage dressing room with a bulb-lit mirror — standing two rungs up a short step ladder set against the high shelves",
+    "the helm deck of a winged sky-galleon moored at a sky-dock — seated on a chair",
+    "an escape room dressed as an old study — sitting astride a chair turned backwards",
+    "a spring walk on the long cherry-blossom road that winds around Daecheong Lake — swimming breaststroke",
+    "a running track with lane lines and a grandstand — jogging at an easy pace",
+    "a hushed high-fantasy listening chamber — writes in a notebook with a pen on the table",
+    "a quiet library reading room with tall bookshelves — carries a brass-bound memory glass that keeps a captured image by its grip at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "catch"
+   ],
+   "time": "night_out",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  }
+ ]
+}
